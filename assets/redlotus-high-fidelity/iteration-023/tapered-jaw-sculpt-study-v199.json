@@ -1,0 +1,63 @@
+{
+  "actual_face_vertices": 1612,
+  "maximum_actual_displacement_mm": 7.084908154083362,
+  "actual_face_width_rows_before": {
+    "0.075": {
+      "width_mm": 90.46153351664543,
+      "actual_points": 31
+    },
+    "0.09": {
+      "width_mm": 111.40381172299385,
+      "actual_points": 179
+    },
+    "0.105": {
+      "width_mm": 132.97055661678314,
+      "actual_points": 46
+    },
+    "0.12": {
+      "width_mm": 157.71839767694473,
+      "actual_points": 110
+    },
+    "0.135": {
+      "width_mm": 164.48871791362762,
+      "actual_points": 39
+    },
+    "0.15": {
+      "width_mm": 164.92269188165665,
+      "actual_points": 94
+    }
+  },
+  "actual_face_width_rows_after": {
+    "0.075": {
+      "width_mm": 83.92726629972458,
+      "actual_points": 32
+    },
+    "0.09": {
+      "width_mm": 99.54788163304329,
+      "actual_points": 179
+    },
+    "0.105": {
+      "width_mm": 118.98939684033394,
+      "actual_points": 46
+    },
+    "0.12": {
+      "width_mm": 146.59498631954193,
+      "actual_points": 110
+    },
+    "0.135": {
+      "width_mm": 157.2960913181305,
+      "actual_points": 39
+    },
+    "0.15": {
+      "width_mm": 164.40536081790924,
+      "actual_points": 94
+    }
+  },
+  "actual_attached_cheek_mesh_vertices": {
+    "V53 fitted cheek inlay outer": 207,
+    "V53 fitted cheek inlay inner": 193
+  },
+  "eye_globes_brows_forehead_and_neck_preserved": true,
+  "manual_fictional_art_direction_no_source_pixels": true,
+  "draft_not_accepted": true
+}

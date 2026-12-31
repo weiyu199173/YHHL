@@ -1,0 +1,23 @@
+{
+  "actual_exact_baseline_adjustment": {
+    "Continuous organic body and flexible suit": {
+      "actual_changed_points": 648,
+      "max_displacement_mm": 4.25422705038306,
+      "baseline_mismatch_count": 0
+    },
+    "V53 fitted cheek inlay outer": {
+      "actual_changed_points": 0,
+      "max_displacement_mm": 0,
+      "baseline_mismatch_count": 0
+    },
+    "V53 fitted cheek inlay inner": {
+      "actual_changed_points": 0,
+      "max_displacement_mm": 0,
+      "baseline_mismatch_count": 0
+    }
+  },
+  "actual_old_y_falloff_m": 0.033,
+  "actual_new_y_falloff_m": 0.078,
+  "original_skin_shader_uv_and_earcup_geometry_preserved": true,
+  "draft_not_accepted": true
+}

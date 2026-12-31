@@ -1,0 +1,66 @@
+{
+  "actual_sides": {
+    "R": {
+      "actual_support": "R independent round earcup | disc_housing",
+      "separate_parts": [
+        {
+          "name": "R V201 independent Bob conformal red earcup cosmetic marker | b",
+          "actual_support_points": 960,
+          "actual_support_misses": 0,
+          "actual_support_depth_range_mm": 6.303012371063232
+        },
+        {
+          "name": "R V201 independent Bob conformal red earcup cosmetic marker | r",
+          "actual_support_points": 3200,
+          "actual_support_misses": 0,
+          "actual_support_depth_range_mm": 5.748093128204346
+        },
+        {
+          "name": "R V201 independent Bob conformal red earcup cosmetic marker | l",
+          "actual_support_points": 3122,
+          "actual_support_misses": 0,
+          "actual_support_depth_range_mm": 4.770845174789429
+        },
+        {
+          "name": "R V201 independent Bob conformal red earcup cosmetic marker | t",
+          "actual_support_points": 1152,
+          "actual_support_misses": 0,
+          "actual_support_depth_range_mm": 0.00014901161193847656
+        }
+      ],
+      "actual_scene_side_ray_hit": "R V201 independent Bob conformal red earcup cosmetic marker | l"
+    },
+    "L": {
+      "actual_support": "L independent round earcup | disc_housing",
+      "separate_parts": [
+        {
+          "name": "L V201 independent Bob conformal red earcup cosmetic marker | b",
+          "actual_support_points": 960,
+          "actual_support_misses": 0,
+          "actual_support_depth_range_mm": 6.303012371063232
+        },
+        {
+          "name": "L V201 independent Bob conformal red earcup cosmetic marker | r",
+          "actual_support_points": 3200,
+          "actual_support_misses": 0,
+          "actual_support_depth_range_mm": 5.748093128204346
+        },
+        {
+          "name": "L V201 independent Bob conformal red earcup cosmetic marker | l",
+          "actual_support_points": 3122,
+          "actual_support_misses": 0,
+          "actual_support_depth_range_mm": 4.770845174789429
+        },
+        {
+          "name": "L V201 independent Bob conformal red earcup cosmetic marker | t",
+          "actual_support_points": 1152,
+          "actual_support_misses": 0,
+          "actual_support_depth_range_mm": 0.00014901161193847656
+        }
+      ],
+      "actual_scene_side_ray_hit": "L V201 independent Bob conformal red earcup cosmetic marker | l"
+    }
+  },
+  "original_earcup_case_disc_rings_silver_crescent_and_cables_unchanged": true,
+  "draft_not_accepted": true
+}

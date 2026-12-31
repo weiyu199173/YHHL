@@ -1,0 +1,39 @@
+{
+  "actual_material": "Separate organic eyes",
+  "original_CC0_atlas_size": [
+    1024,
+    1024
+  ],
+  "native_iris_centers_uv": [
+    [
+      0.70703125,
+      0.7021484375
+    ],
+    [
+      0.2890625,
+      0.2890625
+    ]
+  ],
+  "annulus_inner_fade": [
+    0.038,
+    0.051
+  ],
+  "annulus_outer_fade": [
+    0.102,
+    0.12
+  ],
+  "maximum_color_blend": 0.84,
+  "before": {
+    "Specular IOR Level": 0.3400000035762787,
+    "Coat Weight": 0.27000001072883606,
+    "Coat Roughness": 0.10499999672174454
+  },
+  "after": {
+    "Specular IOR Level": 0.3700000047683716,
+    "Coat Weight": 0.30000001192092896,
+    "Coat Roughness": 0.10499999672174454
+  },
+  "original_eye_geometry_and_packed_atlas_unchanged": true,
+  "pupil_sclera_outside_annulus_untouched": true,
+  "draft_not_accepted": true
+}

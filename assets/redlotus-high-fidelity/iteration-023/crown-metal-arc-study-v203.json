@@ -1,0 +1,36 @@
+{
+  "actual_sides": {
+    "R": {
+      "support": "Curved headband",
+      "actual_dark_surround": {
+        "actual_supported_vertices": 1717,
+        "actual_offset_mm": 0.75
+      },
+      "actual_silver_arc": {
+        "actual_supported_vertices": 1717,
+        "actual_offset_mm": 1.38
+      },
+      "actual_band_intersection_span_mm": [
+        11.119999999999964,
+        19.807499999999976
+      ]
+    },
+    "L": {
+      "support": "Curved headband",
+      "actual_dark_surround": {
+        "actual_supported_vertices": 1717,
+        "actual_offset_mm": 0.75
+      },
+      "actual_silver_arc": {
+        "actual_supported_vertices": 1717,
+        "actual_offset_mm": 1.38
+      },
+      "actual_band_intersection_span_mm": [
+        11.119999999999964,
+        19.807499999999976
+      ]
+    }
+  },
+  "original_black_band_earcups_crown_hair_and_cables_preserved": true,
+  "draft_not_accepted": true
+}

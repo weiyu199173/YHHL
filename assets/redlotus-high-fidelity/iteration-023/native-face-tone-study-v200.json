@@ -1,0 +1,18 @@
+{
+  "actual_face_zone_vertex_counts": {
+    "cheek": 1561,
+    "neutral_face": 3846,
+    "orbital": 1327,
+    "lip": 312
+  },
+  "actual_mask_maxima": [
+    0.9924142034540263,
+    1,
+    0.6979578644799579,
+    0.9961622940413618
+  ],
+  "native_skin_original_uv_texture_makeup_shading_normals_retained": true,
+  "original_eye_geometry_and_eye_material_untouched": true,
+  "no_reference_pixels": true,
+  "draft_not_accepted": true
+}

@@ -1,0 +1,3 @@
+# Red Lotus high-fidelity iteration 023
+Complete actual V203 editable Blender draft split into numbered 2 MiB parts. Use `python restore_master.py` to recover the exact master then open it in Blender 4.3.2. SHA256SUMS covers each published artifact. See ITERATION-NOTES.md, RENDER-VALIDATION.md, numerical evidence and scripts. V196 iteration 022 is the parent starting geometry. Original cosmetic Bob GLB and editable pipe are included; place included original GLB under a local `modules/` folder for reproducing the import script.
+No claim of user visual acceptance or final LOD. Private original source artwork not embedded or published; generated model coordinates, original geometry and licensed CC0 assets only. Main remains unchanged.

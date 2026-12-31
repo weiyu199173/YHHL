@@ -1,0 +1,10 @@
+# Independently editable fictional digital costume light/ornament: purely cosmetic.
+base=cyl(.0062,.0015,axis=z,segs=80)|fillet(rim,.00045,segs=5)|mat("dark graphite circular cosmetic marker seating",color="#263039",metallic=.53,roughness=.38)
+rim=torus(.00495,.00058,segs=80)|move(0,0,.0018)|mat("dark red metallic decorative ring",color="#6D222B",metallic=.60,roughness=.32)
+lens=sphere(.00435,segs=80)|scale(1,1,.28)|move(0,0,.00195)|mat("scarlet optical costume dot",color="#D1182A",emissive="#F22230",emission=.88,roughness=.24)
+tiny=torus(.00215,.0004,segs=48)|move(0,.012,.00115)|mat("muted graphite neighboring embellishment",color="#4B535B",metallic=.58,roughness=.38)
+world(color="#242A30",strength=.25)
+light("area",at=(.04,-.06,.07),look=(0,0,.002),power=.22,size=.065)
+light("area",at=(-.04,.04,.055),look=(0,0,.002),power=.12,size=.055,color="#D9E8F6")
+camera((.045,-.06,.08),(0,.004,.001),fov=24)
+render(size=(650,650),spp=36,ground=true,tonemap="agx")

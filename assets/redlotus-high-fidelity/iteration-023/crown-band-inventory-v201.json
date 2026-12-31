@@ -1,0 +1,65 @@
+[
+  {
+    "name": "Curved headband",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.09628,
+        0.09628
+      ],
+      [
+        -0.0198,
+        0.018
+      ],
+      [
+        0.16842,
+        0.30576
+      ]
+    ],
+    "mats": [
+      "Black woven harness"
+    ]
+  },
+  {
+    "name": "R narrow red headband wire",
+    "type": "CURVE",
+    "bbox": [
+      [
+        0.01274,
+        0.10686
+      ],
+      [
+        -0.02573,
+        0.01699
+      ],
+      [
+        0.18239,
+        0.29992
+      ]
+    ],
+    "mats": [
+      "V12 dark scarlet micro cable"
+    ]
+  },
+  {
+    "name": "L narrow red headband wire",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.10686,
+        -0.01274
+      ],
+      [
+        -0.02573,
+        0.01699
+      ],
+      [
+        0.18239,
+        0.29992
+      ]
+    ],
+    "mats": [
+      "V12 dark scarlet micro cable"
+    ]
+  }
+]

@@ -1,0 +1,150 @@
+{
+  "actual_existing_root_and_rear_hair_shaders": [
+    {
+      "actual_material": "V165 actual natural auburn fiber tint 0",
+      "actual_visible_owners": 5,
+      "before": {
+        "Roughness": 0.39500001072883606,
+        "Specular IOR Level": 0.38999998569488525,
+        "Coat Weight": 0.04500000178813934,
+        "Anisotropic": 0.8100000023841858
+      },
+      "after": {
+        "Roughness": 0.4050000011920929,
+        "Specular IOR Level": 0.3100000023841858,
+        "Coat Weight": 0.017999999225139618,
+        "Anisotropic": 0.7400000095367432
+      }
+    },
+    {
+      "actual_material": "V165 actual natural auburn fiber tint 1",
+      "actual_visible_owners": 5,
+      "before": {
+        "Roughness": 0.35499998927116394,
+        "Specular IOR Level": 0.38999998569488525,
+        "Coat Weight": 0.04500000178813934,
+        "Anisotropic": 0.8100000023841858
+      },
+      "after": {
+        "Roughness": 0.4050000011920929,
+        "Specular IOR Level": 0.3100000023841858,
+        "Coat Weight": 0.017999999225139618,
+        "Anisotropic": 0.7400000095367432
+      }
+    },
+    {
+      "actual_material": "V165 actual natural auburn fiber tint 2",
+      "actual_visible_owners": 5,
+      "before": {
+        "Roughness": 0.32500001788139343,
+        "Specular IOR Level": 0.38999998569488525,
+        "Coat Weight": 0.04500000178813934,
+        "Anisotropic": 0.8100000023841858
+      },
+      "after": {
+        "Roughness": 0.4050000011920929,
+        "Specular IOR Level": 0.3100000023841858,
+        "Coat Weight": 0.017999999225139618,
+        "Anisotropic": 0.7400000095367432
+      }
+    },
+    {
+      "actual_material": "V165 actual natural auburn fiber tint 3",
+      "actual_visible_owners": 5,
+      "before": {
+        "Roughness": 0.3149999976158142,
+        "Specular IOR Level": 0.38999998569488525,
+        "Coat Weight": 0.04500000178813934,
+        "Anisotropic": 0.8100000023841858
+      },
+      "after": {
+        "Roughness": 0.4050000011920929,
+        "Specular IOR Level": 0.3100000023841858,
+        "Coat Weight": 0.017999999225139618,
+        "Anisotropic": 0.7400000095367432
+      }
+    },
+    {
+      "actual_material": "V165 dark burgundy surface tress core",
+      "actual_visible_owners": 5,
+      "before": {
+        "Roughness": 0.35499998927116394,
+        "Specular IOR Level": 0.44999998807907104,
+        "Coat Weight": 0.10000000149011612,
+        "Anisotropic": 0.8199999928474426
+      },
+      "after": {
+        "Roughness": 0.4650000035762787,
+        "Specular IOR Level": 0.30000001192092896,
+        "Coat Weight": 0.02500000037252903,
+        "Anisotropic": 0.699999988079071
+      }
+    },
+    {
+      "actual_material": "V194 deep auburn sculpted gathered root transition",
+      "actual_visible_owners": 5,
+      "before": {
+        "Roughness": 0.3799999952316284,
+        "Specular IOR Level": 0.36000001430511475,
+        "Coat Weight": 0.054999999701976776,
+        "Anisotropic": 0.7799999713897705
+      },
+      "after": {
+        "Roughness": 0.4650000035762787,
+        "Specular IOR Level": 0.30000001192092896,
+        "Coat Weight": 0.02500000037252903,
+        "Anisotropic": 0.699999988079071
+      }
+    },
+    {
+      "actual_material": "V194 individual root fiber tint 0",
+      "actual_visible_owners": 5,
+      "before": {
+        "Roughness": 0.36000001430511475,
+        "Specular IOR Level": 0.3499999940395355,
+        "Coat Weight": 0.02500000037252903,
+        "Anisotropic": 0.7799999713897705
+      },
+      "after": {
+        "Roughness": 0.4050000011920929,
+        "Specular IOR Level": 0.3100000023841858,
+        "Coat Weight": 0.017999999225139618,
+        "Anisotropic": 0.7400000095367432
+      }
+    },
+    {
+      "actual_material": "V194 individual root fiber tint 1",
+      "actual_visible_owners": 5,
+      "before": {
+        "Roughness": 0.3779999911785126,
+        "Specular IOR Level": 0.3499999940395355,
+        "Coat Weight": 0.02500000037252903,
+        "Anisotropic": 0.7799999713897705
+      },
+      "after": {
+        "Roughness": 0.4050000011920929,
+        "Specular IOR Level": 0.3100000023841858,
+        "Coat Weight": 0.017999999225139618,
+        "Anisotropic": 0.7400000095367432
+      }
+    },
+    {
+      "actual_material": "V194 individual root fiber tint 2",
+      "actual_visible_owners": 5,
+      "before": {
+        "Roughness": 0.3959999978542328,
+        "Specular IOR Level": 0.3499999940395355,
+        "Coat Weight": 0.02500000037252903,
+        "Anisotropic": 0.7799999713897705
+      },
+      "after": {
+        "Roughness": 0.4050000011920929,
+        "Specular IOR Level": 0.3100000023841858,
+        "Coat Weight": 0.017999999225139618,
+        "Anisotropic": 0.7400000095367432
+      }
+    }
+  ],
+  "all_actual_geometry_and_colors_preserved": true,
+  "draft_not_accepted": true
+}
