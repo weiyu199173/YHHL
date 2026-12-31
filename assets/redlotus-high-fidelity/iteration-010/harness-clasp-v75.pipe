@@ -1,0 +1,13 @@
+# Source-inspired artistic clothing clasp/ornament, not functional, separate meshes.
+base=box(.034,.021,.008,at=(0,0,0))|fillet(all,.003,segs=5)|mat("dark graphite cloth trim",color="#262B32",metallic=.30,roughness=.5)
+silver_short_round_top=cyl(.007,.029,axis=x,segs=96,at=(0,0,.006))|fillet(rim,.0014,segs=5)|mat("brushed silver trim",color="#ADBCC6",metallic=.85,roughness=.30)
+dark_middle_inset=pipe(.0074,.0065,.009,axis=x,segs=96,at=(0,0,.006))|fillet(rim,.00045,segs=4)|mat("graphite dark band",color="#29333D",metallic=.55,roughness=.38)
+silver_left_ring=torus(.0068,.0010,segs=72)|rot(0,90,0)|move(-.010,0,.006)|mat("polished silver",color="#BCC7CC",metallic=.9,roughness=.25)
+silver_right_ring=torus(.0068,.0010,segs=72)|rot(0,90,0)|move(.010,0,.006)|mat("polished silver",color="#BCC7CC",metallic=.9,roughness=.25)
+small_dark_trim=box(.013,.006,.003,at=(0,-.007,.012))|fillet(all,.0008,segs=4)|mat("dark engraved trim",color="#303842",metallic=.65,roughness=.4)
+small_red_decorative_inset=box(.004,.003,.0015,at=(0,-.009,.013))|fillet(all,.0004,segs=3)|mat("dark crimson cosmetic enamel",color="#8C1D30",metallic=.5,roughness=.3)
+world(color="#252B35",strength=.34)
+light("area",at=(.045,-.075,.095),look=(0,0,.007),power=.38,size=.07)
+light("area",at=(-.055,.06,.08),look=(0,0,.007),power=.4,size=.062,color="#C8E0EE")
+camera((.050,-.080,.064),(0,0,.008),fov=27)
+render(size=(750,750),spp=48,ground=true,tonemap="agx")

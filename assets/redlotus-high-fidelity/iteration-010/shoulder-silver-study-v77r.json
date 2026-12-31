@@ -1,0 +1,26 @@
+{
+  "sides": {
+    "R": [
+      {
+        "anchor_count": 11,
+        "smooth_actual_curve_points": 101
+      },
+      {
+        "anchor_count": 11,
+        "smooth_actual_curve_points": 101
+      }
+    ],
+    "L": [
+      {
+        "anchor_count": 11,
+        "smooth_actual_curve_points": 101
+      },
+      {
+        "anchor_count": 11,
+        "smooth_actual_curve_points": 101
+      }
+    ]
+  },
+  "rejected_previous_fragmented_silver_ribbon": true,
+  "draft_not_accepted": true
+}

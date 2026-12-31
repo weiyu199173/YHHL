@@ -1,0 +1,23 @@
+{
+  "stats": {
+    "Continuous organic body and flexible suit": {
+      "actual_points": 756,
+      "max_millimetres": 6.499566067444816
+    },
+    "V38 dense anatomical sculpted flexible suit shell": {
+      "actual_points": 8206,
+      "max_millimetres": 6.500000120785373
+    },
+    "R": {
+      "independent_rigid_piece_translations": 18,
+      "flexible_mesh_curve_points": 21477
+    },
+    "L": {
+      "independent_rigid_piece_translations": 18,
+      "flexible_mesh_curve_points": 21477
+    }
+  },
+  "max_knee_outward_mm": 6.5,
+  "foot_pose_preserved": true,
+  "draft_not_accepted": true
+}

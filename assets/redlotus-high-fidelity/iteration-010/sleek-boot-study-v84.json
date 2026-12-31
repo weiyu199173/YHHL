@@ -1,0 +1,20 @@
+{
+  "stats": {
+    "R": {
+      "actual_boot_and_laces_points_refined": 2666,
+      "actual_sole_top_world_z": -1.3997999429702759,
+      "toe_width_scale_max": 0.945,
+      "toe_height_scale_max": 0.82,
+      "toe_extension_mm": 6
+    },
+    "L": {
+      "actual_boot_and_laces_points_refined": 2666,
+      "actual_sole_top_world_z": -1.3997999429702759,
+      "toe_width_scale_max": 0.945,
+      "toe_height_scale_max": 0.82,
+      "toe_extension_mm": 6
+    },
+    "underlying_foot_points": 1718
+  },
+  "draft_not_accepted": true
+}

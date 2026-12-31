@@ -1,0 +1,15 @@
+{
+  "sides": {
+    "R": {
+      "obsolete_upper_group_meshes_hidden": 7,
+      "new_editable_decoration_meshes": 9,
+      "support_nearest_mm": 1.4983991859480739
+    },
+    "L": {
+      "obsolete_upper_group_meshes_hidden": 7,
+      "new_editable_decoration_meshes": 9,
+      "support_nearest_mm": 1.4983991859480739
+    }
+  },
+  "draft_not_accepted": true
+}

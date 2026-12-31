@@ -1,0 +1,41 @@
+{
+  "sides": {
+    "R": {
+      "old_repeat_blocks_hidden": [
+        "R upper silver beveled clasp face",
+        "R upper clasp miniature fastener",
+        "R upper clasp miniature fastener.001",
+        "R upper clasp tiny circular red center",
+        "R upper shoulder clasp black body",
+        "R silver chest clasp",
+        "R bright coupler clasp",
+        "R harness sculpted coupler"
+      ],
+      "new_editable_meshes": 7,
+      "actual_harness_surface_mount": [
+        0.07840472459793091,
+        -0.09426731616258621,
+        -0.10867621749639511
+      ]
+    },
+    "L": {
+      "old_repeat_blocks_hidden": [
+        "L upper silver beveled clasp face",
+        "L upper clasp miniature fastener",
+        "L upper clasp miniature fastener.001",
+        "L upper clasp tiny circular red center",
+        "L upper shoulder clasp black body",
+        "L silver chest clasp",
+        "L bright coupler clasp",
+        "L harness sculpted coupler"
+      ],
+      "new_editable_meshes": 7,
+      "actual_harness_surface_mount": [
+        -0.08040472120046616,
+        -0.08883703500032425,
+        -0.10267622023820877
+      ]
+    }
+  },
+  "draft_not_accepted": true
+}

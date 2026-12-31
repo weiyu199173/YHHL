@@ -1,0 +1,13 @@
+OK [10711.26ms] parts=9
+- dark_underplate: F=298 WT=ok vol=0.00000452 bbox=[-0.02881,-0.01542,-0.00232]..[0.02768,0.01542,0.009594]
+- silver_swept_laminate: F=226 WT=ok vol=0.000002036 bbox=[-0.02474,-0.01337,0.0008423]..[0.02262,0.01337,0.013]
+- left_inset: F=70 WT=ok vol=0.0000001988 bbox=[-0.01818,-0.01006,0.006493]..[0.01624,-0.002331,0.01377]
+- right_inset: F=70 WT=ok vol=0.000000163 bbox=[-0.01816,0.002006,0.006858]..[0.01621,0.008856,0.01381]
+- thin_silver_edge: F=62 WT=ok vol=0.0000001177 bbox=[-0.0247,-0.01386,0.001725]..[0.02254,-0.002273,0.01136]
+- thin_red_edge: F=62 WT=ok vol=0.00000008445 bbox=[-0.02459,0.002384,0.001844]..[0.02246,0.01372,0.01123]
+- round_red_socket: F=650 WT=ok vol=0.00000008895 bbox=[-0.012,-0.003,0.0111]..[-0.004,0.005,0.0129]
+- round_red_inset: F=650 WT=ok vol=0.00000004413 bbox=[-0.011,-0.002,0.0127]..[-0.005,0.004,0.0143]
+- small_raised_trim: F=54 WT=ok vol=0.00000007483 bbox=[0.007,-0.005,0.01075]..[0.015,-0.001,0.01325]
+render 820x820 spp=48 bounces=12 tris=4588 lights=2 threads=9 bvh=32.7ms trace=9681.9ms denoise=539.5ms
+wrote crown-plate-v73.glb
+wrote crown-plate-v73.png

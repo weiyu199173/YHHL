@@ -1,0 +1,15 @@
+{
+  "sides": {
+    "R": {
+      "real_individual_wavy_lock_meshes": 3,
+      "actual_fiber_paths": 525,
+      "centerline_points_corrected_to_face_clearance": 10
+    },
+    "L": {
+      "real_individual_wavy_lock_meshes": 3,
+      "actual_fiber_paths": 525,
+      "centerline_points_corrected_to_face_clearance": 5
+    }
+  },
+  "draft_not_accepted": true
+}

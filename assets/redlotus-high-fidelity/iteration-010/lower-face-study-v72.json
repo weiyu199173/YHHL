@@ -1,0 +1,111 @@
+{
+  "actual_face_vertices": 2021,
+  "max_displacement_mm": 2.8073370160154876,
+  "attached_objects_and_curve_points": {
+    "Independent brows": 4,
+    "Independent lashes": 110,
+    "L tiny lower eyelid wetline": 29,
+    "R tiny lower eyelid wetline": 29,
+    "V53 fitted cheek inlay outer": 387,
+    "V53 fitted cheek inlay inner": 387,
+    "L thin separate curved upper lashes": 58,
+    "R thin separate curved upper lashes": 50,
+    "V69 real curved forehead-to-left face decorative wire": 14,
+    "V17 separated swept forehead lock 03 coherent curved volume": 80,
+    "V17 separated swept forehead lock 03 real filament overlay": 1456,
+    "V22 independently swept asymmetric wave 00 coherent curved volu": 48,
+    "V22 independently swept asymmetric wave 02 coherent curved volu": 85,
+    "V22 independently swept asymmetric wave 02 real filament overla": 2230,
+    "V22 independently swept asymmetric wave 03 coherent curved volu": 176,
+    "V22 independently swept asymmetric wave 03 real filament overla": 5058,
+    "V39 distinct fine forelock strands 03": 517,
+    "V39 distinct fine forelock strands 06": 725,
+    "V39 distinct fine forelock strands 07": 1610
+  },
+  "actual_central_profile_before": {
+    "0.145": [
+      0.0,
+      -0.1125149130821228,
+      0.14499999582767487
+    ],
+    "0.133": [
+      0.0,
+      -0.12000298500061035,
+      0.13300000131130219
+    ],
+    "0.122": [
+      0.0,
+      -0.12359625101089478,
+      0.12200000137090683
+    ],
+    "0.111": [
+      0.0,
+      -0.11066603660583496,
+      0.11100000143051147
+    ],
+    "0.096": [
+      0.0,
+      -0.11182814836502075,
+      0.09600000083446503
+    ],
+    "0.086": [
+      0.0,
+      -0.11102139949798584,
+      0.0860000029206276
+    ],
+    "0.055": [
+      0.0,
+      -0.10367798805236816,
+      0.054999999701976776
+    ],
+    "0.047": [
+      0.0,
+      -0.0492548942565918,
+      0.04699999839067459
+    ]
+  },
+  "actual_central_profile_after": {
+    "0.145": [
+      0.0,
+      -0.11401021480560303,
+      0.14499999582767487
+    ],
+    "0.133": [
+      0.0,
+      -0.1213642954826355,
+      0.13300000131130219
+    ],
+    "0.122": [
+      0.0,
+      -0.12631797790527344,
+      0.12200000137090683
+    ],
+    "0.111": [
+      0.0,
+      -0.1122254729270935,
+      0.11100000143051147
+    ],
+    "0.096": [
+      0.0,
+      -0.11193597316741943,
+      0.09600000083446503
+    ],
+    "0.086": [
+      0.0,
+      -0.11201494932174683,
+      0.0860000029206276
+    ],
+    "0.055": [
+      0.0,
+      -0.10416668653488159,
+      0.054999999701976776
+    ],
+    "0.047": [
+      0.0,
+      -0.08117657899856567,
+      0.04699999839067459
+    ]
+  },
+  "original_eyes_unchanged": true,
+  "draft_not_accepted": true
+}

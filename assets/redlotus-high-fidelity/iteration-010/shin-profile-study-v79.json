@@ -1,0 +1,31 @@
+{
+  "sides": {
+    "R": {
+      "old_side_ornaments_hidden": [
+        "R V41 continuous black side shin gasket",
+        "R V41 smooth broad upper tapered silver calf plate",
+        "R V41 continuous edge silver-on-dark boundary",
+        "R V41 small calf decorative dark socket",
+        "R V41 small red ring"
+      ],
+      "surface_rows": 65,
+      "actual_supported_samples": 2405,
+      "mesh_faces": 2304,
+      "min_sampled_outward_clearance_mm": 4.344
+    },
+    "L": {
+      "old_side_ornaments_hidden": [
+        "L V41 continuous black side shin gasket",
+        "L V41 smooth broad upper tapered silver calf plate",
+        "L V41 continuous edge silver-on-dark boundary",
+        "L V41 small calf decorative dark socket",
+        "L V41 small red ring"
+      ],
+      "surface_rows": 65,
+      "actual_supported_samples": 2405,
+      "mesh_faces": 2304,
+      "min_sampled_outward_clearance_mm": 4.344
+    }
+  },
+  "draft_not_accepted": true
+}

@@ -1,0 +1,43 @@
+{
+  "old_rings_hidden": [
+    "Collar fine concentric brushed ornament 0",
+    "Collar dark inner concentric ornament 0",
+    "Collar small dark center 0",
+    "Collar fine concentric brushed ornament 1",
+    "Collar dark inner concentric ornament 1",
+    "Collar small dark center 1",
+    "Collar fine concentric brushed ornament 2",
+    "Collar dark inner concentric ornament 2",
+    "Collar small dark center 2"
+  ],
+  "new_groups": [
+    {
+      "world_surface_point": [
+        0.0,
+        -0.05999993160367012,
+        0.03245500102639198
+      ],
+      "outer_radius_mm": 5.5,
+      "independent_meshes": 5
+    },
+    {
+      "world_surface_point": [
+        0.0,
+        -0.059999991208314896,
+        0.0012733044568449259
+      ],
+      "outer_radius_mm": 7.7,
+      "independent_meshes": 5
+    },
+    {
+      "world_surface_point": [
+        0.0,
+        -0.05999993160367012,
+        -0.029901497066020966
+      ],
+      "outer_radius_mm": 6.0,
+      "independent_meshes": 5
+    }
+  ],
+  "draft_not_accepted": true
+}

@@ -1,0 +1,18 @@
+# Decorative Red Lotus crown laminate, visual art only. Layered asymmetrical silver contour and black shell.
+_st=[(-.028,.008,.002),(-.020,.014,.005),(-.009,.015,.008),(.004,.013,.007),(.017,.011,.004),(.027,.006,.001)]
+dark_underplate=sheet(rows=[[(x,w*t,z-.002*t*t) for t in linspace(-1,1,25)] for x,w,z in _st],t=.0032)|smooth()|mat("dark graphite ornament",color="#171F28",metallic=.57,roughness=.35)
+_top=[(-.024,.004,.006),(-.018,.012,.009),(-.008,.013,.012),(.005,.011,.011),(.016,.007,.007),(.022,.003,.004)]
+silver_swept_laminate=sheet(rows=[[(x,w*t,z-.0026*t*t) for t in linspace(-1,1,19)] for x,w,z in _top],t=.0020)|smooth()|mat("bright brushed curved aluminum",color="#B8C6CF",metallic=.9,roughness=.25)
+# Two dark sculpted visual recess strips on upper silver, narrow red enamel accent.
+left_inset=sheet(rows=[[(x,w*t,z+.0015-.0026*t*t) for t in linspace(-.76,-.35,9)] for x,w,z in _top[1:-1]],t=.0012)|smooth()|mat("dark ceramic decorative insert",color="#24272E",metallic=.5,roughness=.39)
+right_inset=sheet(rows=[[(x,w*t,z+.0015-.0026*t*t) for t in linspace(.30,.67,9)] for x,w,z in _top[1:-1]],t=.0011)|smooth()|mat("dark wine inlay",color="#4C172A",metallic=.56,roughness=.32)
+thin_silver_edge=tube([(x,-w,z-.0015) for x,w,z in _top],r=.00085)|mat("polished narrow edge",color="#C6D5D9",metallic=.93,roughness=.24)
+thin_red_edge=tube([(x,w,z-.0015) for x,w,z in _top],r=.00072)|mat("crimson lacquer edge",color="#A92036",metallic=.57,roughness=.27)
+round_red_socket=cyl(.0040,.0018,segs=72,at=(-.008,.001,.012))|fillet(rim,.00035,segs=4)|mat("black anodized decorative cup",color="#252931",metallic=.78,roughness=.36)
+round_red_inset=cyl(.0030,.0016,segs=72,at=(-.008,.001,.0135))|fillet(rim,.00035,segs=4)|mat("dark crimson glass ornament",color="#A72136",emissive="#E52C3E",emission=.38,metallic=.24,roughness=.24)
+small_raised_trim=box(.008,.004,.0025,at=(.011,-.003,.012))|fillet(all,.00065,segs=4)|mat("muted steel raised decoration",color="#637480",metallic=.85,roughness=.34)
+world(color="#202A34",strength=.34)
+light("area",at=(.065,-.075,.11),look=(0,0,.006),power=.5,size=.085)
+light("area",at=(-.06,.075,.10),look=(0,0,.007),power=.48,size=.06,color="#D6EAF5")
+camera((.07,-.094,.068),(0,0,.006),fov=32)
+render(size=(820,820),spp=48,ground=true,tonemap="agx")
