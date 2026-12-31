@@ -1,0 +1,9 @@
+# Visual ornament only: short red rectangular decorative inlay in the reference knee cap.
+backing=box(.019,.0065,.0028,at=(0,0,0))|fillet(all,.0012,segs=8)|mat("graphite decorative backing",color="#242A30",metallic=.55,roughness=.46)
+rim=box(.0168,.0055,.0011,at=(0,0,.0018))|fillet(all,.0005,segs=4)|mat("dark satin decorative rim",color="#703337",metallic=.58,roughness=.33)
+ruby=box(.014,.0036,.0011,at=(0,0,.0029))|fillet(all,.0005,segs=6)|mat("deep red ornamental glass",color="#DF1427",metallic=.10,roughness=.25)
+highlight=box(.0108,.0015,.00035,at=(.0004,.0004,.0036))|fillet(all,.00015,segs=4)|mat("warm red luminous accent",color="#FF4A39",metallic=.04,roughness=.24)
+world(color="#252932",strength=.25)
+light("area",at=(.04,-.04,.05),look=(0,0,0),power=.15,size=.035)
+camera((.024,-.036,.027),(0,0,.001),fov=28)
+render(size=(640,640),spp=36,ground=true,tonemap="agx")

@@ -1,0 +1,3 @@
+# V130 physical photography comparison of the exact V129 asset
+
+The fifth render is an alternate real Blender render of the unchanged V129 geometry from the disposable render copy, with original hair cross-sections and only strictly out-of-frame lower geometry excluded. It uses a real generated matte wall, physical area lighting, perspective 97 mm camera lens and f/5.6 depth of field, 1080×1320 at 64 actual Cycles samples, without denoiser. No reference image backdrop, projection, or composite. This is a studio-style comparison, not a new geometry version and not source likeness acceptance. The archived exact packed V129 model is unchanged.

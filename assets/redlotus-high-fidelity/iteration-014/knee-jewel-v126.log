@@ -1,0 +1,8 @@
+OK [2936.83ms] parts=4
+- backing: F=102 WT=ok vol=0.0000003133 bbox=[-0.0095,-0.00325,-0.0014]..[0.0095,0.00325,0.0014]
+- rim: F=54 WT=ok vol=0.00000009641 bbox=[-0.0084,-0.00275,0.00125]..[0.0084,0.00275,0.00235]
+- ruby: F=78 WT=ok vol=0.0000000515 bbox=[-0.007,-0.0018,0.00235]..[0.007,0.0018,0.00345]
+- highlight: F=54 WT=ok vol=0.00000000541 bbox=[-0.005,-0.00035,0.003425]..[0.0058,0.00115,0.003775]
+render 640x640 spp=36 bounces=12 tris=576 lights=1 threads=9 bvh=0.6ms trace=2635.3ms denoise=187.3ms
+wrote modules/knee-jewel-v126.glb
+wrote modules/knee-jewel-v126.png

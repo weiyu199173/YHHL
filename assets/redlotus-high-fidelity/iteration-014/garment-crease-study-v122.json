@@ -1,0 +1,30 @@
+{
+  "existing_shell_vertices": 48042,
+  "changed_real_sculpt_vertices": 7850,
+  "maximum_displacement_mm": 5.4,
+  "local_crease_regions": {
+    "sleeves": {
+      "n": 3050,
+      "max_mm": 6.790732199867125
+    },
+    "waist_front": {
+      "n": 804,
+      "max_mm": 3.3629021736716873
+    },
+    "waist_back": {
+      "n": 960,
+      "max_mm": 2.443504157844173
+    },
+    "upper_jacket": {
+      "n": 761,
+      "max_mm": 4.388447639571164
+    },
+    "hips": {
+      "n": 464,
+      "max_mm": 1.6901460180341756
+    }
+  },
+  "actual_red_vertex_color_adjustments": 7518,
+  "all_original_rigid_parts_and_base_anatomy_retained": true,
+  "draft_not_accepted": true
+}

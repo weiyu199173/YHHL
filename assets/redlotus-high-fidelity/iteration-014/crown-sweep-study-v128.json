@@ -1,0 +1,29 @@
+{
+  "actual_decorative_crown_paths": {
+    "High elegant upper loop": {
+      "changed_real_bezier_points": 5,
+      "max_displacement_mm": 20.21734877962758,
+      "endpoints_unchanged": true,
+      "first_adjacent_points_unchanged": true
+    },
+    "Wide diagonal rear loop": {
+      "changed_real_bezier_points": 5,
+      "max_displacement_mm": 33.06099397891596,
+      "endpoints_unchanged": true,
+      "first_adjacent_points_unchanged": true
+    },
+    "Lower loose diagonal sweep": {
+      "changed_real_bezier_points": 5,
+      "max_displacement_mm": 38.741700992169754,
+      "endpoints_unchanged": true,
+      "first_adjacent_points_unchanged": true
+    },
+    "Opposite deep wrap": {
+      "changed_real_bezier_points": 5,
+      "max_displacement_mm": 36.909956779528045,
+      "endpoints_unchanged": true,
+      "first_adjacent_points_unchanged": true
+    }
+  },
+  "draft_not_accepted": true
+}

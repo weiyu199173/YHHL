@@ -1,0 +1,40 @@
+{
+  "sides": {
+    "R": {
+      "front": {
+        "real_mesh_vertices": 803,
+        "faces": 720,
+        "min_sampled_outward_clearance_mm": 0.0
+      },
+      "back": {
+        "real_mesh_vertices": 803,
+        "faces": 720,
+        "min_sampled_outward_clearance_mm": 0.0
+      },
+      "top": {
+        "real_mesh_vertices": 1302,
+        "faces": 1230,
+        "min_sampled_outward_clearance_mm": 0.0
+      }
+    },
+    "L": {
+      "front": {
+        "real_mesh_vertices": 803,
+        "faces": 720,
+        "min_sampled_outward_clearance_mm": 0.0
+      },
+      "back": {
+        "real_mesh_vertices": 803,
+        "faces": 720,
+        "min_sampled_outward_clearance_mm": 0.0
+      },
+      "top": {
+        "real_mesh_vertices": 1302,
+        "faces": 1230,
+        "min_sampled_outward_clearance_mm": 0.0
+      }
+    }
+  },
+  "support_samples_not_full_collision_proof": true,
+  "draft_not_accepted": true
+}

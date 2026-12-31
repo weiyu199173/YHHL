@@ -1,0 +1,38 @@
+{
+  "sides": {
+    "R": {
+      "new_independent_Bob_parts": 4,
+      "existing_knee_slot_and_line_archived": true,
+      "actual_front_placement": [
+        0.06868182867765427,
+        -0.08562332391738892,
+        -0.9580448865890503
+      ],
+      "existing_ankle_visual_materials_updated": [
+        "R V37 round red ankle face",
+        "R V37 single bright red decorative ankle ring",
+        "R V56R red curved independent insert",
+        "R V56R bright narrow decorative highlight",
+        "R V41 heel subtle red optical detail"
+      ]
+    },
+    "L": {
+      "new_independent_Bob_parts": 4,
+      "existing_knee_slot_and_line_archived": true,
+      "actual_front_placement": [
+        -0.06868181377649307,
+        -0.08562332391738892,
+        -0.9580448865890503
+      ],
+      "existing_ankle_visual_materials_updated": [
+        "L V37 round red ankle face",
+        "L V37 single bright red decorative ankle ring",
+        "L V56R red curved independent insert",
+        "L V56R bright narrow decorative highlight",
+        "L V41 heel subtle red optical detail"
+      ]
+    }
+  },
+  "cosmetic_only": true,
+  "draft_not_accepted": true
+}

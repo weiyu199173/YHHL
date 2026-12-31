@@ -1,0 +1,75 @@
+{
+  "actual_refitted_curves": {
+    "R fine upper chest original decorative stitch 0": {
+      "actual_supported_curve_points": 20,
+      "total_curve_points": 20,
+      "maximum_adjustment_mm": 3.043216840615436,
+      "bevel_depth_before": 0.0005499999970197678,
+      "bevel_depth_after": 0.0004299999854993075
+    },
+    "R fine upper chest original decorative stitch 1": {
+      "actual_supported_curve_points": 20,
+      "total_curve_points": 20,
+      "maximum_adjustment_mm": 2.760362254843335,
+      "bevel_depth_before": 0.0005499999970197678,
+      "bevel_depth_after": 0.0004299999854993075
+    },
+    "R fine upper chest original decorative stitch 2": {
+      "actual_supported_curve_points": 20,
+      "total_curve_points": 20,
+      "maximum_adjustment_mm": 1.8068552538265903,
+      "bevel_depth_before": 0.0005499999970197678,
+      "bevel_depth_after": 0.0004299999854993075
+    },
+    "L fine upper chest original decorative stitch 0": {
+      "actual_supported_curve_points": 20,
+      "total_curve_points": 20,
+      "maximum_adjustment_mm": 2.8128879030787988,
+      "bevel_depth_before": 0.0005499999970197678,
+      "bevel_depth_after": 0.0004299999854993075
+    },
+    "L fine upper chest original decorative stitch 1": {
+      "actual_supported_curve_points": 20,
+      "total_curve_points": 20,
+      "maximum_adjustment_mm": 2.7929646166511284,
+      "bevel_depth_before": 0.0005499999970197678,
+      "bevel_depth_after": 0.0004299999854993075
+    },
+    "L fine upper chest original decorative stitch 2": {
+      "actual_supported_curve_points": 20,
+      "total_curve_points": 20,
+      "maximum_adjustment_mm": 2.3347013628564453,
+      "bevel_depth_before": 0.0005499999970197678,
+      "bevel_depth_after": 0.0004299999854993075
+    },
+    "R V40 subtle red tailored upper jacket seam": {
+      "actual_supported_curve_points": 5,
+      "total_curve_points": 5,
+      "maximum_adjustment_mm": 5.347974221406546,
+      "bevel_depth_before": 0.000699999975040555,
+      "bevel_depth_after": 0.0006600000197067857
+    },
+    "L V40 subtle red tailored upper jacket seam": {
+      "actual_supported_curve_points": 5,
+      "total_curve_points": 5,
+      "maximum_adjustment_mm": 4.887103290019973,
+      "bevel_depth_before": 0.000699999975040555,
+      "bevel_depth_after": 0.0006600000197067857
+    },
+    "R V62 subtle shaped jacket panel seam": {
+      "actual_supported_curve_points": 81,
+      "total_curve_points": 90,
+      "maximum_adjustment_mm": 12.319160199506873,
+      "bevel_depth_before": 0.0006500000017695129,
+      "bevel_depth_after": 0.0006500000017695129
+    },
+    "L V62 subtle shaped jacket panel seam": {
+      "actual_supported_curve_points": 81,
+      "total_curve_points": 90,
+      "maximum_adjustment_mm": 9.745841258591783,
+      "bevel_depth_before": 0.0006500000017695129,
+      "bevel_depth_after": 0.0006500000017695129
+    }
+  },
+  "draft_not_accepted": true
+}

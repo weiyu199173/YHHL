@@ -1,0 +1,18 @@
+{
+  "actual_object": "V47 independently fitted narrow high collar",
+  "ray_hit_identified_material": "V47 fitted neck black flexible leather",
+  "new_base_color": [
+    0.009,
+    0.012,
+    0.015
+  ],
+  "new_roughness_range": [
+    0.57,
+    0.72
+  ],
+  "new_specular_ior_level": 0.19,
+  "new_independent_curve_objects": 3,
+  "actual_curve_points": 384,
+  "source_skin_and_other_parts_unchanged": true,
+  "draft_not_accepted": true
+}
