@@ -1,0 +1,25 @@
+{
+  "source": "V208 and exact native CC0 MakeHuman a8bc2d54ff0ac92e78ff71431b1023eda42bf482",
+  "native_anchor_vertices": 1360,
+  "removed_median_translation_mm": [
+    0.0,
+    0.6334223436626711,
+    -33.2380040332465
+  ],
+  "native_raw_residual_peak_mm": 6.142614647212905,
+  "max_applied_local_delta_mm": 3.6,
+  "shape_key_weight": 0.72,
+  "independent_followers": [
+    [
+      "Independent brows",
+      16
+    ],
+    [
+      "V53 fitted cheek inlay outer",
+      4
+    ]
+  ],
+  "eye_band_unchanged": true,
+  "body_unchanged": true,
+  "face_candidate_not_accepted": true
+}
