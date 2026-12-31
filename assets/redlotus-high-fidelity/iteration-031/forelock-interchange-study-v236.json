@@ -1,0 +1,89 @@
+{
+  "actual_master": "236",
+  "actual_exported_independent_core_objects": 11,
+  "original": [
+    {
+      "name": "V17 separated swept forehead lock 00 coherent curved volume",
+      "mesh_vertices": 976,
+      "shape_keys": [
+        "V233 feathered distal taper"
+      ]
+    },
+    {
+      "name": "V17 separated swept forehead lock 01 coherent curved volume",
+      "mesh_vertices": 816,
+      "shape_keys": [
+        "V233 feathered distal taper"
+      ]
+    },
+    {
+      "name": "V17 separated swept forehead lock 02 coherent curved volume",
+      "mesh_vertices": 656,
+      "shape_keys": [
+        "V233 feathered distal taper"
+      ]
+    },
+    {
+      "name": "V17 separated swept forehead lock 03 coherent curved volume",
+      "mesh_vertices": 816,
+      "shape_keys": [
+        "V233 feathered distal taper"
+      ]
+    },
+    {
+      "name": "V22 independently swept asymmetric wave 00 coherent curved volu",
+      "mesh_vertices": 1136,
+      "shape_keys": [
+        "V233 feathered distal taper"
+      ]
+    },
+    {
+      "name": "V22 independently swept asymmetric wave 01 coherent curved volu",
+      "mesh_vertices": 976,
+      "shape_keys": [
+        "V233 feathered distal taper"
+      ]
+    },
+    {
+      "name": "V22 independently swept asymmetric wave 02 coherent curved volu",
+      "mesh_vertices": 816,
+      "shape_keys": [
+        "V233 feathered distal taper"
+      ]
+    },
+    {
+      "name": "V22 independently swept asymmetric wave 03 coherent curved volu",
+      "mesh_vertices": 976,
+      "shape_keys": [
+        "V233 feathered distal taper"
+      ]
+    },
+    {
+      "name": "L V151 asymmetric sculpted temple loose lock 0",
+      "mesh_vertices": 1648,
+      "shape_keys": [
+        "V233 feathered distal taper"
+      ]
+    },
+    {
+      "name": "L V151 asymmetric sculpted temple loose lock 1",
+      "mesh_vertices": 1648,
+      "shape_keys": [
+        "V233 feathered distal taper"
+      ]
+    },
+    {
+      "name": "R V151 asymmetric sculpted temple loose lock 0",
+      "mesh_vertices": 1376,
+      "shape_keys": [
+        "V233 feathered distal taper"
+      ]
+    }
+  ],
+  "actual_reimported_core_objects": 11,
+  "actual_total_original_vertices": 11840,
+  "actual_reimported_morph_keys": 11,
+  "bytes": 667124,
+  "sha256": "730747b6737f021d98028e239d0c7f71c3c9e4d0fd9a74aaeeb73d0958a7036e",
+  "scope": "11 compact supported hair meshes only; fine curve strands remain editable in Blender; not final runtime hair LOD"
+}

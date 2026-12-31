@@ -1,0 +1,94 @@
+{
+  "parent": "V235",
+  "reason": "single shape-key was actually Basis; repair reversible morph keys without changing evaluated hair sculpt",
+  "actual_repaired_core_meshes": 11,
+  "actual_true_reversible_keys": 11,
+  "actual_evaluated_geometry_max_error_m": 0.0,
+  "records": [
+    {
+      "object": "V17 separated swept forehead lock 00 coherent curved volume",
+      "true_additional_morph_keys": 1,
+      "actual_repaired_basis_points": 976,
+      "evaluated_geometry_max_error_m": 0.0,
+      "actual_max_key_displacement_m": 0.0024471187242355494
+    },
+    {
+      "object": "V17 separated swept forehead lock 01 coherent curved volume",
+      "true_additional_morph_keys": 1,
+      "actual_repaired_basis_points": 816,
+      "evaluated_geometry_max_error_m": 0.0,
+      "actual_max_key_displacement_m": 0.0022527516913221136
+    },
+    {
+      "object": "V17 separated swept forehead lock 02 coherent curved volume",
+      "true_additional_morph_keys": 1,
+      "actual_repaired_basis_points": 656,
+      "evaluated_geometry_max_error_m": 0.0,
+      "actual_max_key_displacement_m": 0.002179838637823619
+    },
+    {
+      "object": "V17 separated swept forehead lock 03 coherent curved volume",
+      "true_additional_morph_keys": 1,
+      "actual_repaired_basis_points": 816,
+      "evaluated_geometry_max_error_m": 0.0,
+      "actual_max_key_displacement_m": 0.001993830924906538
+    },
+    {
+      "object": "V22 independently swept asymmetric wave 00 coherent curved volu",
+      "true_additional_morph_keys": 1,
+      "actual_repaired_basis_points": 1136,
+      "evaluated_geometry_max_error_m": 0.0,
+      "actual_max_key_displacement_m": 0.0027777482330629635
+    },
+    {
+      "object": "V22 independently swept asymmetric wave 01 coherent curved volu",
+      "true_additional_morph_keys": 1,
+      "actual_repaired_basis_points": 976,
+      "evaluated_geometry_max_error_m": 0.0,
+      "actual_max_key_displacement_m": 0.002629861094405965
+    },
+    {
+      "object": "V22 independently swept asymmetric wave 02 coherent curved volu",
+      "true_additional_morph_keys": 1,
+      "actual_repaired_basis_points": 816,
+      "evaluated_geometry_max_error_m": 0.0,
+      "actual_max_key_displacement_m": 0.002414746661275067
+    },
+    {
+      "object": "V22 independently swept asymmetric wave 03 coherent curved volu",
+      "true_additional_morph_keys": 1,
+      "actual_repaired_basis_points": 976,
+      "evaluated_geometry_max_error_m": 0.0,
+      "actual_max_key_displacement_m": 0.002237077485986685
+    },
+    {
+      "object": "L V151 asymmetric sculpted temple loose lock 0",
+      "true_additional_morph_keys": 1,
+      "actual_repaired_basis_points": 1648,
+      "evaluated_geometry_max_error_m": 0.0,
+      "actual_max_key_displacement_m": 0.002102043399449649
+    },
+    {
+      "object": "L V151 asymmetric sculpted temple loose lock 1",
+      "true_additional_morph_keys": 1,
+      "actual_repaired_basis_points": 1648,
+      "evaluated_geometry_max_error_m": 0.0,
+      "actual_max_key_displacement_m": 0.001957625876376735
+    },
+    {
+      "object": "R V151 asymmetric sculpted temple loose lock 0",
+      "true_additional_morph_keys": 1,
+      "actual_repaired_basis_points": 1376,
+      "evaluated_geometry_max_error_m": 0.0,
+      "actual_max_key_displacement_m": 0.001994217159379005
+    }
+  ],
+  "packed_original_texture_sha256": {
+    "brown_eye.png": "4659691c7295ad6206c78b003e5fd0e5f91dcd53032fa914a229bb48cabe424b",
+    "eyebrow001.png": "9940f7d0b1b223709a19b05156ba6f6e9e4dbdbced02d7574f4d51d72c58967b",
+    "eyelashes01.png": "4b69c0fff2648874460e9caf80c31413c444218a5c50afebc425aeaa65484a35",
+    "ponytail01_diffuse.png": "dcb364300cac06ce8bef91b2f7c0970baf310898bbdd06b0c6b884ee9306eb97",
+    "young_lightskinned_female_diffuse3.png": "1d82f782b7d2da732229633bd2d14754d873fff53cdb1d088977bcf67ae19dde"
+  },
+  "draft_not_accepted": true
+}

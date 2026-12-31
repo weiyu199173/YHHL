@@ -1,0 +1,1157 @@
+{
+  "parent": "V233",
+  "actual_changed_hair_curve_objects": 201,
+  "actual_distinct_materials": 60,
+  "actual_new_materials": [
+    {
+      "original": "V17 wine-brown filament 0",
+      "replacement": "V234 physical keratin blend 00",
+      "original_base_color": [
+        0.021047040820121765,
+        0.003667103825137019,
+        0.006575520150363445,
+        1.0
+      ],
+      "keratin_direct_color": [
+        0.024835508316755295,
+        0.006000000052154064,
+        0.00800000037997961,
+        1.0
+      ],
+      "roughness": 0.2988000214099884,
+      "radial_roughness": 0.33,
+      "blend": 0.65
+    },
+    {
+      "original": "V17 wine-brown filament 1",
+      "replacement": "V234 physical keratin blend 01",
+      "original_base_color": [
+        0.033073920756578445,
+        0.006111839320510626,
+        0.01205511949956417,
+        1.0
+      ],
+      "keratin_direct_color": [
+        0.039027225226163864,
+        0.006723023485392332,
+        0.013501733541488647,
+        1.0
+      ],
+      "roughness": 0.3112500011920929,
+      "radial_roughness": 0.33,
+      "blend": 0.65
+    },
+    {
+      "original": "V17 wine-brown filament 2",
+      "replacement": "V234 physical keratin blend 02",
+      "original_base_color": [
+        0.0601343959569931,
+        0.011001311242580414,
+        0.02191839925944805,
+        1.0
+      ],
+      "keratin_direct_color": [
+        0.07095858454704285,
+        0.01210144255310297,
+        0.0245486069470644,
+        1.0
+      ],
+      "roughness": 0.3402999937534332,
+      "radial_roughness": 0.33,
+      "blend": 0.65
+    },
+    {
+      "original": "V17 wine-brown filament 3",
+      "replacement": "V234 physical keratin blend 03",
+      "original_base_color": [
+        0.081849604845047,
+        0.015890784561634064,
+        0.029589839279651642,
+        1.0
+      ],
+      "keratin_direct_color": [
+        0.09658253192901611,
+        0.01747986301779747,
+        0.03314061835408211,
+        1.0
+      ],
+      "roughness": 0.2988000214099884,
+      "radial_roughness": 0.33,
+      "blend": 0.65
+    },
+    {
+      "original": "V17 wine-brown filament 4",
+      "replacement": "V234 physical keratin blend 04",
+      "original_base_color": [
+        0.11859839409589767,
+        0.024447357282042503,
+        0.04164496064186096,
+        1.0
+      ],
+      "keratin_direct_color": [
+        0.1399461030960083,
+        0.02689209394156933,
+        0.04664235562086105,
+        1.0
+      ],
+      "roughness": 0.3112500011920929,
+      "radial_roughness": 0.33,
+      "blend": 0.65
+    },
+    {
+      "original": "V17 wine-brown filament 5",
+      "replacement": "V234 physical keratin blend 05",
+      "original_base_color": [
+        0.027060478925704956,
+        0.004889472387731075,
+        0.010959199629724026,
+        1.0
+      ],
+      "keratin_direct_color": [
+        0.03193136677145958,
+        0.006000000052154064,
+        0.0122743034735322,
+        1.0
+      ],
+      "roughness": 0.3402999937534332,
+      "radial_roughness": 0.33,
+      "blend": 0.65
+    },
+    {
+      "original": "V25 wine luminous fine hair strand 0",
+      "replacement": "V234 physical keratin blend 06",
+      "original_base_color": [
+        0.027561601251363754,
+        0.0043656001798808575,
+        0.009575999341905117,
+        1.0
+      ],
+      "keratin_direct_color": [
+        0.032522689551115036,
+        0.006000000052154064,
+        0.010725119151175022,
+        1.0
+      ],
+      "roughness": 0.30709999799728394,
+      "radial_roughness": 0.33,
+      "blend": 0.65
+    },
+    {
+      "original": "V25 wine luminous fine hair strand 1",
+      "replacement": "V234 physical keratin blend 07",
+      "original_base_color": [
+        0.05011199787259102,
+        0.007639800198376179,
+        0.015960000455379486,
+        1.0
+      ],
+      "keratin_direct_color": [
+        0.059132158756256104,
+        0.008403779938817024,
+        0.017875200137495995,
+        1.0
+      ],
+      "roughness": 0.2904999852180481,
+      "radial_roughness": 0.33,
+      "blend": 0.65
+    },
+    {
+      "original": "V25 wine luminous fine hair strand 2",
+      "replacement": "V234 physical keratin blend 08",
+      "original_base_color": [
+        0.07516800612211227,
+        0.012005399912595749,
+        0.02447199821472168,
+        1.0
+      ],
+      "keratin_direct_color": [
+        0.08869824558496475,
+        0.013205939903855324,
+        0.02740863710641861,
+        1.0
+      ],
+      "roughness": 0.2988000214099884,
+      "radial_roughness": 0.33,
+      "blend": 0.65
+    },
+    {
+      "original": "V25 wine luminous fine hair strand 3",
+      "replacement": "V234 physical keratin blend 09",
+      "original_base_color": [
+        0.10579200088977814,
+        0.02073659934103489,
+        0.03830399736762047,
+        1.0
+      ],
+      "keratin_direct_color": [
+        0.1248345598578453,
+        0.022810259833931923,
+        0.04290047660470009,
+        1.0
+      ],
+      "roughness": 0.28220000863075256,
+      "radial_roughness": 0.33,
+      "blend": 0.65
+    },
+    {
+      "original": "V25 wine luminous fine hair strand 4",
+      "replacement": "V234 physical keratin blend 10",
+      "original_base_color": [
+        0.15000000596046448,
+        0.03274200111627579,
+        0.05745600163936615,
+        1.0
+      ],
+      "keratin_direct_color": [
+        0.1770000010728836,
+        0.03601619973778725,
+        0.06435072422027588,
+        1.0
+      ],
+      "roughness": 0.2904999852180481,
+      "radial_roughness": 0.33,
+      "blend": 0.65
+    },
+    {
+      "original": "V25 wine luminous fine hair strand 5",
+      "replacement": "V234 physical keratin blend 11",
+      "original_base_color": [
+        0.02380320057272911,
+        0.0043656001798808575,
+        0.009575999341905117,
+        1.0
+      ],
+      "keratin_direct_color": [
+        0.02808777615427971,
+        0.006000000052154064,
+        0.010725119151175022,
+        1.0
+      ],
+      "roughness": 0.3236999809741974,
+      "radial_roughness": 0.33,
+      "blend": 0.65
+    },
+    {
+      "original": "V39 independently shaded wine-brown hair strand 0",
+      "replacement": "V234 physical keratin blend 12",
+      "original_base_color": [
+        0.022550398483872414,
+        0.0038199000991880894,
+        0.008299199864268303,
+        1.0
+      ],
+      "keratin_direct_color": [
+        0.026609471067786217,
+        0.006000000052154064,
+        0.009295104071497917,
+        1.0
+      ],
+      "roughness": 0.2904999852180481,
+      "radial_roughness": 0.33,
+      "blend": 0.65
+    },
+    {
+      "original": "V39 independently shaded wine-brown hair strand 1",
+      "replacement": "V234 physical keratin blend 13",
+      "original_base_color": [
+        0.03897600248456001,
+        0.006439260207116604,
+        0.012768000364303589,
+        1.0
+      ],
+      "keratin_direct_color": [
+        0.0459916815161705,
+        0.007083186414092779,
+        0.014300160109996796,
+        1.0
+      ],
+      "roughness": 0.2655999958515167,
+      "radial_roughness": 0.33,
+      "blend": 0.65
+    },
+    {
+      "original": "V39 independently shaded wine-brown hair strand 2",
+      "replacement": "V234 physical keratin blend 14",
+      "original_base_color": [
+        0.05846399813890457,
+        0.008731200359761715,
+        0.019151998683810234,
+        1.0
+      ],
+      "keratin_direct_color": [
+        0.06898751854896545,
+        0.009604319930076599,
+        0.021450238302350044,
+        1.0
+      ],
+      "roughness": 0.27390000224113464,
+      "radial_roughness": 0.33,
+      "blend": 0.65
+    },
+    {
+      "original": "V39 independently shaded wine-brown hair strand 3",
+      "replacement": "V234 physical keratin blend 15",
+      "original_base_color": [
+        0.08352000266313553,
+        0.015279600396752357,
+        0.029792001470923424,
+        1.0
+      ],
+      "keratin_direct_color": [
+        0.0985536053776741,
+        0.01680755987763405,
+        0.03336704149842262,
+        1.0
+      ],
+      "roughness": 0.2655999958515167,
+      "radial_roughness": 0.33,
+      "blend": 0.65
+    },
+    {
+      "original": "V39 independently shaded wine-brown hair strand 4",
+      "replacement": "V234 physical keratin blend 16",
+      "original_base_color": [
+        0.11553598940372467,
+        0.024010799825191498,
+        0.04575200378894806,
+        1.0
+      ],
+      "keratin_direct_color": [
+        0.1363324671983719,
+        0.026411879807710648,
+        0.051242243498563766,
+        1.0
+      ],
+      "roughness": 0.28220000863075256,
+      "radial_roughness": 0.33,
+      "blend": 0.65
+    },
+    {
+      "original": "V39 independently shaded wine-brown hair strand 5",
+      "replacement": "V234 physical keratin blend 17",
+      "original_base_color": [
+        0.01879199966788292,
+        0.0032742000184953213,
+        0.006384000182151794,
+        1.0
+      ],
+      "keratin_direct_color": [
+        0.02217455953359604,
+        0.006000000052154064,
+        0.00800000037997961,
+        1.0
+      ],
+      "roughness": 0.3320000171661377,
+      "radial_roughness": 0.33,
+      "blend": 0.65
+    },
+    {
+      "original": "V52 flowing individual auburn crest strand 0",
+      "replacement": "V234 physical keratin blend 18",
+      "original_base_color": [
+        0.031200001016259193,
+        0.006719999946653843,
+        0.01133000012487173,
+        1.0
+      ],
+      "keratin_direct_color": [
+        0.03681600093841553,
+        0.007391999941319227,
+        0.012689599767327309,
+        1.0
+      ],
+      "roughness": 0.30709999799728394,
+      "radial_roughness": 0.33,
+      "blend": 0.65
+    },
+    {
+      "original": "V52 flowing individual auburn crest strand 1",
+      "replacement": "V234 physical keratin blend 19",
+      "original_base_color": [
+        0.05400000140070915,
+        0.012319999746978283,
+        0.01956999860703945,
+        1.0
+      ],
+      "keratin_direct_color": [
+        0.06372000277042389,
+        0.013551999814808369,
+        0.02191839925944805,
+        1.0
+      ],
+      "roughness": 0.2988000214099884,
+      "radial_roughness": 0.33,
+      "blend": 0.65
+    },
+    {
+      "original": "V52 flowing individual auburn crest strand 2",
+      "replacement": "V234 physical keratin blend 20",
+      "original_base_color": [
+        0.07799999415874481,
+        0.019040001556277275,
+        0.027809999883174896,
+        1.0
+      ],
+      "keratin_direct_color": [
+        0.09203999489545822,
+        0.020944001153111458,
+        0.031147200614213943,
+        1.0
+      ],
+      "roughness": 0.2988000214099884,
+      "radial_roughness": 0.33,
+      "blend": 0.65
+    },
+    {
+      "original": "V52 flowing individual auburn crest strand 3",
+      "replacement": "V234 physical keratin blend 21",
+      "original_base_color": [
+        0.040800001472234726,
+        0.008960000239312649,
+        0.014420000836253166,
+        1.0
+      ],
+      "keratin_direct_color": [
+        0.04814400151371956,
+        0.009856000542640686,
+        0.016150400042533875,
+        1.0
+      ],
+      "roughness": 0.3320000171661377,
+      "radial_roughness": 0.33,
+      "blend": 0.65
+    },
+    {
+      "original": "V52 flowing individual auburn crest strand 4",
+      "replacement": "V234 physical keratin blend 22",
+      "original_base_color": [
+        0.09840000420808792,
+        0.02800000086426735,
+        0.04016999900341034,
+        1.0
+      ],
+      "keratin_direct_color": [
+        0.11611200869083405,
+        0.030800001695752144,
+        0.04499039798974991,
+        1.0
+      ],
+      "roughness": 0.30709999799728394,
+      "radial_roughness": 0.33,
+      "blend": 0.65
+    },
+    {
+      "original": "V67 actual crest fiber shade 0",
+      "replacement": "V234 physical keratin blend 23",
+      "original_base_color": [
+        0.03720000013709068,
+        0.007840000092983246,
+        0.01133000012487173,
+        1.0
+      ],
+      "keratin_direct_color": [
+        0.04389600083231926,
+        0.0086240004748106,
+        0.012689599767327309,
+        1.0
+      ],
+      "roughness": 0.2988000214099884,
+      "radial_roughness": 0.33,
+      "blend": 0.65
+    },
+    {
+      "original": "V67 actual crest fiber shade 1",
+      "replacement": "V234 physical keratin blend 24",
+      "original_base_color": [
+        0.06599999964237213,
+        0.013439999893307686,
+        0.021630000323057175,
+        1.0
+      ],
+      "keratin_direct_color": [
+        0.07788000255823135,
+        0.014783999882638454,
+        0.024225600063800812,
+        1.0
+      ],
+      "roughness": 0.2988000214099884,
+      "radial_roughness": 0.33,
+      "blend": 0.65
+    },
+    {
+      "original": "V67 actual crest fiber shade 2",
+      "replacement": "V234 physical keratin blend 25",
+      "original_base_color": [
+        0.09119999408721924,
+        0.024639999493956566,
+        0.038109999150037766,
+        1.0
+      ],
+      "keratin_direct_color": [
+        0.10761599242687225,
+        0.027103999629616737,
+        0.0426831990480423,
+        1.0
+      ],
+      "roughness": 0.2988000214099884,
+      "radial_roughness": 0.33,
+      "blend": 0.65
+    },
+    {
+      "original": "V67 actual crest fiber shade 3",
+      "replacement": "V234 physical keratin blend 26",
+      "original_base_color": [
+        0.12960000336170197,
+        0.03920000046491623,
+        0.05561999976634979,
+        1.0
+      ],
+      "keratin_direct_color": [
+        0.15292800962924957,
+        0.04312000051140785,
+        0.06229440122842789,
+        1.0
+      ],
+      "roughness": 0.2988000214099884,
+      "radial_roughness": 0.33,
+      "blend": 0.65
+    },
+    {
+      "original": "V67 actual crest fiber shade 4",
+      "replacement": "V234 physical keratin blend 27",
+      "original_base_color": [
+        0.04319999739527702,
+        0.010079999454319477,
+        0.018539998680353165,
+        1.0
+      ],
+      "keratin_direct_color": [
+        0.050975997000932693,
+        0.011087999679148197,
+        0.020764797925949097,
+        1.0
+      ],
+      "roughness": 0.3320000171661377,
+      "radial_roughness": 0.33,
+      "blend": 0.65
+    },
+    {
+      "original": "V91 physical nape fiber shade 0",
+      "replacement": "V234 physical keratin blend 28",
+      "original_base_color": [
+        0.017999999225139618,
+        0.004000000189989805,
+        0.00800000037997961,
+        1.0
+      ],
+      "keratin_direct_color": [
+        0.021239999681711197,
+        0.006000000052154064,
+        0.008960000239312649,
+        1.0
+      ],
+      "roughness": 0.38179999589920044,
+      "radial_roughness": 0.33,
+      "blend": 0.65
+    },
+    {
+      "original": "V91 physical nape fiber shade 1",
+      "replacement": "V234 physical keratin blend 29",
+      "original_base_color": [
+        0.03099999949336052,
+        0.006000000052154064,
+        0.010999999940395355,
+        1.0
+      ],
+      "keratin_direct_color": [
+        0.03658000007271767,
+        0.006599999964237213,
+        0.012319999746978283,
+        1.0
+      ],
+      "roughness": 0.34860000014305115,
+      "radial_roughness": 0.33,
+      "blend": 0.65
+    },
+    {
+      "original": "V91 physical nape fiber shade 2",
+      "replacement": "V234 physical keratin blend 30",
+      "original_base_color": [
+        0.04500000178813934,
+        0.010999999940395355,
+        0.019999999552965164,
+        1.0
+      ],
+      "keratin_direct_color": [
+        0.05310000106692314,
+        0.01209999993443489,
+        0.02239999920129776,
+        1.0
+      ],
+      "roughness": 0.3236999809741974,
+      "radial_roughness": 0.33,
+      "blend": 0.65
+    },
+    {
+      "original": "V91 physical nape fiber shade 3",
+      "replacement": "V234 physical keratin blend 31",
+      "original_base_color": [
+        0.06300000101327896,
+        0.017999999225139618,
+        0.032999999821186066,
+        1.0
+      ],
+      "keratin_direct_color": [
+        0.07434000074863434,
+        0.01979999989271164,
+        0.036959998309612274,
+        1.0
+      ],
+      "roughness": 0.3320000171661377,
+      "radial_roughness": 0.33,
+      "blend": 0.65
+    },
+    {
+      "original": "V91 physical nape fiber shade 4",
+      "replacement": "V234 physical keratin blend 32",
+      "original_base_color": [
+        0.024000000208616257,
+        0.004999999888241291,
+        0.008999999612569809,
+        1.0
+      ],
+      "keratin_direct_color": [
+        0.02831999957561493,
+        0.006000000052154064,
+        0.010079999454319477,
+        1.0
+      ],
+      "roughness": 0.3983999788761139,
+      "radial_roughness": 0.33,
+      "blend": 0.65
+    },
+    {
+      "original": "V113 natural rear physical filament 0",
+      "replacement": "V234 physical keratin blend 33",
+      "original_base_color": [
+        0.030240001156926155,
+        0.006120000034570694,
+        0.012319999746978283,
+        1.0
+      ],
+      "keratin_direct_color": [
+        0.035683199763298035,
+        0.006732000038027763,
+        0.013798399828374386,
+        1.0
+      ],
+      "roughness": 0.35690000653266907,
+      "radial_roughness": 0.33,
+      "blend": 0.65
+    },
+    {
+      "original": "V113 natural rear physical filament 1",
+      "replacement": "V234 physical keratin blend 34",
+      "original_base_color": [
+        0.06480000168085098,
+        0.014280000701546669,
+        0.029120000079274178,
+        1.0
+      ],
+      "keratin_direct_color": [
+        0.07646400481462479,
+        0.01570800133049488,
+        0.03261439874768257,
+        1.0
+      ],
+      "roughness": 0.30709999799728394,
+      "radial_roughness": 0.33,
+      "blend": 0.65
+    },
+    {
+      "original": "V113 natural rear physical filament 2",
+      "replacement": "V234 physical keratin blend 35",
+      "original_base_color": [
+        0.10199999809265137,
+        0.026520000770688057,
+        0.047040000557899475,
+        1.0
+      ],
+      "keratin_direct_color": [
+        0.12035999447107315,
+        0.029172001406550407,
+        0.05268479883670807,
+        1.0
+      ],
+      "roughness": 0.2988000214099884,
+      "radial_roughness": 0.33,
+      "blend": 0.65
+    },
+    {
+      "original": "V113 natural rear physical filament 3",
+      "replacement": "V234 physical keratin blend 36",
+      "original_base_color": [
+        0.13199999928474426,
+        0.0357000008225441,
+        0.06272000074386597,
+        1.0
+      ],
+      "keratin_direct_color": [
+        0.1557600051164627,
+        0.03927000239491463,
+        0.07024639844894409,
+        1.0
+      ],
+      "roughness": 0.3236999809741974,
+      "radial_roughness": 0.33,
+      "blend": 0.65
+    },
+    {
+      "original": "V117 actual foreground filament shade 0",
+      "replacement": "V234 physical keratin blend 37",
+      "original_base_color": [
+        0.02500000037252903,
+        0.004999999888241291,
+        0.009999999776482582,
+        1.0
+      ],
+      "keratin_direct_color": [
+        0.029500000178813934,
+        0.006000000052154064,
+        0.01119999960064888,
+        1.0
+      ],
+      "roughness": 0.35690000653266907,
+      "radial_roughness": 0.33,
+      "blend": 0.65
+    },
+    {
+      "original": "V117 actual foreground filament shade 1",
+      "replacement": "V234 physical keratin blend 38",
+      "original_base_color": [
+        0.04399999976158142,
+        0.009999999776482582,
+        0.017000000923871994,
+        1.0
+      ],
+      "keratin_direct_color": [
+        0.051920000463724136,
+        0.010999999940395355,
+        0.019040001556277275,
+        1.0
+      ],
+      "roughness": 0.31540000438690186,
+      "radial_roughness": 0.33,
+      "blend": 0.65
+    },
+    {
+      "original": "V117 actual foreground filament shade 2",
+      "replacement": "V234 physical keratin blend 39",
+      "original_base_color": [
+        0.06499999761581421,
+        0.017999999225139618,
+        0.028999999165534973,
+        1.0
+      ],
+      "keratin_direct_color": [
+        0.07669999450445175,
+        0.01979999989271164,
+        0.03247999772429466,
+        1.0
+      ],
+      "roughness": 0.30709999799728394,
+      "radial_roughness": 0.33,
+      "blend": 0.65
+    },
+    {
+      "original": "V117 actual foreground filament shade 3",
+      "replacement": "V234 physical keratin blend 40",
+      "original_base_color": [
+        0.09799999743700027,
+        0.029999999329447746,
+        0.04800000041723251,
+        1.0
+      ],
+      "keratin_direct_color": [
+        0.11563999950885773,
+        0.032999999821186066,
+        0.05375999957323074,
+        1.0
+      ],
+      "roughness": 0.3320000171661377,
+      "radial_roughness": 0.33,
+      "blend": 0.65
+    },
+    {
+      "original": "V165 actual natural auburn fiber tint 0",
+      "replacement": "V234 physical keratin blend 41",
+      "original_base_color": [
+        0.026000000536441803,
+        0.004999999888241291,
+        0.010999999940395355,
+        1.0
+      ],
+      "keratin_direct_color": [
+        0.03068000078201294,
+        0.006000000052154064,
+        0.012319999746978283,
+        1.0
+      ],
+      "roughness": 0.33614999055862427,
+      "radial_roughness": 0.33,
+      "blend": 0.65
+    },
+    {
+      "original": "V165 actual natural auburn fiber tint 1",
+      "replacement": "V234 physical keratin blend 42",
+      "original_base_color": [
+        0.041999999433755875,
+        0.00800000037997961,
+        0.017999999225139618,
+        1.0
+      ],
+      "keratin_direct_color": [
+        0.049559999257326126,
+        0.008799999952316284,
+        0.020159998908638954,
+        1.0
+      ],
+      "roughness": 0.33614999055862427,
+      "radial_roughness": 0.33,
+      "blend": 0.65
+    },
+    {
+      "original": "V165 actual natural auburn fiber tint 2",
+      "replacement": "V234 physical keratin blend 43",
+      "original_base_color": [
+        0.06599999964237213,
+        0.013000000268220901,
+        0.027000000700354576,
+        1.0
+      ],
+      "keratin_direct_color": [
+        0.07788000255823135,
+        0.014299999922513962,
+        0.030240001156926155,
+        1.0
+      ],
+      "roughness": 0.33614999055862427,
+      "radial_roughness": 0.33,
+      "blend": 0.65
+    },
+    {
+      "original": "V165 actual natural auburn fiber tint 3",
+      "replacement": "V234 physical keratin blend 44",
+      "original_base_color": [
+        0.08699999749660492,
+        0.019999999552965164,
+        0.03799999877810478,
+        1.0
+      ],
+      "keratin_direct_color": [
+        0.10266000032424927,
+        0.02199999988079071,
+        0.04255999997258186,
+        1.0
+      ],
+      "roughness": 0.33614999055862427,
+      "radial_roughness": 0.33,
+      "blend": 0.65
+    },
+    {
+      "original": "V169 thin physical front hair fiber tint 0",
+      "replacement": "V234 physical keratin blend 45",
+      "original_base_color": [
+        0.024000000208616257,
+        0.0044999998062849045,
+        0.009999999776482582,
+        1.0
+      ],
+      "keratin_direct_color": [
+        0.02831999957561493,
+        0.006000000052154064,
+        0.01119999960064888,
+        1.0
+      ],
+      "roughness": 0.3651999831199646,
+      "radial_roughness": 0.33,
+      "blend": 0.65
+    },
+    {
+      "original": "V169 thin physical front hair fiber tint 1",
+      "replacement": "V234 physical keratin blend 46",
+      "original_base_color": [
+        0.03999999910593033,
+        0.007499999832361937,
+        0.017000000923871994,
+        1.0
+      ],
+      "keratin_direct_color": [
+        0.047199998050928116,
+        0.008249999955296516,
+        0.019040001556277275,
+        1.0
+      ],
+      "roughness": 0.31540000438690186,
+      "radial_roughness": 0.33,
+      "blend": 0.65
+    },
+    {
+      "original": "V169 thin physical front hair fiber tint 2",
+      "replacement": "V234 physical keratin blend 47",
+      "original_base_color": [
+        0.05900000035762787,
+        0.013000000268220901,
+        0.027000000700354576,
+        1.0
+      ],
+      "keratin_direct_color": [
+        0.06961999833583832,
+        0.014299999922513962,
+        0.030240001156926155,
+        1.0
+      ],
+      "roughness": 0.2988000214099884,
+      "radial_roughness": 0.33,
+      "blend": 0.65
+    },
+    {
+      "original": "V169 thin physical front hair fiber tint 3",
+      "replacement": "V234 physical keratin blend 48",
+      "original_base_color": [
+        0.08500000089406967,
+        0.02199999988079071,
+        0.03700000047683716,
+        1.0
+      ],
+      "keratin_direct_color": [
+        0.10029999911785126,
+        0.02419999986886978,
+        0.041439998894929886,
+        1.0
+      ],
+      "roughness": 0.31540000438690186,
+      "radial_roughness": 0.33,
+      "blend": 0.65
+    },
+    {
+      "original": "V185 actual fine crown fiber 0",
+      "replacement": "V234 physical keratin blend 49",
+      "original_base_color": [
+        0.02800000086426735,
+        0.006000000052154064,
+        0.010999999940395355,
+        1.0
+      ],
+      "keratin_direct_color": [
+        0.03304000198841095,
+        0.006599999964237213,
+        0.012319999746978283,
+        1.0
+      ],
+      "roughness": 0.30709999799728394,
+      "radial_roughness": 0.33,
+      "blend": 0.65
+    },
+    {
+      "original": "V185 actual fine crown fiber 1",
+      "replacement": "V234 physical keratin blend 50",
+      "original_base_color": [
+        0.041999999433755875,
+        0.008999999612569809,
+        0.017000000923871994,
+        1.0
+      ],
+      "keratin_direct_color": [
+        0.049559999257326126,
+        0.00989999994635582,
+        0.019040001556277275,
+        1.0
+      ],
+      "roughness": 0.28220000863075256,
+      "radial_roughness": 0.33,
+      "blend": 0.65
+    },
+    {
+      "original": "V185 actual fine crown fiber 2",
+      "replacement": "V234 physical keratin blend 51",
+      "original_base_color": [
+        0.06499999761581421,
+        0.01600000075995922,
+        0.02800000086426735,
+        1.0
+      ],
+      "keratin_direct_color": [
+        0.07669999450445175,
+        0.01759999990463257,
+        0.03136000037193298,
+        1.0
+      ],
+      "roughness": 0.2655999958515167,
+      "radial_roughness": 0.33,
+      "blend": 0.65
+    },
+    {
+      "original": "V185 actual fine crown fiber 3",
+      "replacement": "V234 physical keratin blend 52",
+      "original_base_color": [
+        0.08699999749660492,
+        0.023000000044703484,
+        0.03999999910593033,
+        1.0
+      ],
+      "keratin_direct_color": [
+        0.10266000032424927,
+        0.025299999862909317,
+        0.04479999840259552,
+        1.0
+      ],
+      "roughness": 0.28220000863075256,
+      "radial_roughness": 0.33,
+      "blend": 0.65
+    },
+    {
+      "original": "V194 individual root fiber tint 0",
+      "replacement": "V234 physical keratin blend 53",
+      "original_base_color": [
+        0.017999999225139618,
+        0.0035000001080334187,
+        0.00800000037997961,
+        1.0
+      ],
+      "keratin_direct_color": [
+        0.021239999681711197,
+        0.006000000052154064,
+        0.008960000239312649,
+        1.0
+      ],
+      "roughness": 0.33614999055862427,
+      "radial_roughness": 0.33,
+      "blend": 0.65
+    },
+    {
+      "original": "V194 individual root fiber tint 1",
+      "replacement": "V234 physical keratin blend 54",
+      "original_base_color": [
+        0.03400000184774399,
+        0.007000000216066837,
+        0.014999999664723873,
+        1.0
+      ],
+      "keratin_direct_color": [
+        0.04012000188231468,
+        0.007700000423938036,
+        0.01679999940097332,
+        1.0
+      ],
+      "roughness": 0.33614999055862427,
+      "radial_roughness": 0.33,
+      "blend": 0.65
+    },
+    {
+      "original": "V194 individual root fiber tint 2",
+      "replacement": "V234 physical keratin blend 55",
+      "original_base_color": [
+        0.052000001072883606,
+        0.009999999776482582,
+        0.02199999988079071,
+        1.0
+      ],
+      "keratin_direct_color": [
+        0.06136000156402588,
+        0.010999999940395355,
+        0.024639999493956566,
+        1.0
+      ],
+      "roughness": 0.33614999055862427,
+      "radial_roughness": 0.33,
+      "blend": 0.65
+    },
+    {
+      "original": "V151 subtle burgundy natural loose strand 0",
+      "replacement": "V234 physical keratin blend 56",
+      "original_base_color": [
+        0.023000000044703484,
+        0.004999999888241291,
+        0.008999999612569809,
+        1.0
+      ],
+      "keratin_direct_color": [
+        0.027140000835061073,
+        0.006000000052154064,
+        0.010079999454319477,
+        1.0
+      ],
+      "roughness": 0.35690000653266907,
+      "radial_roughness": 0.33,
+      "blend": 0.65
+    },
+    {
+      "original": "V151 subtle burgundy natural loose strand 1",
+      "replacement": "V234 physical keratin blend 57",
+      "original_base_color": [
+        0.03700000047683716,
+        0.00800000037997961,
+        0.014000000432133675,
+        1.0
+      ],
+      "keratin_direct_color": [
+        0.0436599999666214,
+        0.008799999952316284,
+        0.01568000018596649,
+        1.0
+      ],
+      "roughness": 0.31540000438690186,
+      "radial_roughness": 0.33,
+      "blend": 0.65
+    },
+    {
+      "original": "V151 subtle burgundy natural loose strand 2",
+      "replacement": "V234 physical keratin blend 58",
+      "original_base_color": [
+        0.057999998331069946,
+        0.014000000432133675,
+        0.02500000037252903,
+        1.0
+      ],
+      "keratin_direct_color": [
+        0.06843999773263931,
+        0.015400000847876072,
+        0.02800000086426735,
+        1.0
+      ],
+      "roughness": 0.30709999799728394,
+      "radial_roughness": 0.33,
+      "blend": 0.65
+    },
+    {
+      "original": "V151 subtle burgundy natural loose strand 3",
+      "replacement": "V234 physical keratin blend 59",
+      "original_base_color": [
+        0.07800000160932541,
+        0.02199999988079071,
+        0.03999999910593033,
+        1.0
+      ],
+      "keratin_direct_color": [
+        0.09204000234603882,
+        0.02419999986886978,
+        0.04479999840259552,
+        1.0
+      ],
+      "roughness": 0.3236999809741974,
+      "radial_roughness": 0.33,
+      "blend": 0.65
+    }
+  ],
+  "physical_fiber_scattering_test_not_reference_projection": true,
+  "core_mesh_face_body_hardware_unchanged": true,
+  "original_packed_texture_hashes": {
+    "brown_eye.png": "4659691c7295ad6206c78b003e5fd0e5f91dcd53032fa914a229bb48cabe424b",
+    "eyebrow001.png": "9940f7d0b1b223709a19b05156ba6f6e9e4dbdbced02d7574f4d51d72c58967b",
+    "eyelashes01.png": "4b69c0fff2648874460e9caf80c31413c444218a5c50afebc425aeaa65484a35",
+    "ponytail01_diffuse.png": "dcb364300cac06ce8bef91b2f7c0970baf310898bbdd06b0c6b884ee9306eb97",
+    "young_lightskinned_female_diffuse3.png": "1d82f782b7d2da732229633bd2d14754d873fff53cdb1d088977bcf67ae19dde"
+  },
+  "draft_not_accepted": true
+}

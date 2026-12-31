@@ -1,0 +1,136 @@
+{
+  "camera": "same actual 165mm macro with fixed lights 24 samples",
+  "posthoc_rois_xyxy": {
+    "viewer_left_distal_fringe": [
+      118,
+      360,
+      210,
+      450
+    ],
+    "viewer_right_distal_fringe": [
+      632,
+      355,
+      690,
+      456
+    ],
+    "rear_fiber_viewer_left": [
+      60,
+      580,
+      188,
+      727
+    ],
+    "crown_fiber": [
+      285,
+      15,
+      385,
+      95
+    ]
+  },
+  "results": {
+    "V232": {
+      "viewer_left_distal_fringe": {
+        "dark_pixels_luma_lt_75": 1441,
+        "dark_pixels_luma_lt_100": 1946,
+        "mean_luminance": 131.06522647342993,
+        "median_red_minus_green": 38.0
+      },
+      "viewer_right_distal_fringe": {
+        "dark_pixels_luma_lt_75": 1118,
+        "dark_pixels_luma_lt_100": 1644,
+        "mean_luminance": 120.62986749743939,
+        "median_red_minus_green": 35.0
+      },
+      "rear_fiber_viewer_left": {
+        "dark_pixels_luma_lt_75": 17615,
+        "dark_pixels_luma_lt_100": 18284,
+        "mean_luminance": 31.35817444727891,
+        "median_red_minus_green": 13.0
+      },
+      "crown_fiber": {
+        "dark_pixels_luma_lt_75": 2905,
+        "dark_pixels_luma_lt_100": 4066,
+        "mean_luminance": 106.84468097499999,
+        "median_red_minus_green": 28.0
+      }
+    },
+    "V233": {
+      "viewer_left_distal_fringe": {
+        "dark_pixels_luma_lt_75": 308,
+        "dark_pixels_luma_lt_100": 678,
+        "mean_luminance": 146.22838434782608,
+        "median_red_minus_green": 40.0
+      },
+      "viewer_right_distal_fringe": {
+        "dark_pixels_luma_lt_75": 799,
+        "dark_pixels_luma_lt_100": 1550,
+        "mean_luminance": 125.6262282007511,
+        "median_red_minus_green": 36.0
+      },
+      "rear_fiber_viewer_left": {
+        "dark_pixels_luma_lt_75": 17610,
+        "dark_pixels_luma_lt_100": 18289,
+        "mean_luminance": 31.60187674319728,
+        "median_red_minus_green": 13.0
+      },
+      "crown_fiber": {
+        "dark_pixels_luma_lt_75": 2905,
+        "dark_pixels_luma_lt_100": 4066,
+        "mean_luminance": 106.844837975,
+        "median_red_minus_green": 28.0
+      }
+    },
+    "V234": {
+      "viewer_left_distal_fringe": {
+        "dark_pixels_luma_lt_75": 239,
+        "dark_pixels_luma_lt_100": 557,
+        "mean_luminance": 148.44563014492752,
+        "median_red_minus_green": 41.0
+      },
+      "viewer_right_distal_fringe": {
+        "dark_pixels_luma_lt_75": 710,
+        "dark_pixels_luma_lt_100": 1455,
+        "mean_luminance": 127.1649148173438,
+        "median_red_minus_green": 38.0
+      },
+      "rear_fiber_viewer_left": {
+        "dark_pixels_luma_lt_75": 13490,
+        "dark_pixels_luma_lt_100": 16595,
+        "mean_luminance": 55.227267198129255,
+        "median_red_minus_green": 24.0
+      },
+      "crown_fiber": {
+        "dark_pixels_luma_lt_75": 2741,
+        "dark_pixels_luma_lt_100": 3985,
+        "mean_luminance": 108.02155594999998,
+        "median_red_minus_green": 28.0
+      }
+    },
+    "V235": {
+      "viewer_left_distal_fringe": {
+        "dark_pixels_luma_lt_75": 283,
+        "dark_pixels_luma_lt_100": 636,
+        "mean_luminance": 147.05698473429948,
+        "median_red_minus_green": 40.0
+      },
+      "viewer_right_distal_fringe": {
+        "dark_pixels_luma_lt_75": 793,
+        "dark_pixels_luma_lt_100": 1516,
+        "mean_luminance": 125.92118426083987,
+        "median_red_minus_green": 37.0
+      },
+      "rear_fiber_viewer_left": {
+        "dark_pixels_luma_lt_75": 16147,
+        "dark_pixels_luma_lt_100": 17807,
+        "mean_luminance": 42.526060469812926,
+        "median_red_minus_green": 16.0
+      },
+      "crown_fiber": {
+        "dark_pixels_luma_lt_75": 2839,
+        "dark_pixels_luma_lt_100": 4032,
+        "mean_luminance": 107.32236315,
+        "median_red_minus_green": 28.0
+      }
+    }
+  },
+  "not_an_aesthetic_score_or_precise_hair_segmentation": true
+}
