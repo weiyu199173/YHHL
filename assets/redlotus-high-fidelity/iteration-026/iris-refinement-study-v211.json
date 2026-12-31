@@ -1,0 +1,62 @@
+{
+  "parent": "V210",
+  "actual_material": "Separate organic eyes",
+  "changes": {
+    "Math.004": {
+      "pre": 0.8100000023841858,
+      "post": 1.22
+    },
+    "Math.006": {
+      "pre": 1.440000057220459,
+      "post": 0.76
+    },
+    "Math.008": {
+      "pre": 1.5800000429153442,
+      "post": 0.48
+    },
+    "Math.005": {
+      "pre": 0.004000000189989805,
+      "post": 0.009
+    },
+    "Math.007": {
+      "pre": 0.009999999776482582,
+      "post": 0.004
+    },
+    "Math.009": {
+      "pre": 0.012000000104308128,
+      "post": 0.002
+    },
+    "Math.003": {
+      "pre": 0.8399999737739563,
+      "post": 0.78
+    },
+    "base neutralization": {
+      "pre": [
+        0.6299999952316284,
+        0.7200000286102295,
+        0.7900000214576721,
+        1.0
+      ],
+      "post": [
+        0.74,
+        0.74,
+        0.72,
+        1
+      ]
+    },
+    "iris roughness": {
+      "pre": 0.1899999976158142,
+      "post": 0.235
+    }
+  },
+  "preserved_uv_mask": true,
+  "preserved_original_radial_atlas_and_five_textures": {
+    "brown_eye.png": "4659691c7295ad6206c78b003e5fd0e5f91dcd53032fa914a229bb48cabe424b",
+    "eyebrow001.png": "9940f7d0b1b223709a19b05156ba6f6e9e4dbdbced02d7574f4d51d72c58967b",
+    "eyelashes01.png": "4b69c0fff2648874460e9caf80c31413c444218a5c50afebc425aeaa65484a35",
+    "ponytail01_diffuse.png": "dcb364300cac06ce8bef91b2f7c0970baf310898bbdd06b0c6b884ee9306eb97",
+    "young_lightskinned_female_diffuse3.png": "1d82f782b7d2da732229633bd2d14754d873fff53cdb1d088977bcf67ae19dde"
+  },
+  "eye_geometry_and_all_28_face_keys_unchanged": true,
+  "candidate_not_accepted": true
+}
