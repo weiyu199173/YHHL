@@ -1,0 +1,28 @@
+{
+  "organic_garment_actual_deformation": {
+    "Continuous organic body and flexible suit": {
+      "real_vertices": 3876,
+      "max_displacement_mm": 39.39801237506502
+    },
+    "V38 dense anatomical sculpted flexible suit shell": {
+      "real_vertices": 9089,
+      "max_displacement_mm": 24.96328097373201
+    }
+  },
+  "rigid_distal_mesh_curve_objects_transformed": {
+    "R": [
+      53,
+      0
+    ],
+    "L": [
+      53,
+      0
+    ]
+  },
+  "upper_arm_curve_points_blended": {
+    "R": 102,
+    "L": 102
+  },
+  "pose_rotation_degrees": 5.0,
+  "draft_not_accepted": true
+}

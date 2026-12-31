@@ -1,0 +1,15 @@
+{
+  "sides": {
+    "R": {
+      "old_full_wrap_hidden": 3,
+      "actual_supported_front_band_rows": 102,
+      "rear_outer_seam_surface_points": 54
+    },
+    "L": {
+      "old_full_wrap_hidden": 3,
+      "actual_supported_front_band_rows": 102,
+      "rear_outer_seam_surface_points": 54
+    }
+  },
+  "draft_not_accepted": true
+}

@@ -1,0 +1,21 @@
+{
+  "sides": {
+    "R": {
+      "rear_bar_center_z": -1.28,
+      "actual_supported_vertices": [
+        429,
+        429,
+        429
+      ]
+    },
+    "L": {
+      "rear_bar_center_z": -1.28,
+      "actual_supported_vertices": [
+        429,
+        429,
+        429
+      ]
+    }
+  },
+  "draft_not_accepted": true
+}

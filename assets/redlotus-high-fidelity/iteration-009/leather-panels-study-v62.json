@@ -1,0 +1,12 @@
+{
+  "actual_garment_color_vertices": {
+    "Continuous organic body and flexible suit": 234,
+    "V38 dense anatomical sculpted flexible suit shell": 4087
+  },
+  "new_actual_surface_seam_points": {
+    "R": 90,
+    "L": 90
+  },
+  "independent_black_harness_preserved": true,
+  "draft_not_accepted": true
+}

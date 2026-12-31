@@ -1,0 +1,44 @@
+{
+  "sides": {
+    "R": {
+      "upper_cap_surface_clearance_before": {
+        "min_mm": -35.80051800236106,
+        "p10_mm": -18.235896422993395,
+        "median_mm": 10.058799642138183,
+        "inside_points": 227,
+        "points": 719
+      },
+      "upper_cap_surface_clearance_after": {
+        "min_mm": -0.5576256662607193,
+        "p10_mm": 1.169566416683665,
+        "median_mm": 10.058799642138183,
+        "inside_points": 2,
+        "points": 719
+      },
+      "corrected_group_meshes": 11,
+      "max_single_iteration_displacement_mm": 15.120002463905353,
+      "iterations": 3
+    },
+    "L": {
+      "upper_cap_surface_clearance_before": {
+        "min_mm": -35.81990674138069,
+        "p10_mm": -18.235902674496177,
+        "median_mm": 10.05903072655201,
+        "inside_points": 227,
+        "points": 719
+      },
+      "upper_cap_surface_clearance_after": {
+        "min_mm": -0.562759698368609,
+        "p10_mm": 1.1688691507515614,
+        "median_mm": 10.05903072655201,
+        "inside_points": 2,
+        "points": 719
+      },
+      "corrected_group_meshes": 11,
+      "max_single_iteration_displacement_mm": 15.120001952615416,
+      "iterations": 3
+    }
+  },
+  "caveat": "Nearest-surface sample estimate, not full collision check or mechanical function.",
+  "draft_not_accepted": true
+}

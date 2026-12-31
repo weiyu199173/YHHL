@@ -1,0 +1,10 @@
+warning: parts "silver_crown_laminate" and "red_recessed_decorative_strip" almost touch (gap 0.0002); join them with add() or move one
+OK [3.80ms] parts=7
+- dark_curved_base: F=202 WT=ok vol=0.000002469 bbox=[-0.01991,-0.01238,-0.001759]..[0.0187,0.01238,0.0066]
+- silver_crown_laminate: F=168 WT=ok vol=0.0000009376 bbox=[-0.01737,-0.009092,0.001682]..[0.0154,0.009092,0.00815]
+- red_recessed_decorative_strip: F=108 WT=ok vol=0.00000012 bbox=[-0.01716,-0.002239,0.00514]..[0.01516,0.002239,0.0095]
+- outer_thin_edge: F=50 WT=ok vol=0.00000004977 bbox=[-0.01729,-0.009505,0.002635]..[0.01532,-0.003646,0.007302]
+- inner_dark_edge: F=50 WT=ok vol=0.00000004291 bbox=[-0.01727,0.003693,0.002282]..[0.01529,0.009454,0.006852]
+- small_visual_round_accent: F=338 WT=ok vol=0.00000003127 bbox=[-0.0126,-0.0066,0.00665]..[-0.0074,-0.0014,0.00815]
+- tiny_silver_notch: F=42 WT=ok vol=0.00000000737 bbox=[0.0091,0.00065,0.0064]..[0.0129,0.00235,0.0076]
+wrote crown-ornament-v57.glb

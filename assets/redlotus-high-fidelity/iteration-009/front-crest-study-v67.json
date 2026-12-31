@@ -1,0 +1,9 @@
+{
+  "actual_existing_hair_points_reposed": 292849,
+  "affected_existing_objects": 51,
+  "existing_front_hair_envelope_samples": 3966,
+  "new_outer_supported_ridges": 6,
+  "new_real_fiber_paths": 900,
+  "ridge_actual_support_vertices": 4104,
+  "draft_not_accepted": true
+}

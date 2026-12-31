@@ -1,0 +1,17 @@
+# Purely artistic costume crown decoration, shaped as an angled layered silver/red plate, no functionality.
+_st=[(-.019,.0075,.001),(-.015,.0105,.003),(-.007,.012,.004),(.003,.011,.005),(.012,.0085,.004),(.018,.0055,.002)]
+_base=[[(x,w*t,z-.0015*t*t) for t in linspace(-1,1,17)] for x,w,z in _st]
+dark_curved_base=sheet(rows=_base,t=.0032)|smooth()|mat("charcoal decorative substrate",color="#232832",metallic=.46,roughness=.40)
+_up=[(-.017,.0057,.0039),(-.010,.0081,.0062),(.000,.0088,.0072),(.009,.0067,.0065),(.015,.0043,.0045)]
+silver_crown_laminate=sheet(rows=[[(x,w*t,z-.0014*t*t) for t in linspace(-1,1,17)] for x,w,z in _up],t=.0019)|smooth()|mat("satin silver",color="#B7C5CB",metallic=.86,roughness=.26)
+red_recessed_decorative_strip=sheet(rows=[[(x,w*t,z+.0018-.0014*t*t) for t in linspace(-.25,.25,11)] for x,w,z in _up],t=.0010)|smooth()|mat("dark scarlet inlay",color="#922536",metallic=.50,roughness=.30)
+outer_thin_edge=tube([(x,-w,z-.0006) for x,w,z in _up],r=.00070)|mat("bright beveled silver",color="#D0DBDB",metallic=.9,roughness=.24)
+inner_dark_edge=tube([(x,w,z-.001) for x,w,z in _up],r=.00065)|mat("graphite edge",color="#4C5261",metallic=.65,roughness=.30)
+_small=cyl(.0026,.0015,segs=48,at=(-.010,-.0040,.0074))|fillet(rim,.00025,segs=3)
+small_visual_round_accent=_small|mat("red ornamental glint",color="#A51F32",emissive="#E82B35",emission=.55,roughness=.25,metallic=.3)
+tiny_silver_notch=box(.0038,.0017,.0012,at=(.011,.0015,.007))|fillet(all,.00025,segs=3)|mat("tiny brushed silver",color="#9EAEB9",metallic=.87,roughness=.27)
+world(color="#232A36",strength=.32)
+light("area",at=(.055,-.065,.095),look=(0,0,.004),power=.45,size=.07)
+light("area",at=(-.05,.07,.08),look=(0,0,.004),power=.42,size=.05,color="#D3E3F1")
+camera((.063,-.081,.065),(0,0,.005),fov=27)
+render(size=(740,740),spp=48,ground=true,tonemap="agx")

@@ -1,0 +1,25 @@
+{
+  "eye_mesh_centers_local_world": {
+    "-1": [
+      -0.03268476203083992,
+      -0.09009034931659698,
+      0.16541162133216858
+    ],
+    "1": [
+      0.0331905297935009,
+      -0.09011268615722656,
+      0.1667822003364563
+    ]
+  },
+  "changed_actual_face_vertices": 1775,
+  "max_displacement_mm": 1.2863399346129105,
+  "associated_lash_brow_objects_changed": {
+    "Independent brows": 102,
+    "Independent lashes": 246,
+    "L tiny lower eyelid wetline": 30,
+    "R tiny lower eyelid wetline": 30
+  },
+  "local_makeup_mask_points": 2791,
+  "eye_globe_preserved": true,
+  "draft_not_accepted": true
+}

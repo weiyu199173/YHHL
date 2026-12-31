@@ -1,0 +1,51 @@
+{
+  "sides": {
+    "R": {
+      "previous_exposed_rods_hidden": [
+        "R independently beveled slender crown trim 0",
+        "R fine alternate crown crimson edge 0",
+        "R minute crown red accent 0",
+        "R independently beveled slender crown trim 1",
+        "R fine alternate crown crimson edge 1",
+        "R minute crown red accent 1",
+        "R independently beveled slender crown trim 2",
+        "R fine alternate crown crimson edge 2",
+        "R minute crown red accent 2"
+      ],
+      "layered_groups": [
+        {
+          "independent_meshes": 7,
+          "nearest_real_support_distance_mm": 2.337842481210828
+        },
+        {
+          "independent_meshes": 7,
+          "nearest_real_support_distance_mm": 0.16957821208052337
+        }
+      ]
+    },
+    "L": {
+      "previous_exposed_rods_hidden": [
+        "L independently beveled slender crown trim 0",
+        "L fine alternate crown crimson edge 0",
+        "L minute crown red accent 0",
+        "L independently beveled slender crown trim 1",
+        "L fine alternate crown crimson edge 1",
+        "L minute crown red accent 1",
+        "L independently beveled slender crown trim 2",
+        "L fine alternate crown crimson edge 2",
+        "L minute crown red accent 2"
+      ],
+      "layered_groups": [
+        {
+          "independent_meshes": 7,
+          "nearest_real_support_distance_mm": 2.337842481210828
+        },
+        {
+          "independent_meshes": 7,
+          "nearest_real_support_distance_mm": 0.16957821208052337
+        }
+      ]
+    }
+  },
+  "draft_not_accepted": true
+}
