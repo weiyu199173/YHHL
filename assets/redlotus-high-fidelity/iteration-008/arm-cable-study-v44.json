@@ -1,0 +1,14 @@
+{
+  "sides": {
+    "R": {
+      "actual_curved_decorative_paths": 3,
+      "actual_visual_end_trim_rings": 4
+    },
+    "L": {
+      "actual_curved_decorative_paths": 3,
+      "actual_visual_end_trim_rings": 4
+    }
+  },
+  "actual_nearest_surface_anchor_points": true,
+  "draft_not_accepted": true
+}

@@ -1,0 +1,13 @@
+{
+  "new_real_open_shell_vertices": 1728,
+  "new_real_open_shell_faces": 1584,
+  "core_center": [
+    -0.004638560116291046,
+    0.13284599781036377,
+    -0.15289749205112457
+  ],
+  "real_surface_support_samples": 1728,
+  "rear_trim_objects_darkened": 33,
+  "original_blue_ornament_geometry_retained": true,
+  "draft_not_accepted": true
+}

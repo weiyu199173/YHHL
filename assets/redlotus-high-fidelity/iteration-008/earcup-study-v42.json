@@ -1,0 +1,74 @@
+{
+  "actual_existing_round_assembly_objects": {
+    "R": 52,
+    "L": 52
+  },
+  "revised_diameter_plane_scale": [
+    1.17,
+    1.19
+  ],
+  "bounds": {
+    "R": {
+      "before_xyz": [
+        [
+          0.05869,
+          0.13975
+        ],
+        [
+          -0.05265,
+          0.01865
+        ],
+        [
+          0.12129,
+          0.21071
+        ]
+      ],
+      "after_xyz": [
+        [
+          0.05869,
+          0.13975
+        ],
+        [
+          -0.05872,
+          0.02472
+        ],
+        [
+          0.11279,
+          0.21921
+        ]
+      ]
+    },
+    "L": {
+      "before_xyz": [
+        [
+          -0.13975,
+          -0.05869
+        ],
+        [
+          -0.05265,
+          0.01865
+        ],
+        [
+          0.12129,
+          0.21071
+        ]
+      ],
+      "after_xyz": [
+        [
+          -0.13975,
+          -0.05869
+        ],
+        [
+          -0.05872,
+          0.02472
+        ],
+        [
+          0.11279,
+          0.21921
+        ]
+      ]
+    }
+  },
+  "comparative_source_limit": "artwork close and full-body perspectives differ; not a 3D scan or visual acceptance",
+  "draft_not_accepted": true
+}

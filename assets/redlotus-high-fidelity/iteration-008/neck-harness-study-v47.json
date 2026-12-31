@@ -1,0 +1,36 @@
+{
+  "new_collar_vertices": 3584,
+  "previous_study_objects_hidden": 35,
+  "garment_color_points_adjusted": 1080,
+  "original_pod_parts_repositioned": {
+    "R": 14,
+    "L": 14
+  },
+  "actual_corrugated_harness_bands": {
+    "R": [
+      {
+        "vertices": 3840,
+        "rib_count": 14,
+        "path_length_mm": 172.65762928327015
+      },
+      {
+        "vertices": 3840,
+        "rib_count": 14,
+        "path_length_mm": 147.49517870457024
+      }
+    ],
+    "L": [
+      {
+        "vertices": 3840,
+        "rib_count": 14,
+        "path_length_mm": 172.91921143300254
+      },
+      {
+        "vertices": 3840,
+        "rib_count": 14,
+        "path_length_mm": 147.56728400324343
+      }
+    ]
+  },
+  "draft_not_accepted": true
+}

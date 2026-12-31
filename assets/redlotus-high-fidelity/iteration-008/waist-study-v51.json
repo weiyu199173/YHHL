@@ -1,0 +1,20 @@
+{
+  "new_independent_clasp_meshes": 8,
+  "old_hidden": [
+    "Angled lower waist silver fixture",
+    "Angled lower waist silver fixture.001"
+  ],
+  "asymmetric_left_pouch_meshes": 11,
+  "lower_chest_trim_changed": [
+    "R silver chest clasp.002",
+    "R silver chest clasp.003",
+    "L silver chest clasp.002",
+    "L silver chest clasp.003"
+  ],
+  "mount_ray_hit_world": [
+    0.012000000104308128,
+    -0.1255120486021042,
+    -0.46799999475479126
+  ],
+  "draft_not_accepted": true
+}

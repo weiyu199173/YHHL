@@ -1,0 +1,17 @@
+# Red Lotus asymmetric front waist clasp, a detachable visual-only costume ornament.
+# Dark broad carrier and distinct angled brushed face closely follow front drawing.
+_outline=spline([(-.036,-.013),(-.028,-.020),(.025,-.017),(.037,-.006),(.033,.014),(.010,.021),(-.027,.018),(-.038,.006)],n=4,closed=true)
+carrier = loft([(0,[(x*.95,y*.96) for x,y in _outline]),(.005,[(x,y) for x,y in _outline]),(.012,[(x*.94,y*.91) for x,y in _outline])],segs=84) | smooth() | mat("black composite",color="#242C33",metallic=.52,roughness=.39)
+_steelshape=spline([(-.028,-.006),(.031,-.001),(.027,.009),(-.024,.014),(-.030,.006)],n=3,closed=true)
+diagonal_silver_face = loft([(.010,_steelshape),(.014,[(x*.95,y*.88) for x,y in _steelshape]),(.017,[(x*.90,y*.84) for x,y in _steelshape])],segs=56) | smooth() | mat("brushed dark silver",color="#8B98A3",metallic=.9,roughness=.28,aniso=.28)
+thin_lower_engraving = tube(spline([(-.026,-.008,.015),(-.004,-.006,.016),(.023,-.001,.015)],n=10),r=.00085) | mat("dark satin edge",color="#36424A",metallic=.77,roughness=.32)
+side_black_inset = box(.014,.007,.003,at=(.023,-.010,.013)) | fillet(all,.0012,segs=4) | mat("dark visual inset",color="#353E45",metallic=.59,roughness=.38)
+round_small_red_accent = cyl(.0033,.002,segs=64,at=(-.024,-.009,.013)) | fillet(rim,.0005,segs=4) | mat("ruby glass visual",color="#8D1525",emissive="#D02637",emission=.25,roughness=.28)
+tiny_rim = torus(.0030,.00055,segs=64) | move(-.024,-.009,.0145) | mat("dark brushed metal",color="#57636D",metallic=.86,roughness=.34)
+small_trim_a = box(.010,.003,.0025,at=(-.029,.012,.013)) | fillet(all,.0006,segs=3) | rot(0,0,13,origin=(-.029,.012,.013)) | mat("satin gray accent",color="#74848D",metallic=.87,roughness=.31)
+small_trim_b = box(.008,.004,.0025,at=(.028,.010,.013)) | fillet(all,.00065,segs=3) | rot(0,0,-18,origin=(.028,.010,.013)) | mat("satin gray accent",color="#74848D",metallic=.87,roughness=.31)
+world(color="#1B232D",strength=.3)
+light("area",at=(.12,-.15,.21),look=(0,0,.005),power=4,size=.13)
+light("area",at=(-.12,.09,.15),look=(0,0,.005),power=2.5,size=.12,color="#D6E8FF")
+camera((.11,-.14,.20),(0,0,.006),fov=22)
+render(size=(850,850),spp=56,ground=true,tonemap="agx")

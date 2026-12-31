@@ -1,0 +1,15 @@
+{
+  "sides": {
+    "R": {
+      "actual_boot_mesh_or_curve_points_morphed": 2162,
+      "actual_crossing_lace_paths": 10
+    },
+    "L": {
+      "actual_boot_mesh_or_curve_points_morphed": 2162,
+      "actual_crossing_lace_paths": 10
+    }
+  },
+  "source_style_toe_width_scale": 0.905,
+  "source_style_height_scale": 0.83,
+  "draft_not_accepted": true
+}

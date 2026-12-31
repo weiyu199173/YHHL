@@ -1,0 +1,15 @@
+OK [11614.48ms] parts=11
+- upper_scarlet_sculpt: F=520 WT=ok vol=0.00005595 bbox=[-0.03134,-0.06686,-0.0404]..[0.0696,0.06686,0.05065]
+- silver_front_border: F=124 WT=ok vol=0.000001766 bbox=[-0.03048,-0.06732,-0.03824]..[0.06857,-0.02778,0.03432]
+- silver_rear_border: F=124 WT=ok vol=0.000001766 bbox=[-0.03048,0.02778,-0.03824]..[0.06857,0.06732,0.03432]
+- outer_end_border: F=530 WT=ok vol=0.0000003279 bbox=[0.06675,-0.0327,-0.03933]..[0.06925,0.0327,-0.02405]
+- inner_end_border: F=530 WT=ok vol=0.0000001866 bbox=[-0.03085,-0.04137,0.01894]..[-0.02915,0.04137,0.03255]
+- lower_dark_laminate: F=348 WT=ok vol=0.00004363 bbox=[-0.02293,-0.05988,-0.04912]..[0.06463,0.05988,0.0317]
+- red_lower_front_lamella: F=96 WT=ok vol=0.000002314 bbox=[-0.02241,-0.05939,-0.04705]..[0.06372,-0.02024,0.01871]
+- red_lower_rear_lamella: F=96 WT=ok vol=0.000002313 bbox=[-0.02241,0.02024,-0.04705]..[0.06372,0.05939,0.01871]
+- top_silver_panel: F=148 WT=ok vol=0.000002817 bbox=[-0.02462,-0.02035,0.03156]..[0.01844,0.02035,0.05179]
+- top_dark_welt_a: F=50 WT=ok vol=0.0000001094 bbox=[-0.02466,-0.02086,0.0329]..[0.01849,-0.01225,0.04837]
+- top_dark_welt_b: F=50 WT=ok vol=0.0000001094 bbox=[-0.02466,0.01225,0.0329]..[0.01849,0.02086,0.04837]
+render 900x900 spp=64 bounces=6 tris=5296 lights=2 threads=9 bvh=17.4ms trace=10892.5ms denoise=428.6ms
+wrote shoulder-arch-v45.glb
+wrote shoulder-arch-v45.png

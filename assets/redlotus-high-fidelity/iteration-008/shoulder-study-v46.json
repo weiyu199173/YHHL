@@ -1,0 +1,47 @@
+{
+  "sides": {
+    "R": {
+      "bob_independent_laminate_meshes": 11,
+      "old_shoulder_pieces_hidden": 16,
+      "body_signed_clearance_percentile10_mm_before_uniform_lift": -20.8848876914999,
+      "uniform_lift_mm": 5.0,
+      "cable_beginpoints_refit": 2,
+      "new_upper_world_bounds": [
+        [
+          0.12099720537662506,
+          0.22648261487483978
+        ],
+        [
+          -0.0582052543759346,
+          0.08220525830984116
+        ],
+        [
+          -0.10700419545173645,
+          -0.014139104634523392
+        ]
+      ]
+    },
+    "L": {
+      "bob_independent_laminate_meshes": 11,
+      "old_shoulder_pieces_hidden": 16,
+      "body_signed_clearance_percentile10_mm_before_uniform_lift": -20.88488903536927,
+      "uniform_lift_mm": 5.0,
+      "cable_beginpoints_refit": 2,
+      "new_upper_world_bounds": [
+        [
+          -0.22648261487483978,
+          -0.12099720537662506
+        ],
+        [
+          -0.0582052543759346,
+          0.08220525830984116
+        ],
+        [
+          -0.10700419545173645,
+          -0.014139104634523392
+        ]
+      ]
+    }
+  },
+  "draft_not_accepted": true
+}

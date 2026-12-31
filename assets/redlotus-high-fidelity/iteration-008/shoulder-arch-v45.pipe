@@ -1,0 +1,29 @@
+# Red Lotus V45 visual costume: arched, angled shoulder laminate, not the prior hemispheric cap.
+# Purely decorative separable surfaces; no mechanical or structural function.
+# local +X outward, Y front/back, Z vertical. Curved red upper layer with broad silver edge and lower dark trim.
+_st=[(-.030,.041,.030,.012),(-.020,.052,.044,.017),(-.006,.061,.049,.023),(.010,.066,.046,.027),(.027,.065,.036,.027),(.044,.060,.020,.028),(.057,.051,.001,.024),(.065,.041,-.015,.020),(.068,.032,-.027,.013)]
+_upper_rows=[[(x,w*t,z-drop*pow(abs(t),1.7)) for t in linspace(-1,1,29)] for x,w,z,drop in _st]
+upper_scarlet_sculpt = sheet(rows=_upper_rows,t=.0033) | smooth() | mat("deep scarlet lacquer",color="#AE1A31",metallic=.61,roughness=.26,clearcoat=.34)
+_front_rim=[[(x,w*t-.001,z-drop*pow(abs(t),1.7)+.0019) for t in linspace(-1,-.84,7)] for x,w,z,drop in _st]
+_rear_rim=[[(x,w*t+.001,z-drop*pow(abs(t),1.7)+.0019) for t in linspace(.84,1,7)] for x,w,z,drop in _st]
+silver_front_border = sheet(rows=_front_rim,t=.0012) | smooth() | mat("bright silver edge",color="#C1CCD2",metallic=.91,roughness=.27)
+silver_rear_border = sheet(rows=_rear_rim,t=.0012) | smooth() | mat("bright silver edge",color="#C1CCD2",metallic=.91,roughness=.27)
+outer_end_border = tube([(x,w*t,z-drop*pow(abs(t),1.7)+.0017) for x,w,z,drop in [_st[-1]] for t in linspace(-1,1,45)],r=.00125) | mat("satin bright metal",color="#A5B3BC",metallic=.91,roughness=.29)
+inner_end_border = tube([(x,w*t,z-drop*pow(abs(t),1.7)+.0017) for x,w,z,drop in [_st[0]] for t in linspace(-1,1,45)],r=.00085) | mat("dark metal",color="#54616D",metallic=.8,roughness=.35)
+_base_st=[(-.022,.033,.020,.013),(-.003,.053,.030,.021),(.021,.059,.025,.026),(.042,.055,.008,.027),(.055,.046,-.009,.023),(.063,.035,-.025,.017),(.062,.026,-.036,.013)]
+_base_rows=[[(x,w*t,z-drop*pow(abs(t),1.65)) for t in linspace(-1,1,25)] for x,w,z,drop in _base_st]
+lower_dark_laminate = sheet(rows=_base_rows,t=.0034) | smooth() | mat("dark composite",color="#252C35",metallic=.52,roughness=.41)
+_front_lower=[[(x,w*t,z-drop*pow(abs(t),1.65)+.002) for t in linspace(-1,-.78,7)] for x,w,z,drop in _base_st]
+_rear_lower=[[(x,w*t,z-drop*pow(abs(t),1.65)+.002) for t in linspace(.78,1,7)] for x,w,z,drop in _base_st]
+red_lower_front_lamella = sheet(rows=_front_lower,t=.0015) | smooth() | mat("dark red lacquer",color="#7F1725",metallic=.48,roughness=.33)
+red_lower_rear_lamella = sheet(rows=_rear_lower,t=.0015) | smooth() | mat("dark red lacquer",color="#7F1725",metallic=.48,roughness=.33)
+# Narrow independent silver crown plate along top of the arch; tapered and curved, not a flat shoulder bump.
+_top_st=[(-.024,.014,.037),(-.016,.018,.046),(-.005,.020,.051),(.008,.018,.049),(.018,.013,.044)]
+top_silver_panel = sheet(rows=[[(x,w*t,z-.005*t*t) for t in linspace(-1,1,15)] for x,w,z in _top_st],t=.0016) | smooth() | mat("brushed silver top inlay",color="#9BABB4",metallic=.88,roughness=.31)
+top_dark_welt_a = tube([(x,-w,z-.0035) for x,w,z in _top_st],r=.00085) | mat("dark trim",color="#39424B",metallic=.55,roughness=.38)
+top_dark_welt_b = tube([(x,w,z-.0035) for x,w,z in _top_st],r=.00085) | mat("dark trim",color="#39424B",metallic=.55,roughness=.38)
+world(color="#242D38",strength=.34)
+light("area",at=(.22,-.25,.31),look=(.025,0,.012),power=10,size=.20)
+light("area",at=(-.18,.14,.20),look=(.02,0,.028),power=8,size=.17,color="#D3E3F1")
+camera((.22,-.30,.18),(.015,0,.008),fov=27)
+render(size=(900,900),spp=64,ground=true,tonemap="agx")

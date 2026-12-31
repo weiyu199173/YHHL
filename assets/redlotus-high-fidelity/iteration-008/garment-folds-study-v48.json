@@ -1,0 +1,14 @@
+{
+  "high_resolution_flexible_garment_vertices": 48042,
+  "additional_real_sculpt_points": 9968,
+  "additional_displacement_max_mm": 3.657166865499737,
+  "mean_mm": 0.7626846902418418,
+  "local_crease_sample_counts": {
+    "front_chest": 953,
+    "side_waist": 435,
+    "rear_waist": 467,
+    "sleeve": 4502
+  },
+  "underlying_anatomy_and_independent_hardware_retained": true,
+  "draft_not_accepted": true
+}

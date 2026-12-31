@@ -1,0 +1,13 @@
+warning: parts "diagonal_silver_face" and "small_trim_b" almost touch (gap 0.0001), "thin_lower_engraving" and "round_small_red_accent" almost touch (gap 0.0002); join them with add() or move one
+OK [6588.25ms] parts=8
+- carrier: F=66 WT=ok vol=0.00003155 bbox=[-0.03875,-0.02157,0]..[0.03768,0.02159,0.012]
+- diagonal_silver_face: F=32 WT=ok vol=0.000007139 bbox=[-0.03057,-0.0085,0.01]..[0.03141,0.01556,0.017]
+- thin_lower_engraving: F=242 WT=ok vol=0.0000001075 bbox=[-0.02608,-0.008847,0.01415]..[0.02316,-0.0001649,0.01685]
+- side_black_inset: F=54 WT=ok vol=0.0000002652 bbox=[0.016,-0.0135,0.0115]..[0.03,-0.0065,0.0145]
+- round_small_red_accent: F=578 WT=ok vol=0.00000006597 bbox=[-0.0273,-0.0123,0.012]..[-0.0207,-0.0057,0.014]
+- tiny_rim: F=2048 WT=ok g=1 vol=0.00000001777 bbox=[-0.02755,-0.01255,0.01395]..[-0.02045,-0.00545,0.01505]
+- small_trim_a: F=42 WT=ok vol=0.00000006993 bbox=[-0.03407,0.009549,0.01175]..[-0.02393,0.01445,0.01425]
+- small_trim_b: F=42 WT=ok vol=0.00000007452 bbox=[0.02376,0.007043,0.01175]..[0.03224,0.01296,0.01425]
+render 850x850 spp=56 bounces=12 tris=6470 lights=2 threads=9 bvh=18.1ms trace=6073.5ms denoise=244.8ms
+wrote waist-clasp-v50.glb
+wrote waist-clasp-v50.png
