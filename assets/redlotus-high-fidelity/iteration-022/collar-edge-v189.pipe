@@ -1,0 +1,13 @@
+# Original purely cosmetic, independently editable digital character costume trim.
+left=extrude2d([(-.016,-.027),(-.012,-.026),(-.011,-.013),(-.012,.006),(-.011,.019),(-.014,.027),(-.016,.024),(-.015,.009),(-.016,-.010)],.0012)|fillet(rim,.00035,segs=4)|mat("dark satin ornamental edge rail",color="#39434B",metallic=.53,roughness=.34)
+right=extrude2d([(.012,-.023),(.016,-.025),(.016,-.008),(.014,.004),(.016,.017),(.015,.026),(.012,.028),(.011,.017),(.013,.005)],.0011)|fillet(rim,.00035,segs=4)|mat("dark satin asymmetric ornamental edge rail",color="#344049",metallic=.55,roughness=.35)
+l1=cyl(.00145,.0011,axis=z,segs=40,at=(-.0135,.022,.0012))|mat("muted silver cosmetic rivet",color="#7E8B94",metallic=.7,roughness=.35)
+l2=cyl(.00145,.0011,axis=z,segs=40,at=(-.0135,-.019,.0012))|mat("muted silver cosmetic rivet",color="#7E8B94",metallic=.7,roughness=.35)
+r1=cyl(.00145,.0011,axis=z,segs=40,at=(.0135,.020,.0012))|mat("muted silver cosmetic rivet",color="#7E8B94",metallic=.7,roughness=.35)
+r2=cyl(.00145,.0011,axis=z,segs=40,at=(.0138,-.019,.0012))|mat("muted silver cosmetic rivet",color="#7E8B94",metallic=.7,roughness=.35)
+accent=box(.0045,.0021,.00075,at=(.0125,.007,.0012))|fillet(all,.00035,segs=4)|mat("tiny low-luminance red ornamental dash",color="#A72B37",metallic=.36,roughness=.39)
+world(color="#24282C",strength=.28)
+light("area",at=(.045,-.06,.08),look=(0,0,.001),power=.22,size=.07)
+light("area",at=(-.05,.04,.06),look=(0,0,.001),power=.12,size=.07,color="#CDE3F5")
+camera((.06,-.09,.10),(0,0,.001),fov=29)
+render(size=(640,640),spp=32,ground=true,tonemap="agx")

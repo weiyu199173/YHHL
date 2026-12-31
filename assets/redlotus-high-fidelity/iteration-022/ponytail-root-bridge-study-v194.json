@@ -1,0 +1,267 @@
+{
+  "actual_corrected_loose_splines": [
+    {
+      "object": "V25 loose long individual strand wave 00",
+      "actual_changed_control_points": 5248,
+      "actual_spline_types": {
+        "POLY": 100
+      },
+      "max_move_mm": 20.741580463973005,
+      "original_misclassified_collections": [
+        "03 Round headphones and crown decorative cables"
+      ],
+      "corrected_hair_collection": "02 Hair \u2022 discrete sculpted locks and individual fibers"
+    },
+    {
+      "object": "V25 loose long individual strand wave 03",
+      "actual_changed_control_points": 5256,
+      "actual_spline_types": {
+        "POLY": 100
+      },
+      "max_move_mm": 20.16085279056149,
+      "original_misclassified_collections": [
+        "03 Round headphones and crown decorative cables"
+      ],
+      "corrected_hair_collection": "02 Hair \u2022 discrete sculpted locks and individual fibers"
+    },
+    {
+      "object": "V25 loose long individual strand wave 04",
+      "actual_changed_control_points": 5242,
+      "actual_spline_types": {
+        "POLY": 100
+      },
+      "max_move_mm": 19.752230155198223,
+      "original_misclassified_collections": [
+        "03 Round headphones and crown decorative cables"
+      ],
+      "corrected_hair_collection": "02 Hair \u2022 discrete sculpted locks and individual fibers"
+    },
+    {
+      "object": "V25 loose long individual strand wave 09",
+      "actual_changed_control_points": 5446,
+      "actual_spline_types": {
+        "POLY": 100
+      },
+      "max_move_mm": 20.039163137720376,
+      "original_misclassified_collections": [
+        "03 Round headphones and crown decorative cables"
+      ],
+      "corrected_hair_collection": "02 Hair \u2022 discrete sculpted locks and individual fibers"
+    },
+    {
+      "object": "V25 loose long individual strand wave 10",
+      "actual_changed_control_points": 5435,
+      "actual_spline_types": {
+        "POLY": 100
+      },
+      "max_move_mm": 20.2135625505717,
+      "original_misclassified_collections": [
+        "03 Round headphones and crown decorative cables"
+      ],
+      "corrected_hair_collection": "02 Hair \u2022 discrete sculpted locks and individual fibers"
+    },
+    {
+      "object": "V25 loose long individual strand wave 01",
+      "actual_changed_control_points": 4904,
+      "actual_spline_types": {
+        "POLY": 100
+      },
+      "max_move_mm": 20.634439331277452,
+      "original_misclassified_collections": [
+        "04 Neck collar and circular ornaments"
+      ],
+      "corrected_hair_collection": "02 Hair \u2022 discrete sculpted locks and individual fibers"
+    },
+    {
+      "object": "V25 loose long individual strand wave 02",
+      "actual_changed_control_points": 4828,
+      "actual_spline_types": {
+        "POLY": 100
+      },
+      "max_move_mm": 21.044997162031496,
+      "original_misclassified_collections": [
+        "04 Neck collar and circular ornaments"
+      ],
+      "corrected_hair_collection": "02 Hair \u2022 discrete sculpted locks and individual fibers"
+    },
+    {
+      "object": "V25 loose long individual strand wave 05",
+      "actual_changed_control_points": 5103,
+      "actual_spline_types": {
+        "POLY": 100
+      },
+      "max_move_mm": 20.01224922050673,
+      "original_misclassified_collections": [
+        "04 Neck collar and circular ornaments"
+      ],
+      "corrected_hair_collection": "02 Hair \u2022 discrete sculpted locks and individual fibers"
+    },
+    {
+      "object": "V25 loose long individual strand wave 06",
+      "actual_changed_control_points": 5076,
+      "actual_spline_types": {
+        "POLY": 100
+      },
+      "max_move_mm": 19.925506115848506,
+      "original_misclassified_collections": [
+        "04 Neck collar and circular ornaments"
+      ],
+      "corrected_hair_collection": "02 Hair \u2022 discrete sculpted locks and individual fibers"
+    },
+    {
+      "object": "V25 loose long individual strand wave 07",
+      "actual_changed_control_points": 4810,
+      "actual_spline_types": {
+        "POLY": 100
+      },
+      "max_move_mm": 19.875990384378674,
+      "original_misclassified_collections": [
+        "04 Neck collar and circular ornaments"
+      ],
+      "corrected_hair_collection": "02 Hair \u2022 discrete sculpted locks and individual fibers"
+    },
+    {
+      "object": "V25 loose long individual strand wave 08",
+      "actual_changed_control_points": 4804,
+      "actual_spline_types": {
+        "POLY": 100
+      },
+      "max_move_mm": 19.796369829002288,
+      "original_misclassified_collections": [
+        "04 Neck collar and circular ornaments"
+      ],
+      "corrected_hair_collection": "02 Hair \u2022 discrete sculpted locks and individual fibers"
+    },
+    {
+      "object": "V25 loose long individual strand wave 11",
+      "actual_changed_control_points": 5067,
+      "actual_spline_types": {
+        "POLY": 100
+      },
+      "max_move_mm": 21.22270131764611,
+      "original_misclassified_collections": [
+        "04 Neck collar and circular ornaments"
+      ],
+      "corrected_hair_collection": "02 Hair \u2022 discrete sculpted locks and individual fibers"
+    },
+    {
+      "object": "V25 loose long individual strand wave 12",
+      "actual_changed_control_points": 4979,
+      "actual_spline_types": {
+        "POLY": 100
+      },
+      "max_move_mm": 22.246080790826575,
+      "original_misclassified_collections": [
+        "04 Neck collar and circular ornaments"
+      ],
+      "corrected_hair_collection": "02 Hair \u2022 discrete sculpted locks and individual fibers"
+    },
+    {
+      "object": "V25 loose long individual strand wave 13",
+      "actual_changed_control_points": 4859,
+      "actual_spline_types": {
+        "POLY": 100
+      },
+      "max_move_mm": 21.241084238018857,
+      "original_misclassified_collections": [
+        "04 Neck collar and circular ornaments"
+      ],
+      "corrected_hair_collection": "02 Hair \u2022 discrete sculpted locks and individual fibers"
+    }
+  ],
+  "actual_support_mesh_vertices": 63434,
+  "actual_new_connected_hair_root_locks": [
+    {
+      "name": "V194 actual continuous gathered crown-tail lock 00",
+      "actual_start_support": [
+        -0.011219999752938747,
+        0.020999999716877937,
+        0.2762981355190277
+      ],
+      "actual_end_support": [
+        -0.01360000018030405,
+        0.0989999994635582,
+        0.23898613452911377
+      ],
+      "actual_path_points": 101,
+      "actual_fiber_paths": 44,
+      "actual_top_ray_supported_sections": 101,
+      "maximum_vertical_top_ray_gap_mm": 57.487234473228455,
+      "maximum_actual_nearest_mesh_clearance_mm": 14.215185306966305
+    },
+    {
+      "name": "V194 actual continuous gathered crown-tail lock 01",
+      "actual_start_support": [
+        -0.005940000060945749,
+        0.020999999716877937,
+        0.27674809098243713
+      ],
+      "actual_end_support": [
+        -0.01119999960064888,
+        0.0989999994635582,
+        0.23475870490074158
+      ],
+      "actual_path_points": 101,
+      "actual_fiber_paths": 44,
+      "actual_top_ray_supported_sections": 101,
+      "maximum_vertical_top_ray_gap_mm": 57.76757001876831,
+      "maximum_actual_nearest_mesh_clearance_mm": 13.874195516109467
+    },
+    {
+      "name": "V194 actual continuous gathered crown-tail lock 02",
+      "actual_start_support": [
+        0.0,
+        0.020999999716877937,
+        0.2769381105899811
+      ],
+      "actual_end_support": [
+        0.0,
+        0.0989999994635582,
+        0.22356286644935608
+      ],
+      "actual_path_points": 101,
+      "actual_fiber_paths": 44,
+      "actual_top_ray_supported_sections": 101,
+      "maximum_vertical_top_ray_gap_mm": 60.33843755722046,
+      "maximum_actual_nearest_mesh_clearance_mm": 14.231393113732338
+    },
+    {
+      "name": "V194 actual continuous gathered crown-tail lock 03",
+      "actual_start_support": [
+        0.005940000060945749,
+        0.020999999716877937,
+        0.276693731546402
+      ],
+      "actual_end_support": [
+        0.007199999876320362,
+        0.0989999994635582,
+        0.2497333586215973
+      ],
+      "actual_path_points": 101,
+      "actual_fiber_paths": 44,
+      "actual_top_ray_supported_sections": 97,
+      "maximum_vertical_top_ray_gap_mm": 85.97880601882935,
+      "maximum_actual_nearest_mesh_clearance_mm": 14.125864952802658
+    },
+    {
+      "name": "V194 actual continuous gathered crown-tail lock 04",
+      "actual_start_support": [
+        0.011219999752938747,
+        0.020999999716877937,
+        0.2763442099094391
+      ],
+      "actual_end_support": [
+        0.01360000018030405,
+        0.0989999994635582,
+        0.24797490239143372
+      ],
+      "actual_path_points": 101,
+      "actual_fiber_paths": 44,
+      "actual_top_ray_supported_sections": 98,
+      "maximum_vertical_top_ray_gap_mm": 70.99339365959167,
+      "maximum_actual_nearest_mesh_clearance_mm": 14.323204755783081
+    }
+  ],
+  "original_scalp_and_helmet_unchanged": true,
+  "draft_not_accepted": true
+}

@@ -1,0 +1,1106 @@
+[
+  {
+    "name": "V67 individual front outer crest fiber family 0",
+    "type": "CURVE",
+    "actual_region_points": 8986,
+    "minimum_y": -0.13923148810863495,
+    "maximum_z": 0.29791417717933655,
+    "most_forward_point": [
+      -0.043022070080041885,
+      -0.13923148810863495,
+      0.26154810190200806
+    ]
+  },
+  {
+    "name": "V67 individual front outer crest fiber family 2",
+    "type": "CURVE",
+    "actual_region_points": 9927,
+    "minimum_y": -0.1391594260931015,
+    "maximum_z": 0.30281445384025574,
+    "most_forward_point": [
+      -0.042987287044525146,
+      -0.1391594260931015,
+      0.2613605558872223
+    ]
+  },
+  {
+    "name": "V67 actual outer crest glossy flowing ridge 0",
+    "type": "MESH",
+    "actual_region_points": 538,
+    "minimum_y": -0.13901418447494507,
+    "maximum_z": 0.29791417717933655,
+    "most_forward_point": [
+      -0.04309945926070213,
+      -0.13901418447494507,
+      0.2615821659564972
+    ]
+  },
+  {
+    "name": "V67 individual front outer crest fiber family 1",
+    "type": "CURVE",
+    "actual_region_points": 9026,
+    "minimum_y": -0.1389339119195938,
+    "maximum_z": 0.3004189133644104,
+    "most_forward_point": [
+      -0.045170146971940994,
+      -0.1389339119195938,
+      0.2569419741630554
+    ]
+  },
+  {
+    "name": "V67 actual outer crest glossy flowing ridge 2",
+    "type": "MESH",
+    "actual_region_points": 593,
+    "minimum_y": -0.1388714462518692,
+    "maximum_z": 0.3028242290019989,
+    "most_forward_point": [
+      -0.0430055595934391,
+      -0.1388714462518692,
+      0.2613697052001953
+    ]
+  },
+  {
+    "name": "V67 actual outer crest glossy flowing ridge 1",
+    "type": "MESH",
+    "actual_region_points": 541,
+    "minimum_y": -0.1386382281780243,
+    "maximum_z": 0.3004189133644104,
+    "most_forward_point": [
+      -0.04520329460501671,
+      -0.1386382281780243,
+      0.25695887207984924
+    ]
+  },
+  {
+    "name": "V67 individual front outer crest fiber family 3",
+    "type": "CURVE",
+    "actual_region_points": 10156,
+    "minimum_y": -0.1384354531764984,
+    "maximum_z": 0.30512499809265137,
+    "most_forward_point": [
+      -0.04262267425656319,
+      -0.1384354531764984,
+      0.2620328664779663
+    ]
+  },
+  {
+    "name": "V67 individual front outer crest fiber family 4",
+    "type": "CURVE",
+    "actual_region_points": 10288,
+    "minimum_y": -0.1384303867816925,
+    "maximum_z": 0.3072177767753601,
+    "most_forward_point": [
+      -0.045348722487688065,
+      -0.1384303867816925,
+      0.25678783655166626
+    ]
+  },
+  {
+    "name": "V67 individual front outer crest fiber family 5",
+    "type": "CURVE",
+    "actual_region_points": 10169,
+    "minimum_y": -0.13835009932518005,
+    "maximum_z": 0.30943870544433594,
+    "most_forward_point": [
+      -0.045419078320264816,
+      -0.13835009932518005,
+      0.25703713297843933
+    ]
+  },
+  {
+    "name": "V39 distinct fine forelock strands 04",
+    "type": "CURVE",
+    "actual_region_points": 6037,
+    "minimum_y": -0.1383073627948761,
+    "maximum_z": 0.3039592504501343,
+    "most_forward_point": [
+      -0.03135008364915848,
+      -0.1383073627948761,
+      0.2651073932647705
+    ]
+  },
+  {
+    "name": "V67 actual outer crest glossy flowing ridge 4",
+    "type": "MESH",
+    "actual_region_points": 614,
+    "minimum_y": -0.13813579082489014,
+    "maximum_z": 0.3073224127292633,
+    "most_forward_point": [
+      -0.04535268247127533,
+      -0.13813579082489014,
+      0.25679001212120056
+    ]
+  },
+  {
+    "name": "V67 actual outer crest glossy flowing ridge 3",
+    "type": "MESH",
+    "actual_region_points": 608,
+    "minimum_y": -0.13812413811683655,
+    "maximum_z": 0.30512499809265137,
+    "most_forward_point": [
+      -0.04263065755367279,
+      -0.13812413811683655,
+      0.26203715801239014
+    ]
+  },
+  {
+    "name": "V67 actual outer crest glossy flowing ridge 5",
+    "type": "MESH",
+    "actual_region_points": 606,
+    "minimum_y": -0.13806354999542236,
+    "maximum_z": 0.30943870544433594,
+    "most_forward_point": [
+      -0.04542809724807739,
+      -0.13806354999542236,
+      0.2570420801639557
+    ]
+  },
+  {
+    "name": "V39 distinct fine forelock strands 07",
+    "type": "CURVE",
+    "actual_region_points": 5464,
+    "minimum_y": -0.1377008557319641,
+    "maximum_z": 0.3001939356327057,
+    "most_forward_point": [
+      -0.03713664412498474,
+      -0.1377008557319641,
+      0.25702497363090515
+    ]
+  },
+  {
+    "name": "V52 continuous crest strand family 00",
+    "type": "CURVE",
+    "actual_region_points": 5674,
+    "minimum_y": -0.1331728994846344,
+    "maximum_z": 0.29440873861312866,
+    "most_forward_point": [
+      -0.04081801697611809,
+      -0.1331728994846344,
+      0.2583611011505127
+    ]
+  },
+  {
+    "name": "V22 independently swept asymmetric wave 00 real filament overla",
+    "type": "CURVE",
+    "actual_region_points": 18584,
+    "minimum_y": -0.133088156580925,
+    "maximum_z": 0.29610297083854675,
+    "most_forward_point": [
+      -0.04210340231657028,
+      -0.133088156580925,
+      0.2539779245853424
+    ]
+  },
+  {
+    "name": "V117 finer actual front flowing strand family 0",
+    "type": "CURVE",
+    "actual_region_points": 3624,
+    "minimum_y": -0.1329704225063324,
+    "maximum_z": 0.2792634069919586,
+    "most_forward_point": [
+      -0.03978825360536575,
+      -0.1329704225063324,
+      0.23785199224948883
+    ]
+  },
+  {
+    "name": "V22 independently swept asymmetric wave 03 real filament overla",
+    "type": "CURVE",
+    "actual_region_points": 16728,
+    "minimum_y": -0.13290506601333618,
+    "maximum_z": 0.29265180230140686,
+    "most_forward_point": [
+      -0.0391695499420166,
+      -0.13290506601333618,
+      0.24995391070842743
+    ]
+  },
+  {
+    "name": "V52 contoured crest ridge 00",
+    "type": "MESH",
+    "actual_region_points": 359,
+    "minimum_y": -0.13280409574508667,
+    "maximum_z": 0.29440873861312866,
+    "most_forward_point": [
+      -0.04067283868789673,
+      -0.13280409574508667,
+      0.2582702040672302
+    ]
+  },
+  {
+    "name": "V117 independently sculpted supported front hair wave 0",
+    "type": "MESH",
+    "actual_region_points": 392,
+    "minimum_y": -0.13269345462322235,
+    "maximum_z": 0.2785220146179199,
+    "most_forward_point": [
+      -0.03974052891135216,
+      -0.13269345462322235,
+      0.2378201186656952
+    ]
+  },
+  {
+    "name": "V22 flowing finer asymmetric individual hairs 03",
+    "type": "CURVE",
+    "actual_region_points": 6563,
+    "minimum_y": -0.13263654708862305,
+    "maximum_z": 0.2938709557056427,
+    "most_forward_point": [
+      -0.03682979196310043,
+      -0.13263654708862305,
+      0.24758490920066833
+    ]
+  },
+  {
+    "name": "V39 distinct fine forelock strands 05",
+    "type": "CURVE",
+    "actual_region_points": 5556,
+    "minimum_y": -0.13188804686069489,
+    "maximum_z": 0.30967164039611816,
+    "most_forward_point": [
+      -0.041886378079652786,
+      -0.13188804686069489,
+      0.26745566725730896
+    ]
+  },
+  {
+    "name": "V52 continuous crest strand family 01",
+    "type": "CURVE",
+    "actual_region_points": 3649,
+    "minimum_y": -0.13159288465976715,
+    "maximum_z": 0.29189932346343994,
+    "most_forward_point": [
+      -0.04533662647008896,
+      -0.13159288465976715,
+      0.2525821626186371
+    ]
+  },
+  {
+    "name": "V117 independently sculpted supported front hair wave 1",
+    "type": "MESH",
+    "actual_region_points": 391,
+    "minimum_y": -0.13142670691013336,
+    "maximum_z": 0.2820442020893097,
+    "most_forward_point": [
+      -0.04015273228287697,
+      -0.13142670691013336,
+      0.23749178647994995
+    ]
+  },
+  {
+    "name": "V52 contoured crest ridge 01",
+    "type": "MESH",
+    "actual_region_points": 234,
+    "minimum_y": -0.13118645548820496,
+    "maximum_z": 0.2919263243675232,
+    "most_forward_point": [
+      -0.045192547142505646,
+      -0.13118645548820496,
+      0.2525072395801544
+    ]
+  },
+  {
+    "name": "V22 independently swept asymmetric wave 03 coherent curved volu",
+    "type": "MESH",
+    "actual_region_points": 580,
+    "minimum_y": -0.1305682212114334,
+    "maximum_z": 0.2923794686794281,
+    "most_forward_point": [
+      -0.03953082114458084,
+      -0.1305682212114334,
+      0.24983666837215424
+    ]
+  },
+  {
+    "name": "V52 continuous crest strand family 02",
+    "type": "CURVE",
+    "actual_region_points": 4038,
+    "minimum_y": -0.1300162523984909,
+    "maximum_z": 0.2961082458496094,
+    "most_forward_point": [
+      -0.049725472927093506,
+      -0.1300162523984909,
+      0.24525023996829987
+    ]
+  },
+  {
+    "name": "V52 contoured crest ridge 02",
+    "type": "MESH",
+    "actual_region_points": 255,
+    "minimum_y": -0.1296350508928299,
+    "maximum_z": 0.2962038516998291,
+    "most_forward_point": [
+      -0.04977943003177643,
+      -0.1296350508928299,
+      0.2452695667743683
+    ]
+  },
+  {
+    "name": "V52 continuous crest strand family 03",
+    "type": "CURVE",
+    "actual_region_points": 3576,
+    "minimum_y": -0.1291414499282837,
+    "maximum_z": 0.28892791271209717,
+    "most_forward_point": [
+      -0.050857458263635635,
+      -0.1291414499282837,
+      0.24338844418525696
+    ]
+  },
+  {
+    "name": "V52 continuous crest strand family 04",
+    "type": "CURVE",
+    "actual_region_points": 3298,
+    "minimum_y": -0.1291295289993286,
+    "maximum_z": 0.28580060601234436,
+    "most_forward_point": [
+      -0.04416158050298691,
+      -0.1291295289993286,
+      0.2659439444541931
+    ]
+  },
+  {
+    "name": "V52 continuous crest strand family 05",
+    "type": "CURVE",
+    "actual_region_points": 2926,
+    "minimum_y": -0.1290452778339386,
+    "maximum_z": 0.28375789523124695,
+    "most_forward_point": [
+      -0.04521505534648895,
+      -0.1290452778339386,
+      0.2649025321006775
+    ]
+  },
+  {
+    "name": "V52 continuous crest strand family 06",
+    "type": "CURVE",
+    "actual_region_points": 2487,
+    "minimum_y": -0.12893801927566528,
+    "maximum_z": 0.28296416997909546,
+    "most_forward_point": [
+      -0.04701114818453789,
+      -0.12893801927566528,
+      0.26306870579719543
+    ]
+  },
+  {
+    "name": "V39 distinct fine forelock strands 00",
+    "type": "CURVE",
+    "actual_region_points": 5134,
+    "minimum_y": -0.12884320318698883,
+    "maximum_z": 0.2996523976325989,
+    "most_forward_point": [
+      -0.04235934838652611,
+      -0.12884320318698883,
+      0.251597136259079
+    ]
+  },
+  {
+    "name": "V52 contoured crest ridge 03",
+    "type": "MESH",
+    "actual_region_points": 223,
+    "minimum_y": -0.12871550023555756,
+    "maximum_z": 0.28892791271209717,
+    "most_forward_point": [
+      -0.05106988176703453,
+      -0.12871550023555756,
+      0.24345427751541138
+    ]
+  },
+  {
+    "name": "V52 contoured crest ridge 04",
+    "type": "MESH",
+    "actual_region_points": 202,
+    "minimum_y": -0.1286112517118454,
+    "maximum_z": 0.28572729229927063,
+    "most_forward_point": [
+      -0.04439052939414978,
+      -0.1286112517118454,
+      0.2660576403141022
+    ]
+  },
+  {
+    "name": "V52 contoured crest ridge 05",
+    "type": "MESH",
+    "actual_region_points": 180,
+    "minimum_y": -0.12850914895534515,
+    "maximum_z": 0.28368937969207764,
+    "most_forward_point": [
+      -0.04544522613286972,
+      -0.12850914895534515,
+      0.2649960517883301
+    ]
+  },
+  {
+    "name": "V52 contoured crest ridge 06",
+    "type": "MESH",
+    "actual_region_points": 151,
+    "minimum_y": -0.12838120758533478,
+    "maximum_z": 0.28291186690330505,
+    "most_forward_point": [
+      -0.04697749391198158,
+      -0.12838120758533478,
+      0.26305830478668213
+    ]
+  },
+  {
+    "name": "V22 independently swept asymmetric wave 00 coherent curved volu",
+    "type": "MESH",
+    "actual_region_points": 644,
+    "minimum_y": -0.1282821148633957,
+    "maximum_z": 0.29445680975914,
+    "most_forward_point": [
+      -0.042076922953128815,
+      -0.1282821148633957,
+      0.25401920080184937
+    ]
+  },
+  {
+    "name": "V117 finer actual front flowing strand family 1",
+    "type": "CURVE",
+    "actual_region_points": 3690,
+    "minimum_y": -0.12804387509822845,
+    "maximum_z": 0.2820758521556854,
+    "most_forward_point": [
+      -0.04007361829280853,
+      -0.12804387509822845,
+      0.23744097352027893
+    ]
+  },
+  {
+    "name": "V22 flowing finer asymmetric individual hairs 00",
+    "type": "CURVE",
+    "actual_region_points": 7319,
+    "minimum_y": -0.12782864272594452,
+    "maximum_z": 0.29602593183517456,
+    "most_forward_point": [
+      -0.04150816798210144,
+      -0.12782864272594452,
+      0.2516437768936157
+    ]
+  },
+  {
+    "name": "V22 independently swept asymmetric wave 01 real filament overla",
+    "type": "CURVE",
+    "actual_region_points": 16925,
+    "minimum_y": -0.12778086960315704,
+    "maximum_z": 0.3017963469028473,
+    "most_forward_point": [
+      -0.04838027432560921,
+      -0.12778086960315704,
+      0.25959280133247375
+    ]
+  },
+  {
+    "name": "V17 separated swept forehead lock 00 real filament overlay",
+    "type": "CURVE",
+    "actual_region_points": 14266,
+    "minimum_y": -0.12703147530555725,
+    "maximum_z": 0.29834574460983276,
+    "most_forward_point": [
+      -0.04673980921506882,
+      -0.12703147530555725,
+      0.2484893798828125
+    ]
+  },
+  {
+    "name": "V39 distinct fine forelock strands 03",
+    "type": "CURVE",
+    "actual_region_points": 4558,
+    "minimum_y": -0.12628504633903503,
+    "maximum_z": 0.2727268934249878,
+    "most_forward_point": [
+      -0.0420260913670063,
+      -0.12628504633903503,
+      0.2518506646156311
+    ]
+  },
+  {
+    "name": "V17 separated swept forehead lock 03 real filament overlay",
+    "type": "CURVE",
+    "actual_region_points": 12770,
+    "minimum_y": -0.12446118891239166,
+    "maximum_z": 0.2727268934249878,
+    "most_forward_point": [
+      -0.041547324508428574,
+      -0.12446118891239166,
+      0.2520637512207031
+    ]
+  },
+  {
+    "name": "V22 flowing finer asymmetric individual hairs 01",
+    "type": "CURVE",
+    "actual_region_points": 6661,
+    "minimum_y": -0.12401333451271057,
+    "maximum_z": 0.3022301495075226,
+    "most_forward_point": [
+      -0.05096471309661865,
+      -0.12401333451271057,
+      0.2568838596343994
+    ]
+  },
+  {
+    "name": "V22 independently swept asymmetric wave 01 coherent curved volu",
+    "type": "MESH",
+    "actual_region_points": 590,
+    "minimum_y": -0.12389110028743744,
+    "maximum_z": 0.3003191351890564,
+    "most_forward_point": [
+      -0.0484936498105526,
+      -0.12389110028743744,
+      0.2596484422683716
+    ]
+  },
+  {
+    "name": "V17 separated swept forehead lock 03 coherent curved volume",
+    "type": "MESH",
+    "actual_region_points": 480,
+    "minimum_y": -0.12069517374038696,
+    "maximum_z": 0.27219757437705994,
+    "most_forward_point": [
+      -0.04275906831026077,
+      -0.12069517374038696,
+      0.25167316198349
+    ]
+  },
+  {
+    "name": "V39 distinct fine forelock strands 01",
+    "type": "CURVE",
+    "actual_region_points": 4954,
+    "minimum_y": -0.11992041021585464,
+    "maximum_z": 0.3015647530555725,
+    "most_forward_point": [
+      -0.047709785401821136,
+      -0.11992041021585464,
+      0.26338592171669006
+    ]
+  },
+  {
+    "name": "V117 finer actual front flowing strand family 5",
+    "type": "CURVE",
+    "actual_region_points": 3128,
+    "minimum_y": -0.11881297826766968,
+    "maximum_z": 0.29518675804138184,
+    "most_forward_point": [
+      0.012660215608775616,
+      -0.11881297826766968,
+      0.28796571493148804
+    ]
+  },
+  {
+    "name": "V117 independently sculpted supported front hair wave 5",
+    "type": "MESH",
+    "actual_region_points": 338,
+    "minimum_y": -0.11843594163656235,
+    "maximum_z": 0.295221745967865,
+    "most_forward_point": [
+      0.012660173699259758,
+      -0.11843594163656235,
+      0.2879657745361328
+    ]
+  },
+  {
+    "name": "V17 separated swept forehead lock 01 real filament overlay",
+    "type": "CURVE",
+    "actual_region_points": 13738,
+    "minimum_y": -0.11832904815673828,
+    "maximum_z": 0.30015242099761963,
+    "most_forward_point": [
+      -0.04811525717377663,
+      -0.11832904815673828,
+      0.25923559069633484
+    ]
+  },
+  {
+    "name": "V117 independently sculpted supported front hair wave 4",
+    "type": "MESH",
+    "actual_region_points": 407,
+    "minimum_y": -0.11781319975852966,
+    "maximum_z": 0.29258570075035095,
+    "most_forward_point": [
+      0.012471755966544151,
+      -0.11781319975852966,
+      0.28768789768218994
+    ]
+  },
+  {
+    "name": "V185 physically separated swept crown fiber group 01",
+    "type": "CURVE",
+    "actual_region_points": 1568,
+    "minimum_y": -0.11733691394329071,
+    "maximum_z": 0.28017330169677734,
+    "most_forward_point": [
+      -0.03906135633587837,
+      -0.11733691394329071,
+      0.2395608127117157
+    ]
+  },
+  {
+    "name": "V17 separated swept forehead lock 00 coherent curved volume",
+    "type": "MESH",
+    "actual_region_points": 549,
+    "minimum_y": -0.11726551502943039,
+    "maximum_z": 0.29620274901390076,
+    "most_forward_point": [
+      -0.04717419296503067,
+      -0.11726551502943039,
+      0.248270183801651
+    ]
+  },
+  {
+    "name": "V117 finer actual front flowing strand family 4",
+    "type": "CURVE",
+    "actual_region_points": 3708,
+    "minimum_y": -0.11705993115901947,
+    "maximum_z": 0.2925160229206085,
+    "most_forward_point": [
+      0.012486541643738747,
+      -0.11705993115901947,
+      0.2876623272895813
+    ]
+  },
+  {
+    "name": "V17 separated swept forehead lock 01 coherent curved volume",
+    "type": "MESH",
+    "actual_region_points": 521,
+    "minimum_y": -0.11074996739625931,
+    "maximum_z": 0.2972429394721985,
+    "most_forward_point": [
+      -0.050291676074266434,
+      -0.11074996739625931,
+      0.2588966190814972
+    ]
+  },
+  {
+    "name": "V17 scalp-bound separate brush flow 17",
+    "type": "CURVE",
+    "actual_region_points": 1601,
+    "minimum_y": -0.11029814928770065,
+    "maximum_z": 0.28046682476997375,
+    "most_forward_point": [
+      -0.011130704544484615,
+      -0.11029814928770065,
+      0.24493826925754547
+    ]
+  },
+  {
+    "name": "V17 scalp-bound separate brush flow 16",
+    "type": "CURVE",
+    "actual_region_points": 1457,
+    "minimum_y": -0.1094159260392189,
+    "maximum_z": 0.27160415053367615,
+    "most_forward_point": [
+      -0.02624708227813244,
+      -0.1094159260392189,
+      0.23589101433753967
+    ]
+  },
+  {
+    "name": "V185 physically separated swept crown fiber group 02",
+    "type": "CURVE",
+    "actual_region_points": 2296,
+    "minimum_y": -0.10909247398376465,
+    "maximum_z": 0.275660902261734,
+    "most_forward_point": [
+      -0.024091336876153946,
+      -0.10909247398376465,
+      0.24116243422031403
+    ]
+  },
+  {
+    "name": "V169 separate actual swept front contour lock 3 true fine fiber",
+    "type": "CURVE",
+    "actual_region_points": 5935,
+    "minimum_y": -0.10832391679286957,
+    "maximum_z": 0.27235516905784607,
+    "most_forward_point": [
+      -0.02434542588889599,
+      -0.10832391679286957,
+      0.24152687191963196
+    ]
+  },
+  {
+    "name": "V169 separate actual swept front contour lock 3",
+    "type": "MESH",
+    "actual_region_points": 978,
+    "minimum_y": -0.10825056582689285,
+    "maximum_z": 0.2722112238407135,
+    "most_forward_point": [
+      -0.024154389277100563,
+      -0.10825056582689285,
+      0.2413337230682373
+    ]
+  },
+  {
+    "name": "V23 contoured swept root filaments 05",
+    "type": "CURVE",
+    "actual_region_points": 2595,
+    "minimum_y": -0.1079745665192604,
+    "maximum_z": 0.28251388669013977,
+    "most_forward_point": [
+      -0.020363733172416687,
+      -0.1079745665192604,
+      0.23652325570583344
+    ]
+  },
+  {
+    "name": "V17 true fitted continuous hair base cap",
+    "type": "MESH",
+    "actual_region_points": 168,
+    "minimum_y": -0.1077757179737091,
+    "maximum_z": 0.27559545636177063,
+    "most_forward_point": [
+      -0.019082140177488327,
+      -0.1077757179737091,
+      0.23786400258541107
+    ]
+  },
+  {
+    "name": "V23 contoured swept root filaments 04",
+    "type": "CURVE",
+    "actual_region_points": 2794,
+    "minimum_y": -0.10700865834951401,
+    "maximum_z": 0.28250929713249207,
+    "most_forward_point": [
+      -0.03067396581172943,
+      -0.10700865834951401,
+      0.23049668967723846
+    ]
+  },
+  {
+    "name": "V17 scalp-bound separate brush flow 18",
+    "type": "CURVE",
+    "actual_region_points": 1220,
+    "minimum_y": -0.10590603202581406,
+    "maximum_z": 0.2803032696247101,
+    "most_forward_point": [
+      0.00030946219339966774,
+      -0.10590603202581406,
+      0.252103328704834
+    ]
+  },
+  {
+    "name": "V117 finer actual front flowing strand family 3",
+    "type": "CURVE",
+    "actual_region_points": 2902,
+    "minimum_y": -0.10539920628070831,
+    "maximum_z": 0.28456220030784607,
+    "most_forward_point": [
+      -0.025996292009949684,
+      -0.10539920628070831,
+      0.2468225657939911
+    ]
+  },
+  {
+    "name": "V117 independently sculpted supported front hair wave 3",
+    "type": "MESH",
+    "actual_region_points": 315,
+    "minimum_y": -0.105123370885849,
+    "maximum_z": 0.2838935852050781,
+    "most_forward_point": [
+      -0.026035623624920845,
+      -0.105123370885849,
+      0.24685083329677582
+    ]
+  },
+  {
+    "name": "V117 finer actual front flowing strand family 2",
+    "type": "CURVE",
+    "actual_region_points": 3041,
+    "minimum_y": -0.1049184575676918,
+    "maximum_z": 0.2814435362815857,
+    "most_forward_point": [
+      -0.026419883593916893,
+      -0.1049184575676918,
+      0.24739842116832733
+    ]
+  },
+  {
+    "name": "V117 independently sculpted supported front hair wave 2",
+    "type": "MESH",
+    "actual_region_points": 335,
+    "minimum_y": -0.10461515933275223,
+    "maximum_z": 0.2814435362815857,
+    "most_forward_point": [
+      -0.026435475796461105,
+      -0.10461515933275223,
+      0.2474098801612854
+    ]
+  },
+  {
+    "name": "V23 contoured swept root filaments 06",
+    "type": "CURVE",
+    "actual_region_points": 1845,
+    "minimum_y": -0.10321471095085144,
+    "maximum_z": 0.2802969813346863,
+    "most_forward_point": [
+      0.0013221953995525837,
+      -0.10321471095085144,
+      0.25139373540878296
+    ]
+  },
+  {
+    "name": "V169 separate actual swept front contour lock 2 true fine fiber",
+    "type": "CURVE",
+    "actual_region_points": 4204,
+    "minimum_y": -0.10248273611068726,
+    "maximum_z": 0.27872541546821594,
+    "most_forward_point": [
+      -0.030774293467402458,
+      -0.10248273611068726,
+      0.24647367000579834
+    ]
+  },
+  {
+    "name": "V169 separate actual swept front contour lock 2",
+    "type": "MESH",
+    "actual_region_points": 692,
+    "minimum_y": -0.10240121930837631,
+    "maximum_z": 0.27849942445755005,
+    "most_forward_point": [
+      -0.030627567321062088,
+      -0.10240121930837631,
+      0.24631133675575256
+    ]
+  },
+  {
+    "name": "V23 contoured swept root filaments 03",
+    "type": "CURVE",
+    "actual_region_points": 2267,
+    "minimum_y": -0.09751866012811661,
+    "maximum_z": 0.2788503170013428,
+    "most_forward_point": [
+      -0.04665311425924301,
+      -0.09751866012811661,
+      0.23011267185211182
+    ]
+  },
+  {
+    "name": "V39 distinct fine forelock strands 06",
+    "type": "CURVE",
+    "actual_region_points": 3559,
+    "minimum_y": -0.09687124192714691,
+    "maximum_z": 0.28395482897758484,
+    "most_forward_point": [
+      0.05254654213786125,
+      -0.09687124192714691,
+      0.2544638514518738
+    ]
+  },
+  {
+    "name": "V17 scalp-bound separate brush flow 15",
+    "type": "CURVE",
+    "actual_region_points": 557,
+    "minimum_y": -0.09647557884454727,
+    "maximum_z": 0.2489459365606308,
+    "most_forward_point": [
+      -0.04891247674822807,
+      -0.09647557884454727,
+      0.22441890835762024
+    ]
+  },
+  {
+    "name": "V22 flowing finer asymmetric individual hairs 02",
+    "type": "CURVE",
+    "actual_region_points": 4420,
+    "minimum_y": -0.09513939172029495,
+    "maximum_z": 0.2798811197280884,
+    "most_forward_point": [
+      0.05884191393852234,
+      -0.09513939172029495,
+      0.2569923996925354
+    ]
+  },
+  {
+    "name": "V22 independently swept asymmetric wave 02 real filament overla",
+    "type": "CURVE",
+    "actual_region_points": 10969,
+    "minimum_y": -0.09410420805215836,
+    "maximum_z": 0.27826473116874695,
+    "most_forward_point": [
+      0.05871085077524185,
+      -0.09410420805215836,
+      0.25306782126426697
+    ]
+  },
+  {
+    "name": "R separate delicate curved loose flyaway 1",
+    "type": "CURVE",
+    "actual_region_points": 216,
+    "minimum_y": -0.09346769750118256,
+    "maximum_z": 0.21834078431129456,
+    "most_forward_point": [
+      0.07211671769618988,
+      -0.09346769750118256,
+      0.2007407546043396
+    ]
+  },
+  {
+    "name": "L separate delicate curved loose flyaway 0",
+    "type": "CURVE",
+    "actual_region_points": 215,
+    "minimum_y": -0.09346450865268707,
+    "maximum_z": 0.21841590106487274,
+    "most_forward_point": [
+      -0.07223231345415115,
+      -0.09346450865268707,
+      0.20068950951099396
+    ]
+  },
+  {
+    "name": "R separate delicate curved loose flyaway 2",
+    "type": "CURVE",
+    "actual_region_points": 219,
+    "minimum_y": -0.09346185624599457,
+    "maximum_z": 0.21844348311424255,
+    "most_forward_point": [
+      0.07187245041131973,
+      -0.09346185624599457,
+      0.2005537748336792
+    ]
+  },
+  {
+    "name": "L separate delicate curved loose flyaway 1",
+    "type": "CURVE",
+    "actual_region_points": 216,
+    "minimum_y": -0.09342478960752487,
+    "maximum_z": 0.21843703091144562,
+    "most_forward_point": [
+      -0.06925496459007263,
+      -0.09342478960752487,
+      0.2006901502609253
+    ]
+  },
+  {
+    "name": "R separate delicate curved loose flyaway 0",
+    "type": "CURVE",
+    "actual_region_points": 214,
+    "minimum_y": -0.09340256452560425,
+    "maximum_z": 0.21841531991958618,
+    "most_forward_point": [
+      0.0691901221871376,
+      -0.09340256452560425,
+      0.20121896266937256
+    ]
+  },
+  {
+    "name": "L separate delicate curved loose flyaway 2",
+    "type": "CURVE",
+    "actual_region_points": 219,
+    "minimum_y": -0.09323610365390778,
+    "maximum_z": 0.21835406124591827,
+    "most_forward_point": [
+      -0.0703851580619812,
+      -0.09323610365390778,
+      0.201310396194458
+    ]
+  },
+  {
+    "name": "V22 independently swept asymmetric wave 02 coherent curved volu",
+    "type": "MESH",
+    "actual_region_points": 383,
+    "minimum_y": -0.09269855916500092,
+    "maximum_z": 0.27613914012908936,
+    "most_forward_point": [
+      0.05772867053747177,
+      -0.09269855916500092,
+      0.25277167558670044
+    ]
+  },
+  {
+    "name": "V17 scalp-bound separate brush flow 19",
+    "type": "CURVE",
+    "actual_region_points": 354,
+    "minimum_y": -0.09235955029726028,
+    "maximum_z": 0.2764532268047333,
+    "most_forward_point": [
+      0.020672699436545372,
+      -0.09235955029726028,
+      0.26673364639282227
+    ]
+  },
+  {
+    "name": "V23 contoured swept root filaments 07",
+    "type": "CURVE",
+    "actual_region_points": 507,
+    "minimum_y": -0.09216084331274033,
+    "maximum_z": 0.2766238749027252,
+    "most_forward_point": [
+      0.019003426656126976,
+      -0.09216084331274033,
+      0.2647380828857422
+    ]
+  },
+  {
+    "name": "V39 distinct fine forelock strands 02",
+    "type": "CURVE",
+    "actual_region_points": 1122,
+    "minimum_y": -0.0909864604473114,
+    "maximum_z": 0.27903464436531067,
+    "most_forward_point": [
+      0.055907703936100006,
+      -0.0909864604473114,
+      0.26365432143211365
+    ]
+  },
+  {
+    "name": "V185 physically separated swept crown fiber group 00",
+    "type": "CURVE",
+    "actual_region_points": 1182,
+    "minimum_y": -0.09004158526659012,
+    "maximum_z": 0.28357020020484924,
+    "most_forward_point": [
+      -0.03469448536634445,
+      -0.09004158526659012,
+      0.2560741603374481
+    ]
+  },
+  {
+    "name": "V17 separated swept forehead lock 02 real filament overlay",
+    "type": "CURVE",
+    "actual_region_points": 2566,
+    "minimum_y": -0.08920108526945114,
+    "maximum_z": 0.2776424288749695,
+    "most_forward_point": [
+      0.0565418116748333,
+      -0.08920108526945114,
+      0.26358598470687866
+    ]
+  },
+  {
+    "name": "V17 separated swept forehead lock 02 coherent curved volume",
+    "type": "MESH",
+    "actual_region_points": 87,
+    "minimum_y": -0.0826566144824028,
+    "maximum_z": 0.2701267600059509,
+    "most_forward_point": [
+      0.057839758694171906,
+      -0.0826566144824028,
+      0.2633677124977112
+    ]
+  },
+  {
+    "name": "L V151 real independent loose hair fibers 0",
+    "type": "CURVE",
+    "actual_region_points": 39,
+    "minimum_y": -0.08063341677188873,
+    "maximum_z": 0.20339980721473694,
+    "most_forward_point": [
+      -0.08419033885002136,
+      -0.08063341677188873,
+      0.2014954537153244
+    ]
+  },
+  {
+    "name": "L V151 asymmetric sculpted temple loose lock 0",
+    "type": "MESH",
+    "actual_region_points": 5,
+    "minimum_y": -0.08052656054496765,
+    "maximum_z": 0.20158618688583374,
+    "most_forward_point": [
+      -0.08422774821519852,
+      -0.08052656054496765,
+      0.20147109031677246
+    ]
+  }
+]

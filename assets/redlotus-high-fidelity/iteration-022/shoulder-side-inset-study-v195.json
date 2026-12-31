@@ -1,0 +1,48 @@
+{
+  "actual_sides": {
+    "R": {
+      "actual_support": "V38 dense anatomical sculpted flexible suit shell",
+      "separate_parts": [
+        {
+          "name": "R V195 independent conformal Bob shoulder underside decorative ",
+          "actual_support_points": 126,
+          "actual_support_misses": 0
+        },
+        {
+          "name": "R V195 independent conformal Bob shoulder underside decorat",
+          "actual_support_points": 98,
+          "actual_support_misses": 0
+        },
+        {
+          "name": "R V195 independent conformal Bob shoulder underside decorat.001",
+          "actual_support_points": 102,
+          "actual_support_misses": 0
+        }
+      ],
+      "actual_scene_side_ray_hit": "R V195 independent conformal Bob shoulder underside decorat.001"
+    },
+    "L": {
+      "actual_support": "V38 dense anatomical sculpted flexible suit shell",
+      "separate_parts": [
+        {
+          "name": "L V195 independent conformal Bob shoulder underside decorative ",
+          "actual_support_points": 126,
+          "actual_support_misses": 0
+        },
+        {
+          "name": "L V195 independent conformal Bob shoulder underside decorat",
+          "actual_support_points": 98,
+          "actual_support_misses": 0
+        },
+        {
+          "name": "L V195 independent conformal Bob shoulder underside decorat.001",
+          "actual_support_points": 102,
+          "actual_support_misses": 0
+        }
+      ],
+      "actual_scene_side_ray_hit": "L V195 independent conformal Bob shoulder underside decorat.001"
+    }
+  },
+  "original_rigid_shell_and_flexible_sleeve_unchanged": true,
+  "draft_not_accepted": true
+}

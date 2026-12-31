@@ -1,0 +1,46 @@
+{
+  "actual_source_panel": "Independent twin-circular collar | center_panel",
+  "actual_independent_Bob_parts": [
+    {
+      "name": "V189 separate Bob conformal neck decorative trim | left",
+      "real_supported_vertices": 110,
+      "support_misses": 0
+    },
+    {
+      "name": "V189 separate Bob conformal neck decorative trim | right",
+      "real_supported_vertices": 110,
+      "support_misses": 0
+    },
+    {
+      "name": "V189 separate Bob conformal neck decorative trim | l1",
+      "real_supported_vertices": 160,
+      "support_misses": 0
+    },
+    {
+      "name": "V189 separate Bob conformal neck decorative trim | l2",
+      "real_supported_vertices": 160,
+      "support_misses": 0
+    },
+    {
+      "name": "V189 separate Bob conformal neck decorative trim | r1",
+      "real_supported_vertices": 160,
+      "support_misses": 0
+    },
+    {
+      "name": "V189 separate Bob conformal neck decorative trim | r2",
+      "real_supported_vertices": 160,
+      "support_misses": 0
+    },
+    {
+      "name": "V189 separate Bob conformal neck decorative trim | accent",
+      "real_supported_vertices": 72,
+      "support_misses": 0
+    }
+  ],
+  "actual_scene_front_ray_hits": [
+    "V189 separate Bob conformal neck decorative trim | left",
+    "V189 separate Bob conformal neck decorative trim | right"
+  ],
+  "existing_panels_rings_skin_and_harness_unchanged": true,
+  "draft_not_accepted": true
+}

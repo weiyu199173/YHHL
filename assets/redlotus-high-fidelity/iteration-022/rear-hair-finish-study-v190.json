@@ -1,0 +1,87 @@
+{
+  "actual_existing_rear_hair_shaders": [
+    {
+      "actual_material": "V165 actual natural auburn fiber tint 0",
+      "actual_visible_owner_count": 5,
+      "before": {
+        "Roughness": 0.4300000071525574,
+        "Specular IOR Level": 0.38999998569488525,
+        "Coat Weight": 0.07000000029802322,
+        "Anisotropic": 0.7599999904632568
+      },
+      "after": {
+        "Roughness": 0.39500001072883606,
+        "Specular IOR Level": 0.38999998569488525,
+        "Coat Weight": 0.04500000178813934,
+        "Anisotropic": 0.8100000023841858
+      }
+    },
+    {
+      "actual_material": "V165 actual natural auburn fiber tint 1",
+      "actual_visible_owner_count": 5,
+      "before": {
+        "Roughness": 0.38999998569488525,
+        "Specular IOR Level": 0.38999998569488525,
+        "Coat Weight": 0.07000000029802322,
+        "Anisotropic": 0.7599999904632568
+      },
+      "after": {
+        "Roughness": 0.35499998927116394,
+        "Specular IOR Level": 0.38999998569488525,
+        "Coat Weight": 0.04500000178813934,
+        "Anisotropic": 0.8100000023841858
+      }
+    },
+    {
+      "actual_material": "V165 actual natural auburn fiber tint 2",
+      "actual_visible_owner_count": 5,
+      "before": {
+        "Roughness": 0.36000001430511475,
+        "Specular IOR Level": 0.38999998569488525,
+        "Coat Weight": 0.07000000029802322,
+        "Anisotropic": 0.7599999904632568
+      },
+      "after": {
+        "Roughness": 0.32500001788139343,
+        "Specular IOR Level": 0.38999998569488525,
+        "Coat Weight": 0.04500000178813934,
+        "Anisotropic": 0.8100000023841858
+      }
+    },
+    {
+      "actual_material": "V165 actual natural auburn fiber tint 3",
+      "actual_visible_owner_count": 5,
+      "before": {
+        "Roughness": 0.3499999940395355,
+        "Specular IOR Level": 0.38999998569488525,
+        "Coat Weight": 0.07000000029802322,
+        "Anisotropic": 0.7599999904632568
+      },
+      "after": {
+        "Roughness": 0.3149999976158142,
+        "Specular IOR Level": 0.38999998569488525,
+        "Coat Weight": 0.04500000178813934,
+        "Anisotropic": 0.8100000023841858
+      }
+    },
+    {
+      "actual_material": "V165 dark burgundy surface tress core",
+      "actual_visible_owner_count": 5,
+      "before": {
+        "Roughness": 0.4300000071525574,
+        "Specular IOR Level": 0.38999998569488525,
+        "Coat Weight": 0.07000000029802322,
+        "Anisotropic": 0.7599999904632568
+      },
+      "after": {
+        "Roughness": 0.35499998927116394,
+        "Specular IOR Level": 0.44999998807907104,
+        "Coat Weight": 0.10000000149011612,
+        "Anisotropic": 0.8199999928474426
+      }
+    }
+  ],
+  "all_actual_geometry_unchanged": true,
+  "no_source_pixels": true,
+  "draft_not_accepted": true
+}

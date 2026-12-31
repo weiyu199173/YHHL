@@ -1,0 +1,14 @@
+{
+  "actual_changed_points": 511005,
+  "actual_changed_objects": 92,
+  "actual_max_movement_mm": 35.166687541857264,
+  "actual_upper_middle_tail_cross_section_widths_mm": {
+    "upper_before": 139.29492235183716,
+    "upper_after": 82.18400552868843,
+    "middle_before": 213.18385004997253,
+    "middle_after": 189.02451545000076
+  },
+  "all_existing_visible_hair_parts_retained": true,
+  "original_scalp_front_head_helmet_unchanged": true,
+  "draft_not_accepted": true
+}

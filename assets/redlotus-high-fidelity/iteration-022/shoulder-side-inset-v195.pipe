@@ -1,0 +1,9 @@
+# Original exterior decorative costume shoulder underside inset; cosmetic only.
+surround=extrude2d([(-.017,-.0065),(-.014,-.009),(.012,-.009),(.017,-.006),(.017,.005),(.013,.008),(-.014,.008),(-.017,.004)],.0016)|fillet(rim,.0006,segs=5)|mat("soft dark graphite shoulder inset surround",color="#262D32",metallic=.57,roughness=.40)
+lip=extrude2d([(-.014,-.005),(-.0115,-.0066),(.0105,-.0066),(.014,-.0045),(.014,.0036),(.011,.0056),(-.0115,.0056),(-.014,.0028)],.00075)|move(0,0,.00145)|fillet(rim,.0003,segs=4)|mat("muted gray shoulder inset edge",color="#5B666E",metallic=.67,roughness=.36)
+center=extrude2d([(-.0111,-.0032),(-.0093,-.0045),(.009,-.0045),(.0112,-.003),(.0112,.0021),(.009,.0039),(-.0095,.0039),(-.0111,.0017)],.0005)|move(0,0,.00205)|fillet(rim,.00025,segs=4)|mat("deep charcoal recessed ornamental center",color="#222B31",metallic=.39,roughness=.47)
+world(color="#252B30",strength=.27)
+light("area",at=(.04,-.05,.07),look=(0,0,.001),power=.20,size=.06)
+light("area",at=(-.04,.04,.06),look=(0,0,.001),power=.12,size=.06,color="#D9E8F4")
+camera((.047,-.06,.09),(0,0,.001),fov=28)
+render(size=(650,650),spp=36,ground=true,tonemap="agx")
