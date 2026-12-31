@@ -1,0 +1,39 @@
+{
+  "sides": {
+    "R": {
+      "actual_supported_ribbon_vertices": {
+        "front": 803,
+        "back": 803
+      },
+      "hidden_short_v93r_trim": [
+        "R V93 actual fitted front shoulder crescent",
+        "R V93 narrow welt front shoulder crescent0",
+        "R V93 narrow welt front shoulder crescent-1",
+        "R V93 actual fitted rear shoulder crescent",
+        "R V93 narrow welt rear shoulder crescent0",
+        "R V93 narrow welt rear shoulder crescent-1",
+        "R V93 actual fitted upper shoulder plate",
+        "R V93 narrow welt upper shoulder plate0",
+        "R V93 narrow welt upper shoulder plate-1"
+      ]
+    },
+    "L": {
+      "actual_supported_ribbon_vertices": {
+        "front": 803,
+        "back": 803
+      },
+      "hidden_short_v93r_trim": [
+        "L V93 actual fitted front shoulder crescent",
+        "L V93 narrow welt front shoulder crescent0",
+        "L V93 narrow welt front shoulder crescent-1",
+        "L V93 actual fitted rear shoulder crescent",
+        "L V93 narrow welt rear shoulder crescent0",
+        "L V93 narrow welt rear shoulder crescent-1",
+        "L V93 actual fitted upper shoulder plate",
+        "L V93 narrow welt upper shoulder plate0",
+        "L V93 narrow welt upper shoulder plate-1"
+      ]
+    }
+  },
+  "draft_not_accepted": true
+}

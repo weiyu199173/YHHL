@@ -1,0 +1,19 @@
+{
+  "sides": {
+    "R": {
+      "offset_round_disc_parts": 10,
+      "rearward_offset_mm": 12,
+      "actual_surface_rows": 63,
+      "surface_vertices": 1197,
+      "independent_new_parts": 5
+    },
+    "L": {
+      "offset_round_disc_parts": 10,
+      "rearward_offset_mm": 12,
+      "actual_surface_rows": 63,
+      "surface_vertices": 1197,
+      "independent_new_parts": 5
+    }
+  },
+  "draft_not_accepted": true
+}

@@ -1,0 +1,22 @@
+{
+  "actual_uv_loops_remapped": 1400,
+  "max_uv_shift": 0.021844288998200734,
+  "atlas_iris_center_uv": [
+    [
+      0.70703125,
+      0.7021484375
+    ],
+    [
+      0.2919921875,
+      0.2900390625
+    ]
+  ],
+  "central_iris_uv_multiplier": 1.16,
+  "maximum_upper_lid_displacement_mm": 0.62,
+  "associated_geometry_points": {
+    "actual_upper_lid_vertices": 475,
+    "Independent lashes": 76
+  },
+  "unchanged_eye_globes": true,
+  "draft_not_accepted": true
+}

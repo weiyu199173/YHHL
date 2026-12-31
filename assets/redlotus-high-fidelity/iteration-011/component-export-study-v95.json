@@ -1,0 +1,30 @@
+{
+  "earcup-silver-crescents-v95": {
+    "file_bytes": 398560,
+    "selected_actual_mesh_names": [
+      "R V90 actual fitted side silver crescent surface",
+      "R V90 side upper red inset",
+      "R V90 side lower small red inset",
+      "L V90 actual fitted side silver crescent surface",
+      "L V90 side upper red inset",
+      "L V90 side lower small red inset"
+    ],
+    "glb_meshes": 6,
+    "glb_embedded_images": 0,
+    "actual_reimported_mesh_objects": 6,
+    "actual_reimported_vertex_count": 10272
+  },
+  "shoulder-rims-v95": {
+    "file_bytes": 490820,
+    "selected_actual_mesh_names": [
+      "L V94 truly face-visible crescent front",
+      "L V94 truly face-visible crescent back",
+      "R V94 truly face-visible crescent front",
+      "R V94 truly face-visible crescent back"
+    ],
+    "glb_meshes": 4,
+    "glb_embedded_images": 0,
+    "actual_reimported_mesh_objects": 4,
+    "actual_reimported_vertex_count": 13541
+  }
+}

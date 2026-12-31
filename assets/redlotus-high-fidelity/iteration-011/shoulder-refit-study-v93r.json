@@ -1,0 +1,72 @@
+{
+  "sides": {
+    "R": {
+      "source_cap_sample_points": 719,
+      "before_signed_clearance_mm_at_percentiles_0_10_25_50_90": [
+        -37.60978206992149,
+        -20.513156428933144,
+        1.2318722147028893,
+        9.480601991526783,
+        23.17337896674872
+      ],
+      "after_signed_clearance_mm_at_same_percentiles": [
+        -25.561057031154633,
+        -5.921255797147751,
+        11.79198216414079,
+        27.716864980902756,
+        38.61878043971956
+      ],
+      "common_shift_mm": 26,
+      "hidden_obsolete_trim": [
+        "R V46 arched asymmetric layered shoulder | silver_front_border",
+        "R V46 arched asymmetric layered shoulder | silver_rear_border",
+        "R V46 arched asymmetric layered shoulder | top_silver_panel",
+        "R V46 arched asymmetric layered shoulder | top_dark_welt_a",
+        "R V46 arched asymmetric layered shoulder | top_dark_welt_b",
+        "R V77R genuinely continuous silver front shoulder rolled hem",
+        "R V77R genuinely continuous silver rear shoulder rolled hem"
+      ],
+      "actual_fitted_surface_vertices": [
+        260,
+        260,
+        390
+      ],
+      "cable_points_adjusted": 26
+    },
+    "L": {
+      "source_cap_sample_points": 719,
+      "before_signed_clearance_mm_at_percentiles_0_10_25_50_90": [
+        -37.60872036218643,
+        -20.51220554858446,
+        1.2305761192692444,
+        9.478409279836342,
+        23.172687552869327
+      ],
+      "after_signed_clearance_mm_at_same_percentiles": [
+        -25.552358478307724,
+        -5.917358212172985,
+        11.782433139160275,
+        27.72334506516927,
+        38.615466735791415
+      ],
+      "common_shift_mm": 26,
+      "hidden_obsolete_trim": [
+        "L V46 arched asymmetric layered shoulder | silver_front_border",
+        "L V46 arched asymmetric layered shoulder | silver_rear_border",
+        "L V46 arched asymmetric layered shoulder | top_silver_panel",
+        "L V46 arched asymmetric layered shoulder | top_dark_welt_a",
+        "L V46 arched asymmetric layered shoulder | top_dark_welt_b",
+        "L V77R genuinely continuous silver front shoulder rolled hem",
+        "L V77R genuinely continuous silver rear shoulder rolled hem"
+      ],
+      "actual_fitted_surface_vertices": [
+        260,
+        260,
+        390
+      ],
+      "cable_points_adjusted": 26
+    }
+  },
+  "sampled_clearance_not_complete_collision_validation": true,
+  "draft_not_accepted": true
+}

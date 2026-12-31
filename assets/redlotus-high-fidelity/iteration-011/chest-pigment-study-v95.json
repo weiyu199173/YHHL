@@ -1,0 +1,14 @@
+{
+  "stats": {
+    "Continuous organic body and flexible suit": {
+      "material_attribute_points": 154,
+      "mean_rgb_delta": 0.07132360714474767
+    },
+    "V38 dense anatomical sculpted flexible suit shell": {
+      "material_attribute_points": 2253,
+      "mean_rgb_delta": 0.06372871068830163
+    }
+  },
+  "independent_black_harness_unchanged": true,
+  "draft_not_accepted": true
+}

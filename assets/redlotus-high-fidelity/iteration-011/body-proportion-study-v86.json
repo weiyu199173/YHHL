@@ -1,0 +1,1731 @@
+{
+  "anatomical_deformation": {
+    "Continuous organic body and flexible suit": {
+      "actual_points": 2347,
+      "max_displacement_mm": 33.99953195864641
+    },
+    "V38 dense anatomical sculpted flexible suit shell": {
+      "actual_points": 37791,
+      "max_displacement_mm": 33.99997879125831
+    }
+  },
+  "coherently_repositioned_rigid_objects": [
+    [
+      "R silver chest clasp.001",
+      3.1780374069885178
+    ],
+    [
+      "R silver chest clasp.002",
+      12.649210476531767
+    ],
+    [
+      "R silver chest clasp.003",
+      22.94266055964736
+    ],
+    [
+      "L silver chest clasp.001",
+      3.178036426873287
+    ],
+    [
+      "L silver chest clasp.002",
+      12.649213581338355
+    ],
+    [
+      "L silver chest clasp.003",
+      22.94266055964736
+    ],
+    [
+      "Independent spine assembly | back_base",
+      12.300189306823569
+    ],
+    [
+      "Independent spine assembly | back_rim",
+      12.075464662114012
+    ],
+    [
+      "Independent spine assembly | vertebra_plates",
+      22.29868922961652
+    ],
+    [
+      "Independent spine assembly | vertebra_ridges",
+      21.995003861602417
+    ],
+    [
+      "Independent spine assembly | spine_edge_screws",
+      22.02043991672204
+    ],
+    [
+      "Independent spine assembly | core_bezel",
+      3.153034328534052
+    ],
+    [
+      "Independent spine assembly | core_outer_ring",
+      3.153034328534052
+    ],
+    [
+      "Independent spine assembly | core_inner",
+      3.153034328534052
+    ],
+    [
+      "Independent spine assembly | core_blue",
+      3.1530372592894595
+    ],
+    [
+      "Independent spine assembly | side_rails",
+      12.316162301443047
+    ],
+    [
+      "Independent spine assembly | rail_connectors",
+      4.321601291832496
+    ],
+    [
+      "Independent spine assembly | rail_red_insets",
+      6.358556976061654
+    ],
+    [
+      "Independent spine assembly | base_buckle",
+      32.22140499597506
+    ],
+    [
+      "R harness sculpted coupler.001",
+      4.915090768247388
+    ],
+    [
+      "R bright coupler clasp.001",
+      4.65476865855797
+    ],
+    [
+      "R inset small fastening point.001",
+      5.451570966593771
+    ],
+    [
+      "R harness sculpted coupler.002",
+      13.898330044835825
+    ],
+    [
+      "R bright coupler clasp.002",
+      13.436546781452705
+    ],
+    [
+      "R inset small fastening point.002",
+      14.504056578244676
+    ],
+    [
+      "R harness sculpted coupler.003",
+      27.222905596699018
+    ],
+    [
+      "R bright coupler clasp.003",
+      26.980887295630207
+    ],
+    [
+      "R inset small fastening point.003",
+      27.698231840829234
+    ],
+    [
+      "L harness sculpted coupler.001",
+      4.915095430242288
+    ],
+    [
+      "L bright coupler clasp.001",
+      4.654772083269673
+    ],
+    [
+      "L inset small fastening point.001",
+      5.451577023746495
+    ],
+    [
+      "L harness sculpted coupler.002",
+      13.898333196847998
+    ],
+    [
+      "L bright coupler clasp.002",
+      13.436549917961669
+    ],
+    [
+      "L inset small fastening point.002",
+      14.504059747218973
+    ],
+    [
+      "L harness sculpted coupler.003",
+      27.222913447423796
+    ],
+    [
+      "L bright coupler clasp.003",
+      26.98088994362383
+    ],
+    [
+      "L inset small fastening point.003",
+      27.69823439300441
+    ],
+    [
+      "Rear central tapered backplate",
+      11.613455127436195
+    ],
+    [
+      "R separate flexible rear harness rib 03",
+      0.19692137358536962
+    ],
+    [
+      "R rib narrow dark steel trim 03",
+      0.15750519811212998
+    ],
+    [
+      "R separate flexible rear harness rib 04",
+      0.5759842321853609
+    ],
+    [
+      "R rib narrow dark steel trim 04",
+      0.5093604067415974
+    ],
+    [
+      "R tiny silver rivet at rear harness rib.001",
+      0.6107406109341794
+    ],
+    [
+      "R separate flexible rear harness rib 05",
+      1.0556128578093111
+    ],
+    [
+      "R rib narrow dark steel trim 05",
+      0.9665522994802289
+    ],
+    [
+      "R separate flexible rear harness rib 06",
+      1.7041212337093983
+    ],
+    [
+      "R rib narrow dark steel trim 06",
+      1.5929987840802626
+    ],
+    [
+      "R separate flexible rear harness rib 07",
+      2.5558652503026664
+    ],
+    [
+      "R rib narrow dark steel trim 07",
+      2.422836880428304
+    ],
+    [
+      "R separate flexible rear harness rib 08",
+      3.436559086859783
+    ],
+    [
+      "R rib narrow dark steel trim 08",
+      3.2856999851792796
+    ],
+    [
+      "R tiny silver rivet at rear harness rib.002",
+      3.513068752213013
+    ],
+    [
+      "R separate flexible rear harness rib 09",
+      4.43449549788465
+    ],
+    [
+      "R rib narrow dark steel trim 09",
+      4.267213790530741
+    ],
+    [
+      "R separate flexible rear harness rib 10",
+      5.450211804072274
+    ],
+    [
+      "R rib narrow dark steel trim 10",
+      5.269118488427846
+    ],
+    [
+      "R separate flexible rear harness rib 11",
+      6.570208497411293
+    ],
+    [
+      "R rib narrow dark steel trim 11",
+      6.37643831438073
+    ],
+    [
+      "R separate flexible rear harness rib 12",
+      7.741622166515391
+    ],
+    [
+      "R rib narrow dark steel trim 12",
+      7.5368521012843415
+    ],
+    [
+      "R tiny silver rivet at rear harness rib.003",
+      7.844662143688558
+    ],
+    [
+      "R separate flexible rear harness rib 13",
+      9.01557495000965
+    ],
+    [
+      "R rib narrow dark steel trim 13",
+      8.800972468659776
+    ],
+    [
+      "R separate flexible rear harness rib 14",
+      10.331828487907446
+    ],
+    [
+      "R rib narrow dark steel trim 14",
+      10.109022621565833
+    ],
+    [
+      "R separate flexible rear harness rib 15",
+      11.690431137444168
+    ],
+    [
+      "R rib narrow dark steel trim 15",
+      11.4609758444643
+    ],
+    [
+      "R red segmented side status detail 00",
+      1.121395297348434
+    ],
+    [
+      "R red segmented side status detail 01",
+      1.7204311289416832
+    ],
+    [
+      "R red segmented side status detail 02",
+      2.487363310113073
+    ],
+    [
+      "R red segmented side status detail 03",
+      3.3505551680789445
+    ],
+    [
+      "R red segmented side status detail 04",
+      4.316314955180735
+    ],
+    [
+      "R red segmented side status detail 05",
+      5.3228254145320335
+    ],
+    [
+      "R red segmented side status detail 06",
+      6.359199591778021
+    ],
+    [
+      "R red segmented side status detail 07",
+      7.4889584842758925
+    ],
+    [
+      "R red segmented side status detail 08",
+      8.650714292710072
+    ],
+    [
+      "R red segmented side status detail 09",
+      9.936314495912464
+    ],
+    [
+      "R red segmented side status detail 10",
+      11.172448826238947
+    ],
+    [
+      "L separate flexible rear harness rib 03",
+      0.19692137358536962
+    ],
+    [
+      "L rib narrow dark steel trim 03",
+      0.15750507574450215
+    ],
+    [
+      "L separate flexible rear harness rib 04",
+      0.5759844600238339
+    ],
+    [
+      "L rib narrow dark steel trim 04",
+      0.5093601917455183
+    ],
+    [
+      "L tiny silver rivet at rear harness rib.001",
+      0.6107406109341794
+    ],
+    [
+      "L separate flexible rear harness rib 05",
+      1.0556137637796286
+    ],
+    [
+      "L rib narrow dark steel trim 05",
+      0.966553169493692
+    ],
+    [
+      "L separate flexible rear harness rib 06",
+      1.7041212337093983
+    ],
+    [
+      "L rib narrow dark steel trim 06",
+      1.5929987840802626
+    ],
+    [
+      "L separate flexible rear harness rib 07",
+      2.555863461430601
+    ],
+    [
+      "L rib narrow dark steel trim 07",
+      2.422836006188242
+    ],
+    [
+      "L separate flexible rear harness rib 08",
+      3.436560098978673
+    ],
+    [
+      "L rib narrow dark steel trim 08",
+      3.2857009788513523
+    ],
+    [
+      "L tiny silver rivet at rear harness rib.002",
+      3.5130707946946016
+    ],
+    [
+      "L separate flexible rear harness rib 09",
+      4.434494377480767
+    ],
+    [
+      "L rib narrow dark steel trim 09",
+      4.267213790530741
+    ],
+    [
+      "L separate flexible rear harness rib 10",
+      5.450213015391616
+    ],
+    [
+      "L rib narrow dark steel trim 10",
+      5.269119684720632
+    ],
+    [
+      "L separate flexible rear harness rib 11",
+      6.570207202736173
+    ],
+    [
+      "L rib narrow dark steel trim 11",
+      6.37643831438073
+    ],
+    [
+      "L separate flexible rear harness rib 12",
+      7.741623533457642
+    ],
+    [
+      "L rib narrow dark steel trim 12",
+      7.536850746010026
+    ],
+    [
+      "L tiny silver rivet at rear harness rib.003",
+      7.844662143688558
+    ],
+    [
+      "L separate flexible rear harness rib 13",
+      9.015576381447033
+    ],
+    [
+      "L rib narrow dark steel trim 13",
+      8.80096962567232
+    ],
+    [
+      "L separate flexible rear harness rib 14",
+      10.331825517743361
+    ],
+    [
+      "L rib narrow dark steel trim 14",
+      10.109022621565833
+    ],
+    [
+      "L separate flexible rear harness rib 15",
+      11.690429609007158
+    ],
+    [
+      "L rib narrow dark steel trim 15",
+      11.460977366374848
+    ],
+    [
+      "L red segmented side status detail 00",
+      1.1213959182689408
+    ],
+    [
+      "L red segmented side status detail 01",
+      1.720433011279206
+    ],
+    [
+      "L red segmented side status detail 02",
+      2.487365078372539
+    ],
+    [
+      "L red segmented side status detail 03",
+      3.3505561697580233
+    ],
+    [
+      "L red segmented side status detail 04",
+      4.316318281218304
+    ],
+    [
+      "L red segmented side status detail 05",
+      5.322824213733471
+    ],
+    [
+      "L red segmented side status detail 06",
+      6.359197031511165
+    ],
+    [
+      "L red segmented side status detail 07",
+      7.4889598367652805
+    ],
+    [
+      "L red segmented side status detail 08",
+      8.650715707028503
+    ],
+    [
+      "L red segmented side status detail 09",
+      9.936311555442076
+    ],
+    [
+      "L red segmented side status detail 10",
+      11.172453366004326
+    ],
+    [
+      "Rear cyan center luminous face",
+      3.7373663058408315
+    ],
+    [
+      "Individually fitted black spine vertebra 00",
+      13.551169741288021
+    ],
+    [
+      "Spine vertebra bright inset 00",
+      13.433128053874077
+    ],
+    [
+      "Tiny spine fastener",
+      13.669362878555571
+    ],
+    [
+      "Tiny spine fastener.001",
+      13.669362878555571
+    ],
+    [
+      "Individually fitted black spine vertebra 01",
+      14.58580084792145
+    ],
+    [
+      "Spine vertebra bright inset 01",
+      14.466595334740264
+    ],
+    [
+      "Tiny spine fastener.002",
+      14.705114228477674
+    ],
+    [
+      "Tiny spine fastener.003",
+      14.705114228477674
+    ],
+    [
+      "Individually fitted black spine vertebra 02",
+      15.95307947033842
+    ],
+    [
+      "Spine vertebra bright inset 02",
+      15.79537763048081
+    ],
+    [
+      "Tiny spine fastener.004",
+      16.11086175181758
+    ],
+    [
+      "Tiny spine fastener.005",
+      16.11086175181758
+    ],
+    [
+      "Individually fitted black spine vertebra 03",
+      17.50708876564024
+    ],
+    [
+      "Spine vertebra bright inset 03",
+      17.349123094990574
+    ],
+    [
+      "Tiny spine fastener.006",
+      17.66501549018762
+    ],
+    [
+      "Tiny spine fastener.007",
+      17.66501549018762
+    ],
+    [
+      "Individually fitted black spine vertebra 04",
+      18.985674850065717
+    ],
+    [
+      "Spine vertebra bright inset 04",
+      18.828548596153244
+    ],
+    [
+      "Tiny spine fastener.008",
+      19.142645124247935
+    ],
+    [
+      "Tiny spine fastener.009",
+      19.142645124247935
+    ],
+    [
+      "Individually fitted black spine vertebra 05",
+      20.498454088373666
+    ],
+    [
+      "Spine vertebra bright inset 05",
+      20.343325628380565
+    ],
+    [
+      "Tiny spine fastener.010",
+      20.653318450176084
+    ],
+    [
+      "Tiny spine fastener.011",
+      20.653318450176084
+    ],
+    [
+      "Individually fitted black spine vertebra 06",
+      22.07388828630882
+    ],
+    [
+      "Spine vertebra bright inset 06",
+      21.922108092132103
+    ],
+    [
+      "Tiny spine fastener.012",
+      22.225273467220408
+    ],
+    [
+      "Tiny spine fastener.013",
+      22.225273467220408
+    ],
+    [
+      "Individually fitted black spine vertebra 07",
+      23.487711535971613
+    ],
+    [
+      "Spine vertebra bright inset 07",
+      23.44656180066247
+    ],
+    [
+      "Tiny spine fastener.014",
+      23.667533753478114
+    ],
+    [
+      "Tiny spine fastener.015",
+      23.667533753478114
+    ],
+    [
+      "Individually fitted black spine vertebra 08",
+      24.534491133706066
+    ],
+    [
+      "Spine vertebra bright inset 08",
+      24.4454263224653
+    ],
+    [
+      "Tiny spine fastener.016",
+      24.623323046972168
+    ],
+    [
+      "Tiny spine fastener.017",
+      24.623323046972168
+    ],
+    [
+      "Individually fitted black spine vertebra 09",
+      25.42219234735874
+    ],
+    [
+      "Spine vertebra bright inset 09",
+      25.335591280927282
+    ],
+    [
+      "Tiny spine fastener.018",
+      25.50853970284854
+    ],
+    [
+      "Tiny spine fastener.019",
+      25.50853970284854
+    ],
+    [
+      "Individually fitted black spine vertebra 10",
+      26.22259184653745
+    ],
+    [
+      "Spine vertebra bright inset 10",
+      26.138541103909454
+    ],
+    [
+      "Tiny spine fastener.020",
+      26.306358734591516
+    ],
+    [
+      "Tiny spine fastener.021",
+      26.306358734591516
+    ],
+    [
+      "Individually fitted black spine vertebra 11",
+      26.926318452177032
+    ],
+    [
+      "Spine vertebra bright inset 11",
+      26.84479787100617
+    ],
+    [
+      "Tiny spine fastener.022",
+      27.007525088604474
+    ],
+    [
+      "Tiny spine fastener.023",
+      27.007525088604474
+    ],
+    [
+      "Individually fitted black spine vertebra 12",
+      27.560936847720214
+    ],
+    [
+      "Spine vertebra bright inset 12",
+      27.481962135885215
+    ],
+    [
+      "Tiny spine fastener.024",
+      27.63957471604939
+    ],
+    [
+      "Tiny spine fastener.025",
+      27.63957471604939
+    ],
+    [
+      "Individually fitted black spine vertebra 13",
+      28.231657225701294
+    ],
+    [
+      "Spine vertebra bright inset 13",
+      28.155681262049168
+    ],
+    [
+      "Tiny spine fastener.026",
+      28.307276227427625
+    ],
+    [
+      "Tiny spine fastener.027",
+      28.307276227427625
+    ],
+    [
+      "Individually fitted black spine vertebra 14",
+      28.96774617454085
+    ],
+    [
+      "Spine vertebra bright inset 14",
+      28.895474227240435
+    ],
+    [
+      "Tiny spine fastener.028",
+      29.039629804555496
+    ],
+    [
+      "Tiny spine fastener.029",
+      29.039629804555496
+    ],
+    [
+      "Individually fitted black spine vertebra 15",
+      29.959192567559448
+    ],
+    [
+      "Spine vertebra bright inset 15",
+      29.892761352055327
+    ],
+    [
+      "Tiny spine fastener.030",
+      30.025193901795134
+    ],
+    [
+      "Tiny spine fastener.031",
+      30.025193901795134
+    ],
+    [
+      "Individually fitted black spine vertebra 16",
+      30.60682877473757
+    ],
+    [
+      "Spine vertebra bright inset 16",
+      30.544884128247183
+    ],
+    [
+      "Tiny spine fastener.032",
+      30.668316209591705
+    ],
+    [
+      "Tiny spine fastener.033",
+      30.668316209591705
+    ],
+    [
+      "Individually fitted black spine vertebra 17",
+      31.043448394712595
+    ],
+    [
+      "Spine vertebra bright inset 17",
+      30.984908607355358
+    ],
+    [
+      "Tiny spine fastener.034",
+      31.101507839351193
+    ],
+    [
+      "Tiny spine fastener.035",
+      31.101507839351193
+    ],
+    [
+      "R belly case narrow black side relief 0",
+      16.027361837557347
+    ],
+    [
+      "R small abdominal red pin",
+      16.027361837557347
+    ],
+    [
+      "R belly case narrow black side relief 1",
+      19.620245796000226
+    ],
+    [
+      "R tiny silver abdominal insert",
+      19.620242630198174
+    ],
+    [
+      "R belly case narrow black side relief 2",
+      23.137384315022334
+    ],
+    [
+      "R tiny silver abdominal insert.001",
+      23.137384315022334
+    ],
+    [
+      "R belly case narrow black side relief 3",
+      26.38156078646181
+    ],
+    [
+      "R small abdominal red pin.001",
+      26.38156078646181
+    ],
+    [
+      "R belly case narrow black side relief 4",
+      28.531297481218566
+    ],
+    [
+      "R tiny silver abdominal insert.002",
+      28.531299906872842
+    ],
+    [
+      "L belly case narrow black side relief 0",
+      16.027361837557347
+    ],
+    [
+      "L small abdominal red pin",
+      16.0273586423889
+    ],
+    [
+      "L belly case narrow black side relief 1",
+      19.620245796000226
+    ],
+    [
+      "L tiny silver abdominal insert",
+      19.620242630198174
+    ],
+    [
+      "L belly case narrow black side relief 2",
+      23.137384315022334
+    ],
+    [
+      "L tiny silver abdominal insert.001",
+      23.137384315022334
+    ],
+    [
+      "L belly case narrow black side relief 3",
+      26.38156078646181
+    ],
+    [
+      "L small abdominal red pin.001",
+      26.38156078646181
+    ],
+    [
+      "L belly case narrow black side relief 4",
+      28.531295055563895
+    ],
+    [
+      "L tiny silver abdominal insert.002",
+      28.531295055563895
+    ],
+    [
+      "Oblique lead dark circular retaining ornament 0",
+      20.69823073209833
+    ],
+    [
+      "Oblique lead small silver fastener 0",
+      20.69822760054058
+    ],
+    [
+      "Oblique lead dark circular retaining ornament 1",
+      12.029186281183135
+    ],
+    [
+      "Oblique lead small silver fastener 1",
+      12.029189356195866
+    ],
+    [
+      "V21 abdomen | case",
+      21.19297699096152
+    ],
+    [
+      "V21 abdomen | outer_rim",
+      21.19297699096152
+    ],
+    [
+      "V21 abdomen | front_plate",
+      21.19297699096152
+    ],
+    [
+      "V21 abdomen | recess_ring",
+      22.643834930539484
+    ],
+    [
+      "V21 abdomen | emblem_ring",
+      22.643834930539484
+    ],
+    [
+      "V21 abdomen | emblem_spiral",
+      22.47406775077373
+    ],
+    [
+      "V21 abdomen | case_screws",
+      21.19297699096152
+    ],
+    [
+      "V21 abdomen | edge_main",
+      21.19297699096152
+    ],
+    [
+      "V21 abdomen | edge_leds",
+      17.961871166025645
+    ],
+    [
+      "V21 abdomen | edge_red",
+      20.084806170690037
+    ],
+    [
+      "V21 abdomen | upper_status_ring",
+      17.836277821868276
+    ],
+    [
+      "V21 abdomen | upper_metal_bracket",
+      14.699125451735963
+    ],
+    [
+      "V21 abdomen | side_attachment",
+      21.922769753401365
+    ],
+    [
+      "V49 independently sculpted rounded upper back housing with open",
+      3.3921700068416953
+    ],
+    [
+      "V49 small frame silver cosmetic pin 0",
+      2.364359267048331
+    ],
+    [
+      "V49 small frame silver cosmetic pin 5",
+      1.8851942267941424
+    ],
+    [
+      "V49 small frame silver cosmetic pin 9",
+      8.846520152994264
+    ],
+    [
+      "V49 small frame silver cosmetic pin 12",
+      4.71000982593762
+    ],
+    [
+      "R V76 fitted curved upper harness ornament | base",
+      1.2043734135707937
+    ],
+    [
+      "R V76 fitted curved upper harness ornament | silver_short_round",
+      1.18562414985237
+    ],
+    [
+      "R V76 fitted curved upper harness ornament | dark_middle_inset",
+      1.1856238314058174
+    ],
+    [
+      "R V76 fitted curved upper harness ornament | silver_left_ring",
+      0.9762208761767447
+    ],
+    [
+      "R V76 fitted curved upper harness ornament | silver_right_ring",
+      1.4133882685678636
+    ],
+    [
+      "R V76 fitted curved upper harness ornament | small_dark_trim",
+      1.4167361279450774
+    ],
+    [
+      "R V76 fitted curved upper harness ornament | small_red_decorati",
+      1.4886265368758296
+    ],
+    [
+      "L V76 fitted curved upper harness ornament | base",
+      0.9588223144369757
+    ],
+    [
+      "L V76 fitted curved upper harness ornament | silver_short_round",
+      0.9419410990693491
+    ],
+    [
+      "L V76 fitted curved upper harness ornament | dark_middle_inset",
+      0.9419410990693491
+    ],
+    [
+      "L V76 fitted curved upper harness ornament | silver_left_ring",
+      1.0982096290263703
+    ],
+    [
+      "L V76 fitted curved upper harness ornament | silver_right_ring",
+      0.7967971743880994
+    ],
+    [
+      "L V76 fitted curved upper harness ornament | small_dark_trim",
+      1.1668916170424914
+    ],
+    [
+      "L V76 fitted curved upper harness ornament | small_red_decorati",
+      1.2374512061608023
+    ],
+    [
+      "Central belt steel clasp",
+      32.625019710342386
+    ],
+    [
+      "Lower central belt medallion",
+      33.94973941485309
+    ],
+    [
+      "R stepped belt angular case 0",
+      31.210152518828846
+    ],
+    [
+      "R brushed metal inlaid belt upper cap 0",
+      30.676195343559755
+    ],
+    [
+      "R belt vivid red marker",
+      31.53873093406586
+    ],
+    [
+      "R belt side rib",
+      31.64561477747893
+    ],
+    [
+      "R belt side rib.001",
+      31.64561477747893
+    ],
+    [
+      "R belt side rib.002",
+      31.64561477747893
+    ],
+    [
+      "R stepped belt angular case 1",
+      32.33304259936238
+    ],
+    [
+      "R brushed metal inlaid belt upper cap 1",
+      31.884771269006755
+    ],
+    [
+      "R belt vivid red marker.001",
+      32.59062904374417
+    ],
+    [
+      "R belt side rib.003",
+      32.68437864925107
+    ],
+    [
+      "R belt side rib.004",
+      32.68437864925107
+    ],
+    [
+      "R belt side rib.005",
+      32.68437864925107
+    ],
+    [
+      "R stepped belt angular case 2",
+      33.50742486471137
+    ],
+    [
+      "R brushed metal inlaid belt upper cap 2",
+      33.22567345442506
+    ],
+    [
+      "R belt vivid red marker.002",
+      33.66231075591087
+    ],
+    [
+      "R belt side rib.006",
+      33.70760903369471
+    ],
+    [
+      "R belt side rib.007",
+      33.70760903369471
+    ],
+    [
+      "R belt side rib.008",
+      33.70760903369471
+    ],
+    [
+      "L stepped belt angular case 0",
+      31.20795778129261
+    ],
+    [
+      "L brushed metal inlaid belt upper cap 0",
+      30.673794856798914
+    ],
+    [
+      "L belt vivid red marker",
+      31.536626986523235
+    ],
+    [
+      "L belt side rib",
+      31.643547050097496
+    ],
+    [
+      "L belt side rib.001",
+      31.643547050097496
+    ],
+    [
+      "L belt side rib.002",
+      31.643547050097496
+    ],
+    [
+      "L stepped belt angular case 1",
+      32.33303814462494
+    ],
+    [
+      "L brushed metal inlaid belt upper cap 1",
+      31.884771269006755
+    ],
+    [
+      "L belt vivid red marker.001",
+      32.59062904374417
+    ],
+    [
+      "L belt side rib.003",
+      32.68437597851837
+    ],
+    [
+      "L belt side rib.004",
+      32.68437597851837
+    ],
+    [
+      "L belt side rib.005",
+      32.68437597851837
+    ],
+    [
+      "L stepped belt angular case 2",
+      33.50742486471137
+    ],
+    [
+      "L brushed metal inlaid belt upper cap 2",
+      33.225671360790194
+    ],
+    [
+      "L belt vivid red marker.002",
+      33.66231075591087
+    ],
+    [
+      "L belt side rib.006",
+      33.70760903369471
+    ],
+    [
+      "L belt side rib.007",
+      33.70760903369471
+    ],
+    [
+      "L belt side rib.008",
+      33.70760903369471
+    ],
+    [
+      "R rear hip curved case",
+      32.28484001595226
+    ],
+    [
+      "R hip case silver outward band",
+      32.127030696310776
+    ],
+    [
+      "R hip case red detail",
+      32.97489092732905
+    ],
+    [
+      "R rear hip case inset screw",
+      30.8978020126207
+    ],
+    [
+      "R rear hip case inset screw.001",
+      30.8978020126207
+    ],
+    [
+      "L rear hip curved case",
+      32.28483700830634
+    ],
+    [
+      "L hip case silver outward band",
+      32.127030696310776
+    ],
+    [
+      "L hip case red detail",
+      32.97488854368696
+    ],
+    [
+      "L rear hip case inset screw",
+      30.897800071900473
+    ],
+    [
+      "L rear hip case inset screw.001",
+      30.897800071900473
+    ],
+    [
+      "Rear waist central black carrier",
+      32.31796582568398
+    ],
+    [
+      "Rear waist bright silver central clasp",
+      32.392679260837745
+    ],
+    [
+      "R layered belt decorative small port 0",
+      30.522122173817273
+    ],
+    [
+      "R belt upper red recess 0",
+      30.520858886797374
+    ],
+    [
+      "R layered belt decorative small port 1",
+      31.40243788004376
+    ],
+    [
+      "R belt upper red recess 1",
+      31.400818357924276
+    ],
+    [
+      "L layered belt decorative small port 0",
+      30.522122173817273
+    ],
+    [
+      "L belt upper red recess 0",
+      30.520850749077095
+    ],
+    [
+      "L layered belt decorative small port 1",
+      31.40243788004376
+    ],
+    [
+      "L belt upper red recess 1",
+      31.40081115108293
+    ],
+    [
+      "R V29 curved independent decorative waist pouch | base",
+      32.2642221335221
+    ],
+    [
+      "R V29 curved independent decorative waist pouch | raised_cap",
+      32.17990000558413
+    ],
+    [
+      "R V29 curved independent decorative waist pouch | edge_l",
+      31.540429376379375
+    ],
+    [
+      "R V29 curved independent decorative waist pouch | edge_r",
+      32.90379791371903
+    ],
+    [
+      "R V29 curved independent decorative waist pouch | upper_metal_c",
+      31.28856390042893
+    ],
+    [
+      "R V29 curved independent decorative waist pouch | upper_dark_sl",
+      31.27583230669189
+    ],
+    [
+      "R V29 curved independent decorative waist pouch | round_decorat",
+      32.14234823191421
+    ],
+    [
+      "R V29 curved independent decorative waist pouch | small_enamel_",
+      32.13586123219969
+    ],
+    [
+      "R V29 curved independent decorative waist pouch | inner_lacquer",
+      32.13586123219969
+    ],
+    [
+      "R V29 curved independent decorative waist pouch | small_inset_s",
+      32.794886280458705
+    ],
+    [
+      "R V29 curved independent decorative waist pouch | small_red_dot",
+      33.15110501888275
+    ],
+    [
+      "L V29 curved independent decorative waist pouch | base",
+      32.611476314897615
+    ],
+    [
+      "L V29 curved independent decorative waist pouch | raised_cap",
+      32.547210248351085
+    ],
+    [
+      "L V29 curved independent decorative waist pouch | edge_l",
+      33.12452489316236
+    ],
+    [
+      "L V29 curved independent decorative waist pouch | edge_r",
+      32.08729201457983
+    ],
+    [
+      "L V29 curved independent decorative waist pouch | upper_metal_c",
+      31.676703494753163
+    ],
+    [
+      "L V29 curved independent decorative waist pouch | upper_dark_sl",
+      31.670490355172067
+    ],
+    [
+      "L V29 curved independent decorative waist pouch | round_decorat",
+      32.950113019900385
+    ],
+    [
+      "L V29 curved independent decorative waist pouch | small_enamel_",
+      32.947496781341805
+    ],
+    [
+      "L V29 curved independent decorative waist pouch | inner_lacquer",
+      32.947496781341805
+    ],
+    [
+      "L V29 curved independent decorative waist pouch | small_inset_s",
+      32.52261325485092
+    ],
+    [
+      "L V29 curved independent decorative waist pouch | small_red_dot",
+      32.84220948588702
+    ],
+    [
+      "L V15 fitted thigh decorative carrier | base",
+      27.581821774513447
+    ],
+    [
+      "L V15 fitted thigh decorative carrier | carrier_recess",
+      27.72406859364492
+    ],
+    [
+      "L V15 fitted thigh decorative carrier | outer_silver_left",
+      27.622214614716125
+    ],
+    [
+      "L V15 fitted thigh decorative carrier | outer_silver_right",
+      27.622214614716125
+    ],
+    [
+      "L V15 fitted thigh decorative carrier | upper_panel",
+      29.916723953498227
+    ],
+    [
+      "L V15 fitted thigh decorative carrier | lower_panel",
+      25.84529899544275
+    ],
+    [
+      "L V15 fitted thigh decorative carrier | recessed_red_stripe",
+      26.455873037406548
+    ],
+    [
+      "L V15 fitted thigh decorative carrier | fine_long_rail",
+      26.355159400727416
+    ],
+    [
+      "L V15 fitted thigh decorative carrier | central_dark_ring",
+      29.754655401048318
+    ],
+    [
+      "L V15 fitted thigh decorative carrier | center_cap",
+      29.754650533915253
+    ],
+    [
+      "L V15 fitted thigh decorative carrier | small_fasteners",
+      27.534162190230848
+    ],
+    [
+      "L V15 fitted thigh decorative carrier | mounting_lower",
+      23.602072410686187
+    ],
+    [
+      "L V15 fitted thigh decorative carrier | mounting_upper",
+      30.762278171984747
+    ],
+    [
+      "L diagonal belt metallic clasp",
+      25.004984640154525
+    ],
+    [
+      "L diagonal belt clasp bright narrow band",
+      24.900917919905915
+    ],
+    [
+      "R V15 fitted thigh decorative carrier | base",
+      27.581821774513447
+    ],
+    [
+      "R V15 fitted thigh decorative carrier | carrier_recess",
+      27.72406859364492
+    ],
+    [
+      "R V15 fitted thigh decorative carrier | outer_silver_left",
+      27.622214614716125
+    ],
+    [
+      "R V15 fitted thigh decorative carrier | outer_silver_right",
+      27.622214614716125
+    ],
+    [
+      "R V15 fitted thigh decorative carrier | upper_panel",
+      29.916723953498227
+    ],
+    [
+      "R V15 fitted thigh decorative carrier | lower_panel",
+      25.84529899544275
+    ],
+    [
+      "R V15 fitted thigh decorative carrier | recessed_red_stripe",
+      26.455873037406548
+    ],
+    [
+      "R V15 fitted thigh decorative carrier | fine_long_rail",
+      26.355159400727416
+    ],
+    [
+      "R V15 fitted thigh decorative carrier | central_dark_ring",
+      29.754655401048318
+    ],
+    [
+      "R V15 fitted thigh decorative carrier | center_cap",
+      29.754650533915253
+    ],
+    [
+      "R V15 fitted thigh decorative carrier | small_fasteners",
+      27.534162190230848
+    ],
+    [
+      "R V15 fitted thigh decorative carrier | mounting_lower",
+      23.602072410686187
+    ],
+    [
+      "R V15 fitted thigh decorative carrier | mounting_upper",
+      30.762278171984747
+    ],
+    [
+      "R diagonal belt metallic clasp",
+      25.004990960967937
+    ],
+    [
+      "R diagonal belt clasp bright narrow band",
+      24.900917919905915
+    ],
+    [
+      "V51 diagonal decorative waist fixture | carrier",
+      32.393082481690605
+    ],
+    [
+      "V51 diagonal decorative waist fixture | diagonal_silver_face",
+      32.22449077067131
+    ],
+    [
+      "V51 diagonal decorative waist fixture | thin_lower_engraving",
+      32.577566726376645
+    ],
+    [
+      "V51 diagonal decorative waist fixture | side_black_inset",
+      33.23142619664865
+    ],
+    [
+      "V51 diagonal decorative waist fixture | round_small_red_accent",
+      32.336775292465994
+    ],
+    [
+      "V51 diagonal decorative waist fixture | tiny_rim",
+      32.33454799746553
+    ],
+    [
+      "V51 diagonal decorative waist fixture | small_trim_a",
+      31.007251730237964
+    ],
+    [
+      "V51 diagonal decorative waist fixture | small_trim_b",
+      32.48475902755563
+    ]
+  ],
+  "flexible_paths": [
+    [
+      "R fitted front harness",
+      250
+    ],
+    [
+      "R fitted rear harness",
+      250
+    ],
+    [
+      "L fitted front harness",
+      250
+    ],
+    [
+      "L fitted rear harness",
+      250
+    ],
+    [
+      "R fitted curved silver cable 0",
+      48
+    ],
+    [
+      "R fitted curved silver cable 1",
+      35
+    ],
+    [
+      "L fitted curved silver cable 0",
+      48
+    ],
+    [
+      "L fitted curved silver cable 1",
+      35
+    ],
+    [
+      "R rear spine separate silver outline",
+      90
+    ],
+    [
+      "R independent lower dark cable",
+      57
+    ],
+    [
+      "L rear spine separate silver outline",
+      90
+    ],
+    [
+      "L independent lower dark cable",
+      57
+    ],
+    [
+      "R fine sculpted black front seam 1",
+      73
+    ],
+    [
+      "R subtle metallic edge front seam 1",
+      73
+    ],
+    [
+      "L fine sculpted black front seam 1",
+      73
+    ],
+    [
+      "L subtle metallic edge front seam 1",
+      73
+    ],
+    [
+      "R fine upper chest original decorative stitch 0",
+      20
+    ],
+    [
+      "R fine upper chest original decorative stitch 1",
+      20
+    ],
+    [
+      "R fine upper chest original decorative stitch 2",
+      20
+    ],
+    [
+      "L fine upper chest original decorative stitch 0",
+      20
+    ],
+    [
+      "L fine upper chest original decorative stitch 1",
+      20
+    ],
+    [
+      "L fine upper chest original decorative stitch 2",
+      20
+    ],
+    [
+      "Wider fitted black central belly mount",
+      162
+    ],
+    [
+      "V29 dark zipper fabric tape independent front garment strip",
+      825
+    ],
+    [
+      "V29 zipper fabric bound edge 0",
+      75
+    ],
+    [
+      "V29 zipper fabric bound edge 1",
+      75
+    ],
+    [
+      "R real individually disconnected metallic zipper tooth mesh",
+      400
+    ],
+    [
+      "L real individually disconnected metallic zipper tooth mesh",
+      400
+    ],
+    [
+      "V29 zipper ornamental dark backing",
+      8
+    ],
+    [
+      "V29 zipper ornamental bright slider",
+      8
+    ],
+    [
+      "V29 zipper ornamental dark hanging tab",
+      8
+    ],
+    [
+      "R V40 subtle red tailored upper jacket seam",
+      5
+    ],
+    [
+      "L V40 subtle red tailored upper jacket seam",
+      5
+    ],
+    [
+      "R V47 actual corrugated fitted upper harness band -1",
+      2187
+    ],
+    [
+      "R V47 actual corrugated fitted upper harness band 1",
+      2169
+    ],
+    [
+      "L V47 actual corrugated fitted upper harness band -1",
+      2188
+    ],
+    [
+      "L V47 actual corrugated fitted upper harness band 1",
+      2170
+    ],
+    [
+      "V49 dark silver continuous rear frame outer edge",
+      144
+    ],
+    [
+      "V49 inner opening curved dark silver rim",
+      144
+    ],
+    [
+      "V49 short red decorative crown arc above blue ornament",
+      24
+    ],
+    [
+      "R V62 subtle shaped jacket panel seam",
+      90
+    ],
+    [
+      "L V62 subtle shaped jacket panel seam",
+      90
+    ],
+    [
+      "Complete fitted waist belt",
+      288
+    ],
+    [
+      "Lower belt embossed spiral",
+      110
+    ],
+    [
+      "V24 independent dark angled front waist panel",
+      150
+    ],
+    [
+      "L fine sculpted black front seam 3",
+      55
+    ],
+    [
+      "L smooth rear panel boundary 1",
+      73
+    ],
+    [
+      "L smooth rear panel boundary 2",
+      55
+    ],
+    [
+      "L fitted anatomical seam silver thread 0",
+      49
+    ],
+    [
+      "L fitted anatomical seam silver thread 1",
+      15
+    ],
+    [
+      "L V55 actual tapered low profile front diagonal band",
+      179
+    ],
+    [
+      "L V55 fine front decorative binding 0",
+      102
+    ],
+    [
+      "L V55 fine front decorative binding 1",
+      102
+    ],
+    [
+      "L V55 finely fitted rear outer thigh garment seam",
+      54
+    ],
+    [
+      "R fine sculpted black front seam 3",
+      55
+    ],
+    [
+      "R smooth rear panel boundary 1",
+      73
+    ],
+    [
+      "R smooth rear panel boundary 2",
+      55
+    ],
+    [
+      "R fitted anatomical seam silver thread 0",
+      49
+    ],
+    [
+      "R fitted anatomical seam silver thread 1",
+      15
+    ],
+    [
+      "R V55 actual tapered low profile front diagonal band",
+      179
+    ],
+    [
+      "R V55 fine front decorative binding 0",
+      102
+    ],
+    [
+      "R V55 fine front decorative binding 1",
+      102
+    ],
+    [
+      "R V55 finely fitted rear outer thigh garment seam",
+      54
+    ]
+  ],
+  "pelvis_vertical_shift_mm": 34,
+  "fixed_head_and_foot": true,
+  "draft_not_accepted": true
+}
