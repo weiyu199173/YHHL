@@ -1,0 +1,11 @@
+{
+  "counts": {
+    "actual_gloss_zone_points": 1979,
+    "actual_rose_zone_points": 1248,
+    "lower_lid_makeup_points": 281
+  },
+  "maximum_roughness_reduction": 0.125,
+  "local_cheek_tint_mixing_max": 0.15,
+  "licensed_skin_texture_preserved": true,
+  "draft_not_accepted": true
+}

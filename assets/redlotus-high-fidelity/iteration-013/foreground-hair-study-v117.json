@@ -1,0 +1,42 @@
+{
+  "existing_actual_frontal_hair_envelope_samples": 2474,
+  "actual_new_lock_stats": [
+    {
+      "lock": 0,
+      "actual_supported_rows": 52,
+      "actual_mesh_vertices": 572,
+      "physical_fibers": 100
+    },
+    {
+      "lock": 1,
+      "actual_supported_rows": 54,
+      "actual_mesh_vertices": 594,
+      "physical_fibers": 100
+    },
+    {
+      "lock": 2,
+      "actual_supported_rows": 51,
+      "actual_mesh_vertices": 561,
+      "physical_fibers": 100
+    },
+    {
+      "lock": 3,
+      "actual_supported_rows": 51,
+      "actual_mesh_vertices": 561,
+      "physical_fibers": 100
+    },
+    {
+      "lock": 4,
+      "actual_supported_rows": 61,
+      "actual_mesh_vertices": 671,
+      "physical_fibers": 100
+    },
+    {
+      "lock": 5,
+      "actual_supported_rows": 54,
+      "actual_mesh_vertices": 594,
+      "physical_fibers": 100
+    }
+  ],
+  "draft_not_accepted": true
+}

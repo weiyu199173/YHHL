@@ -1,0 +1,36 @@
+{
+  "real_existing_geometry_envelope_samples": 7305,
+  "new_lock_stats": [
+    {
+      "lock": 0,
+      "actual_supported_rows": 41,
+      "actual_mesh_vertices": 451,
+      "physical_fiber_paths": 90
+    },
+    {
+      "lock": 1,
+      "actual_supported_rows": 33,
+      "actual_mesh_vertices": 363,
+      "physical_fiber_paths": 90
+    },
+    {
+      "lock": 2,
+      "actual_supported_rows": 57,
+      "actual_mesh_vertices": 627,
+      "physical_fiber_paths": 90
+    },
+    {
+      "lock": 3,
+      "actual_supported_rows": 46,
+      "actual_mesh_vertices": 506,
+      "physical_fiber_paths": 90
+    },
+    {
+      "lock": 4,
+      "actual_supported_rows": 47,
+      "actual_mesh_vertices": 517,
+      "physical_fiber_paths": 90
+    }
+  ],
+  "draft_not_accepted": true
+}

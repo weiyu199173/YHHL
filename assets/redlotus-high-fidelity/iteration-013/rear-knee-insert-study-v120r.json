@@ -1,0 +1,25 @@
+{
+  "stats": {
+    "R": {
+      "previous_short_trim_hidden": [
+        "R silver U-shaped upper calf inset rim",
+        "R rear silver upper insert"
+      ],
+      "new_supported_rows": 55,
+      "actual_mesh_vertices": 1595,
+      "quad_faces": 1512,
+      "actual_border_points": 139
+    },
+    "L": {
+      "previous_short_trim_hidden": [
+        "L silver U-shaped upper calf inset rim",
+        "L rear silver upper insert"
+      ],
+      "new_supported_rows": 55,
+      "actual_mesh_vertices": 1595,
+      "quad_faces": 1512,
+      "actual_border_points": 139
+    }
+  },
+  "draft_not_accepted": true
+}

@@ -1,0 +1,17 @@
+{
+  "stats": {
+    "R": {
+      "actual_convex_face_vertices_reposed": 72,
+      "maximum_face_bulge_mm": 0.2558393919152508,
+      "actual_perimeter_points": 143,
+      "upper_fitted_tab_vertices": 483
+    },
+    "L": {
+      "actual_convex_face_vertices_reposed": 72,
+      "maximum_face_bulge_mm": 0.2558407617004805,
+      "actual_perimeter_points": 143,
+      "upper_fitted_tab_vertices": 483
+    }
+  },
+  "draft_not_accepted": true
+}

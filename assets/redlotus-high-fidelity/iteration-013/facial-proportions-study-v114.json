@@ -1,0 +1,31 @@
+{
+  "actual_face_vertices_changed": 1839,
+  "maximum_displacement_mm": 5.3242179137310695,
+  "actual_associated_geometry_points": {
+    "Independent lashes": 108,
+    "L tiny lower eyelid wetline": 26,
+    "R tiny lower eyelid wetline": 26,
+    "V53 fitted cheek inlay outer": 323,
+    "V53 fitted cheek inlay inner": 319,
+    "V17 separated swept forehead lock 03 coherent curved volume": 32,
+    "V39 distinct fine forelock strands 06": 16,
+    "V39 distinct fine forelock strands 07": 1290,
+    "R V78R individual tapered loose side hair lock 0": 727,
+    "R V78R genuine loose side strand group 0": 9102,
+    "R V78R individual tapered loose side hair lock 1": 513,
+    "R V78R genuine loose side strand group 1": 6399,
+    "R V78R individual tapered loose side hair lock 2": 59,
+    "R V78R genuine loose side strand group 2": 746,
+    "L V78R individual tapered loose side hair lock 0": 727,
+    "L V78R genuine loose side strand group 0": 9098,
+    "L V78R individual tapered loose side hair lock 1": 513,
+    "L V78R genuine loose side strand group 1": 6409,
+    "L V78R individual tapered loose side hair lock 2": 59,
+    "L V78R genuine loose side strand group 2": 772,
+    "L thin separate curved upper lashes": 137,
+    "R thin separate curved upper lashes": 112
+  },
+  "eye_globes_unchanged": true,
+  "manual_source_art_comparison_not_scan": true,
+  "draft_not_accepted": true
+}

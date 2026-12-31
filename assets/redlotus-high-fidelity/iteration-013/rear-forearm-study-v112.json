@@ -1,0 +1,16 @@
+{
+  "stats": {
+    "R": {
+      "actual_support_rows": 65,
+      "actual_vertices": 1495,
+      "quad_faces": 1408
+    },
+    "L": {
+      "actual_support_rows": 65,
+      "actual_vertices": 1495,
+      "quad_faces": 1408
+    }
+  },
+  "actual_rear_shell_fitted": true,
+  "draft_not_accepted": true
+}

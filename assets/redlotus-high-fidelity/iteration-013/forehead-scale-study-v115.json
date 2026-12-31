@@ -1,0 +1,16 @@
+{
+  "actual_independent_medallion_parts": 10,
+  "planar_scale": 0.88,
+  "relative_medallion_displacement_mm": [
+    -1.100000023841858,
+    -1.3244152069091797,
+    -3.2999963760375977
+  ],
+  "actual_wire_points_adjusted": 33,
+  "native_cosmetic_materials_adjusted": 3,
+  "actual_cheek_inlay_reprojected_vertices": {
+    "V53 fitted cheek inlay outer": 387,
+    "V53 fitted cheek inlay inner": 387
+  },
+  "draft_not_accepted": true
+}
