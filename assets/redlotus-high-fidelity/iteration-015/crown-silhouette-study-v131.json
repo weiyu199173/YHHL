@@ -1,0 +1,29 @@
+{
+  "sides": {
+    "R": {
+      "existing_independent_Bob_parts": 9,
+      "center_shift_mm": 4.9244285801307255,
+      "outward_turn_deg": 8,
+      "relative_group_scale": [
+        1.11,
+        1.08,
+        1.12
+      ],
+      "old_max_z": 0.3141215741634369,
+      "new_max_z": 0.3230283260345459
+    },
+    "L": {
+      "existing_independent_Bob_parts": 9,
+      "center_shift_mm": 4.9244285801307255,
+      "outward_turn_deg": -8,
+      "relative_group_scale": [
+        1.11,
+        1.08,
+        1.12
+      ],
+      "old_max_z": 0.31350281834602356,
+      "new_max_z": 0.32291412353515625
+    }
+  },
+  "draft_not_accepted": true
+}

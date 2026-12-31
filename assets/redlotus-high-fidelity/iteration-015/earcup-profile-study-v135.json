@@ -1,0 +1,80 @@
+{
+  "sides": {
+    "R": {
+      "existing_outer_round_parts": 10,
+      "outer_radial_scale_yz": 0.91,
+      "rearward_shift_mm": 4.8,
+      "old_disc_center": [
+        0.12631699442863464,
+        -0.005000002682209015,
+        0.16599999368190765
+      ],
+      "supported_silver_and_lens_points": {
+        "R V90 actual fitted side silver crescent surface": {
+          "actual_supported_points": 1197,
+          "unsupported_preserved": 0,
+          "max_mm": 3.3305492718498004
+        },
+        "R V90 side silver panel dark bound 0": {
+          "actual_supported_points": 63,
+          "unsupported_preserved": 0,
+          "max_mm": 1.6297548580835197
+        },
+        "R V90 side silver panel dark bound -1": {
+          "actual_supported_points": 63,
+          "unsupported_preserved": 0,
+          "max_mm": 3.3305492718498004
+        },
+        "R V90 side upper red inset": {
+          "actual_supported_points": 762,
+          "unsupported_preserved": 0,
+          "max_mm": 1.3285428157741286
+        },
+        "R V90 side lower small red inset": {
+          "actual_supported_points": 762,
+          "unsupported_preserved": 0,
+          "max_mm": 1.1575557175395492
+        }
+      }
+    },
+    "L": {
+      "existing_outer_round_parts": 10,
+      "outer_radial_scale_yz": 0.91,
+      "rearward_shift_mm": 4.8,
+      "old_disc_center": [
+        -0.12631699442863464,
+        -0.005000002682209015,
+        0.16599999368190765
+      ],
+      "supported_silver_and_lens_points": {
+        "L V90 actual fitted side silver crescent surface": {
+          "actual_supported_points": 1197,
+          "unsupported_preserved": 0,
+          "max_mm": 3.3305492718498004
+        },
+        "L V90 side silver panel dark bound 0": {
+          "actual_supported_points": 63,
+          "unsupported_preserved": 0,
+          "max_mm": 1.6297548580835197
+        },
+        "L V90 side silver panel dark bound -1": {
+          "actual_supported_points": 63,
+          "unsupported_preserved": 0,
+          "max_mm": 3.3305492718498004
+        },
+        "L V90 side upper red inset": {
+          "actual_supported_points": 762,
+          "unsupported_preserved": 0,
+          "max_mm": 1.3285428157741286
+        },
+        "L V90 side lower small red inset": {
+          "actual_supported_points": 762,
+          "unsupported_preserved": 0,
+          "max_mm": 1.1575557175395492
+        }
+      }
+    }
+  },
+  "actual_main_round_case_unchanged": true,
+  "draft_not_accepted": true
+}

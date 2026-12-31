@@ -1,0 +1,27 @@
+{
+  "sides": {
+    "R": {
+      "actual_support_objects": [
+        "R forearm silver shell | inner_shell",
+        "R separately detachable rear forearm housing"
+      ],
+      "actual_supported_rows": 71,
+      "actual_mesh_vertices": 2059,
+      "actual_quad_faces": 1960,
+      "archived_old_thin_rail": 2,
+      "sampled_support_not_collision_proof": true
+    },
+    "L": {
+      "actual_support_objects": [
+        "L forearm silver shell | inner_shell",
+        "L separately detachable rear forearm housing"
+      ],
+      "actual_supported_rows": 71,
+      "actual_mesh_vertices": 2059,
+      "actual_quad_faces": 1960,
+      "archived_old_thin_rail": 2,
+      "sampled_support_not_collision_proof": true
+    }
+  },
+  "draft_not_accepted": true
+}

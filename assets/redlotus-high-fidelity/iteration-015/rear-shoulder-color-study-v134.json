@@ -1,0 +1,34 @@
+{
+  "actual_garment_color_fields": {
+    "V38 dense anatomical sculpted flexible suit shell": {
+      "actual_vertex_color_points": 2493,
+      "max_target_blend": 0.9299371234909559,
+      "mean_before_rgb": [
+        0.055923014879226685,
+        0.021328916773200035,
+        0.028797371312975883
+      ],
+      "mean_after_rgb": [
+        0.16374284029006958,
+        0.01664435863494873,
+        0.025333302095532417
+      ]
+    },
+    "Continuous organic body and flexible suit": {
+      "actual_vertex_color_points": 174,
+      "max_target_blend": 0.9295645972618568,
+      "mean_before_rgb": [
+        0.0611446313560009,
+        0.021361708641052246,
+        0.02886953018605709
+      ],
+      "mean_after_rgb": [
+        0.16298364102840424,
+        0.016856646165251732,
+        0.025521259754896164
+      ]
+    }
+  },
+  "separate_harness_and_shoulders_unchanged": true,
+  "draft_not_accepted": true
+}

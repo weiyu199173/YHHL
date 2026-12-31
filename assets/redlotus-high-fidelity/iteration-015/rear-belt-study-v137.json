@@ -1,0 +1,24 @@
+{
+  "actual_new_independent_Bob_meshes": [
+    "V137 independent Bob rear waist cosmetic clasp | base",
+    "V137 independent Bob rear waist cosmetic clasp | silver_frame",
+    "V137 independent Bob rear waist cosmetic clasp | dark_inlay",
+    "V137 independent Bob rear waist cosmetic clasp | center_plate",
+    "V137 independent Bob rear waist cosmetic clasp | upper_dark_bar",
+    "V137 independent Bob rear waist cosmetic clasp | lower_catchlig",
+    "V137 independent Bob rear waist cosmetic clasp | left_dot",
+    "V137 independent Bob rear waist cosmetic clasp | right_dot"
+  ],
+  "previous_visible_clasp_layers_archived": [
+    "Rear waist bright silver central clasp",
+    "Rear silver clasp inset dark edge"
+  ],
+  "actual_support_anchor": [
+    0.0002551334910094738,
+    0.10532212257385254,
+    -0.4351828098297119
+  ],
+  "original_carrier_retained": true,
+  "cosmetic_only": true,
+  "draft_not_accepted": true
+}

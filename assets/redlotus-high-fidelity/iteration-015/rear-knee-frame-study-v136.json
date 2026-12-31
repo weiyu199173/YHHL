@@ -1,0 +1,25 @@
+{
+  "sides": {
+    "R": {
+      "archived_previous_pieces": 3,
+      "actual_surround_vertices": 2013,
+      "actual_surround_faces": 1920,
+      "actual_insert_vertices": 1891,
+      "actual_insert_faces": 1800,
+      "actual_outer_border_points": 155,
+      "sampled_support_surfaces": 7,
+      "not_full_collision_proof": true
+    },
+    "L": {
+      "archived_previous_pieces": 3,
+      "actual_surround_vertices": 2013,
+      "actual_surround_faces": 1920,
+      "actual_insert_vertices": 1891,
+      "actual_insert_faces": 1800,
+      "actual_outer_border_points": 155,
+      "sampled_support_surfaces": 7,
+      "not_full_collision_proof": true
+    }
+  },
+  "draft_not_accepted": true
+}

@@ -1,0 +1,33 @@
+{
+  "actual_organic_face_vertices": 2681,
+  "max_mm": 6.436295897717639,
+  "actual_associated_geometry_points": {
+    "Independent brows": 123,
+    "Independent lashes": 240,
+    "L tiny lower eyelid wetline": 30,
+    "R tiny lower eyelid wetline": 30,
+    "V53 fitted cheek inlay outer": 387,
+    "V53 fitted cheek inlay inner": 387,
+    "L V71 individual fine actual brow shafts": 1085,
+    "R V71 individual fine actual brow shafts": 1085,
+    "L separate real individual eyebrow hairs": 1470,
+    "R separate real individual eyebrow hairs": 1470,
+    "L separate delicate curved loose flyaway 0": 520,
+    "L separate delicate curved loose flyaway 1": 464,
+    "L separate delicate curved loose flyaway 2": 306,
+    "R separate delicate curved loose flyaway 0": 515,
+    "R separate delicate curved loose flyaway 1": 426,
+    "R separate delicate curved loose flyaway 2": 323,
+    "R V78R individual tapered loose side hair lock 0": 765,
+    "R V78R genuine loose side strand group 0": 9644,
+    "R V78R individual tapered loose side hair lock 1": 346,
+    "R V78R genuine loose side strand group 1": 4278,
+    "L V78R individual tapered loose side hair lock 0": 763,
+    "L V78R genuine loose side strand group 0": 9590,
+    "L V78R individual tapered loose side hair lock 1": 333,
+    "L V78R genuine loose side strand group 1": 4148
+  },
+  "eye_globes_preserved": true,
+  "manual_artistic_comparison_not_exact_3D_scan": true,
+  "draft_not_accepted": true
+}

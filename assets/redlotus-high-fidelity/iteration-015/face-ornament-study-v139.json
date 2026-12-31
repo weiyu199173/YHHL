@@ -1,0 +1,30 @@
+{
+  "actual_medallion_parts": 10,
+  "planar_scale_xz": [
+    1.14,
+    1.27
+  ],
+  "tilt_deg": -14,
+  "updated_native_material_parts": [
+    "V27 separate forehead medallion | outer_rim",
+    "V27 separate forehead medallion | red_outer_trace",
+    "V27 separate forehead medallion | glass_base",
+    "V27 separate forehead medallion | fine_bright_arc"
+  ],
+  "actual_lead_points": 33,
+  "cheek_width_height_scale": [
+    1.3,
+    1.27
+  ],
+  "cheek_actual_support": {
+    "V53 fitted cheek inlay outer": {
+      "supported": 387,
+      "unsupported_preserved": 0
+    },
+    "V53 fitted cheek inlay inner": {
+      "supported": 387,
+      "unsupported_preserved": 0
+    }
+  },
+  "draft_not_accepted": true
+}

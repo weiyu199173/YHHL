@@ -1,0 +1,13 @@
+warning: parts "silver_frame" and "upper_dark_bar" almost touch (gap 0.0003), "silver_frame" and "lower_catchlight" almost touch (gap 0.0001), "dark_inlay" and "upper_dark_bar" almost touch (gap 0.0005); join them with add() or move one
+OK [17020.58ms] parts=8
+- base: F=90 WT=ok vol=0.00000914 bbox=[-0.033,-0.018,0]..[0.033,0.018,0.004]
+- silver_frame: F=74 WT=ok vol=0.000005584 bbox=[-0.03,-0.015,0.0038]..[0.03,0.015,0.007]
+- dark_inlay: F=56 WT=ok vol=0.00000121 bbox=[-0.024,-0.011,0.0068]..[0.024,0.009,0.0081]
+- center_plate: F=56 WT=ok vol=0.0000008158 bbox=[-0.02,-0.008,0.008]..[0.02,0.006,0.0095]
+- upper_dark_bar: F=54 WT=ok vol=0.0000002232 bbox=[-0.0205,0.0095,0.00725]..[0.0205,0.0125,0.00915]
+- lower_catchlight: F=42 WT=ok vol=0.00000003446 bbox=[-0.0175,-0.01325,0.00705]..[0.0175,-0.01175,0.00775]
+- left_dot: F=66 WT=ok vol=0.000000005977 bbox=[-0.02765,0.00035,0.00685]..[-0.02435,0.00365,0.00755]
+- right_dot: F=66 WT=ok vol=0.000000005977 bbox=[0.02435,0.00035,0.00685]..[0.02765,0.00365,0.00755]
+render 720x720 spp=40 bounces=6 tris=1296 lights=2 threads=9 bvh=12.3ms trace=14772.2ms denoise=1714.8ms
+wrote modules/rear-belt-ornament-v137.glb
+wrote modules/rear-belt-ornament-v137.png

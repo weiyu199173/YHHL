@@ -1,0 +1,25 @@
+{
+  "sides": {
+    "R": {
+      "actual_previous_Bob_parts_reposed": 9,
+      "world_rearward_tilt_deg": 14,
+      "depth_scale": 0.86,
+      "actual_silver_surface_material_updates": [
+        "R independent round earcup | silver_crescent",
+        "R independent round earcup | rear matching silver_crescent",
+        "R V90 actual fitted side silver crescent surface"
+      ]
+    },
+    "L": {
+      "actual_previous_Bob_parts_reposed": 9,
+      "world_rearward_tilt_deg": 14,
+      "depth_scale": 0.86,
+      "actual_silver_surface_material_updates": [
+        "L independent round earcup | silver_crescent",
+        "L independent round earcup | rear matching silver_crescent",
+        "L V90 actual fitted side silver crescent surface"
+      ]
+    }
+  },
+  "draft_not_accepted": true
+}

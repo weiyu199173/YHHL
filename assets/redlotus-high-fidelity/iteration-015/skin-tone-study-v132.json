@@ -1,0 +1,26 @@
+{
+  "actual_pigment_vertex_counts": {
+    "less_harsh_lower_lid": 835,
+    "subtle_warm_cheek": 1261,
+    "natural_lip_margin": 278
+  },
+  "actual_native_atlas_tint": [
+    {
+      "old": [
+        0.8299999833106995,
+        0.7599999904632568,
+        0.7549999952316284,
+        1.0
+      ],
+      "new": [
+        0.7926499843597412,
+        0.6953999996185303,
+        0.6983749866485596,
+        1.0
+      ]
+    }
+  ],
+  "subsurface_weight": 0.11,
+  "original_texture_and_geometry_retained": true,
+  "draft_not_accepted": true
+}
