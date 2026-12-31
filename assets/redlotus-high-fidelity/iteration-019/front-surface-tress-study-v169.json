@@ -1,0 +1,28 @@
+{
+  "actual_support_mesh_vertices": 13888,
+  "actual_new_separate_locks": [
+    {
+      "actual_lock": 2,
+      "contiguous_actual_support_samples": 56,
+      "total_miss_samples": 8,
+      "actual_mesh_vertices": 784,
+      "actual_fiber_paths": 85
+    },
+    {
+      "actual_lock": 3,
+      "contiguous_actual_support_samples": 70,
+      "total_miss_samples": 0,
+      "actual_mesh_vertices": 980,
+      "actual_fiber_paths": 85
+    },
+    {
+      "actual_lock": 4,
+      "contiguous_actual_support_samples": 69,
+      "total_miss_samples": 0,
+      "actual_mesh_vertices": 966,
+      "actual_fiber_paths": 85
+    }
+  ],
+  "original_face_and_existing_hair_preserved": true,
+  "draft_not_accepted": true
+}

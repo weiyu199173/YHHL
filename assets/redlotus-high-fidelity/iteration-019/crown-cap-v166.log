@@ -1,0 +1,10 @@
+OK [10506.98ms] parts=6
+- base: F=90 WT=ok vol=0.000001686 bbox=[-0.016,-0.009,0]..[0.016,0.009,0.0031]
+- silver: F=74 WT=ok vol=0.0000005583 bbox=[-0.014,-0.007,0.0029]..[0.014,0.007,0.0044]
+- face: F=74 WT=ok vol=0.000000247 bbox=[-0.011,-0.005,0.0042]..[0.011,0.005,0.0054]
+- red_strip: F=54 WT=ok vol=0.00000001747 bbox=[-0.0085,-0.0032,0.0052]..[0.0085,-0.0016,0.0059]
+- light_edge: F=42 WT=ok vol=0.000000005567 bbox=[-0.0045,0.0029,0.005205]..[0.0065,0.0039,0.005755]
+- tiny_jewel: F=1152 WT=ok vol=0.000000008247 bbox=[-0.0128,-0.0046,0.003688]..[-0.0092,-0.001,0.004912]
+render 720x720 spp=40 bounces=6 tris=2924 lights=2 threads=9 bvh=9.2ms trace=8639.5ms denoise=1202.8ms
+wrote modules/crown-cap-v166.glb
+wrote modules/crown-cap-v166.png

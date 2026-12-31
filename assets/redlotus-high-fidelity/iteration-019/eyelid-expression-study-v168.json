@@ -1,0 +1,15 @@
+{
+  "actual_organic_face_vertices": 1264,
+  "maximum_actual_displacement_mm": 1.2658073259057865,
+  "actual_associated_brow_lash_points": {
+    "Independent brows": 123,
+    "Independent lashes": 239,
+    "L tiny lower eyelid wetline": 28,
+    "R tiny lower eyelid wetline": 28,
+    "L V71 individual fine actual brow shafts": 1085,
+    "R V71 individual fine actual brow shafts": 1065
+  },
+  "actual_eye_globes_unchanged": true,
+  "manual_artistic_comparison_not_biometric": true,
+  "draft_not_accepted": true
+}

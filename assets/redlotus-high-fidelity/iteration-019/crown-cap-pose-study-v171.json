@@ -1,0 +1,24 @@
+{
+  "actual_reposed_sides": {
+    "R": {
+      "actual_existing_separate_parts_reposed": 7,
+      "actual_inherited_pivot": [
+        0.046535931527614594,
+        -0.015671605244278908,
+        0.3001021444797516
+      ],
+      "additional_actual_outward_tilt_deg": 18
+    },
+    "L": {
+      "actual_existing_separate_parts_reposed": 6,
+      "actual_inherited_pivot": [
+        -0.046535931527614594,
+        -0.01567160151898861,
+        0.3001021444797516
+      ],
+      "additional_actual_outward_tilt_deg": -18
+    }
+  },
+  "old_round_earcup_and_band_preserved": true,
+  "draft_not_accepted": true
+}

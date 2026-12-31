@@ -1,0 +1,42 @@
+{
+  "actual_support_volume_vertices": 37808,
+  "actual_independent_locks": [
+    {
+      "actual_independent_lock": 1,
+      "actual_rear_support_hits": 124,
+      "misses": 18,
+      "actual_core_vertices": 1984,
+      "actual_individual_fibers": 100
+    },
+    {
+      "actual_independent_lock": 2,
+      "actual_rear_support_hits": 142,
+      "misses": 0,
+      "actual_core_vertices": 2272,
+      "actual_individual_fibers": 100
+    },
+    {
+      "actual_independent_lock": 3,
+      "actual_rear_support_hits": 142,
+      "misses": 0,
+      "actual_core_vertices": 2272,
+      "actual_individual_fibers": 100
+    },
+    {
+      "actual_independent_lock": 4,
+      "actual_rear_support_hits": 133,
+      "misses": 9,
+      "actual_core_vertices": 2128,
+      "actual_individual_fibers": 100
+    },
+    {
+      "actual_independent_lock": 5,
+      "actual_rear_support_hits": 140,
+      "misses": 2,
+      "actual_core_vertices": 2240,
+      "actual_individual_fibers": 100
+    }
+  ],
+  "original_ponytail_structure_preserved": true,
+  "draft_not_accepted": true
+}

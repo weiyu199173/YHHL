@@ -1,0 +1,28 @@
+{
+  "sides": {
+    "R": {
+      "actual_imported_independent_meshes": 6,
+      "actual_inherited_plaque_point": [
+        0.046535931527614594,
+        -0.015671605244278908,
+        0.3001021444797516
+      ],
+      "nearest_support_gap_mm": 1.4594142558053136,
+      "actual_dense_support_points": 6768,
+      "new_independent_cosmetic_pad": true
+    },
+    "L": {
+      "actual_imported_independent_meshes": 6,
+      "actual_inherited_plaque_point": [
+        -0.046535931527614594,
+        -0.01567160151898861,
+        0.3001021444797516
+      ],
+      "nearest_support_gap_mm": 1.379508408717811,
+      "actual_dense_support_points": 6768,
+      "new_independent_cosmetic_pad": false
+    }
+  },
+  "actual_original_headband_and_earcup_preserved": true,
+  "draft_not_accepted": true
+}

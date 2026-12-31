@@ -1,0 +1,31 @@
+{
+  "actual_independent_surface_panels": {
+    "R": [
+      {
+        "actual_supported_vertices": 1901,
+        "minimum_real_surface_up_normal": 0.8332051634788513,
+        "actual_normal_offset_mm": 0.8
+      },
+      {
+        "actual_supported_vertices": 1901,
+        "minimum_real_surface_up_normal": 0.8332051634788513,
+        "actual_normal_offset_mm": 1.5
+      }
+    ],
+    "L": [
+      {
+        "actual_supported_vertices": 1901,
+        "minimum_real_surface_up_normal": 0.833129346370697,
+        "actual_normal_offset_mm": 0.8
+      },
+      {
+        "actual_supported_vertices": 1901,
+        "minimum_real_surface_up_normal": 0.833129346370697,
+        "actual_normal_offset_mm": 1.5
+      }
+    ]
+  },
+  "old_three_upper_insert_and_welts_per_side_archived": true,
+  "original_red_cap_and_lower_silver_trim_preserved": true,
+  "draft_not_accepted": true
+}

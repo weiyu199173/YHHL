@@ -1,0 +1,34 @@
+{
+  "actual_independent_curves": {
+    "High elegant upper loop": {
+      "actual_3d_path_samples": 241,
+      "fixed_endpoint_displacement_mm": 0,
+      "maximum_actual_hair_depth_correction_mm": 0,
+      "actual_side_branch_separation_near_back_mm": 65.83192944526672,
+      "actual_max_successive_sample_distance_mm": 4.355888283138817
+    },
+    "Wide diagonal rear loop": {
+      "actual_3d_path_samples": 241,
+      "fixed_endpoint_displacement_mm": 0,
+      "maximum_actual_hair_depth_correction_mm": 0,
+      "actual_side_branch_separation_near_back_mm": 78.7632204592228,
+      "actual_max_successive_sample_distance_mm": 4.884751128752329
+    },
+    "Lower loose diagonal sweep": {
+      "actual_3d_path_samples": 241,
+      "fixed_endpoint_displacement_mm": 0,
+      "maximum_actual_hair_depth_correction_mm": 0,
+      "actual_side_branch_separation_near_back_mm": 79.93879355490208,
+      "actual_max_successive_sample_distance_mm": 5.433770381117819
+    },
+    "Opposite deep wrap": {
+      "actual_3d_path_samples": 241,
+      "fixed_endpoint_displacement_mm": 0,
+      "maximum_actual_hair_depth_correction_mm": 0,
+      "actual_side_branch_separation_near_back_mm": 86.99221909046173,
+      "actual_max_successive_sample_distance_mm": 5.1560624613484265
+    }
+  },
+  "actual_rejected_v167_side_guide_due_to_sharp_overlaps": true,
+  "draft_not_accepted": true
+}

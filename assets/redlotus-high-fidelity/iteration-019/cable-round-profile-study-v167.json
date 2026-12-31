@@ -1,0 +1,38 @@
+{
+  "actual_independent_curves": {
+    "High elegant upper loop": {
+      "actual_path_samples": 193,
+      "actual_fixed_endpoint_displacement_mm": 0,
+      "actual_hair_clearance_corrections": 0,
+      "maximum_actual_depth_correction_mm": 0,
+      "original_curve_radius_mm": 1.2000000569969416,
+      "max_successive_sample_distance_mm": 6.308608764920381
+    },
+    "Wide diagonal rear loop": {
+      "actual_path_samples": 193,
+      "actual_fixed_endpoint_displacement_mm": 0,
+      "actual_hair_clearance_corrections": 0,
+      "maximum_actual_depth_correction_mm": 0,
+      "original_curve_radius_mm": 1.550000044517219,
+      "max_successive_sample_distance_mm": 8.420519420492758
+    },
+    "Lower loose diagonal sweep": {
+      "actual_path_samples": 193,
+      "actual_fixed_endpoint_displacement_mm": 0,
+      "actual_hair_clearance_corrections": 0,
+      "maximum_actual_depth_correction_mm": 0,
+      "original_curve_radius_mm": 1.6499999910593033,
+      "max_successive_sample_distance_mm": 8.503242767579852
+    },
+    "Opposite deep wrap": {
+      "actual_path_samples": 193,
+      "actual_fixed_endpoint_displacement_mm": 0,
+      "actual_hair_clearance_corrections": 0,
+      "maximum_actual_depth_correction_mm": 0,
+      "original_curve_radius_mm": 1.449999981559813,
+      "max_successive_sample_distance_mm": 7.246702857441566
+    }
+  },
+  "actual_original_hair_support_vertices": 55424,
+  "draft_not_accepted": true
+}

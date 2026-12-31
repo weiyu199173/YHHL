@@ -1,0 +1,34 @@
+{
+  "actual_four_existing_curves": {
+    "High elegant upper loop": {
+      "actual_control_points": 9,
+      "actual_anchor_displacement_mm": 0,
+      "actual_depth_adjustment_max_mm": 33.00000727176666,
+      "actual_front_xz_displacement_mm": 0,
+      "explicit_limited_curve_handles": true
+    },
+    "Wide diagonal rear loop": {
+      "actual_control_points": 9,
+      "actual_anchor_displacement_mm": 0,
+      "actual_depth_adjustment_max_mm": 33.00000727176666,
+      "actual_front_xz_displacement_mm": 0,
+      "explicit_limited_curve_handles": true
+    },
+    "Lower loose diagonal sweep": {
+      "actual_control_points": 9,
+      "actual_anchor_displacement_mm": 0,
+      "actual_depth_adjustment_max_mm": 11.000003665685654,
+      "actual_front_xz_displacement_mm": 0,
+      "explicit_limited_curve_handles": true
+    },
+    "Opposite deep wrap": {
+      "actual_control_points": 9,
+      "actual_anchor_displacement_mm": 0,
+      "actual_depth_adjustment_max_mm": 32.698020339012146,
+      "actual_front_xz_displacement_mm": 0,
+      "explicit_limited_curve_handles": true
+    }
+  },
+  "original_mount_anchors_preserved": true,
+  "draft_not_accepted": true
+}
