@@ -1,0 +1,71 @@
+{
+  "camera": "same actual 165mm 24spp macro",
+  "note": "posthoc mask proxies, not anatomical or aesthetic scoring; V235 hair geometry equals V236 after verified key repair",
+  "results": {
+    "V235": {
+      "lip_chroma_mask_pixels": 9969,
+      "lip_mask_width_px": 180,
+      "lip_mask_height_px": 84,
+      "left_eye_white": {
+        "bright_low_chroma_pixels": 800,
+        "mean_luma": 96.76823945945947
+      },
+      "right_eye_white": {
+        "bright_low_chroma_pixels": 967,
+        "mean_luma": 94.03028260550458
+      }
+    },
+    "V237": {
+      "lip_chroma_mask_pixels": 8527,
+      "lip_mask_width_px": 160,
+      "lip_mask_height_px": 80,
+      "left_eye_white": {
+        "bright_low_chroma_pixels": 800,
+        "mean_luma": 96.76788691891892
+      },
+      "right_eye_white": {
+        "bright_low_chroma_pixels": 967,
+        "mean_luma": 94.02710458715596
+      }
+    },
+    "V238": {
+      "lip_chroma_mask_pixels": 8527,
+      "lip_mask_width_px": 160,
+      "lip_mask_height_px": 80,
+      "left_eye_white": {
+        "bright_low_chroma_pixels": 691,
+        "mean_luma": 94.31515974774774
+      },
+      "right_eye_white": {
+        "bright_low_chroma_pixels": 819,
+        "mean_luma": 91.1133176146789
+      }
+    },
+    "V239": {
+      "lip_chroma_mask_pixels": 6652,
+      "lip_mask_width_px": 159,
+      "lip_mask_height_px": 62,
+      "left_eye_white": {
+        "bright_low_chroma_pixels": 691,
+        "mean_luma": 94.31514673873875
+      },
+      "right_eye_white": {
+        "bright_low_chroma_pixels": 819,
+        "mean_luma": 91.11351266055046
+      }
+    },
+    "V240": {
+      "lip_chroma_mask_pixels": 6638,
+      "lip_mask_width_px": 159,
+      "lip_mask_height_px": 62,
+      "left_eye_white": {
+        "bright_low_chroma_pixels": 689,
+        "mean_luma": 94.59730695495496
+      },
+      "right_eye_white": {
+        "bright_low_chroma_pixels": 822,
+        "mean_luma": 91.42248535779815
+      }
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "parent": "V236",
+  "actual_before_weights": {
+    "Native face \u2022 mouth-scale-horiz-decr": 0.05999999865889549,
+    "Native face \u2022 mouth-lowerlip-volume-decr": 0.15000000596046448,
+    "Native face \u2022 mouth-upperlip-volume-decr": 0.03999999910593033,
+    "Native face \u2022 mouth-cupidsbow-incr": 0.36000001430511475,
+    "Native face \u2022 mouth-angles-up": 0.3700000047683716
+  },
+  "actual_after_weights": {
+    "Native face \u2022 mouth-scale-horiz-decr": 0.54,
+    "Native face \u2022 mouth-lowerlip-volume-decr": 0.58,
+    "Native face \u2022 mouth-upperlip-volume-decr": 0.52,
+    "Native face \u2022 mouth-cupidsbow-incr": 0.22,
+    "Native face \u2022 mouth-angles-up": 0.12
+  },
+  "actual_changed_vertices": 730,
+  "actual_max_local_displacement_mm": 3.2825155841292966,
+  "actual_changed_basis_bounds_world_m": [
+    [
+      -0.032498471438884735,
+      0.032709214836359024
+    ],
+    [
+      -0.11918743699789047,
+      -0.07971929758787155
+    ],
+    [
+      0.06649783998727798,
+      0.12026704847812653
+    ]
+  ],
+  "prior_two_lip_seam_keys_retained": true,
+  "independent_eye_brow_hair_body_hardware_preserved": true,
+  "original_packed_texture_sha256": {
+    "brown_eye.png": "4659691c7295ad6206c78b003e5fd0e5f91dcd53032fa914a229bb48cabe424b",
+    "eyebrow001.png": "9940f7d0b1b223709a19b05156ba6f6e9e4dbdbced02d7574f4d51d72c58967b",
+    "eyelashes01.png": "4b69c0fff2648874460e9caf80c31413c444218a5c50afebc425aeaa65484a35",
+    "ponytail01_diffuse.png": "dcb364300cac06ce8bef91b2f7c0970baf310898bbdd06b0c6b884ee9306eb97",
+    "young_lightskinned_female_diffuse3.png": "1d82f782b7d2da732229633bd2d14754d873fff53cdb1d088977bcf67ae19dde"
+  },
+  "draft_not_accepted": true
+}
