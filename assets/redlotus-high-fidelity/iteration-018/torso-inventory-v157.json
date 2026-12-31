@@ -1,0 +1,3950 @@
+[
+  {
+    "name": "R silver chest clasp.001",
+    "type": "MESH",
+    "lo": [
+      0.09924469888210297,
+      -0.12405969202518463,
+      -0.15214017033576965
+    ],
+    "hi": [
+      0.12153703719377518,
+      -0.1149897351861,
+      -0.1308586746454239
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ],
+    "verts": 8,
+    "materials": [
+      "Bright satin silver"
+    ]
+  },
+  {
+    "name": "R silver chest clasp.002",
+    "type": "MESH",
+    "lo": [
+      0.08851595968008041,
+      -0.1043599396944046,
+      -0.24760830402374268
+    ],
+    "hi": [
+      0.10480581223964691,
+      -0.09736630320549011,
+      -0.2302389293909073
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ],
+    "verts": 8,
+    "materials": [
+      "V108 lower visual subdued V51 selective subdued Bright satin si"
+    ]
+  },
+  {
+    "name": "R silver chest clasp.003",
+    "type": "MESH",
+    "lo": [
+      0.09182104468345642,
+      -0.0818755179643631,
+      -0.3330962061882019
+    ],
+    "hi": [
+      0.10769546031951904,
+      -0.07502011954784393,
+      -0.318836510181427
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ],
+    "verts": 8,
+    "materials": [
+      "V108 lower visual subdued V51 selective subdued Bright sati"
+    ]
+  },
+  {
+    "name": "L silver chest clasp.001",
+    "type": "MESH",
+    "lo": [
+      -0.12153703719377518,
+      -0.12405950576066971,
+      -0.15214015543460846
+    ],
+    "hi": [
+      -0.09924469888210297,
+      -0.11498954892158508,
+      -0.1308586448431015
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ],
+    "verts": 8,
+    "materials": [
+      "Bright satin silver"
+    ]
+  },
+  {
+    "name": "L silver chest clasp.002",
+    "type": "MESH",
+    "lo": [
+      -0.10480577498674393,
+      -0.10435992479324341,
+      -0.24760833382606506
+    ],
+    "hi": [
+      -0.08851592242717743,
+      -0.09736628830432892,
+      -0.23023894429206848
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ],
+    "verts": 8,
+    "materials": [
+      "V108 lower visual subdued V51 selective subdued Bright sati.001"
+    ]
+  },
+  {
+    "name": "L silver chest clasp.003",
+    "type": "MESH",
+    "lo": [
+      -0.10769547522068024,
+      -0.08187544345855713,
+      -0.3330961763858795
+    ],
+    "hi": [
+      -0.09182104468345642,
+      -0.07502004504203796,
+      -0.3188364803791046
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ],
+    "verts": 8,
+    "materials": [
+      "V108 lower visual subdued V51 selective subdued Bright sati.002"
+    ]
+  },
+  {
+    "name": "V21 abdomen | case",
+    "type": "MESH",
+    "lo": [
+      -0.042824309319257736,
+      -0.1255449801683426,
+      -0.3727946877479553
+    ],
+    "hi": [
+      0.043844494968652725,
+      -0.11072498559951782,
+      -0.24864749610424042
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ],
+    "verts": 144,
+    "materials": [
+      "black composite.005"
+    ]
+  },
+  {
+    "name": "V21 abdomen | outer_rim",
+    "type": "MESH",
+    "lo": [
+      -0.0387251079082489,
+      -0.12843269109725952,
+      -0.36810991168022156
+    ],
+    "hi": [
+      0.03974529355764389,
+      -0.12453269958496094,
+      -0.2533322870731354
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ],
+    "verts": 96,
+    "materials": [
+      "dark steel.031"
+    ]
+  },
+  {
+    "name": "V21 abdomen | front_plate",
+    "type": "MESH",
+    "lo": [
+      -0.035211507230997086,
+      -0.13031934201717377,
+      -0.3628394901752472
+    ],
+    "hi": [
+      0.036231692880392075,
+      -0.12719933688640594,
+      -0.25860270857810974
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ],
+    "verts": 96,
+    "materials": [
+      "dark glass composite.001"
+    ]
+  },
+  {
+    "name": "V21 abdomen | recess_ring",
+    "type": "MESH",
+    "lo": [
+      -0.019991163164377213,
+      -0.13162094354629517,
+      -0.34382063150405884
+    ],
+    "hi": [
+      0.02100083976984024,
+      -0.1292809545993805,
+      -0.3028286397457123
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ],
+    "verts": 4608,
+    "materials": [
+      "dark steel.032"
+    ]
+  },
+  {
+    "name": "V21 abdomen | emblem_ring",
+    "type": "MESH",
+    "lo": [
+      -0.01600908301770687,
+      -0.13281850516796112,
+      -0.33983856439590454
+    ],
+    "hi": [
+      0.0170187596231699,
+      -0.13110250234603882,
+      -0.3068107068538666
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ],
+    "verts": 4608,
+    "materials": [
+      "red status.012"
+    ]
+  },
+  {
+    "name": "V21 abdomen | emblem_spiral",
+    "type": "MESH",
+    "lo": [
+      -0.010755670256912708,
+      -0.13222458958625793,
+      -0.33314287662506104
+    ],
+    "hi": [
+      0.01020820252597332,
+      -0.1310545802116394,
+      -0.310520201921463
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ],
+    "verts": 1800,
+    "materials": [
+      "red marking.002"
+    ]
+  },
+  {
+    "name": "V21 abdomen | case_screws",
+    "type": "MESH",
+    "lo": [
+      -0.034274548292160034,
+      -0.13086210191249847,
+      -0.3583889305591583
+    ],
+    "hi": [
+      0.03529473394155502,
+      -0.12969210743904114,
+      -0.2630532681941986
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ],
+    "verts": 512,
+    "materials": [
+      "metal.003"
+    ]
+  },
+  {
+    "name": "V21 abdomen | edge_main",
+    "type": "MESH",
+    "lo": [
+      -0.03362131863832474,
+      -0.13337279856204987,
+      -0.3540554940700531
+    ],
+    "hi": [
+      -0.025422915816307068,
+      -0.13025279343128204,
+      -0.26738670468330383
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ],
+    "verts": 72,
+    "materials": [
+      "black metal.019"
+    ]
+  },
+  {
+    "name": "V21 abdomen | edge_leds",
+    "type": "MESH",
+    "lo": [
+      -0.03220805153250694,
+      -0.13571587204933167,
+      -0.29345619678497314
+    ],
+    "hi": [
+      -0.02846021205186844,
+      -0.13438986241817474,
+      -0.2735458016395569
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ],
+    "verts": 216,
+    "materials": [
+      "teal status.001"
+    ]
+  },
+  {
+    "name": "V21 abdomen | edge_red",
+    "type": "MESH",
+    "lo": [
+      -0.031024659052491188,
+      -0.1344994306564331,
+      -0.30363085865974426
+    ],
+    "hi": [
+      -0.026339856907725334,
+      -0.1333138346672058,
+      -0.2989460825920105
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ],
+    "verts": 1106,
+    "materials": [
+      "red indicator.005"
+    ]
+  },
+  {
+    "name": "V21 abdomen | upper_status_ring",
+    "type": "MESH",
+    "lo": [
+      0.007400426082313061,
+      -0.13418076932430267,
+      -0.2893069088459015
+    ],
+    "hi": [
+      0.021103467792272568,
+      -0.13285475969314575,
+      -0.27560386061668396
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ],
+    "verts": 2048,
+    "materials": [
+      "dark teal metal.001"
+    ]
+  },
+  {
+    "name": "V21 abdomen | upper_metal_bracket",
+    "type": "MESH",
+    "lo": [
+      -0.026470819488167763,
+      -0.13672003149986267,
+      -0.26456594467163086
+    ],
+    "hi": [
+      0.01349062193185091,
+      -0.12970003485679626,
+      -0.24805912375450134
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ],
+    "verts": 72,
+    "materials": [
+      "brushed steel.019"
+    ]
+  },
+  {
+    "name": "V21 abdomen | side_attachment",
+    "type": "MESH",
+    "lo": [
+      0.037850793451070786,
+      -0.12371701747179031,
+      -0.35098329186439514
+    ],
+    "hi": [
+      0.047220390290021896,
+      -0.11201701313257217,
+      -0.2830536961555481
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ],
+    "verts": 72,
+    "materials": [
+      "black rubber.013"
+    ]
+  },
+  {
+    "name": "V29 dark zipper fabric tape independent front garment strip",
+    "type": "MESH",
+    "lo": [
+      -0.011198253370821476,
+      -0.11529863625764847,
+      -0.239323690533638
+    ],
+    "hi": [
+      0.01119824219495058,
+      -0.06672775745391846,
+      -0.06449245661497116
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ],
+    "verts": 825,
+    "materials": [
+      "V29 actual black woven zipper tape"
+    ]
+  },
+  {
+    "name": "V29 zipper fabric bound edge 0",
+    "type": "CURVE",
+    "lo": [
+      -0.011850000359117985,
+      -0.1152130514383316,
+      -0.23931117355823517
+    ],
+    "hi": [
+      -0.010115186683833599,
+      -0.06692876666784286,
+      -0.06453929096460342
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ],
+    "verts": null,
+    "materials": [
+      "V29 dark engraved gray metal clasp"
+    ]
+  },
+  {
+    "name": "V29 zipper fabric bound edge 1",
+    "type": "CURVE",
+    "lo": [
+      0.010115186683833599,
+      -0.11521317064762115,
+      -0.2393111288547516
+    ],
+    "hi": [
+      0.011850000359117985,
+      -0.06692870706319809,
+      -0.06453929096460342
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ],
+    "verts": null,
+    "materials": [
+      "V29 dark engraved gray metal clasp"
+    ]
+  },
+  {
+    "name": "R real individually disconnected metallic zipper tooth mesh",
+    "type": "MESH",
+    "lo": [
+      0.000498897978104651,
+      -0.11787207424640656,
+      -0.23370464146137238
+    ],
+    "hi": [
+      0.006899999920278788,
+      -0.07017751783132553,
+      -0.06505453586578369
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ],
+    "verts": 400,
+    "materials": [
+      "V29 fine zipper teeth silver alloy"
+    ]
+  },
+  {
+    "name": "L real individually disconnected metallic zipper tooth mesh",
+    "type": "MESH",
+    "lo": [
+      -0.006899999920278788,
+      -0.11788669228553772,
+      -0.23534099757671356
+    ],
+    "hi": [
+      -0.0004987791180610657,
+      -0.07122167199850082,
+      -0.06686178594827652
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ],
+    "verts": 400,
+    "materials": [
+      "V29 fine zipper teeth silver alloy"
+    ]
+  },
+  {
+    "name": "R V104 individual asymmetrical decorative chest clasp | dark_mo",
+    "type": "MESH",
+    "lo": [
+      0.05312884598970413,
+      -0.0950499102473259,
+      -0.11703462898731232
+    ],
+    "hi": [
+      0.10047530382871628,
+      -0.08048447221517563,
+      -0.08026355504989624
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ],
+    "verts": 96,
+    "materials": [
+      "dark flexible cosmetic backing"
+    ]
+  },
+  {
+    "name": "R V104 individual asymmetrical decorative chest clasp | silver_",
+    "type": "MESH",
+    "lo": [
+      0.05883518606424332,
+      -0.10608307272195816,
+      -0.11298143863677979
+    ],
+    "hi": [
+      0.09710461646318436,
+      -0.08378637582063675,
+      -0.08329489827156067
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ],
+    "verts": 512,
+    "materials": [
+      "satin silver decorative casing"
+    ]
+  },
+  {
+    "name": "R V104 individual asymmetrical decorative chest clasp | mid_dar",
+    "type": "MESH",
+    "lo": [
+      0.0678774043917656,
+      -0.10479040443897247,
+      -0.10920440405607224
+    ],
+    "hi": [
+      0.08480745553970337,
+      -0.08571627736091614,
+      -0.08857154846191406
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ],
+    "verts": 768,
+    "materials": [
+      "dark graphite decorative band"
+    ]
+  },
+  {
+    "name": "R V104 individual asymmetrical decorative chest clasp | left_si",
+    "type": "MESH",
+    "lo": [
+      0.06009913608431816,
+      -0.1066315621137619,
+      -0.11304723471403122
+    ],
+    "hi": [
+      0.07305601984262466,
+      -0.08769852668046951,
+      -0.09372638911008835
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ],
+    "verts": 4608,
+    "materials": [
+      "silver polished edge"
+    ]
+  },
+  {
+    "name": "R V104 individual asymmetrical decorative chest clasp | right_s",
+    "type": "MESH",
+    "lo": [
+      0.08288378268480301,
+      -0.1021709218621254,
+      -0.1025499477982521
+    ],
+    "hi": [
+      0.09584066271781921,
+      -0.08323788642883301,
+      -0.08322910219430923
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ],
+    "verts": 4608,
+    "materials": [
+      "silver polished edge"
+    ]
+  },
+  {
+    "name": "R V104 individual asymmetrical decorative chest clasp | dark_sm",
+    "type": "MESH",
+    "lo": [
+      0.0737043246626854,
+      -0.10404244810342789,
+      -0.11044242978096008
+    ],
+    "hi": [
+      0.08461453765630722,
+      -0.09959010034799576,
+      -0.1028200089931488
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ],
+    "verts": 72,
+    "materials": [
+      "dark etched ornament"
+    ]
+  },
+  {
+    "name": "R V104 individual asymmetrical decorative chest clasp | dar",
+    "type": "MESH",
+    "lo": [
+      0.06685906648635864,
+      -0.10409700125455856,
+      -0.0955614373087883
+    ],
+    "hi": [
+      0.07776927947998047,
+      -0.09964465349912643,
+      -0.08793901652097702
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ],
+    "verts": 72,
+    "materials": [
+      "dark etched ornament"
+    ]
+  },
+  {
+    "name": "R V104 individual asymmetrical decorative chest clasp | ornamen",
+    "type": "MESH",
+    "lo": [
+      0.08191027492284775,
+      -0.09844698756933212,
+      -0.11485623568296432
+    ],
+    "hi": [
+      0.10123542696237564,
+      -0.08425510674715042,
+      -0.09492246061563492
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ],
+    "verts": 384,
+    "materials": [
+      "silver side decoration"
+    ]
+  },
+  {
+    "name": "R V104 individual asymmetrical decorative chest clasp | side_da",
+    "type": "MESH",
+    "lo": [
+      0.08771062642335892,
+      -0.09829600155353546,
+      -0.11563907563686371
+    ],
+    "hi": [
+      0.10151974856853485,
+      -0.0843575969338417,
+      -0.10736716538667679
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ],
+    "verts": 576,
+    "materials": [
+      "graphite end trim"
+    ]
+  },
+  {
+    "name": "R V104 individual asymmetrical decorative chest clasp | tiny_re",
+    "type": "MESH",
+    "lo": [
+      0.08562161773443222,
+      -0.10132326930761337,
+      -0.0896051898598671
+    ],
+    "hi": [
+      0.09102094918489456,
+      -0.09935291111469269,
+      -0.08516748249530792
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ],
+    "verts": 72,
+    "materials": [
+      "subtle red cosmetic enamel"
+    ]
+  },
+  {
+    "name": "L V104 individual asymmetrical decorative chest clasp | dark_mo",
+    "type": "MESH",
+    "lo": [
+      -0.10730717331171036,
+      -0.09117858856916428,
+      -0.11572129279375076
+    ],
+    "hi": [
+      -0.05229698494076729,
+      -0.07383426278829575,
+      -0.06957689672708511
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ],
+    "verts": 96,
+    "materials": [
+      "dark flexible cosmetic backing.001"
+    ]
+  },
+  {
+    "name": "L V104 individual asymmetrical decorative chest clasp | silver_",
+    "type": "MESH",
+    "lo": [
+      -0.1034502387046814,
+      -0.10399573296308517,
+      -0.110576331615448
+    ],
+    "hi": [
+      -0.058874569833278656,
+      -0.07771510630846024,
+      -0.07353156805038452
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ],
+    "verts": 512,
+    "materials": [
+      "satin silver decorative casing.001"
+    ]
+  },
+  {
+    "name": "L V104 individual asymmetrical decorative chest clasp | mid_dar",
+    "type": "MESH",
+    "lo": [
+      -0.09355936199426651,
+      -0.1017802432179451,
+      -0.10289419442415237
+    ],
+    "hi": [
+      -0.07235362380743027,
+      -0.07919374853372574,
+      -0.07907837629318237
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ],
+    "verts": 768,
+    "materials": [
+      "dark graphite decorative band.001"
+    ]
+  },
+  {
+    "name": "L V104 individual asymmetrical decorative chest clasp | left_si",
+    "type": "MESH",
+    "lo": [
+      -0.10218530148267746,
+      -0.09949886053800583,
+      -0.09544170647859573
+    ],
+    "hi": [
+      -0.08525674790143967,
+      -0.07705406844615936,
+      -0.07371887564659119
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ],
+    "verts": 4608,
+    "materials": [
+      "silver polished edge.001"
+    ]
+  },
+  {
+    "name": "L V104 individual asymmetrical decorative chest clasp | right_s",
+    "type": "MESH",
+    "lo": [
+      -0.07706806063652039,
+      -0.10465677082538605,
+      -0.11038903146982193
+    ],
+    "hi": [
+      -0.06013951078057289,
+      -0.08221197873353958,
+      -0.08866620063781738
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ],
+    "verts": 4608,
+    "materials": [
+      "silver polished edge.001"
+    ]
+  },
+  {
+    "name": "L V104 individual asymmetrical decorative chest clasp | dark_sm",
+    "type": "MESH",
+    "lo": [
+      -0.09705332666635513,
+      -0.09984379261732101,
+      -0.10248564183712006
+    ],
+    "hi": [
+      -0.08452166616916656,
+      -0.09459587931632996,
+      -0.09273935109376907
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ],
+    "verts": 72,
+    "materials": [
+      "dark etched ornament.001"
+    ]
+  },
+  {
+    "name": "L V104 individual asymmetrical decorative chest clasp | dar",
+    "type": "MESH",
+    "lo": [
+      -0.08736006915569305,
+      -0.10025200992822647,
+      -0.08605638891458511
+    ],
+    "hi": [
+      -0.07482840120792389,
+      -0.09500409662723541,
+      -0.07631009817123413
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ],
+    "verts": 72,
+    "materials": [
+      "dark etched ornament.001"
+    ]
+  },
+  {
+    "name": "L V104 individual asymmetrical decorative chest clasp | ornamen",
+    "type": "MESH",
+    "lo": [
+      -0.08968237042427063,
+      -0.09891893714666367,
+      -0.1217738464474678
+    ],
+    "hi": [
+      -0.06622868776321411,
+      -0.0820804014801979,
+      -0.09810709953308105
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ],
+    "verts": 384,
+    "materials": [
+      "silver side decoration.001"
+    ]
+  },
+  {
+    "name": "L V104 individual asymmetrical decorative chest clasp | side_da",
+    "type": "MESH",
+    "lo": [
+      -0.09011417627334595,
+      -0.09845597296953201,
+      -0.12262576073408127
+    ],
+    "hi": [
+      -0.07441311329603195,
+      -0.08218050748109818,
+      -0.11185897141695023
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ],
+    "verts": 576,
+    "materials": [
+      "graphite end trim.001"
+    ]
+  },
+  {
+    "name": "L V104 individual asymmetrical decorative chest clasp | tiny_re",
+    "type": "MESH",
+    "lo": [
+      -0.06997895240783691,
+      -0.10361415892839432,
+      -0.09617090225219727
+    ],
+    "hi": [
+      -0.06365713477134705,
+      -0.10126835852861404,
+      -0.09066681563854218
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ],
+    "verts": 72,
+    "materials": [
+      "subtle red cosmetic enamel.001"
+    ]
+  },
+  {
+    "name": "V105 true upper continuous dark zipper extension",
+    "type": "MESH",
+    "lo": [
+      -0.011016291566193104,
+      -0.06873306632041931,
+      -0.06529876589775085
+    ],
+    "hi": [
+      0.011016284115612507,
+      -0.04854360595345497,
+      -0.03883516043424606
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ],
+    "verts": 264,
+    "materials": [
+      "V29 actual black woven zipper tape"
+    ]
+  },
+  {
+    "name": "V105 narrow actual upper zipper edge 0",
+    "type": "CURVE",
+    "lo": [
+      -0.011850000359117985,
+      -0.0688539370894432,
+      -0.06541657447814941
+    ],
+    "hi": [
+      -0.010149999521672726,
+      -0.048778291791677475,
+      -0.03871865198016167
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ],
+    "verts": null,
+    "materials": [
+      "V29 dark engraved gray metal clasp"
+    ]
+  },
+  {
+    "name": "V105 narrow actual upper zipper edge -1",
+    "type": "CURVE",
+    "lo": [
+      0.010149999521672726,
+      -0.06885391473770142,
+      -0.06541652232408524
+    ],
+    "hi": [
+      0.011850000359117985,
+      -0.04877826198935509,
+      -0.03871869295835495
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ],
+    "verts": null,
+    "materials": [
+      "V29 dark engraved gray metal clasp"
+    ]
+  },
+  {
+    "name": "R V105 actual upper separate zipper teeth",
+    "type": "MESH",
+    "lo": [
+      0.0005000000819563866,
+      -0.07134083658456802,
+      -0.06439245492219925
+    ],
+    "hi": [
+      0.006899999920278788,
+      -0.05316152796149254,
+      -0.04069245606660843
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ],
+    "verts": 56,
+    "materials": [
+      "V29 fine zipper teeth silver alloy"
+    ]
+  },
+  {
+    "name": "L V105 actual upper separate zipper teeth",
+    "type": "MESH",
+    "lo": [
+      -0.006899999920278788,
+      -0.06983760744333267,
+      -0.06279245764017105
+    ],
+    "hi": [
+      -0.0005000000819563866,
+      -0.05181434378027916,
+      -0.03909245505928993
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ],
+    "verts": 56,
+    "materials": [
+      "V29 fine zipper teeth silver alloy"
+    ]
+  },
+  {
+    "name": "Complete fitted waist belt",
+    "type": "MESH",
+    "lo": [
+      -0.15411780774593353,
+      -0.12256228178739548,
+      -0.4565276503562927
+    ],
+    "hi": [
+      0.15411782264709473,
+      0.08950187265872955,
+      -0.42005467414855957
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 288,
+    "materials": [
+      "Matte dark webbing"
+    ]
+  },
+  {
+    "name": "Lower central belt medallion",
+    "type": "MESH",
+    "lo": [
+      -0.06321746110916138,
+      -0.13512814044952393,
+      -0.509122908115387
+    ],
+    "hi": [
+      -0.012782540172338486,
+      -0.12018859386444092,
+      -0.4617305397987366
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 96,
+    "materials": [
+      "Dark anodized outlines"
+    ]
+  },
+  {
+    "name": "Lower belt embossed spiral",
+    "type": "CURVE",
+    "lo": [
+      -0.05209077522158623,
+      -0.14381033182144165,
+      -0.4977709650993347
+    ],
+    "hi": [
+      -0.023909222334623337,
+      -0.139910489320755,
+      -0.47308245301246643
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": null,
+    "materials": [
+      "Rich scarlet articulated shell"
+    ]
+  },
+  {
+    "name": "R stepped belt angular case 0",
+    "type": "MESH",
+    "lo": [
+      0.10639354586601257,
+      -0.08107052743434906,
+      -0.43444928526878357
+    ],
+    "hi": [
+      0.15902619063854218,
+      -0.04853386431932449,
+      -0.3958977460861206
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 8,
+    "materials": [
+      "V4 satin carbon case"
+    ]
+  },
+  {
+    "name": "R brushed metal inlaid belt upper cap 0",
+    "type": "MESH",
+    "lo": [
+      0.11432549357414246,
+      -0.08749162405729294,
+      -0.41716861724853516
+    ],
+    "hi": [
+      0.14875085651874542,
+      -0.07921966910362244,
+      -0.3977328836917877
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 8,
+    "materials": [
+      "V4 edge bright titanium"
+    ]
+  },
+  {
+    "name": "R belt vivid red marker",
+    "type": "MESH",
+    "lo": [
+      0.13887980580329895,
+      -0.08852340281009674,
+      -0.4231819212436676
+    ],
+    "hi": [
+      0.1453939825296402,
+      -0.0853893831372261,
+      -0.41733622550964355
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 96,
+    "materials": [
+      "V4 red visual status bead"
+    ]
+  },
+  {
+    "name": "R belt side rib",
+    "type": "MESH",
+    "lo": [
+      0.12136861681938171,
+      -0.08670520037412643,
+      -0.4288293123245239
+    ],
+    "hi": [
+      0.1273682862520218,
+      -0.07937298715114594,
+      -0.41512852907180786
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 8,
+    "materials": [
+      "V4 brushed dark steel"
+    ]
+  },
+  {
+    "name": "R belt side rib.001",
+    "type": "MESH",
+    "lo": [
+      0.1303502768278122,
+      -0.08670520037412643,
+      -0.4288293123245239
+    ],
+    "hi": [
+      0.13641613721847534,
+      -0.07937298715114594,
+      -0.41512852907180786
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 8,
+    "materials": [
+      "V4 brushed dark steel"
+    ]
+  },
+  {
+    "name": "R belt side rib.002",
+    "type": "MESH",
+    "lo": [
+      0.13933195173740387,
+      -0.08670520037412643,
+      -0.4288293123245239
+    ],
+    "hi": [
+      0.1454640030860901,
+      -0.07937298715114594,
+      -0.41512852907180786
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 8,
+    "materials": [
+      "V4 brushed dark steel"
+    ]
+  },
+  {
+    "name": "R stepped belt angular case 1",
+    "type": "MESH",
+    "lo": [
+      0.13577024638652802,
+      -0.01874266192317009,
+      -0.4554286003112793
+    ],
+    "hi": [
+      0.1885325014591217,
+      0.01361899171024561,
+      -0.4126429557800293
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 8,
+    "materials": [
+      "V4 satin carbon case"
+    ]
+  },
+  {
+    "name": "R brushed metal inlaid belt upper cap 1",
+    "type": "MESH",
+    "lo": [
+      0.14518921077251434,
+      -0.025706177577376366,
+      -0.4353138506412506
+    ],
+    "hi": [
+      0.17836490273475647,
+      -0.01755748875439167,
+      -0.4166097939014435
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 8,
+    "materials": [
+      "V4 edge bright titanium"
+    ]
+  },
+  {
+    "name": "R belt vivid red marker.001",
+    "type": "MESH",
+    "lo": [
+      0.16971856355667114,
+      -0.026268986985087395,
+      -0.4422449469566345
+    ],
+    "hi": [
+      0.17547018826007843,
+      -0.0231985654681921,
+      -0.4360370635986328
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 96,
+    "materials": [
+      "V4 red visual status bead"
+    ]
+  },
+  {
+    "name": "R belt side rib.003",
+    "type": "MESH",
+    "lo": [
+      0.15150490403175354,
+      -0.02436661534011364,
+      -0.44837141036987305
+    ],
+    "hi": [
+      0.15756355226039886,
+      -0.01719432882964611,
+      -0.4338425099849701
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 8,
+    "materials": [
+      "V4 brushed dark steel"
+    ]
+  },
+  {
+    "name": "R belt side rib.004",
+    "type": "MESH",
+    "lo": [
+      0.16093239188194275,
+      -0.024335689842700958,
+      -0.44837141036987305
+    ],
+    "hi": [
+      0.16662482917308807,
+      -0.017178941518068314,
+      -0.4338425099849701
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 8,
+    "materials": [
+      "V4 brushed dark steel"
+    ]
+  },
+  {
+    "name": "R belt side rib.005",
+    "type": "MESH",
+    "lo": [
+      0.17003822326660156,
+      -0.024277381598949432,
+      -0.44837141036987305
+    ],
+    "hi": [
+      0.17534193396568298,
+      -0.017151039093732834,
+      -0.4338425099849701
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 8,
+    "materials": [
+      "V4 brushed dark steel"
+    ]
+  },
+  {
+    "name": "R stepped belt angular case 2",
+    "type": "MESH",
+    "lo": [
+      0.09497898817062378,
+      -0.11311716586351395,
+      -0.4876803159713745
+    ],
+    "hi": [
+      0.15290197730064392,
+      -0.07991139590740204,
+      -0.43766215443611145
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 8,
+    "materials": [
+      "V4 satin carbon case"
+    ]
+  },
+  {
+    "name": "R brushed metal inlaid belt upper cap 2",
+    "type": "MESH",
+    "lo": [
+      0.10590752959251404,
+      -0.11989761888980865,
+      -0.4641944468021393
+    ],
+    "hi": [
+      0.14168421924114227,
+      -0.11133582890033722,
+      -0.44398513436317444
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 8,
+    "materials": [
+      "V4 edge bright titanium"
+    ]
+  },
+  {
+    "name": "R belt vivid red marker.002",
+    "type": "MESH",
+    "lo": [
+      0.13010229170322418,
+      -0.12069608271121979,
+      -0.47161540389060974
+    ],
+    "hi": [
+      0.13679254055023193,
+      -0.11752673238515854,
+      -0.4652964174747467
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 96,
+    "materials": [
+      "V4 red visual status bead"
+    ]
+  },
+  {
+    "name": "R belt side rib.006",
+    "type": "MESH",
+    "lo": [
+      0.11209948360919952,
+      -0.118764728307724,
+      -0.47779035568237305
+    ],
+    "hi": [
+      0.1178734228014946,
+      -0.11136976629495621,
+      -0.4629802107810974
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 8,
+    "materials": [
+      "V4 brushed dark steel"
+    ]
+  },
+  {
+    "name": "R belt side rib.007",
+    "type": "MESH",
+    "lo": [
+      0.12131167948246002,
+      -0.118764728307724,
+      -0.47779035568237305
+    ],
+    "hi": [
+      0.12712937593460083,
+      -0.11136976629495621,
+      -0.4629802107810974
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 8,
+    "materials": [
+      "V4 brushed dark steel"
+    ]
+  },
+  {
+    "name": "R belt side rib.008",
+    "type": "MESH",
+    "lo": [
+      0.13052387535572052,
+      -0.118764728307724,
+      -0.47779035568237305
+    ],
+    "hi": [
+      0.13638533651828766,
+      -0.11136976629495621,
+      -0.4629802107810974
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 8,
+    "materials": [
+      "V4 brushed dark steel"
+    ]
+  },
+  {
+    "name": "L stepped belt angular case 0",
+    "type": "MESH",
+    "lo": [
+      -0.15863335132598877,
+      -0.08167769759893417,
+      -0.4344182014465332
+    ],
+    "hi": [
+      -0.10599250346422195,
+      -0.0491354875266552,
+      -0.39586278796195984
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 8,
+    "materials": [
+      "V4 satin carbon case"
+    ]
+  },
+  {
+    "name": "L brushed metal inlaid belt upper cap 0",
+    "type": "MESH",
+    "lo": [
+      -0.14835043251514435,
+      -0.08809252083301544,
+      -0.41713547706604004
+    ],
+    "hi": [
+      -0.11392614990472794,
+      -0.07981853187084198,
+      -0.39769914746284485
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 8,
+    "materials": [
+      "V4 edge bright titanium"
+    ]
+  },
+  {
+    "name": "L belt vivid red marker",
+    "type": "MESH",
+    "lo": [
+      -0.1449880301952362,
+      -0.08912764489650726,
+      -0.42314839363098145
+    ],
+    "hi": [
+      -0.1384739875793457,
+      -0.08599293231964111,
+      -0.4173027276992798
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 96,
+    "materials": [
+      "V4 red visual status bead"
+    ]
+  },
+  {
+    "name": "L belt side rib",
+    "type": "MESH",
+    "lo": [
+      -0.14505566656589508,
+      -0.08731072396039963,
+      -0.42879578471183777
+    ],
+    "hi": [
+      -0.1389271467924118,
+      -0.07997667789459229,
+      -0.4150950014591217
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 8,
+    "materials": [
+      "V4 brushed dark steel"
+    ]
+  },
+  {
+    "name": "L belt side rib.001",
+    "type": "MESH",
+    "lo": [
+      -0.1360080987215042,
+      -0.08731072396039963,
+      -0.42879578471183777
+    ],
+    "hi": [
+      -0.12994572520256042,
+      -0.07997667789459229,
+      -0.4150950014591217
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 8,
+    "materials": [
+      "V4 brushed dark steel"
+    ]
+  },
+  {
+    "name": "L belt side rib.002",
+    "type": "MESH",
+    "lo": [
+      -0.12696053087711334,
+      -0.08731072396039963,
+      -0.42879578471183777
+    ],
+    "hi": [
+      -0.12096431851387024,
+      -0.07997667789459229,
+      -0.4150950014591217
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 8,
+    "materials": [
+      "V4 brushed dark steel"
+    ]
+  },
+  {
+    "name": "L stepped belt angular case 1",
+    "type": "MESH",
+    "lo": [
+      -0.1885324865579605,
+      -0.018742647022008896,
+      -0.4554285705089569
+    ],
+    "hi": [
+      -0.13577023148536682,
+      0.013619008474051952,
+      -0.4126429259777069
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 8,
+    "materials": [
+      "V4 satin carbon case"
+    ]
+  },
+  {
+    "name": "L brushed metal inlaid belt upper cap 1",
+    "type": "MESH",
+    "lo": [
+      -0.17836488783359528,
+      -0.025706162676215172,
+      -0.4353138208389282
+    ],
+    "hi": [
+      -0.14518918097019196,
+      -0.017557473853230476,
+      -0.4166097640991211
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 8,
+    "materials": [
+      "V4 edge bright titanium"
+    ]
+  },
+  {
+    "name": "L belt vivid red marker.001",
+    "type": "MESH",
+    "lo": [
+      -0.17547017335891724,
+      -0.026268942281603813,
+      -0.44224491715431213
+    ],
+    "hi": [
+      -0.16971854865550995,
+      -0.02319858781993389,
+      -0.4360370337963104
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 96,
+    "materials": [
+      "V4 red visual status bead"
+    ]
+  },
+  {
+    "name": "L belt side rib.003",
+    "type": "MESH",
+    "lo": [
+      -0.1753419190645218,
+      -0.02427736669778824,
+      -0.44837138056755066
+    ],
+    "hi": [
+      -0.17003820836544037,
+      -0.01715102232992649,
+      -0.4338424801826477
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 8,
+    "materials": [
+      "V4 brushed dark steel"
+    ]
+  },
+  {
+    "name": "L belt side rib.004",
+    "type": "MESH",
+    "lo": [
+      -0.16662481427192688,
+      -0.024335674941539764,
+      -0.44837138056755066
+    ],
+    "hi": [
+      -0.16093237698078156,
+      -0.01717892661690712,
+      -0.4338424801826477
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 8,
+    "materials": [
+      "V4 brushed dark steel"
+    ]
+  },
+  {
+    "name": "L belt side rib.005",
+    "type": "MESH",
+    "lo": [
+      -0.15756353735923767,
+      -0.024366600438952446,
+      -0.44837138056755066
+    ],
+    "hi": [
+      -0.15150488913059235,
+      -0.017194313928484917,
+      -0.4338424801826477
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 8,
+    "materials": [
+      "V4 brushed dark steel"
+    ]
+  },
+  {
+    "name": "L stepped belt angular case 2",
+    "type": "MESH",
+    "lo": [
+      -0.15290199220180511,
+      -0.11311715096235275,
+      -0.4876803159713745
+    ],
+    "hi": [
+      -0.09497900307178497,
+      -0.07991138100624084,
+      -0.43766215443611145
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 8,
+    "materials": [
+      "V4 satin carbon case"
+    ]
+  },
+  {
+    "name": "L brushed metal inlaid belt upper cap 2",
+    "type": "MESH",
+    "lo": [
+      -0.14168423414230347,
+      -0.11989760398864746,
+      -0.4641944468021393
+    ],
+    "hi": [
+      -0.10590754449367523,
+      -0.11133581399917603,
+      -0.44398513436317444
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 8,
+    "materials": [
+      "V4 edge bright titanium"
+    ]
+  },
+  {
+    "name": "L belt vivid red marker.002",
+    "type": "MESH",
+    "lo": [
+      -0.13679255545139313,
+      -0.1206960678100586,
+      -0.47161540389060974
+    ],
+    "hi": [
+      -0.13010230660438538,
+      -0.11752671748399734,
+      -0.4652964174747467
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 96,
+    "materials": [
+      "V4 red visual status bead"
+    ]
+  },
+  {
+    "name": "L belt side rib.006",
+    "type": "MESH",
+    "lo": [
+      -0.13638535141944885,
+      -0.1187647134065628,
+      -0.47779035568237305
+    ],
+    "hi": [
+      -0.1305238902568817,
+      -0.11136975139379501,
+      -0.4629802107810974
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 8,
+    "materials": [
+      "V4 brushed dark steel"
+    ]
+  },
+  {
+    "name": "L belt side rib.007",
+    "type": "MESH",
+    "lo": [
+      -0.12712939083576202,
+      -0.1187647134065628,
+      -0.47779035568237305
+    ],
+    "hi": [
+      -0.12131169438362122,
+      -0.11136975139379501,
+      -0.4629802107810974
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 8,
+    "materials": [
+      "V4 brushed dark steel"
+    ]
+  },
+  {
+    "name": "L belt side rib.008",
+    "type": "MESH",
+    "lo": [
+      -0.1178734302520752,
+      -0.1187647134065628,
+      -0.47779035568237305
+    ],
+    "hi": [
+      -0.11209949105978012,
+      -0.11136975139379501,
+      -0.4629802107810974
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 8,
+    "materials": [
+      "V4 brushed dark steel"
+    ]
+  },
+  {
+    "name": "R rear hip curved case",
+    "type": "MESH",
+    "lo": [
+      0.11663910001516342,
+      0.029946640133857727,
+      -0.46948227286338806
+    ],
+    "hi": [
+      0.17065754532814026,
+      0.06191432476043701,
+      -0.3967631161212921
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 8,
+    "materials": [
+      "V8 black hard-surface rear panel"
+    ]
+  },
+  {
+    "name": "R hip case silver outward band",
+    "type": "MESH",
+    "lo": [
+      0.13435184955596924,
+      0.05677201971411705,
+      -0.45871514081954956
+    ],
+    "hi": [
+      0.15304411947727203,
+      0.06470712274312973,
+      -0.40171313285827637
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 8,
+    "materials": [
+      "V8 brushed satin silver rear details"
+    ]
+  },
+  {
+    "name": "R hip case red detail",
+    "type": "MESH",
+    "lo": [
+      0.1517256647348404,
+      0.06031908094882965,
+      -0.45576217770576477
+    ],
+    "hi": [
+      0.15933309495449066,
+      0.06564467400312424,
+      -0.4395695924758911
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 8,
+    "materials": [
+      "V8 rich crimson lacquer shell"
+    ]
+  },
+  {
+    "name": "R rear hip case inset screw",
+    "type": "MESH",
+    "lo": [
+      0.12539003789424896,
+      0.06336650997400284,
+      -0.4130496680736542
+    ],
+    "hi": [
+      0.13085131347179413,
+      0.06693332642316818,
+      -0.4081173837184906
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 128,
+    "materials": [
+      "V8 brushed satin silver rear details"
+    ]
+  },
+  {
+    "name": "R rear hip case inset screw.001",
+    "type": "MESH",
+    "lo": [
+      0.1505729854106903,
+      0.0634608343243599,
+      -0.4130496680736542
+    ],
+    "hi": [
+      0.15591999888420105,
+      0.06702543050050735,
+      -0.4081173837184906
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 128,
+    "materials": [
+      "V8 brushed satin silver rear details"
+    ]
+  },
+  {
+    "name": "L rear hip curved case",
+    "type": "MESH",
+    "lo": [
+      -0.17065753042697906,
+      0.029946554452180862,
+      -0.4694822430610657
+    ],
+    "hi": [
+      -0.11663910001516342,
+      0.061914242804050446,
+      -0.3967630863189697
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 8,
+    "materials": [
+      "V8 black hard-surface rear panel"
+    ]
+  },
+  {
+    "name": "L hip case silver outward band",
+    "type": "MESH",
+    "lo": [
+      -0.15304413437843323,
+      0.056771934032440186,
+      -0.4587151110172272
+    ],
+    "hi": [
+      -0.13435186445713043,
+      0.06470704078674316,
+      -0.401713103055954
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 8,
+    "materials": [
+      "V8 brushed satin silver rear details"
+    ]
+  },
+  {
+    "name": "L hip case red detail",
+    "type": "MESH",
+    "lo": [
+      -0.15933310985565186,
+      0.06031899154186249,
+      -0.4557621479034424
+    ],
+    "hi": [
+      -0.1517256647348404,
+      0.06564458459615707,
+      -0.4395695626735687
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 8,
+    "materials": [
+      "V8 rich crimson lacquer shell"
+    ]
+  },
+  {
+    "name": "L rear hip case inset screw",
+    "type": "MESH",
+    "lo": [
+      -0.15698719024658203,
+      0.06348022073507309,
+      -0.4130496382713318
+    ],
+    "hi": [
+      -0.15165172517299652,
+      0.06704435497522354,
+      -0.4081173539161682
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 128,
+    "materials": [
+      "V8 brushed satin silver rear details"
+    ]
+  },
+  {
+    "name": "L rear hip case inset screw.001",
+    "type": "MESH",
+    "lo": [
+      -0.13184183835983276,
+      0.06336642801761627,
+      -0.4130496382713318
+    ],
+    "hi": [
+      -0.1263803392648697,
+      0.06693324446678162,
+      -0.4081173539161682
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 128,
+    "materials": [
+      "V8 brushed satin silver rear details"
+    ]
+  },
+  {
+    "name": "Rear waist central black carrier",
+    "type": "MESH",
+    "lo": [
+      -0.03129735589027405,
+      0.08368740975856781,
+      -0.45304882526397705
+    ],
+    "hi": [
+      0.03180637210607529,
+      0.10571727901697159,
+      -0.41444897651672363
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 8,
+    "materials": [
+      "V8 black hard-surface rear panel"
+    ]
+  },
+  {
+    "name": "R layered belt decorative small port 0",
+    "type": "MESH",
+    "lo": [
+      0.06098140776157379,
+      -0.11659524589776993,
+      -0.4171161949634552
+    ],
+    "hi": [
+      0.08718745410442352,
+      -0.10321088135242462,
+      -0.3935369551181793
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 8,
+    "materials": [
+      "V9 dark graphite armored casing"
+    ]
+  },
+  {
+    "name": "R belt upper red recess 0",
+    "type": "MESH",
+    "lo": [
+      0.07058640569448471,
+      -0.11936728656291962,
+      -0.4084147810935974
+    ],
+    "hi": [
+      0.07743993401527405,
+      -0.1162429228425026,
+      -0.402203768491745
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 96,
+    "materials": [
+      "V9 red decorative status light"
+    ]
+  },
+  {
+    "name": "R layered belt decorative small port 1",
+    "type": "MESH",
+    "lo": [
+      0.1068529337644577,
+      -0.08011829853057861,
+      -0.4299478530883789
+    ],
+    "hi": [
+      0.13374577462673187,
+      -0.06672210991382599,
+      -0.4062812030315399
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 8,
+    "materials": [
+      "V9 dark graphite armored casing"
+    ]
+  },
+  {
+    "name": "R belt upper red recess 1",
+    "type": "MESH",
+    "lo": [
+      0.11675155162811279,
+      -0.08295878022909164,
+      -0.42119476199150085
+    ],
+    "hi": [
+      0.12365252524614334,
+      -0.07982946932315826,
+      -0.41498374938964844
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 96,
+    "materials": [
+      "V9 red decorative status light"
+    ]
+  },
+  {
+    "name": "L layered belt decorative small port 0",
+    "type": "MESH",
+    "lo": [
+      -0.08718744665384293,
+      -0.1165953055024147,
+      -0.4171161651611328
+    ],
+    "hi": [
+      -0.060981400310993195,
+      -0.1032109409570694,
+      -0.3935369551181793
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 8,
+    "materials": [
+      "V9 dark graphite armored casing"
+    ]
+  },
+  {
+    "name": "L belt upper red recess 0",
+    "type": "MESH",
+    "lo": [
+      -0.07743991166353226,
+      -0.11936734616756439,
+      -0.4084147810935974
+    ],
+    "hi": [
+      -0.07058639079332352,
+      -0.11624298244714737,
+      -0.4022037386894226
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 96,
+    "materials": [
+      "V9 red decorative status light"
+    ]
+  },
+  {
+    "name": "L layered belt decorative small port 1",
+    "type": "MESH",
+    "lo": [
+      -0.13374574482440948,
+      -0.08011826127767563,
+      -0.4299478232860565
+    ],
+    "hi": [
+      -0.10685291141271591,
+      -0.066722072660923,
+      -0.40628117322921753
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 8,
+    "materials": [
+      "V9 dark graphite armored casing"
+    ]
+  },
+  {
+    "name": "L belt upper red recess 1",
+    "type": "MESH",
+    "lo": [
+      -0.12365249544382095,
+      -0.08295873552560806,
+      -0.42119476199150085
+    ],
+    "hi": [
+      -0.11675151437520981,
+      -0.07982942461967468,
+      -0.41498374938964844
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 96,
+    "materials": [
+      "V9 red decorative status light"
+    ]
+  },
+  {
+    "name": "V24 independent dark angled front waist panel",
+    "type": "MESH",
+    "lo": [
+      -0.07308690249919891,
+      -0.11575588583946228,
+      -0.5922539234161377
+    ],
+    "hi": [
+      0.07308579981327057,
+      -0.07590769231319427,
+      -0.4556654393672943
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 150,
+    "materials": [
+      "V24 dark panel weave"
+    ]
+  },
+  {
+    "name": "R V29 curved independent decorative waist pouch | base",
+    "type": "MESH",
+    "lo": [
+      0.07414036989212036,
+      -0.09594555199146271,
+      -0.4731075167655945
+    ],
+    "hi": [
+      0.1585833579301834,
+      -0.048918548971414566,
+      -0.3923640251159668
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 144,
+    "materials": [
+      "charcoal polymer"
+    ]
+  },
+  {
+    "name": "R V29 curved independent decorative waist pouch | raised_cap",
+    "type": "MESH",
+    "lo": [
+      0.0816236287355423,
+      -0.10235347598791122,
+      -0.46863308548927307
+    ],
+    "hi": [
+      0.15991297364234924,
+      -0.06344626098871231,
+      -0.39371758699417114
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 136,
+    "materials": [
+      "black polished composite"
+    ]
+  },
+  {
+    "name": "R V29 curved independent decorative waist pouch | edge_l",
+    "type": "MESH",
+    "lo": [
+      0.08429137617349625,
+      -0.1019647940993309,
+      -0.4411792457103729
+    ],
+    "hi": [
+      0.11795108765363693,
+      -0.08273842185735703,
+      -0.3993929922580719
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 468,
+    "materials": [
+      "dark satin silver"
+    ]
+  },
+  {
+    "name": "R V29 curved independent decorative waist pouch | edge_r",
+    "type": "MESH",
+    "lo": [
+      0.12280122190713882,
+      -0.09004625678062439,
+      -0.46687978506088257
+    ],
+    "hi": [
+      0.1564609259366989,
+      -0.07081988453865051,
+      -0.42509350180625916
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 468,
+    "materials": [
+      "dark satin silver"
+    ]
+  },
+  {
+    "name": "R V29 curved independent decorative waist pouch | upper_metal_c",
+    "type": "MESH",
+    "lo": [
+      0.11294674873352051,
+      -0.09345630556344986,
+      -0.43116629123687744
+    ],
+    "hi": [
+      0.15058909356594086,
+      -0.07604158669710159,
+      -0.4015566110610962
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 120,
+    "materials": [
+      "brushed silver.002"
+    ]
+  },
+  {
+    "name": "R V29 curved independent decorative waist pouch | upper_dark_sl",
+    "type": "MESH",
+    "lo": [
+      0.12045548111200333,
+      -0.09278397262096405,
+      -0.42536550760269165
+    ],
+    "hi": [
+      0.14536279439926147,
+      -0.08313588052988052,
+      -0.40696942806243896
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 72,
+    "materials": [
+      "black steel.006"
+    ]
+  },
+  {
+    "name": "R V29 curved independent decorative waist pouch | round_decorat",
+    "type": "MESH",
+    "lo": [
+      0.09977302700281143,
+      -0.09927543252706528,
+      -0.4441163241863251
+    ],
+    "hi": [
+      0.12624497711658478,
+      -0.08672624081373215,
+      -0.4168662428855896
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 960,
+    "materials": [
+      "dark steel.034"
+    ]
+  },
+  {
+    "name": "R V29 curved independent decorative waist pouch | small_enamel_",
+    "type": "MESH",
+    "lo": [
+      0.1022077277302742,
+      -0.1001351997256279,
+      -0.4422965943813324
+    ],
+    "hi": [
+      0.1251932680606842,
+      -0.08973436802625656,
+      -0.41845086216926575
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 4608,
+    "materials": [
+      "crimson coat"
+    ]
+  },
+  {
+    "name": "R V29 curved independent decorative waist pouch | inner_lacquer",
+    "type": "MESH",
+    "lo": [
+      0.10678048431873322,
+      -0.09837204217910767,
+      -0.4374387562274933
+    ],
+    "hi": [
+      0.12062050402164459,
+      -0.09149753302335739,
+      -0.42330867052078247
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 256,
+    "materials": [
+      "dark ruby"
+    ]
+  },
+  {
+    "name": "R V29 curved independent decorative waist pouch | small_inset_s",
+    "type": "MESH",
+    "lo": [
+      0.12240191549062729,
+      -0.09185151755809784,
+      -0.450768381357193
+    ],
+    "hi": [
+      0.1385120004415512,
+      -0.0834573432803154,
+      -0.43625497817993164
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 72,
+    "materials": [
+      "satin steel"
+    ]
+  },
+  {
+    "name": "R V29 curved independent decorative waist pouch | small_red_dot",
+    "type": "MESH",
+    "lo": [
+      0.12454792857170105,
+      -0.09074210375547409,
+      -0.4549930989742279
+    ],
+    "hi": [
+      0.13039077818393707,
+      -0.08742931485176086,
+      -0.4491806626319885
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 192,
+    "materials": [
+      "small red glass decor"
+    ]
+  },
+  {
+    "name": "L V29 curved independent decorative waist pouch | base",
+    "type": "MESH",
+    "lo": [
+      -0.15710265934467316,
+      -0.09801546484231949,
+      -0.47856780886650085
+    ],
+    "hi": [
+      -0.07507440447807312,
+      -0.05079176276922226,
+      -0.400577574968338
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 144,
+    "materials": [
+      "charcoal polymer.001"
+    ]
+  },
+  {
+    "name": "L V29 curved independent decorative waist pouch | raised_cap",
+    "type": "MESH",
+    "lo": [
+      -0.15860825777053833,
+      -0.10423707216978073,
+      -0.4743036925792694
+    ],
+    "hi": [
+      -0.08247273415327072,
+      -0.06473377346992493,
+      -0.4021992087364197
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 136,
+    "materials": [
+      "black polished composite.001"
+    ]
+  },
+  {
+    "name": "L V29 curved independent decorative waist pouch | edge_l",
+    "type": "MESH",
+    "lo": [
+      -0.15534432232379913,
+      -0.08989732712507248,
+      -0.47285696864128113
+    ],
+    "hi": [
+      -0.12382590770721436,
+      -0.07164624333381653,
+      -0.42993009090423584
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 468,
+    "materials": [
+      "V51 selective subdued dark satin silver.002"
+    ]
+  },
+  {
+    "name": "L V29 curved independent decorative waist pouch | edge_r",
+    "type": "MESH",
+    "lo": [
+      -0.11683591455221176,
+      -0.10394857078790665,
+      -0.45096325874328613
+    ],
+    "hi": [
+      -0.08531749993562698,
+      -0.0856974869966507,
+      -0.40803638100624084
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 468,
+    "materials": [
+      "V51 selective subdued dark satin silver.001"
+    ]
+  },
+  {
+    "name": "L V29 curved independent decorative waist pouch | upper_metal_c",
+    "type": "MESH",
+    "lo": [
+      -0.14950723946094513,
+      -0.09593874216079712,
+      -0.4358396828174591
+    ],
+    "hi": [
+      -0.1120944693684578,
+      -0.0774470642209053,
+      -0.4091320335865021
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 120,
+    "materials": [
+      "V51 selective subdued brushed silver.004"
+    ]
+  },
+  {
+    "name": "L V29 curved independent decorative waist pouch | upper_dark_sl",
+    "type": "MESH",
+    "lo": [
+      -0.14444629848003387,
+      -0.09510737657546997,
+      -0.4304303824901581
+    ],
+    "hi": [
+      -0.11950854957103729,
+      -0.08445310592651367,
+      -0.41433823108673096
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 72,
+    "materials": [
+      "black steel.007"
+    ]
+  },
+  {
+    "name": "L V29 curved independent decorative waist pouch | round_decorat",
+    "type": "MESH",
+    "lo": [
+      -0.14030706882476807,
+      -0.09555207937955856,
+      -0.4604276418685913
+    ],
+    "hi": [
+      -0.11478524655103683,
+      -0.08294909447431564,
+      -0.4337213337421417
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 960,
+    "materials": [
+      "dark steel.035"
+    ]
+  },
+  {
+    "name": "L V29 curved independent decorative waist pouch | small_enamel_",
+    "type": "MESH",
+    "lo": [
+      -0.13932980597019196,
+      -0.09634712338447571,
+      -0.4587061107158661
+    ],
+    "hi": [
+      -0.11718204617500305,
+      -0.08587469160556793,
+      -0.4353187084197998
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 4608,
+    "materials": [
+      "V51 selective subdued crimson coat.002"
+    ]
+  },
+  {
+    "name": "L V29 curved independent decorative waist pouch | inner_lacquer",
+    "type": "MESH",
+    "lo": [
+      -0.13493160903453827,
+      -0.0945543497800827,
+      -0.45393091440200806
+    ],
+    "hi": [
+      -0.12158024311065674,
+      -0.08766746520996094,
+      -0.44009390473365784
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 256,
+    "materials": [
+      "V51 selective subdued dark ruby.002"
+    ]
+  },
+  {
+    "name": "L V29 curved independent decorative waist pouch | small_inset_s",
+    "type": "MESH",
+    "lo": [
+      -0.11684861779212952,
+      -0.10039479285478592,
+      -0.44462794065475464
+    ],
+    "hi": [
+      -0.10107941925525665,
+      -0.09181766211986542,
+      -0.43087825179100037
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 72,
+    "materials": [
+      "V51 selective subdued satin steel.002"
+    ]
+  },
+  {
+    "name": "L V29 curved independent decorative waist pouch | small_red_dot",
+    "type": "MESH",
+    "lo": [
+      -0.10579171031713486,
+      -0.10016679763793945,
+      -0.44741207361221313
+    ],
+    "hi": [
+      -0.10014455765485764,
+      -0.09686940163373947,
+      -0.44173479080200195
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 192,
+    "materials": [
+      "V51 selective subdued small red glass decor.002"
+    ]
+  },
+  {
+    "name": "V108 left belt fine actual silver decorative bead",
+    "type": "CURVE",
+    "lo": [
+      -0.06363224238157272,
+      -0.12698116898536682,
+      -0.4405499994754791
+    ],
+    "hi": [
+      -0.016986215487122536,
+      -0.11342564970254898,
+      -0.43745002150535583
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": null,
+    "materials": [
+      "V108 narrow warm brushed waist edge"
+    ]
+  },
+  {
+    "name": "V137 independent Bob rear waist cosmetic clasp | base",
+    "type": "MESH",
+    "lo": [
+      -0.0327448733150959,
+      0.10732211917638779,
+      -0.45318281650543213
+    ],
+    "hi": [
+      0.033255141228437424,
+      0.11132211983203888,
+      -0.4171828031539917
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 124,
+    "materials": [
+      "charcoal rounded decorative backing"
+    ]
+  },
+  {
+    "name": "V137 independent Bob rear waist cosmetic clasp | silver_frame",
+    "type": "MESH",
+    "lo": [
+      -0.029744872823357582,
+      0.11112211644649506,
+      -0.45018282532691956
+    ],
+    "hi": [
+      0.030255140736699104,
+      0.11432212591171265,
+      -0.4201827943325043
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 96,
+    "materials": [
+      "brushed satin silver cosmetic surround"
+    ]
+  },
+  {
+    "name": "V137 independent Bob rear waist cosmetic clasp | dark_inlay",
+    "type": "MESH",
+    "lo": [
+      -0.023744871839880943,
+      0.11412212252616882,
+      -0.44618281722068787
+    ],
+    "hi": [
+      0.024255139753222466,
+      0.11542212218046188,
+      -0.4261828064918518
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 80,
+    "materials": [
+      "graphite inner decorative rim"
+    ]
+  },
+  {
+    "name": "V137 independent Bob rear waist cosmetic clasp | center_plate",
+    "type": "MESH",
+    "lo": [
+      -0.01974487118422985,
+      0.11532212048768997,
+      -0.4431828260421753
+    ],
+    "hi": [
+      0.020255139097571373,
+      0.11682212352752686,
+      -0.4291827976703644
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 80,
+    "materials": [
+      "light satin silver visual plate"
+    ]
+  },
+  {
+    "name": "V137 independent Bob rear waist cosmetic clasp | upper_dark_bar",
+    "type": "MESH",
+    "lo": [
+      -0.020244872197508812,
+      0.11457211524248123,
+      -0.42568281292915344
+    ],
+    "hi": [
+      0.020755140110850334,
+      0.11647211760282516,
+      -0.42268282175064087
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 72,
+    "materials": [
+      "dark decorative bridge"
+    ]
+  },
+  {
+    "name": "V137 independent Bob rear waist cosmetic clasp | lower_catchlig",
+    "type": "MESH",
+    "lo": [
+      -0.017244869843125343,
+      0.114372119307518,
+      -0.4484328031539917
+    ],
+    "hi": [
+      0.017755137756466866,
+      0.11507212370634079,
+      -0.4469328224658966
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 72,
+    "materials": [
+      "light silver bevel"
+    ]
+  },
+  {
+    "name": "V137 independent Bob rear waist cosmetic clasp | left_dot",
+    "type": "MESH",
+    "lo": [
+      0.02460514008998871,
+      0.11417211592197418,
+      -0.4348328113555908
+    ],
+    "hi": [
+      0.027905141934752464,
+      0.11487212032079697,
+      -0.4315328001976013
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 256,
+    "materials": [
+      "small dark ornamental dot"
+    ]
+  },
+  {
+    "name": "V137 independent Bob rear waist cosmetic clasp | right_dot",
+    "type": "MESH",
+    "lo": [
+      -0.027394874021410942,
+      0.11417211592197418,
+      -0.4348328113555908
+    ],
+    "hi": [
+      -0.024094872176647186,
+      0.11487212032079697,
+      -0.4315328001976013
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ],
+    "verts": 256,
+    "materials": [
+      "small dark ornamental dot"
+    ]
+  },
+  {
+    "name": "L medium silver rear shoulder cable",
+    "type": "CURVE",
+    "lo": [
+      -0.14928629994392395,
+      0.08143914490938187,
+      -0.31453555822372437
+    ],
+    "hi": [
+      -0.03825313597917557,
+      0.11755459010601044,
+      -0.04604276269674301
+    ],
+    "collections": [
+      "07 Left shoulder, sleeve & elbow ornament"
+    ],
+    "verts": null,
+    "materials": [
+      "V8 brushed satin silver rear details"
+    ]
+  },
+  {
+    "name": "L fine rear shoulder red boundary",
+    "type": "CURVE",
+    "lo": [
+      -0.18008683621883392,
+      0.07594650983810425,
+      -0.09542178362607956
+    ],
+    "hi": [
+      -0.13210128247737885,
+      0.09679411351680756,
+      -0.046966079622507095
+    ],
+    "collections": [
+      "07 Left shoulder, sleeve & elbow ornament"
+    ],
+    "verts": null,
+    "materials": [
+      "V9 polished silver highlights"
+    ]
+  },
+  {
+    "name": "L V44 silver upper shoulder curved sweep",
+    "type": "CURVE",
+    "lo": [
+      -0.237720787525177,
+      -0.08272421360015869,
+      -0.23277974128723145
+    ],
+    "hi": [
+      -0.1823207139968872,
+      -0.014072831720113754,
+      -0.02985648810863495
+    ],
+    "collections": [
+      "07 Left shoulder, sleeve & elbow ornament"
+    ],
+    "verts": null,
+    "materials": [
+      "V44 satin flexible silver ornamental cable"
+    ]
+  },
+  {
+    "name": "L V46 arched asymmetric layered shoulder | upper_scarlet_sculpt",
+    "type": "MESH",
+    "lo": [
+      -0.24078455567359924,
+      -0.05820523202419281,
+      -0.08529117703437805
+    ],
+    "hi": [
+      -0.13533829152584076,
+      0.08533766865730286,
+      0.012304786592721939
+    ],
+    "collections": [
+      "07 Left shoulder, sleeve & elbow ornament"
+    ],
+    "verts": 719,
+    "materials": [
+      "deep scarlet lacquer.001"
+    ]
+  },
+  {
+    "name": "L V46 arched asymmetric layered shoulder | outer_end_border",
+    "type": "MESH",
+    "lo": [
+      -0.2404182106256485,
+      -0.022337710484862328,
+      -0.08420752733945847
+    ],
+    "hi": [
+      -0.23780566453933716,
+      0.04633772373199463,
+      -0.0686166062951088
+    ],
+    "collections": [
+      "07 Left shoulder, sleeve & elbow ornament"
+    ],
+    "verts": 564,
+    "materials": [
+      "satin bright metal.001"
+    ]
+  },
+  {
+    "name": "L V46 arched asymmetric layered shoulder | inner_end_border",
+    "type": "MESH",
+    "lo": [
+      -0.15304651856422424,
+      -0.03173532336950302,
+      -0.024596858769655228
+    ],
+    "hi": [
+      -0.13584786653518677,
+      0.08530577272176743,
+      0.013468708842992783
+    ],
+    "collections": [
+      "07 Left shoulder, sleeve & elbow ornament"
+    ],
+    "verts": 564,
+    "materials": [
+      "dark metal.005"
+    ]
+  },
+  {
+    "name": "L V46 arched asymmetric layered shoulder | lower_dark_laminate",
+    "type": "MESH",
+    "lo": [
+      -0.23558925092220306,
+      -0.05087778717279434,
+      -0.09418968111276627
+    ],
+    "hi": [
+      -0.14450255036354065,
+      0.0758010745048523,
+      -0.00033168867230415344
+    ],
+    "collections": [
+      "07 Left shoulder, sleeve & elbow ornament"
+    ],
+    "verts": 528,
+    "materials": [
+      "dark composite.007"
+    ]
+  },
+  {
+    "name": "L V46 arched asymmetric layered shoulder | red_lower_front_lame",
+    "type": "MESH",
+    "lo": [
+      -0.23463456332683563,
+      -0.05036348104476929,
+      -0.09208060801029205
+    ],
+    "hi": [
+      -0.14505331218242645,
+      -0.00925259105861187,
+      -0.025006365031003952
+    ],
+    "collections": [
+      "07 Left shoulder, sleeve & elbow ornament"
+    ],
+    "verts": 168,
+    "materials": [
+      "dark red lacquer.001"
+    ]
+  },
+  {
+    "name": "L V46 arched asymmetric layered shoulder | red_lower_rear_lamel",
+    "type": "MESH",
+    "lo": [
+      -0.23463456332683563,
+      0.033252596855163574,
+      -0.09208060801029205
+    ],
+    "hi": [
+      -0.15688130259513855,
+      0.07562977075576782,
+      -0.005698252469301224
+    ],
+    "collections": [
+      "07 Left shoulder, sleeve & elbow ornament"
+    ],
+    "verts": 168,
+    "materials": [
+      "dark red lacquer.001"
+    ]
+  },
+  {
+    "name": "L V124 smooth continuous front-back shoulder silver trim front",
+    "type": "MESH",
+    "lo": [
+      -0.23382408916950226,
+      -0.05524396523833275,
+      -0.07228817045688629
+    ],
+    "hi": [
+      -0.1424565464258194,
+      -0.026764577254652977,
+      -0.006413578055799007
+    ],
+    "collections": [
+      "07 Left shoulder, sleeve & elbow ornament"
+    ],
+    "verts": 803,
+    "materials": [
+      "V124 continuous warm silver shoulder trim"
+    ]
+  },
+  {
+    "name": "L V124 dark lower shoulder welt front",
+    "type": "CURVE",
+    "lo": [
+      -0.2340133935213089,
+      -0.05676770955324173,
+      -0.07276498526334763
+    ],
+    "hi": [
+      -0.14221546053886414,
+      -0.037290189415216446,
+      -0.011106864549219608
+    ],
+    "collections": [
+      "07 Left shoulder, sleeve & elbow ornament"
+    ],
+    "verts": null,
+    "materials": [
+      "V124 narrow graphite welt"
+    ]
+  },
+  {
+    "name": "L V124 smooth continuous front-back shoulder silver trim back",
+    "type": "MESH",
+    "lo": [
+      -0.23389440774917603,
+      -0.011118939146399498,
+      -0.07243102788925171
+    ],
+    "hi": [
+      -0.14210405945777893,
+      0.10257081687450409,
+      -0.006633649114519358
+    ],
+    "collections": [
+      "07 Left shoulder, sleeve & elbow ornament"
+    ],
+    "verts": 803,
+    "materials": [
+      "V124 continuous warm silver shoulder trim"
+    ]
+  },
+  {
+    "name": "L V124 dark lower shoulder welt back",
+    "type": "CURVE",
+    "lo": [
+      -0.2340051829814911,
+      -0.010267439298331738,
+      -0.07278262078762054
+    ],
+    "hi": [
+      -0.14202381670475006,
+      0.1041918694972992,
+      -0.011119839735329151
+    ],
+    "collections": [
+      "07 Left shoulder, sleeve & elbow ornament"
+    ],
+    "verts": null,
+    "materials": [
+      "V124 narrow graphite welt"
+    ]
+  },
+  {
+    "name": "L V124 smooth silver upper shoulder insert",
+    "type": "MESH",
+    "lo": [
+      -0.18631836771965027,
+      -0.002581622451543808,
+      -0.00022055422596167773
+    ],
+    "hi": [
+      -0.14872503280639648,
+      0.04735720157623291,
+      0.013033399358391762
+    ],
+    "collections": [
+      "07 Left shoulder, sleeve & elbow ornament"
+    ],
+    "verts": 1302,
+    "materials": [
+      "V124 continuous warm silver shoulder trim"
+    ]
+  },
+  {
+    "name": "L V124 graphite top shoulder welt 0",
+    "type": "CURVE",
+    "lo": [
+      -0.18640895187854767,
+      -0.0027145359199494123,
+      0.0047409068793058395
+    ],
+    "hi": [
+      -0.14836759865283966,
+      0.026868445798754692,
+      0.011910726316273212
+    ],
+    "collections": [
+      "07 Left shoulder, sleeve & elbow ornament"
+    ],
+    "verts": null,
+    "materials": [
+      "V124 narrow graphite welt"
+    ]
+  },
+  {
+    "name": "L V124 graphite top shoulder welt -1",
+    "type": "CURVE",
+    "lo": [
+      -0.18640616536140442,
+      0.020009461790323257,
+      0.0008571791113354266
+    ],
+    "hi": [
+      -0.14836587011814117,
+      0.04801376163959503,
+      0.013972350396215916
+    ],
+    "collections": [
+      "07 Left shoulder, sleeve & elbow ornament"
+    ],
+    "verts": null,
+    "materials": [
+      "V124 narrow graphite welt"
+    ]
+  },
+  {
+    "name": "L V156 true shoulder inner silver inlay anterior",
+    "type": "CURVE",
+    "lo": [
+      -0.23110711574554443,
+      -0.03790010139346123,
+      -0.06403008103370667
+    ],
+    "hi": [
+      -0.15558287501335144,
+      -0.031256724148988724,
+      -0.005616514477878809
+    ],
+    "collections": [
+      "07 Left shoulder, sleeve & elbow ornament"
+    ],
+    "verts": null,
+    "materials": [
+      "V156 satin silver fine shoulder inlaid accent"
+    ]
+  },
+  {
+    "name": "L V156 true shoulder inner silver inlay posterior",
+    "type": "CURVE",
+    "lo": [
+      -0.23110751807689667,
+      0.055265992879867554,
+      -0.06403015553951263
+    ],
+    "hi": [
+      -0.15632878243923187,
+      0.07814633101224899,
+      -0.006292873993515968
+    ],
+    "collections": [
+      "07 Left shoulder, sleeve & elbow ornament"
+    ],
+    "verts": null,
+    "materials": [
+      "V156 satin silver fine shoulder inlaid accent"
+    ]
+  },
+  {
+    "name": "L V32 exact-anatomy dorsal scarlet glove plate",
+    "type": "MESH",
+    "lo": [
+      -0.33012688159942627,
+      -0.058542557060718536,
+      -0.6043635010719299
+    ],
+    "hi": [
+      -0.29893866181373596,
+      0.003500008024275303,
+      -0.5563780665397644
+    ],
+    "collections": [
+      "09 Left glove and individual finger panels"
+    ],
+    "verts": 69,
+    "materials": [
+      "V32 real fitted glove red enamel"
+    ]
+  },
+  {
+    "name": "L V101 actually fitted graphite central glove inset",
+    "type": "MESH",
+    "lo": [
+      -0.3294692635536194,
+      -0.04947345703840256,
+      -0.5942145586013794
+    ],
+    "hi": [
+      -0.31461769342422485,
+      -0.01277204416692257,
+      -0.5645669102668762
+    ],
+    "collections": [
+      "09 Left glove and individual finger panels"
+    ],
+    "verts": 513,
+    "materials": [
+      "V101 satin graphite decorative glove insert"
+    ]
+  },
+  {
+    "name": "L diagonal belt metallic clasp",
+    "type": "MESH",
+    "lo": [
+      -0.1770361214876175,
+      -0.07224491983652115,
+      -0.6662935018539429
+    ],
+    "hi": [
+      -0.14282023906707764,
+      -0.06224491819739342,
+      -0.6337715983390808
+    ],
+    "collections": [
+      "10A Left thigh and slanted leg band"
+    ],
+    "verts": 8,
+    "materials": [
+      "V24 dark gray metal inset"
+    ]
+  },
+  {
+    "name": "L diagonal belt clasp bright narrow band",
+    "type": "MESH",
+    "lo": [
+      -0.17229680716991425,
+      -0.07474491745233536,
+      -0.6594880223274231
+    ],
+    "hi": [
+      -0.14754806458950043,
+      -0.07174491137266159,
+      -0.6427447199821472
+    ],
+    "collections": [
+      "10A Left thigh and slanted leg band"
+    ],
+    "verts": 8,
+    "materials": [
+      "V24 satin metallic seam and clasp"
+    ]
+  },
+  {
+    "name": "R medium silver rear shoulder cable",
+    "type": "CURVE",
+    "lo": [
+      0.038253121078014374,
+      0.08143914490938187,
+      -0.31453555822372437
+    ],
+    "hi": [
+      0.14928631484508514,
+      0.11755452305078506,
+      -0.04604272171854973
+    ],
+    "collections": [
+      "07 Right shoulder, sleeve & elbow ornament"
+    ],
+    "verts": null,
+    "materials": [
+      "V8 brushed satin silver rear details"
+    ]
+  },
+  {
+    "name": "R fine rear shoulder red boundary",
+    "type": "CURVE",
+    "lo": [
+      0.1321014016866684,
+      0.07594650983810425,
+      -0.09542156755924225
+    ],
+    "hi": [
+      0.18008682131767273,
+      0.09679410606622696,
+      -0.0469660758972168
+    ],
+    "collections": [
+      "07 Right shoulder, sleeve & elbow ornament"
+    ],
+    "verts": null,
+    "materials": [
+      "V9 polished silver highlights"
+    ]
+  },
+  {
+    "name": "R V44 silver upper shoulder curved sweep",
+    "type": "CURVE",
+    "lo": [
+      0.1815338283777237,
+      -0.08282747119665146,
+      -0.2327801138162613
+    ],
+    "hi": [
+      0.23772194981575012,
+      -0.01406210195273161,
+      -0.03165344521403313
+    ],
+    "collections": [
+      "07 Right shoulder, sleeve & elbow ornament"
+    ],
+    "verts": null,
+    "materials": [
+      "V44 satin flexible silver ornamental cable"
+    ]
+  },
+  {
+    "name": "R V46 arched asymmetric layered shoulder | upper_scarlet_sculpt",
+    "type": "MESH",
+    "lo": [
+      0.13533912599086761,
+      -0.05820523202419281,
+      -0.08529117703437805
+    ],
+    "hi": [
+      0.24078455567359924,
+      0.08523277193307877,
+      0.012304786592721939
+    ],
+    "collections": [
+      "07 Right shoulder, sleeve & elbow ornament"
+    ],
+    "verts": 719,
+    "materials": [
+      "deep scarlet lacquer"
+    ]
+  },
+  {
+    "name": "R V46 arched asymmetric layered shoulder | outer_end_border",
+    "type": "MESH",
+    "lo": [
+      0.23780566453933716,
+      -0.022337710484862328,
+      -0.08420752733945847
+    ],
+    "hi": [
+      0.2404182106256485,
+      0.04633772373199463,
+      -0.0686166062951088
+    ],
+    "collections": [
+      "07 Right shoulder, sleeve & elbow ornament"
+    ],
+    "verts": 564,
+    "materials": [
+      "satin bright metal"
+    ]
+  },
+  {
+    "name": "R V46 arched asymmetric layered shoulder | inner_end_border",
+    "type": "MESH",
+    "lo": [
+      0.13585078716278076,
+      -0.03176238387823105,
+      -0.02458193711936474
+    ],
+    "hi": [
+      0.15306083858013153,
+      0.08521725982427597,
+      0.013468712568283081
+    ],
+    "collections": [
+      "07 Right shoulder, sleeve & elbow ornament"
+    ],
+    "verts": 564,
+    "materials": [
+      "dark metal.004"
+    ]
+  },
+  {
+    "name": "R V46 arched asymmetric layered shoulder | lower_dark_laminate",
+    "type": "MESH",
+    "lo": [
+      0.14451441168785095,
+      -0.05087778717279434,
+      -0.09418968111276627
+    ],
+    "hi": [
+      0.23558925092220306,
+      0.07576513290405273,
+      -0.0003316812217235565
+    ],
+    "collections": [
+      "07 Right shoulder, sleeve & elbow ornament"
+    ],
+    "verts": 528,
+    "materials": [
+      "dark composite.006"
+    ]
+  },
+  {
+    "name": "R V46 arched asymmetric layered shoulder | red_lower_front_lame",
+    "type": "MESH",
+    "lo": [
+      0.14506521821022034,
+      -0.05036348104476929,
+      -0.09208060801029205
+    ],
+    "hi": [
+      0.23463456332683563,
+      -0.00925259105861187,
+      -0.025006365031003952
+    ],
+    "collections": [
+      "07 Right shoulder, sleeve & elbow ornament"
+    ],
+    "verts": 168,
+    "materials": [
+      "dark red lacquer"
+    ]
+  },
+  {
+    "name": "R V46 arched asymmetric layered shoulder | red_lower_rear_lamel",
+    "type": "MESH",
+    "lo": [
+      0.1568896770477295,
+      0.033252596855163574,
+      -0.09208060801029205
+    ],
+    "hi": [
+      0.23463456332683563,
+      0.0755915492773056,
+      -0.005695480853319168
+    ],
+    "collections": [
+      "07 Right shoulder, sleeve & elbow ornament"
+    ],
+    "verts": 168,
+    "materials": [
+      "dark red lacquer"
+    ]
+  },
+  {
+    "name": "R V124 smooth continuous front-back shoulder silver trim front",
+    "type": "MESH",
+    "lo": [
+      0.1424584686756134,
+      -0.05524358153343201,
+      -0.0722905620932579
+    ],
+    "hi": [
+      0.23382414877414703,
+      -0.026772774755954742,
+      -0.006400635931640863
+    ],
+    "collections": [
+      "07 Right shoulder, sleeve & elbow ornament"
+    ],
+    "verts": 803,
+    "materials": [
+      "V124 continuous warm silver shoulder trim"
+    ]
+  },
+  {
+    "name": "R V124 dark lower shoulder welt front",
+    "type": "CURVE",
+    "lo": [
+      0.14221905171871185,
+      -0.056767143309116364,
+      -0.07276470214128494
+    ],
+    "hi": [
+      0.2340133786201477,
+      -0.03728345409035683,
+      -0.011091708205640316
+    ],
+    "collections": [
+      "07 Right shoulder, sleeve & elbow ornament"
+    ],
+    "verts": null,
+    "materials": [
+      "V124 narrow graphite welt"
+    ]
+  },
+  {
+    "name": "R V124 smooth continuous front-back shoulder silver trim back",
+    "type": "MESH",
+    "lo": [
+      0.142104834318161,
+      -0.011177361011505127,
+      -0.0724295973777771
+    ],
+    "hi": [
+      0.23389439284801483,
+      0.10253073275089264,
+      -0.006626159884035587
+    ],
+    "collections": [
+      "07 Right shoulder, sleeve & elbow ornament"
+    ],
+    "verts": 803,
+    "materials": [
+      "V124 continuous warm silver shoulder trim"
+    ]
+  },
+  {
+    "name": "R V124 dark lower shoulder welt back",
+    "type": "CURVE",
+    "lo": [
+      0.14202459156513214,
+      -0.010326149873435497,
+      -0.0727824792265892
+    ],
+    "hi": [
+      0.23400571942329407,
+      0.10415264964103699,
+      -0.011104399338364601
+    ],
+    "collections": [
+      "07 Right shoulder, sleeve & elbow ornament"
+    ],
+    "verts": null,
+    "materials": [
+      "V124 narrow graphite welt"
+    ]
+  },
+  {
+    "name": "R V124 smooth silver upper shoulder insert",
+    "type": "MESH",
+    "lo": [
+      0.14871960878372192,
+      -0.0026343627832829952,
+      -0.00021950887457933277
+    ],
+    "hi": [
+      0.18631890416145325,
+      0.04735397547483444,
+      0.013048782013356686
+    ],
+    "collections": [
+      "07 Right shoulder, sleeve & elbow ornament"
+    ],
+    "verts": 1302,
+    "materials": [
+      "V124 continuous warm silver shoulder trim"
+    ]
+  },
+  {
+    "name": "R V124 graphite top shoulder welt 0",
+    "type": "CURVE",
+    "lo": [
+      0.148367777466774,
+      -0.0027547834906727076,
+      0.004744203295558691
+    ],
+    "hi": [
+      0.18640948832035065,
+      0.02686452306807041,
+      0.011910086497664452
+    ],
+    "collections": [
+      "07 Right shoulder, sleeve & elbow ornament"
+    ],
+    "verts": null,
+    "materials": [
+      "V124 narrow graphite welt"
+    ]
+  },
+  {
+    "name": "R V124 graphite top shoulder welt -1",
+    "type": "CURVE",
+    "lo": [
+      0.14836612343788147,
+      0.019968939945101738,
+      0.000859332736581564
+    ],
+    "hi": [
+      0.18640616536140442,
+      0.048009876161813736,
+      0.013990252278745174
+    ],
+    "collections": [
+      "07 Right shoulder, sleeve & elbow ornament"
+    ],
+    "verts": null,
+    "materials": [
+      "V124 narrow graphite welt"
+    ]
+  },
+  {
+    "name": "R V156 true shoulder inner silver inlay anterior",
+    "type": "CURVE",
+    "lo": [
+      0.15558287501335144,
+      -0.03790010139346123,
+      -0.06403008848428726
+    ],
+    "hi": [
+      0.2311071902513504,
+      -0.03107529692351818,
+      -0.005616514477878809
+    ],
+    "collections": [
+      "07 Right shoulder, sleeve & elbow ornament"
+    ],
+    "verts": null,
+    "materials": [
+      "V156 satin silver fine shoulder inlaid accent"
+    ]
+  },
+  {
+    "name": "R V156 true shoulder inner silver inlay posterior",
+    "type": "CURVE",
+    "lo": [
+      0.15632569789886475,
+      0.05508539080619812,
+      -0.06403017044067383
+    ],
+    "hi": [
+      0.23110760748386383,
+      0.07811598479747772,
+      -0.006290885154157877
+    ],
+    "collections": [
+      "07 Right shoulder, sleeve & elbow ornament"
+    ],
+    "verts": null,
+    "materials": [
+      "V156 satin silver fine shoulder inlaid accent"
+    ]
+  },
+  {
+    "name": "R V32 exact-anatomy dorsal scarlet glove plate",
+    "type": "MESH",
+    "lo": [
+      0.2989160418510437,
+      -0.05854562669992447,
+      -0.6044180393218994
+    ],
+    "hi": [
+      0.33013367652893066,
+      0.003558613359928131,
+      -0.5563778281211853
+    ],
+    "collections": [
+      "09 Right glove and individual finger panels"
+    ],
+    "verts": 69,
+    "materials": [
+      "V32 real fitted glove red enamel"
+    ]
+  },
+  {
+    "name": "R V101 actually fitted graphite central glove inset",
+    "type": "MESH",
+    "lo": [
+      0.31538718938827515,
+      -0.04876262694597244,
+      -0.5942739248275757
+    ],
+    "hi": [
+      0.3294854462146759,
+      -0.012418256141245365,
+      -0.5645654201507568
+    ],
+    "collections": [
+      "09 Right glove and individual finger panels"
+    ],
+    "verts": 513,
+    "materials": [
+      "V101 satin graphite decorative glove insert"
+    ]
+  },
+  {
+    "name": "R diagonal belt metallic clasp",
+    "type": "MESH",
+    "lo": [
+      0.14282023906707764,
+      -0.07224490493535995,
+      -0.6662935018539429
+    ],
+    "hi": [
+      0.1770361214876175,
+      -0.062244903296232224,
+      -0.6337715983390808
+    ],
+    "collections": [
+      "10A Right thigh and slanted leg band"
+    ],
+    "verts": 8,
+    "materials": [
+      "V24 dark gray metal inset"
+    ]
+  },
+  {
+    "name": "R diagonal belt clasp bright narrow band",
+    "type": "MESH",
+    "lo": [
+      0.14754806458950043,
+      -0.07474490255117416,
+      -0.6594880223274231
+    ],
+    "hi": [
+      0.17229680716991425,
+      -0.0717448964715004,
+      -0.6427447199821472
+    ],
+    "collections": [
+      "10A Right thigh and slanted leg band"
+    ],
+    "verts": 8,
+    "materials": [
+      "V24 satin metallic seam and clasp"
+    ]
+  },
+  {
+    "name": "V107 asymmetric subtle decorative waist clasp | carrier",
+    "type": "MESH",
+    "lo": [
+      -0.0008679355378262699,
+      -0.13337260484695435,
+      -0.4570799767971039
+    ],
+    "hi": [
+      0.07612711936235428,
+      -0.11551767587661743,
+      -0.40597018599510193
+    ],
+    "collections": [
+      "V51 sculpted asymmetric waist decorative assembly"
+    ],
+    "verts": 128,
+    "materials": [
+      "dark graphite costume backing"
+    ]
+  },
+  {
+    "name": "V107 asymmetric subtle decorative waist clasp | silver_curved_f",
+    "type": "MESH",
+    "lo": [
+      0.006548122502863407,
+      -0.1389516443014145,
+      -0.4502536654472351
+    ],
+    "hi": [
+      0.07051309198141098,
+      -0.12268155813217163,
+      -0.4122816324234009
+    ],
+    "collections": [
+      "V51 sculpted asymmetric waist decorative assembly"
+    ],
+    "verts": 160,
+    "materials": [
+      "warm brushed satin silver"
+    ]
+  },
+  {
+    "name": "V107 asymmetric subtle decorative waist clasp | bright_edge",
+    "type": "MESH",
+    "lo": [
+      0.009154652245342731,
+      -0.1395682841539383,
+      -0.4339720606803894
+    ],
+    "hi": [
+      0.0633469745516777,
+      -0.12949177622795105,
+      -0.4122995436191559
+    ],
+    "collections": [
+      "V51 sculpted asymmetric waist decorative assembly"
+    ],
+    "verts": 72,
+    "materials": [
+      "subtle polished silver rim"
+    ]
+  },
+  {
+    "name": "V107 asymmetric subtle decorative waist clasp | dark_inset",
+    "type": "MESH",
+    "lo": [
+      0.03122551180422306,
+      -0.13678544759750366,
+      -0.44383931159973145
+    ],
+    "hi": [
+      0.06206914409995079,
+      -0.13048812747001648,
+      -0.43099263310432434
+    ],
+    "collections": [
+      "V51 sculpted asymmetric waist decorative assembly"
+    ],
+    "verts": 72,
+    "materials": [
+      "dark decorative edge"
+    ]
+  },
+  {
+    "name": "V107 asymmetric subtle decorative waist clasp | red_dot",
+    "type": "MESH",
+    "lo": [
+      0.013246888294816017,
+      -0.1351163387298584,
+      -0.45319539308547974
+    ],
+    "hi": [
+      0.020393479615449905,
+      -0.13229882717132568,
+      -0.44650062918663025
+    ],
+    "collections": [
+      "V51 sculpted asymmetric waist decorative assembly"
+    ],
+    "verts": 1106,
+    "materials": [
+      "deep crimson cosmetic inset"
+    ]
+  }
+]

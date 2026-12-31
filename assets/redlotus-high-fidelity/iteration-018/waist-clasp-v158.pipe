@@ -1,0 +1,13 @@
+# Original cosmetic belt ornament for fictional digital costume. No real function.
+backing=extrude2d([(-.030,-.012),(-.025,-.019),(.019,-.020),(.031,-.009),(.026,.011),(.013,.019),(-.022,.018),(-.031,.009)],.0042)|fillet(rim,.0019,segs=7)|mat("dark rounded belt ornamental backing",color="#202730",metallic=.43,roughness=.44)
+shell=extrude2d([(-.026,-.009),(-.022,-.015),(.018,-.015),(.026,-.007),(.022,.009),(.012,.014),(-.020,.014),(-.027,.006)],.0054)|move(0,0,.0037)|fillet(rim,.0013,segs=6)|mat("charcoal graphite visual relief",color="#2F3942",metallic=.57,roughness=.34)
+silver=extrude2d([(-.023,.000),(-.017,-.004),(.018,-.005),(.024,.001),(.021,.007),(-.020,.009)],.0020)|move(0,0,.0088)|fillet(rim,.0008,segs=5)|mat("bright satin cosmetic diagonal band",color="#B9C3CB",metallic=.82,roughness=.28)
+dark_face=extrude2d([(-.020,-.001),(-.014,-.003),(.016,-.003),(.020,.001),(.017,.005),(-.017,.006)],.0008)|move(0,0,.0106)|fillet(rim,.0004,segs=4)|mat("deep blue black trim",color="#343D48",metallic=.57,roughness=.32)
+red_lens=sphere(.0023,segs=48)|scale(1,1,.34)|move(-.019,-.009,.0095)|mat("small red decorative indicator",color="#DC2538",emissive="#D92D41",emission=.65,roughness=.27)
+dark_dot=cyl(.0020,.0011,axis=z,segs=48,at=(.018,-.010,.0093))|mat("small graphite ornament",color="#303840",metallic=.48,roughness=.37)
+edge=box(.020,.0015,.0007,at=(.003,.011,.0092))|fillet(all,.0003,segs=3)|mat("subtle silver catchlight",color="#9DA9B2",metallic=.8,roughness=.27)
+world(color="#242A32",strength=.28)
+light("area",at=(.07,-.10,.11),look=(0,0,.004),power=.40,size=.10)
+light("area",at=(-.06,.06,.07),look=(0,0,.004),power=.19,size=.07,color="#CEE0EF")
+camera((.05,-.085,.065),(0,0,.004),fov=29)
+render(size=(720,720),spp=40,ground=true,tonemap="agx")

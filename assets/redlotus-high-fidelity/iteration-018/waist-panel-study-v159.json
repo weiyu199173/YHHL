@@ -1,0 +1,16 @@
+{
+  "actual_independent_costume_panel_vertices": 150,
+  "support_misses": 0,
+  "max_movement_mm": 16.002713823949318,
+  "lower_panel_raised_mm": 14,
+  "actual_flexible_suit_color_vertices_revised": 422,
+  "existing_real_nearby_red_fabric_sample_count": 536,
+  "existing_nearby_red_sample_mean": [
+    0.330669843438846,
+    0.012033094089033443,
+    0.023791440262167313,
+    1.0
+  ],
+  "original_organic_body_unchanged": true,
+  "draft_not_accepted": true
+}

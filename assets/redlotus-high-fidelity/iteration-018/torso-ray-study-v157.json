@@ -1,0 +1,8966 @@
+[
+  {
+    "xy": [
+      205,
+      60
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      205,
+      82
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      205,
+      104
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      205,
+      126
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      205,
+      148
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      205,
+      170
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      205,
+      192
+    ],
+    "name": "L V156 true shoulder inner silver inlay anterior",
+    "hit": [
+      -0.20020000636577606,
+      -0.03278779983520508,
+      -0.01971999928355217
+    ]
+  },
+  {
+    "xy": [
+      205,
+      214
+    ],
+    "name": "L V46 arched asymmetric layered shoulder | upper_scarlet_sculpt",
+    "hit": [
+      -0.20020002126693726,
+      -0.05455213040113449,
+      -0.039740003645420074
+    ]
+  },
+  {
+    "xy": [
+      205,
+      236
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      205,
+      258
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.20020000636577606,
+      -0.004911899566650391,
+      -0.07977999746799469
+    ]
+  },
+  {
+    "xy": [
+      205,
+      280
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.20020000636577606,
+      -0.01039743423461914,
+      -0.0997999981045723
+    ]
+  },
+  {
+    "xy": [
+      205,
+      302
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.20020000636577606,
+      -0.0157167911529541,
+      -0.1198199987411499
+    ]
+  },
+  {
+    "xy": [
+      205,
+      324
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.20020000636577606,
+      -0.02208852767944336,
+      -0.1398400068283081
+    ]
+  },
+  {
+    "xy": [
+      205,
+      346
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.20020000636577606,
+      -0.028105497360229492,
+      -0.15986000001430511
+    ]
+  },
+  {
+    "xy": [
+      205,
+      368
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.20020000636577606,
+      -0.03369855880737305,
+      -0.17987999320030212
+    ]
+  },
+  {
+    "xy": [
+      205,
+      390
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.20020000636577606,
+      -0.038477420806884766,
+      -0.19990000128746033
+    ]
+  },
+  {
+    "xy": [
+      205,
+      412
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.20020000636577606,
+      -0.03947782516479492,
+      -0.21991999447345734
+    ]
+  },
+  {
+    "xy": [
+      205,
+      434
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.20020000636577606,
+      -0.044493913650512695,
+      -0.23994000256061554
+    ]
+  },
+  {
+    "xy": [
+      205,
+      456
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.20020000636577606,
+      -0.046888113021850586,
+      -0.25995999574661255
+    ]
+  },
+  {
+    "xy": [
+      205,
+      478
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.20020000636577606,
+      -0.05289745330810547,
+      -0.27998000383377075
+    ]
+  },
+  {
+    "xy": [
+      205,
+      500
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.20020000636577606,
+      -0.05305290222167969,
+      -0.30000001192092896
+    ]
+  },
+  {
+    "xy": [
+      205,
+      522
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.20020000636577606,
+      -0.055738210678100586,
+      -0.32001999020576477
+    ]
+  },
+  {
+    "xy": [
+      205,
+      544
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.20020000636577606,
+      -0.05268216133117676,
+      -0.340039998292923
+    ]
+  },
+  {
+    "xy": [
+      205,
+      566
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.20020000636577606,
+      -0.04992818832397461,
+      -0.3600600063800812
+    ]
+  },
+  {
+    "xy": [
+      205,
+      588
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.20020000636577606,
+      -0.046262502670288086,
+      -0.3800800144672394
+    ]
+  },
+  {
+    "xy": [
+      205,
+      610
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.20020000636577606,
+      -0.0399317741394043,
+      -0.4000999927520752
+    ]
+  },
+  {
+    "xy": [
+      205,
+      632
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      205,
+      654
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      205,
+      676
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      205,
+      698
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      205,
+      720
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      205,
+      742
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      205,
+      764
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      205,
+      786
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      205,
+      808
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      205,
+      830
+    ],
+    "name": "L V15 fitted thigh decorative carrier | central_dark_ring",
+    "hit": [
+      -0.20020000636577606,
+      -0.01395314559340477,
+      -0.6003000140190125
+    ]
+  },
+  {
+    "xy": [
+      205,
+      852
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      205,
+      874
+    ],
+    "name": "L V15 fitted thigh decorative carrier | fine_long_rail",
+    "hit": [
+      -0.20020000636577606,
+      -0.018268045037984848,
+      -0.6403399705886841
+    ]
+  },
+  {
+    "xy": [
+      227,
+      60
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      227,
+      82
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      227,
+      104
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      227,
+      126
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      227,
+      148
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      227,
+      170
+    ],
+    "name": "L V46 arched asymmetric layered shoulder | upper_scarlet_sculpt",
+    "hit": [
+      -0.18017999827861786,
+      -0.009383372962474823,
+      0.00029999762773513794
+    ]
+  },
+  {
+    "xy": [
+      227,
+      192
+    ],
+    "name": "L V124 dark lower shoulder welt front",
+    "hit": [
+      -0.18017999827861786,
+      -0.0565180778503418,
+      -0.01971999928355217
+    ]
+  },
+  {
+    "xy": [
+      227,
+      214
+    ],
+    "name": "L V46 arched asymmetric layered shoulder | lower_dark_laminate",
+    "hit": [
+      -0.18017999827861786,
+      -0.048247456550598145,
+      -0.039740003645420074
+    ]
+  },
+  {
+    "xy": [
+      227,
+      236
+    ],
+    "name": "Continuous organic body and flexible suit",
+    "hit": [
+      -0.18017999827861786,
+      -0.012753725051879883,
+      -0.05976000055670738
+    ]
+  },
+  {
+    "xy": [
+      227,
+      258
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.18017999827861786,
+      -0.02072000503540039,
+      -0.07977999746799469
+    ]
+  },
+  {
+    "xy": [
+      227,
+      280
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.18017999827861786,
+      -0.02300715446472168,
+      -0.0997999981045723
+    ]
+  },
+  {
+    "xy": [
+      227,
+      302
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.18017999827861786,
+      -0.025403738021850586,
+      -0.1198199987411499
+    ]
+  },
+  {
+    "xy": [
+      227,
+      324
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.18017999827861786,
+      -0.028580188751220703,
+      -0.1398400068283081
+    ]
+  },
+  {
+    "xy": [
+      227,
+      346
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.18017999827861786,
+      -0.029824018478393555,
+      -0.15986000001430511
+    ]
+  },
+  {
+    "xy": [
+      227,
+      368
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.18017999827861786,
+      -0.03119969367980957,
+      -0.17987999320030212
+    ]
+  },
+  {
+    "xy": [
+      227,
+      390
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.18017999827861786,
+      -0.03225994110107422,
+      -0.19990000128746033
+    ]
+  },
+  {
+    "xy": [
+      227,
+      412
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.18017999827861786,
+      -0.031690120697021484,
+      -0.21991999447345734
+    ]
+  },
+  {
+    "xy": [
+      227,
+      434
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.18017999827861786,
+      -0.03520655632019043,
+      -0.23994000256061554
+    ]
+  },
+  {
+    "xy": [
+      227,
+      456
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.18017999827861786,
+      -0.0342707633972168,
+      -0.25995999574661255
+    ]
+  },
+  {
+    "xy": [
+      227,
+      478
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.18017999827861786,
+      -0.04066801071166992,
+      -0.27998000383377075
+    ]
+  },
+  {
+    "xy": [
+      227,
+      500
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.18017999827861786,
+      -0.04103231430053711,
+      -0.30000001192092896
+    ]
+  },
+  {
+    "xy": [
+      227,
+      522
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.18017999827861786,
+      -0.04457449913024902,
+      -0.32001999020576477
+    ]
+  },
+  {
+    "xy": [
+      227,
+      544
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.18017999827861786,
+      -0.04246664047241211,
+      -0.340039998292923
+    ]
+  },
+  {
+    "xy": [
+      227,
+      566
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.18017999827861786,
+      -0.03984236717224121,
+      -0.3600600063800812
+    ]
+  },
+  {
+    "xy": [
+      227,
+      588
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.18017999827861786,
+      -0.03394746780395508,
+      -0.3800800144672394
+    ]
+  },
+  {
+    "xy": [
+      227,
+      610
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      227,
+      632
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      227,
+      654
+    ],
+    "name": "L stepped belt angular case 1",
+    "hit": [
+      -0.18017998337745667,
+      -0.017862264066934586,
+      -0.4401400089263916
+    ]
+  },
+  {
+    "xy": [
+      227,
+      676
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      227,
+      698
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      227,
+      720
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      227,
+      742
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      227,
+      764
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      227,
+      786
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      227,
+      808
+    ],
+    "name": "L V15 fitted thigh decorative carrier | base",
+    "hit": [
+      -0.18017999827861786,
+      -0.028331931680440903,
+      -0.5802800059318542
+    ]
+  },
+  {
+    "xy": [
+      227,
+      830
+    ],
+    "name": "L V15 fitted thigh decorative carrier | base",
+    "hit": [
+      -0.18017999827861786,
+      -0.030166324228048325,
+      -0.6003000140190125
+    ]
+  },
+  {
+    "xy": [
+      227,
+      852
+    ],
+    "name": "L V15 fitted thigh decorative carrier | base",
+    "hit": [
+      -0.18017999827861786,
+      -0.030366595834493637,
+      -0.6203200221061707
+    ]
+  },
+  {
+    "xy": [
+      227,
+      874
+    ],
+    "name": "L V15 fitted thigh decorative carrier | base",
+    "hit": [
+      -0.18017999827861786,
+      -0.030566629022359848,
+      -0.6403399705886841
+    ]
+  },
+  {
+    "xy": [
+      249,
+      60
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      249,
+      82
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      249,
+      104
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      249,
+      126
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      249,
+      148
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      249,
+      170
+    ],
+    "name": "L V46 arched asymmetric layered shoulder | upper_scarlet_sculpt",
+    "hit": [
+      -0.16016000509262085,
+      -0.019375300034880638,
+      0.00029999762773513794
+    ]
+  },
+  {
+    "xy": [
+      249,
+      192
+    ],
+    "name": "L V46 arched asymmetric layered shoulder | lower_dark_laminate",
+    "hit": [
+      -0.16016000509262085,
+      -0.017892537638545036,
+      -0.019720003008842468
+    ]
+  },
+  {
+    "xy": [
+      249,
+      214
+    ],
+    "name": "Continuous organic body and flexible suit",
+    "hit": [
+      -0.16016000509262085,
+      -0.00928044319152832,
+      -0.039739999920129776
+    ]
+  },
+  {
+    "xy": [
+      249,
+      236
+    ],
+    "name": "Continuous organic body and flexible suit",
+    "hit": [
+      -0.16016000509262085,
+      -0.024138689041137695,
+      -0.05976000055670738
+    ]
+  },
+  {
+    "xy": [
+      249,
+      258
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.16016000509262085,
+      -0.03286480903625488,
+      -0.07977999746799469
+    ]
+  },
+  {
+    "xy": [
+      249,
+      280
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.16016000509262085,
+      -0.0350949764251709,
+      -0.0997999981045723
+    ]
+  },
+  {
+    "xy": [
+      249,
+      302
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.16016000509262085,
+      -0.027310848236083984,
+      -0.1198199987411499
+    ]
+  },
+  {
+    "xy": [
+      249,
+      324
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.16016000509262085,
+      -0.01491689682006836,
+      -0.1398400068283081
+    ]
+  },
+  {
+    "xy": [
+      249,
+      346
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.16016000509262085,
+      -0.01267862319946289,
+      -0.15986000001430511
+    ]
+  },
+  {
+    "xy": [
+      249,
+      368
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.16016000509262085,
+      -0.007587432861328125,
+      -0.17987999320030212
+    ]
+  },
+  {
+    "xy": [
+      249,
+      390
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.16016000509262085,
+      -0.0007967948913574219,
+      -0.19990000128746033
+    ]
+  },
+  {
+    "xy": [
+      249,
+      412
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      249,
+      434
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      249,
+      456
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      249,
+      478
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.16016000509262085,
+      -0.02035832405090332,
+      -0.27998000383377075
+    ]
+  },
+  {
+    "xy": [
+      249,
+      500
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.16016000509262085,
+      -0.0257260799407959,
+      -0.30000001192092896
+    ]
+  },
+  {
+    "xy": [
+      249,
+      522
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.16016000509262085,
+      -0.025346755981445312,
+      -0.32001999020576477
+    ]
+  },
+  {
+    "xy": [
+      249,
+      544
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      249,
+      566
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      249,
+      588
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      249,
+      610
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      249,
+      632
+    ],
+    "name": "L stepped belt angular case 1",
+    "hit": [
+      -0.16015999019145966,
+      -0.016966287046670914,
+      -0.4201200008392334
+    ]
+  },
+  {
+    "xy": [
+      249,
+      654
+    ],
+    "name": "L stepped belt angular case 1",
+    "hit": [
+      -0.16015999019145966,
+      -0.018696967512369156,
+      -0.4401400089263916
+    ]
+  },
+  {
+    "xy": [
+      249,
+      676
+    ],
+    "name": "L rear hip curved case",
+    "hit": [
+      -0.16016000509262085,
+      0.030662793666124344,
+      -0.4601599872112274
+    ]
+  },
+  {
+    "xy": [
+      249,
+      698
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      249,
+      720
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      249,
+      742
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      249,
+      764
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.16016000509262085,
+      -0.021086454391479492,
+      -0.5402399897575378
+    ]
+  },
+  {
+    "xy": [
+      249,
+      786
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.16016000509262085,
+      -0.0313875675201416,
+      -0.560259997844696
+    ]
+  },
+  {
+    "xy": [
+      249,
+      808
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.16016000509262085,
+      -0.04018735885620117,
+      -0.5802800059318542
+    ]
+  },
+  {
+    "xy": [
+      249,
+      830
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.16016000509262085,
+      -0.04546833038330078,
+      -0.6003000140190125
+    ]
+  },
+  {
+    "xy": [
+      249,
+      852
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.16016000509262085,
+      -0.04856157302856445,
+      -0.6203200221061707
+    ]
+  },
+  {
+    "xy": [
+      249,
+      874
+    ],
+    "name": "L diagonal belt metallic clasp",
+    "hit": [
+      -0.16016001999378204,
+      -0.0722452700138092,
+      -0.6403399109840393
+    ]
+  },
+  {
+    "xy": [
+      271,
+      60
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      271,
+      82
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      271,
+      104
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      271,
+      126
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      271,
+      148
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      271,
+      170
+    ],
+    "name": "L V46 arched asymmetric layered shoulder | upper_scarlet_sculpt",
+    "hit": [
+      -0.14014001190662384,
+      -0.0015391111373901367,
+      0.00029999762773513794
+    ]
+  },
+  {
+    "xy": [
+      271,
+      192
+    ],
+    "name": "L V46 arched asymmetric layered shoulder | upper_scarlet_sculpt",
+    "hit": [
+      -0.14014001190662384,
+      -0.035064950585365295,
+      -0.019720003008842468
+    ]
+  },
+  {
+    "xy": [
+      271,
+      214
+    ],
+    "name": "Continuous organic body and flexible suit",
+    "hit": [
+      -0.14013999700546265,
+      -0.016794204711914062,
+      -0.039739999920129776
+    ]
+  },
+  {
+    "xy": [
+      271,
+      236
+    ],
+    "name": "Continuous organic body and flexible suit",
+    "hit": [
+      -0.14013999700546265,
+      -0.03273367881774902,
+      -0.05976000055670738
+    ]
+  },
+  {
+    "xy": [
+      271,
+      258
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.14013999700546265,
+      -0.04357409477233887,
+      -0.07977999746799469
+    ]
+  },
+  {
+    "xy": [
+      271,
+      280
+    ],
+    "name": "L fitted curved silver cable 0",
+    "hit": [
+      -0.14013999700546265,
+      -0.07619500160217285,
+      -0.0997999981045723
+    ]
+  },
+  {
+    "xy": [
+      271,
+      302
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.14013999700546265,
+      -0.057811737060546875,
+      -0.1198199987411499
+    ]
+  },
+  {
+    "xy": [
+      271,
+      324
+    ],
+    "name": "L fitted curved silver cable 1",
+    "hit": [
+      -0.14013999700546265,
+      -0.0862269401550293,
+      -0.1398400068283081
+    ]
+  },
+  {
+    "xy": [
+      271,
+      346
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.14013999700546265,
+      -0.030345678329467773,
+      -0.15986000001430511
+    ]
+  },
+  {
+    "xy": [
+      271,
+      368
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      271,
+      390
+    ],
+    "name": "L fitted curved silver cable 0",
+    "hit": [
+      -0.14013999700546265,
+      -0.07176375389099121,
+      -0.19990000128746033
+    ]
+  },
+  {
+    "xy": [
+      271,
+      412
+    ],
+    "name": "L fitted curved silver cable 1",
+    "hit": [
+      -0.14013999700546265,
+      -0.016707658767700195,
+      -0.21991999447345734
+    ]
+  },
+  {
+    "xy": [
+      271,
+      434
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      271,
+      456
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      271,
+      478
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      271,
+      500
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      271,
+      522
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      271,
+      544
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      271,
+      566
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      271,
+      588
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      271,
+      610
+    ],
+    "name": "L rear hip curved case",
+    "hit": [
+      -0.14013999700546265,
+      0.03249480202794075,
+      -0.4000999927520752
+    ]
+  },
+  {
+    "xy": [
+      271,
+      632
+    ],
+    "name": "L belt vivid red marker",
+    "hit": [
+      -0.14013999700546265,
+      -0.08906707912683487,
+      -0.4201200008392334
+    ]
+  },
+  {
+    "xy": [
+      271,
+      654
+    ],
+    "name": "L V29 curved independent decorative waist pouch | raised_cap",
+    "hit": [
+      -0.14013996720314026,
+      -0.08353734016418457,
+      -0.4401400089263916
+    ]
+  },
+  {
+    "xy": [
+      271,
+      676
+    ],
+    "name": "L stepped belt angular case 2",
+    "hit": [
+      -0.14013998210430145,
+      -0.1127341017127037,
+      -0.4601599872112274
+    ]
+  },
+  {
+    "xy": [
+      271,
+      698
+    ],
+    "name": "L stepped belt angular case 2",
+    "hit": [
+      -0.14013998210430145,
+      -0.1117023453116417,
+      -0.4801799952983856
+    ]
+  },
+  {
+    "xy": [
+      271,
+      720
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.14013999700546265,
+      -0.044930458068847656,
+      -0.5001999735832214
+    ]
+  },
+  {
+    "xy": [
+      271,
+      742
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.14013999700546265,
+      -0.05176424980163574,
+      -0.5202199816703796
+    ]
+  },
+  {
+    "xy": [
+      271,
+      764
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.14013999700546265,
+      -0.0603032112121582,
+      -0.5402399897575378
+    ]
+  },
+  {
+    "xy": [
+      271,
+      786
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.14013999700546265,
+      -0.06467652320861816,
+      -0.560259997844696
+    ]
+  },
+  {
+    "xy": [
+      271,
+      808
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.14013999700546265,
+      -0.06941890716552734,
+      -0.5802800059318542
+    ]
+  },
+  {
+    "xy": [
+      271,
+      830
+    ],
+    "name": "L fine sculpted black front seam 2",
+    "hit": [
+      -0.14013999700546265,
+      -0.07470369338989258,
+      -0.6003000140190125
+    ]
+  },
+  {
+    "xy": [
+      271,
+      852
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.14013999700546265,
+      -0.07515406608581543,
+      -0.6203200221061707
+    ]
+  },
+  {
+    "xy": [
+      271,
+      874
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.14013999700546265,
+      -0.07676911354064941,
+      -0.6403399705886841
+    ]
+  },
+  {
+    "xy": [
+      293,
+      60
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      293,
+      82
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      293,
+      104
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      293,
+      126
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      293,
+      148
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      293,
+      170
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      293,
+      192
+    ],
+    "name": "Continuous organic body and flexible suit",
+    "hit": [
+      -0.12011999636888504,
+      0.001806020736694336,
+      -0.01971999928355217
+    ]
+  },
+  {
+    "xy": [
+      293,
+      214
+    ],
+    "name": "Continuous organic body and flexible suit",
+    "hit": [
+      -0.12011999636888504,
+      -0.020140886306762695,
+      -0.039739999920129776
+    ]
+  },
+  {
+    "xy": [
+      293,
+      236
+    ],
+    "name": "Continuous organic body and flexible suit",
+    "hit": [
+      -0.12011999636888504,
+      -0.03682541847229004,
+      -0.05976000055670738
+    ]
+  },
+  {
+    "xy": [
+      293,
+      258
+    ],
+    "name": "L fitted front harness",
+    "hit": [
+      -0.12011999636888504,
+      -0.06383845955133438,
+      -0.07977999746799469
+    ]
+  },
+  {
+    "xy": [
+      293,
+      280
+    ],
+    "name": "L fitted front harness",
+    "hit": [
+      -0.12011999636888504,
+      -0.07633564621210098,
+      -0.0997999981045723
+    ]
+  },
+  {
+    "xy": [
+      293,
+      302
+    ],
+    "name": "L fitted front harness",
+    "hit": [
+      -0.12011999636888504,
+      -0.08777043968439102,
+      -0.1198199987411499
+    ]
+  },
+  {
+    "xy": [
+      293,
+      324
+    ],
+    "name": "L silver chest clasp.001",
+    "hit": [
+      -0.12011998891830444,
+      -0.12307768315076828,
+      -0.1398400217294693
+    ]
+  },
+  {
+    "xy": [
+      293,
+      346
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.12011999636888504,
+      -0.09730410575866699,
+      -0.15986000001430511
+    ]
+  },
+  {
+    "xy": [
+      293,
+      368
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.12011999636888504,
+      -0.10523903369903564,
+      -0.17987999320030212
+    ]
+  },
+  {
+    "xy": [
+      293,
+      390
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.12011999636888504,
+      -0.09238672256469727,
+      -0.19990000128746033
+    ]
+  },
+  {
+    "xy": [
+      293,
+      412
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.12011999636888504,
+      -0.02769637107849121,
+      -0.21991999447345734
+    ]
+  },
+  {
+    "xy": [
+      293,
+      434
+    ],
+    "name": "L harness sculpted coupler.002",
+    "hit": [
+      -0.12012001127004623,
+      -0.10005082935094833,
+      -0.23994000256061554
+    ]
+  },
+  {
+    "xy": [
+      293,
+      456
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      293,
+      478
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      293,
+      500
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      293,
+      522
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      293,
+      544
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      293,
+      566
+    ],
+    "name": "L bright coupler clasp.003",
+    "hit": [
+      -0.12011998146772385,
+      -0.03707391768693924,
+      -0.36006003618240356
+    ]
+  },
+  {
+    "xy": [
+      293,
+      588
+    ],
+    "name": "L harness sculpted coupler.003",
+    "hit": [
+      -0.12011998891830444,
+      -0.030095910653471947,
+      -0.3800800144672394
+    ]
+  },
+  {
+    "xy": [
+      293,
+      610
+    ],
+    "name": "L brushed metal inlaid belt upper cap 0",
+    "hit": [
+      -0.12011998891830444,
+      -0.08753781765699387,
+      -0.4001000225543976
+    ]
+  },
+  {
+    "xy": [
+      293,
+      632
+    ],
+    "name": "L V29 curved independent decorative waist pouch | upper_metal_c",
+    "hit": [
+      -0.12011998146772385,
+      -0.09331049770116806,
+      -0.4201199412345886
+    ]
+  },
+  {
+    "xy": [
+      293,
+      654
+    ],
+    "name": "L V29 curved independent decorative waist pouch | raised_cap",
+    "hit": [
+      -0.12011995166540146,
+      -0.09126225858926773,
+      -0.4401399493217468
+    ]
+  },
+  {
+    "xy": [
+      293,
+      676
+    ],
+    "name": "L stepped belt angular case 2",
+    "hit": [
+      -0.12011997401714325,
+      -0.11273910850286484,
+      -0.4601599872112274
+    ]
+  },
+  {
+    "xy": [
+      293,
+      698
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.12011999636888504,
+      -0.06626725196838379,
+      -0.4801799952983856
+    ]
+  },
+  {
+    "xy": [
+      293,
+      720
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.12011999636888504,
+      -0.07068276405334473,
+      -0.5001999735832214
+    ]
+  },
+  {
+    "xy": [
+      293,
+      742
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.12011999636888504,
+      -0.07308197021484375,
+      -0.5202199816703796
+    ]
+  },
+  {
+    "xy": [
+      293,
+      764
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.12011999636888504,
+      -0.0757901668548584,
+      -0.5402399897575378
+    ]
+  },
+  {
+    "xy": [
+      293,
+      786
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.12011999636888504,
+      -0.07912659645080566,
+      -0.560259997844696
+    ]
+  },
+  {
+    "xy": [
+      293,
+      808
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.12011999636888504,
+      -0.08240604400634766,
+      -0.5802800059318542
+    ]
+  },
+  {
+    "xy": [
+      293,
+      830
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.12011999636888504,
+      -0.08589673042297363,
+      -0.6003000140190125
+    ]
+  },
+  {
+    "xy": [
+      293,
+      852
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.12011999636888504,
+      -0.08904814720153809,
+      -0.6203200221061707
+    ]
+  },
+  {
+    "xy": [
+      293,
+      874
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.12011999636888504,
+      -0.09170699119567871,
+      -0.6403399705886841
+    ]
+  },
+  {
+    "xy": [
+      315,
+      60
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      315,
+      82
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      315,
+      104
+    ],
+    "name": "V39 independent rear wave fibers family 02",
+    "hit": [
+      -0.10010000318288803,
+      0.12926054000854492,
+      0.06035999953746796
+    ]
+  },
+  {
+    "xy": [
+      315,
+      126
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      315,
+      148
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      315,
+      170
+    ],
+    "name": "V47 independently fitted narrow high collar",
+    "hit": [
+      -0.10010000318288803,
+      0.03879594802856445,
+      0.0003000000142492354
+    ]
+  },
+  {
+    "xy": [
+      315,
+      192
+    ],
+    "name": "Continuous organic body and flexible suit",
+    "hit": [
+      -0.10010000318288803,
+      0.0003173351287841797,
+      -0.01971999928355217
+    ]
+  },
+  {
+    "xy": [
+      315,
+      214
+    ],
+    "name": "L fitted front harness",
+    "hit": [
+      -0.10010000318288803,
+      -0.037590477615594864,
+      -0.039739999920129776
+    ]
+  },
+  {
+    "xy": [
+      315,
+      236
+    ],
+    "name": "L V47 actual corrugated fitted upper harness band -1",
+    "hit": [
+      -0.10010000318288803,
+      -0.06128644943237305,
+      -0.05976000055670738
+    ]
+  },
+  {
+    "xy": [
+      315,
+      258
+    ],
+    "name": "L V104 individual asymmetrical decorative chest clasp | dark_mo",
+    "hit": [
+      -0.10010002553462982,
+      -0.0810125321149826,
+      -0.0797799825668335
+    ]
+  },
+  {
+    "xy": [
+      315,
+      280
+    ],
+    "name": "L V47 actual corrugated fitted upper harness band -1",
+    "hit": [
+      -0.10010000318288803,
+      -0.08651947975158691,
+      -0.0997999981045723
+    ]
+  },
+  {
+    "xy": [
+      315,
+      302
+    ],
+    "name": "L V47 actual corrugated fitted upper harness band -1",
+    "hit": [
+      -0.10010000318288803,
+      -0.10293292999267578,
+      -0.1198199987411499
+    ]
+  },
+  {
+    "xy": [
+      315,
+      324
+    ],
+    "name": "L V47 actual corrugated fitted upper harness band -1",
+    "hit": [
+      -0.10010000318288803,
+      -0.11639511585235596,
+      -0.1398400068283081
+    ]
+  },
+  {
+    "xy": [
+      315,
+      346
+    ],
+    "name": "L bright coupler clasp.001",
+    "hit": [
+      -0.10009999573230743,
+      -0.1588214635848999,
+      -0.15986000001430511
+    ]
+  },
+  {
+    "xy": [
+      315,
+      368
+    ],
+    "name": "L fitted front harness",
+    "hit": [
+      -0.10010000318288803,
+      -0.13122698664665222,
+      -0.17987999320030212
+    ]
+  },
+  {
+    "xy": [
+      315,
+      390
+    ],
+    "name": "L fitted front harness",
+    "hit": [
+      -0.10010000318288803,
+      -0.13365527987480164,
+      -0.19990000128746033
+    ]
+  },
+  {
+    "xy": [
+      315,
+      412
+    ],
+    "name": "L fitted front harness",
+    "hit": [
+      -0.10010000318288803,
+      -0.11912689357995987,
+      -0.21991999447345734
+    ]
+  },
+  {
+    "xy": [
+      315,
+      434
+    ],
+    "name": "L bright coupler clasp.002",
+    "hit": [
+      -0.10010000318288803,
+      -0.10646164417266846,
+      -0.23994000256061554
+    ]
+  },
+  {
+    "xy": [
+      315,
+      456
+    ],
+    "name": "L harness sculpted coupler.002",
+    "hit": [
+      -0.10009999573230743,
+      -0.10029377788305283,
+      -0.25996002554893494
+    ]
+  },
+  {
+    "xy": [
+      315,
+      478
+    ],
+    "name": "L fitted front harness",
+    "hit": [
+      -0.10010000318288803,
+      -0.0815100446343422,
+      -0.27998000383377075
+    ]
+  },
+  {
+    "xy": [
+      315,
+      500
+    ],
+    "name": "Asymmetric silver oblique decorative torso lead",
+    "hit": [
+      -0.10010000318288803,
+      -0.11926817893981934,
+      -0.30000001192092896
+    ]
+  },
+  {
+    "xy": [
+      315,
+      522
+    ],
+    "name": "L silver chest clasp.003",
+    "hit": [
+      -0.10010001063346863,
+      -0.08131111413240433,
+      -0.32002002000808716
+    ]
+  },
+  {
+    "xy": [
+      315,
+      544
+    ],
+    "name": "L fitted front harness",
+    "hit": [
+      -0.10010000318288803,
+      -0.0750560536980629,
+      -0.340039998292923
+    ]
+  },
+  {
+    "xy": [
+      315,
+      566
+    ],
+    "name": "L fitted front harness",
+    "hit": [
+      -0.10010000318288803,
+      -0.07113263756036758,
+      -0.3600600063800812
+    ]
+  },
+  {
+    "xy": [
+      315,
+      588
+    ],
+    "name": "L fitted front harness",
+    "hit": [
+      -0.10010000318288803,
+      -0.07321307808160782,
+      -0.3800800144672394
+    ]
+  },
+  {
+    "xy": [
+      315,
+      610
+    ],
+    "name": "L fitted front harness",
+    "hit": [
+      -0.10010000318288803,
+      -0.07871983200311661,
+      -0.4000999927520752
+    ]
+  },
+  {
+    "xy": [
+      315,
+      632
+    ],
+    "name": "L V29 curved independent decorative waist pouch | edge_r",
+    "hit": [
+      -0.10010002553462982,
+      -0.09707723557949066,
+      -0.4201199412345886
+    ]
+  },
+  {
+    "xy": [
+      315,
+      654
+    ],
+    "name": "L V29 curved independent decorative waist pouch | raised_cap",
+    "hit": [
+      -0.10009995847940445,
+      -0.09898746013641357,
+      -0.4401399791240692
+    ]
+  },
+  {
+    "xy": [
+      315,
+      676
+    ],
+    "name": "L stepped belt angular case 2",
+    "hit": [
+      -0.10009999573230743,
+      -0.11034300178289413,
+      -0.4601600170135498
+    ]
+  },
+  {
+    "xy": [
+      315,
+      698
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.10010000318288803,
+      -0.08320188522338867,
+      -0.4801799952983856
+    ]
+  },
+  {
+    "xy": [
+      315,
+      720
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.10010000318288803,
+      -0.0829930305480957,
+      -0.5001999735832214
+    ]
+  },
+  {
+    "xy": [
+      315,
+      742
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.10010000318288803,
+      -0.08159351348876953,
+      -0.5202199816703796
+    ]
+  },
+  {
+    "xy": [
+      315,
+      764
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.10010000318288803,
+      -0.08199191093444824,
+      -0.5402399897575378
+    ]
+  },
+  {
+    "xy": [
+      315,
+      786
+    ],
+    "name": "L fine sculpted black front seam 2",
+    "hit": [
+      -0.10010000318288803,
+      -0.08615326881408691,
+      -0.560259997844696
+    ]
+  },
+  {
+    "xy": [
+      315,
+      808
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.10010000318288803,
+      -0.08823180198669434,
+      -0.5802800059318542
+    ]
+  },
+  {
+    "xy": [
+      315,
+      830
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.10010000318288803,
+      -0.09119105339050293,
+      -0.6003000140190125
+    ]
+  },
+  {
+    "xy": [
+      315,
+      852
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.10010000318288803,
+      -0.09496116638183594,
+      -0.6203200221061707
+    ]
+  },
+  {
+    "xy": [
+      315,
+      874
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.10010000318288803,
+      -0.0983891487121582,
+      -0.6403399705886841
+    ]
+  },
+  {
+    "xy": [
+      337,
+      60
+    ],
+    "name": "L V151 asymmetric sculpted temple loose lock 0",
+    "hit": [
+      -0.08008000254631042,
+      -0.08037447929382324,
+      0.10040000081062317
+    ]
+  },
+  {
+    "xy": [
+      337,
+      82
+    ],
+    "name": "V25 high gathered individually tapering wavy lock 00 real filam",
+    "hit": [
+      -0.08008000254631042,
+      0.13056111335754395,
+      0.08038000017404556
+    ]
+  },
+  {
+    "xy": [
+      337,
+      104
+    ],
+    "name": "L natural shorter nape wave 1",
+    "hit": [
+      -0.08008000254631042,
+      0.08332347869873047,
+      0.06035999953746796
+    ]
+  },
+  {
+    "xy": [
+      337,
+      126
+    ],
+    "name": "V19 extra individual hair strands 00",
+    "hit": [
+      -0.08008000254631042,
+      0.08483052253723145,
+      0.04033999890089035
+    ]
+  },
+  {
+    "xy": [
+      337,
+      148
+    ],
+    "name": "L natural shorter nape wave 3",
+    "hit": [
+      -0.08008000254631042,
+      0.1015923023223877,
+      0.020320000126957893
+    ]
+  },
+  {
+    "xy": [
+      337,
+      170
+    ],
+    "name": "L V15 rounded layered ornamental collar pod | inner_red",
+    "hit": [
+      -0.08007997274398804,
+      -0.04173882305622101,
+      0.00030004605650901794
+    ]
+  },
+  {
+    "xy": [
+      337,
+      192
+    ],
+    "name": "L V15 rounded layered ornamental collar pod | core_dome",
+    "hit": [
+      -0.08007998019456863,
+      -0.047778114676475525,
+      -0.01971997320652008
+    ]
+  },
+  {
+    "xy": [
+      337,
+      214
+    ],
+    "name": "L V15 rounded layered ornamental collar pod | gasket",
+    "hit": [
+      -0.08007992804050446,
+      -0.04393911361694336,
+      -0.039740003645420074
+    ]
+  },
+  {
+    "xy": [
+      337,
+      236
+    ],
+    "name": "Continuous organic body and flexible suit",
+    "hit": [
+      -0.08008000254631042,
+      -0.04585099220275879,
+      -0.05976000055670738
+    ]
+  },
+  {
+    "xy": [
+      337,
+      258
+    ],
+    "name": "L V104 individual asymmetrical decorative chest clasp | dar",
+    "hit": [
+      -0.080080047249794,
+      -0.09919552505016327,
+      -0.0797799751162529
+    ]
+  },
+  {
+    "xy": [
+      337,
+      280
+    ],
+    "name": "L V104 individual asymmetrical decorative chest clasp | silver_",
+    "hit": [
+      -0.080080047249794,
+      -0.0995778888463974,
+      -0.0997999757528305
+    ]
+  },
+  {
+    "xy": [
+      337,
+      302
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.08008000254631042,
+      -0.09942936897277832,
+      -0.1198199987411499
+    ]
+  },
+  {
+    "xy": [
+      337,
+      324
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.08008000254631042,
+      -0.11540853977203369,
+      -0.1398400068283081
+    ]
+  },
+  {
+    "xy": [
+      337,
+      346
+    ],
+    "name": "L bright coupler clasp.001",
+    "hit": [
+      -0.08008000254631042,
+      -0.15897202491760254,
+      -0.15986000001430511
+    ]
+  },
+  {
+    "xy": [
+      337,
+      368
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.08008000254631042,
+      -0.12960386276245117,
+      -0.17987999320030212
+    ]
+  },
+  {
+    "xy": [
+      337,
+      390
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.08008000254631042,
+      -0.13307225704193115,
+      -0.19990000128746033
+    ]
+  },
+  {
+    "xy": [
+      337,
+      412
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.08008000254631042,
+      -0.11879181861877441,
+      -0.21991999447345734
+    ]
+  },
+  {
+    "xy": [
+      337,
+      434
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.08008000254631042,
+      -0.09258031845092773,
+      -0.23994000256061554
+    ]
+  },
+  {
+    "xy": [
+      337,
+      456
+    ],
+    "name": "L subtle metallic edge front seam 1",
+    "hit": [
+      -0.08008000254631042,
+      -0.09381914138793945,
+      -0.25995999574661255
+    ]
+  },
+  {
+    "xy": [
+      337,
+      478
+    ],
+    "name": "L subtle metallic edge front seam 1",
+    "hit": [
+      -0.08008000254631042,
+      -0.09269189834594727,
+      -0.27998000383377075
+    ]
+  },
+  {
+    "xy": [
+      337,
+      500
+    ],
+    "name": "L fitted curved silver cable 0",
+    "hit": [
+      -0.08008000254631042,
+      -0.10512650012969971,
+      -0.30000001192092896
+    ]
+  },
+  {
+    "xy": [
+      337,
+      522
+    ],
+    "name": "L fine sculpted black front seam 1",
+    "hit": [
+      -0.08008000254631042,
+      -0.0873410701751709,
+      -0.32001999020576477
+    ]
+  },
+  {
+    "xy": [
+      337,
+      544
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.08008000254631042,
+      -0.0820627212524414,
+      -0.340039998292923
+    ]
+  },
+  {
+    "xy": [
+      337,
+      566
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.08008000254631042,
+      -0.07824301719665527,
+      -0.3600600063800812
+    ]
+  },
+  {
+    "xy": [
+      337,
+      588
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.08008000254631042,
+      -0.07698416709899902,
+      -0.3800800144672394
+    ]
+  },
+  {
+    "xy": [
+      337,
+      610
+    ],
+    "name": "L layered belt decorative small port 0",
+    "hit": [
+      -0.08007999509572983,
+      -0.1162586361169815,
+      -0.4000999927520752
+    ]
+  },
+  {
+    "xy": [
+      337,
+      632
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.08008000254631042,
+      -0.08719921112060547,
+      -0.4201200008392334
+    ]
+  },
+  {
+    "xy": [
+      337,
+      654
+    ],
+    "name": "Complete fitted waist belt",
+    "hit": [
+      -0.08008000254631042,
+      -0.10367918014526367,
+      -0.4401400089263916
+    ]
+  },
+  {
+    "xy": [
+      337,
+      676
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.08008000254631042,
+      -0.09406375885009766,
+      -0.4601599872112274
+    ]
+  },
+  {
+    "xy": [
+      337,
+      698
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.08008000254631042,
+      -0.09291648864746094,
+      -0.4801799952983856
+    ]
+  },
+  {
+    "xy": [
+      337,
+      720
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.08008000254631042,
+      -0.08972001075744629,
+      -0.5001999735832214
+    ]
+  },
+  {
+    "xy": [
+      337,
+      742
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.08008000254631042,
+      -0.08585810661315918,
+      -0.5202199816703796
+    ]
+  },
+  {
+    "xy": [
+      337,
+      764
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.08008000254631042,
+      -0.08423566818237305,
+      -0.5402399897575378
+    ]
+  },
+  {
+    "xy": [
+      337,
+      786
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.08008000254631042,
+      -0.08640480041503906,
+      -0.560259997844696
+    ]
+  },
+  {
+    "xy": [
+      337,
+      808
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.08008000254631042,
+      -0.08870315551757812,
+      -0.5802800059318542
+    ]
+  },
+  {
+    "xy": [
+      337,
+      830
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.08008000254631042,
+      -0.0906829833984375,
+      -0.6003000140190125
+    ]
+  },
+  {
+    "xy": [
+      337,
+      852
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.08008000254631042,
+      -0.09466195106506348,
+      -0.6203200221061707
+    ]
+  },
+  {
+    "xy": [
+      337,
+      874
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.08008000254631042,
+      -0.09871912002563477,
+      -0.6403399705886841
+    ]
+  },
+  {
+    "xy": [
+      359,
+      60
+    ],
+    "name": "Continuous organic body and flexible suit",
+    "hit": [
+      -0.06005999818444252,
+      -0.05991625785827637,
+      0.10040000081062317
+    ]
+  },
+  {
+    "xy": [
+      359,
+      82
+    ],
+    "name": "V17 separately sculpted long wavy ponytail lock 01 coherent cur",
+    "hit": [
+      -0.06005999818444252,
+      0.11061787605285645,
+      0.08038000017404556
+    ]
+  },
+  {
+    "xy": [
+      359,
+      104
+    ],
+    "name": "V17 separately sculpted long wavy ponytail lock 01 real filamen",
+    "hit": [
+      -0.06005999818444252,
+      0.10796189308166504,
+      0.06035999953746796
+    ]
+  },
+  {
+    "xy": [
+      359,
+      126
+    ],
+    "name": "V25 high gathered individually tapering wavy lock 02 coherent c",
+    "hit": [
+      -0.06005999818444252,
+      0.1550147533416748,
+      0.04033999890089035
+    ]
+  },
+  {
+    "xy": [
+      359,
+      148
+    ],
+    "name": "V47 independently fitted narrow high collar",
+    "hit": [
+      -0.06005999818444252,
+      0.012478351593017578,
+      0.020320000126957893
+    ]
+  },
+  {
+    "xy": [
+      359,
+      170
+    ],
+    "name": "L V15 rounded layered ornamental collar pod | gasket",
+    "hit": [
+      -0.06006006896495819,
+      -0.05617574602365494,
+      0.0003000181168317795
+    ]
+  },
+  {
+    "xy": [
+      359,
+      192
+    ],
+    "name": "L V15 rounded layered ornamental collar pod | silver_inner",
+    "hit": [
+      -0.060060061514377594,
+      -0.06281592696905136,
+      -0.0197200495749712
+    ]
+  },
+  {
+    "xy": [
+      359,
+      214
+    ],
+    "name": "L V15 rounded layered ornamental collar pod | outer_bezel",
+    "hit": [
+      -0.060060054063797,
+      -0.05692429840564728,
+      -0.039740025997161865
+    ]
+  },
+  {
+    "xy": [
+      359,
+      236
+    ],
+    "name": "Continuous organic body and flexible suit",
+    "hit": [
+      -0.06005999818444252,
+      -0.05176687240600586,
+      -0.05976000055670738
+    ]
+  },
+  {
+    "xy": [
+      359,
+      258
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.06005999818444252,
+      -0.07040834426879883,
+      -0.07977999746799469
+    ]
+  },
+  {
+    "xy": [
+      359,
+      280
+    ],
+    "name": "L V104 individual asymmetrical decorative chest clasp | dark_mo",
+    "hit": [
+      -0.060060031712055206,
+      -0.09047714620828629,
+      -0.0997999757528305
+    ]
+  },
+  {
+    "xy": [
+      359,
+      302
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.06005999818444252,
+      -0.09865093231201172,
+      -0.1198199987411499
+    ]
+  },
+  {
+    "xy": [
+      359,
+      324
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.06005999818444252,
+      -0.11363637447357178,
+      -0.1398400068283081
+    ]
+  },
+  {
+    "xy": [
+      359,
+      346
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.06005999818444252,
+      -0.12247288227081299,
+      -0.15986000001430511
+    ]
+  },
+  {
+    "xy": [
+      359,
+      368
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.06005999818444252,
+      -0.13160204887390137,
+      -0.17987999320030212
+    ]
+  },
+  {
+    "xy": [
+      359,
+      390
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.06005999818444252,
+      -0.13005483150482178,
+      -0.19990000128746033
+    ]
+  },
+  {
+    "xy": [
+      359,
+      412
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.06005999818444252,
+      -0.11774134635925293,
+      -0.21991999447345734
+    ]
+  },
+  {
+    "xy": [
+      359,
+      434
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.06005999818444252,
+      -0.1023174524307251,
+      -0.23994000256061554
+    ]
+  },
+  {
+    "xy": [
+      359,
+      456
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.06005999818444252,
+      -0.10145115852355957,
+      -0.25995999574661255
+    ]
+  },
+  {
+    "xy": [
+      359,
+      478
+    ],
+    "name": "Asymmetric silver oblique decorative torso lead",
+    "hit": [
+      -0.06005999818444252,
+      -0.13795757293701172,
+      -0.27998000383377075
+    ]
+  },
+  {
+    "xy": [
+      359,
+      500
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.06005999818444252,
+      -0.1020282506942749,
+      -0.30000001192092896
+    ]
+  },
+  {
+    "xy": [
+      359,
+      522
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.06005999818444252,
+      -0.09810662269592285,
+      -0.32001999020576477
+    ]
+  },
+  {
+    "xy": [
+      359,
+      544
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.06005999818444252,
+      -0.0948023796081543,
+      -0.340039998292923
+    ]
+  },
+  {
+    "xy": [
+      359,
+      566
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.06005999818444252,
+      -0.09172987937927246,
+      -0.3600600063800812
+    ]
+  },
+  {
+    "xy": [
+      359,
+      588
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.06005999818444252,
+      -0.09174799919128418,
+      -0.3800800144672394
+    ]
+  },
+  {
+    "xy": [
+      359,
+      610
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.06005999818444252,
+      -0.09514808654785156,
+      -0.4000999927520752
+    ]
+  },
+  {
+    "xy": [
+      359,
+      632
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.06005999818444252,
+      -0.09910058975219727,
+      -0.4201200008392334
+    ]
+  },
+  {
+    "xy": [
+      359,
+      654
+    ],
+    "name": "V108 left belt fine actual silver decorative bead",
+    "hit": [
+      -0.06005999818444252,
+      -0.1171501874923706,
+      -0.4401400089263916
+    ]
+  },
+  {
+    "xy": [
+      359,
+      676
+    ],
+    "name": "V24 independent dark angled front waist panel",
+    "hit": [
+      -0.06005999818444252,
+      -0.10650491714477539,
+      -0.4601599872112274
+    ]
+  },
+  {
+    "xy": [
+      359,
+      698
+    ],
+    "name": "Lower central belt medallion",
+    "hit": [
+      -0.06005999818444252,
+      -0.13439294695854187,
+      -0.4801799952983856
+    ]
+  },
+  {
+    "xy": [
+      359,
+      720
+    ],
+    "name": "V24 independent dark angled front waist panel",
+    "hit": [
+      -0.06005999818444252,
+      -0.09946274757385254,
+      -0.5001999735832214
+    ]
+  },
+  {
+    "xy": [
+      359,
+      742
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.06005999818444252,
+      -0.09075474739074707,
+      -0.5202199816703796
+    ]
+  },
+  {
+    "xy": [
+      359,
+      764
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.06005999818444252,
+      -0.08805513381958008,
+      -0.5402399897575378
+    ]
+  },
+  {
+    "xy": [
+      359,
+      786
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.06005999818444252,
+      -0.08541274070739746,
+      -0.560259997844696
+    ]
+  },
+  {
+    "xy": [
+      359,
+      808
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.06005999818444252,
+      -0.08384513854980469,
+      -0.5802800059318542
+    ]
+  },
+  {
+    "xy": [
+      359,
+      830
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.06005999818444252,
+      -0.0844576358795166,
+      -0.6003000140190125
+    ]
+  },
+  {
+    "xy": [
+      359,
+      852
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.06005999818444252,
+      -0.08824682235717773,
+      -0.6203200221061707
+    ]
+  },
+  {
+    "xy": [
+      359,
+      874
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.06005999818444252,
+      -0.09413409233093262,
+      -0.6403399705886841
+    ]
+  },
+  {
+    "xy": [
+      381,
+      60
+    ],
+    "name": "Continuous organic body and flexible suit",
+    "hit": [
+      -0.04004000127315521,
+      -0.08974218368530273,
+      0.10040000081062317
+    ]
+  },
+  {
+    "xy": [
+      381,
+      82
+    ],
+    "name": "Continuous organic body and flexible suit",
+    "hit": [
+      -0.04004000127315521,
+      -0.06948137283325195,
+      0.08038000017404556
+    ]
+  },
+  {
+    "xy": [
+      381,
+      104
+    ],
+    "name": "Continuous organic body and flexible suit",
+    "hit": [
+      -0.04004000127315521,
+      -0.025672197341918945,
+      0.06035999953746796
+    ]
+  },
+  {
+    "xy": [
+      381,
+      126
+    ],
+    "name": "V47 independently fitted narrow high collar",
+    "hit": [
+      -0.04004000127315521,
+      -0.024127721786499023,
+      0.04033999890089035
+    ]
+  },
+  {
+    "xy": [
+      381,
+      148
+    ],
+    "name": "V47 independently fitted narrow high collar",
+    "hit": [
+      -0.04004000127315521,
+      -0.020588159561157227,
+      0.020320000126957893
+    ]
+  },
+  {
+    "xy": [
+      381,
+      170
+    ],
+    "name": "V47 independently fitted narrow high collar",
+    "hit": [
+      -0.04004000127315521,
+      -0.020317554473876953,
+      0.0003000000142492354
+    ]
+  },
+  {
+    "xy": [
+      381,
+      192
+    ],
+    "name": "L V15 rounded layered ornamental collar pod | case",
+    "hit": [
+      -0.04004005715250969,
+      -0.05415526032447815,
+      -0.019719954580068588
+    ]
+  },
+  {
+    "xy": [
+      381,
+      214
+    ],
+    "name": "Continuous organic body and flexible suit",
+    "hit": [
+      -0.04004000127315521,
+      -0.04269981384277344,
+      -0.039739999920129776
+    ]
+  },
+  {
+    "xy": [
+      381,
+      236
+    ],
+    "name": "Continuous organic body and flexible suit",
+    "hit": [
+      -0.04004000127315521,
+      -0.05734419822692871,
+      -0.05976000055670738
+    ]
+  },
+  {
+    "xy": [
+      381,
+      258
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.04004000127315521,
+      -0.07302594184875488,
+      -0.07977999746799469
+    ]
+  },
+  {
+    "xy": [
+      381,
+      280
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.04004000127315521,
+      -0.08777952194213867,
+      -0.0997999981045723
+    ]
+  },
+  {
+    "xy": [
+      381,
+      302
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.04004000127315521,
+      -0.0981144905090332,
+      -0.1198199987411499
+    ]
+  },
+  {
+    "xy": [
+      381,
+      324
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.04004000127315521,
+      -0.10823690891265869,
+      -0.1398400068283081
+    ]
+  },
+  {
+    "xy": [
+      381,
+      346
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.04004000127315521,
+      -0.1191873550415039,
+      -0.15986000001430511
+    ]
+  },
+  {
+    "xy": [
+      381,
+      368
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.04004000127315521,
+      -0.12264358997344971,
+      -0.17987999320030212
+    ]
+  },
+  {
+    "xy": [
+      381,
+      390
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.04004000127315521,
+      -0.11993765830993652,
+      -0.19990000128746033
+    ]
+  },
+  {
+    "xy": [
+      381,
+      412
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.04004000127315521,
+      -0.11304819583892822,
+      -0.21991999447345734
+    ]
+  },
+  {
+    "xy": [
+      381,
+      434
+    ],
+    "name": "Wider fitted black central belly mount",
+    "hit": [
+      -0.04004000127315521,
+      -0.11666204035282135,
+      -0.23994000256061554
+    ]
+  },
+  {
+    "xy": [
+      381,
+      456
+    ],
+    "name": "V21 abdomen | case",
+    "hit": [
+      -0.04004000127315521,
+      -0.12373889982700348,
+      -0.25995999574661255
+    ]
+  },
+  {
+    "xy": [
+      381,
+      478
+    ],
+    "name": "V21 abdomen | case",
+    "hit": [
+      -0.04004000127315521,
+      -0.12373889982700348,
+      -0.27998000383377075
+    ]
+  },
+  {
+    "xy": [
+      381,
+      500
+    ],
+    "name": "V21 abdomen | case",
+    "hit": [
+      -0.04004000127315521,
+      -0.12373889982700348,
+      -0.30000001192092896
+    ]
+  },
+  {
+    "xy": [
+      381,
+      522
+    ],
+    "name": "V21 abdomen | case",
+    "hit": [
+      -0.04004000127315521,
+      -0.1237390860915184,
+      -0.32001999020576477
+    ]
+  },
+  {
+    "xy": [
+      381,
+      544
+    ],
+    "name": "V21 abdomen | case",
+    "hit": [
+      -0.04004000127315521,
+      -0.1237390860915184,
+      -0.340039998292923
+    ]
+  },
+  {
+    "xy": [
+      381,
+      566
+    ],
+    "name": "V21 abdomen | case",
+    "hit": [
+      -0.04004000127315521,
+      -0.1237390860915184,
+      -0.3600600063800812
+    ]
+  },
+  {
+    "xy": [
+      381,
+      588
+    ],
+    "name": "Wider fitted black central belly mount",
+    "hit": [
+      -0.04004000127315521,
+      -0.10750164091587067,
+      -0.3800800144672394
+    ]
+  },
+  {
+    "xy": [
+      381,
+      610
+    ],
+    "name": "Wider fitted black central belly mount",
+    "hit": [
+      -0.04004000127315521,
+      -0.11057020723819733,
+      -0.4000999927520752
+    ]
+  },
+  {
+    "xy": [
+      381,
+      632
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.04004000127315521,
+      -0.10748922824859619,
+      -0.4201200008392334
+    ]
+  },
+  {
+    "xy": [
+      381,
+      654
+    ],
+    "name": "V108 left belt fine actual silver decorative bead",
+    "hit": [
+      -0.04004000127315521,
+      -0.12395787239074707,
+      -0.4401400089263916
+    ]
+  },
+  {
+    "xy": [
+      381,
+      676
+    ],
+    "name": "V24 independent dark angled front waist panel",
+    "hit": [
+      -0.04004000127315521,
+      -0.11249911785125732,
+      -0.4601599872112274
+    ]
+  },
+  {
+    "xy": [
+      381,
+      698
+    ],
+    "name": "Lower belt embossed spiral",
+    "hit": [
+      -0.04004000127315521,
+      -0.14262054860591888,
+      -0.4801799952983856
+    ]
+  },
+  {
+    "xy": [
+      381,
+      720
+    ],
+    "name": "Lower spiral bezel",
+    "hit": [
+      -0.04004000127315521,
+      -0.13866157829761505,
+      -0.5001999735832214
+    ]
+  },
+  {
+    "xy": [
+      381,
+      742
+    ],
+    "name": "L subtle metallic edge front seam 2",
+    "hit": [
+      -0.04004000127315521,
+      -0.10842287540435791,
+      -0.5202199816703796
+    ]
+  },
+  {
+    "xy": [
+      381,
+      764
+    ],
+    "name": "V24 independent dark angled front waist panel",
+    "hit": [
+      -0.04004000127315521,
+      -0.09598040580749512,
+      -0.5402399897575378
+    ]
+  },
+  {
+    "xy": [
+      381,
+      786
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.04004000127315521,
+      -0.08678078651428223,
+      -0.560259997844696
+    ]
+  },
+  {
+    "xy": [
+      381,
+      808
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.04004000127315521,
+      -0.07847976684570312,
+      -0.5802800059318542
+    ]
+  },
+  {
+    "xy": [
+      381,
+      830
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.04004000127315521,
+      -0.07262516021728516,
+      -0.6003000140190125
+    ]
+  },
+  {
+    "xy": [
+      381,
+      852
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.04004000127315521,
+      -0.07391953468322754,
+      -0.6203200221061707
+    ]
+  },
+  {
+    "xy": [
+      381,
+      874
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.04004000127315521,
+      -0.07947921752929688,
+      -0.6403399705886841
+    ]
+  },
+  {
+    "xy": [
+      403,
+      60
+    ],
+    "name": "Continuous organic body and flexible suit",
+    "hit": [
+      -0.020020000636577606,
+      -0.104514479637146,
+      0.10040000081062317
+    ]
+  },
+  {
+    "xy": [
+      403,
+      82
+    ],
+    "name": "Continuous organic body and flexible suit",
+    "hit": [
+      -0.020020000636577606,
+      -0.10150766372680664,
+      0.08038000017404556
+    ]
+  },
+  {
+    "xy": [
+      403,
+      104
+    ],
+    "name": "Continuous organic body and flexible suit",
+    "hit": [
+      -0.020020000636577606,
+      -0.08881807327270508,
+      0.06035999953746796
+    ]
+  },
+  {
+    "xy": [
+      403,
+      126
+    ],
+    "name": "V129 independent fine collar decorative binding 24",
+    "hit": [
+      -0.020020000636577606,
+      -0.042387962341308594,
+      0.04033999890089035
+    ]
+  },
+  {
+    "xy": [
+      403,
+      148
+    ],
+    "name": "V47 independently fitted narrow high collar",
+    "hit": [
+      -0.020020000636577606,
+      -0.03410005569458008,
+      0.020320000126957893
+    ]
+  },
+  {
+    "xy": [
+      403,
+      170
+    ],
+    "name": "V47 independently fitted narrow high collar",
+    "hit": [
+      -0.020020000636577606,
+      -0.031163692474365234,
+      0.0003000000142492354
+    ]
+  },
+  {
+    "xy": [
+      403,
+      192
+    ],
+    "name": "V47 independently fitted narrow high collar",
+    "hit": [
+      -0.020020000636577606,
+      -0.03664803504943848,
+      -0.01971999928355217
+    ]
+  },
+  {
+    "xy": [
+      403,
+      214
+    ],
+    "name": "Continuous organic body and flexible suit",
+    "hit": [
+      -0.020020000636577606,
+      -0.04599952697753906,
+      -0.039739999920129776
+    ]
+  },
+  {
+    "xy": [
+      403,
+      236
+    ],
+    "name": "Continuous organic body and flexible suit",
+    "hit": [
+      -0.020020000636577606,
+      -0.060144662857055664,
+      -0.05976000055670738
+    ]
+  },
+  {
+    "xy": [
+      403,
+      258
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.020020000636577606,
+      -0.0731203556060791,
+      -0.07977999746799469
+    ]
+  },
+  {
+    "xy": [
+      403,
+      280
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.020020000636577606,
+      -0.08453726768493652,
+      -0.0997999981045723
+    ]
+  },
+  {
+    "xy": [
+      403,
+      302
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.020020000636577606,
+      -0.09409046173095703,
+      -0.1198199987411499
+    ]
+  },
+  {
+    "xy": [
+      403,
+      324
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.020020000636577606,
+      -0.1017599105834961,
+      -0.1398400068283081
+    ]
+  },
+  {
+    "xy": [
+      403,
+      346
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.020020000636577606,
+      -0.10759365558624268,
+      -0.15986000001430511
+    ]
+  },
+  {
+    "xy": [
+      403,
+      368
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.020020000636577606,
+      -0.1102532148361206,
+      -0.17987999320030212
+    ]
+  },
+  {
+    "xy": [
+      403,
+      390
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.020020000636577606,
+      -0.11083042621612549,
+      -0.19990000128746033
+    ]
+  },
+  {
+    "xy": [
+      403,
+      412
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.020020000636577606,
+      -0.11149239540100098,
+      -0.21991999447345734
+    ]
+  },
+  {
+    "xy": [
+      403,
+      434
+    ],
+    "name": "Wider fitted black central belly mount",
+    "hit": [
+      -0.020020000636577606,
+      -0.11915017664432526,
+      -0.23994000256061554
+    ]
+  },
+  {
+    "xy": [
+      403,
+      456
+    ],
+    "name": "Asymmetric silver oblique decorative torso lead",
+    "hit": [
+      -0.020020000636577606,
+      -0.14671945571899414,
+      -0.25995999574661255
+    ]
+  },
+  {
+    "xy": [
+      403,
+      478
+    ],
+    "name": "V21 abdomen | front_plate",
+    "hit": [
+      -0.020019998773932457,
+      -0.13031955063343048,
+      -0.27998000383377075
+    ]
+  },
+  {
+    "xy": [
+      403,
+      500
+    ],
+    "name": "V21 abdomen | front_plate",
+    "hit": [
+      -0.020019998773932457,
+      -0.13031955063343048,
+      -0.30000001192092896
+    ]
+  },
+  {
+    "xy": [
+      403,
+      522
+    ],
+    "name": "V21 abdomen | front_plate",
+    "hit": [
+      -0.020019998773932457,
+      -0.13031955063343048,
+      -0.32001999020576477
+    ]
+  },
+  {
+    "xy": [
+      403,
+      544
+    ],
+    "name": "V21 abdomen | front_plate",
+    "hit": [
+      -0.020019998773932457,
+      -0.13031955063343048,
+      -0.340039998292923
+    ]
+  },
+  {
+    "xy": [
+      403,
+      566
+    ],
+    "name": "V21 abdomen | front_plate",
+    "hit": [
+      -0.020019998773932457,
+      -0.1300770491361618,
+      -0.3600600063800812
+    ]
+  },
+  {
+    "xy": [
+      403,
+      588
+    ],
+    "name": "Wider fitted black central belly mount",
+    "hit": [
+      -0.020020000636577606,
+      -0.11154867708683014,
+      -0.3800800144672394
+    ]
+  },
+  {
+    "xy": [
+      403,
+      610
+    ],
+    "name": "Wider fitted black central belly mount",
+    "hit": [
+      -0.020020000636577606,
+      -0.11393000185489655,
+      -0.4000999927520752
+    ]
+  },
+  {
+    "xy": [
+      403,
+      632
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.020020000636577606,
+      -0.11058831214904785,
+      -0.4201200008392334
+    ]
+  },
+  {
+    "xy": [
+      403,
+      654
+    ],
+    "name": "V108 left belt fine actual silver decorative bead",
+    "hit": [
+      -0.020020000636577606,
+      -0.1263819932937622,
+      -0.4401400089263916
+    ]
+  },
+  {
+    "xy": [
+      403,
+      676
+    ],
+    "name": "V24 independent dark angled front waist panel",
+    "hit": [
+      -0.020020000636577606,
+      -0.11497020721435547,
+      -0.4601599872112274
+    ]
+  },
+  {
+    "xy": [
+      403,
+      698
+    ],
+    "name": "Lower central belt medallion",
+    "hit": [
+      -0.020020000636577606,
+      -0.13427838683128357,
+      -0.4801799952983856
+    ]
+  },
+  {
+    "xy": [
+      403,
+      720
+    ],
+    "name": "Lower central belt medallion",
+    "hit": [
+      -0.020020000636577606,
+      -0.1350935399532318,
+      -0.5001999735832214
+    ]
+  },
+  {
+    "xy": [
+      403,
+      742
+    ],
+    "name": "V24 independent dark angled front waist panel",
+    "hit": [
+      -0.020020000636577606,
+      -0.10206568241119385,
+      -0.5202199816703796
+    ]
+  },
+  {
+    "xy": [
+      403,
+      764
+    ],
+    "name": "V24 independent dark angled front waist panel",
+    "hit": [
+      -0.020020000636577606,
+      -0.09803223609924316,
+      -0.5402399897575378
+    ]
+  },
+  {
+    "xy": [
+      403,
+      786
+    ],
+    "name": "V24 independent dark angled front waist panel",
+    "hit": [
+      -0.020020000636577606,
+      -0.09218835830688477,
+      -0.560259997844696
+    ]
+  },
+  {
+    "xy": [
+      403,
+      808
+    ],
+    "name": "V24 independent dark angled front waist panel",
+    "hit": [
+      -0.020020000636577606,
+      -0.08405876159667969,
+      -0.5802800059318542
+    ]
+  },
+  {
+    "xy": [
+      403,
+      830
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.020020000636577606,
+      -0.06867623329162598,
+      -0.6003000140190125
+    ]
+  },
+  {
+    "xy": [
+      403,
+      852
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.020020000636577606,
+      -0.0542597770690918,
+      -0.6203200221061707
+    ]
+  },
+  {
+    "xy": [
+      403,
+      874
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      -0.020020000636577606,
+      -0.046172380447387695,
+      -0.6403399705886841
+    ]
+  },
+  {
+    "xy": [
+      425,
+      60
+    ],
+    "name": "Continuous organic body and flexible suit",
+    "hit": [
+      0.0,
+      -0.11303865909576416,
+      0.10040000081062317
+    ]
+  },
+  {
+    "xy": [
+      425,
+      82
+    ],
+    "name": "Continuous organic body and flexible suit",
+    "hit": [
+      0.0,
+      -0.10779404640197754,
+      0.08038000017404556
+    ]
+  },
+  {
+    "xy": [
+      425,
+      104
+    ],
+    "name": "Continuous organic body and flexible suit",
+    "hit": [
+      0.0,
+      -0.1034097671508789,
+      0.06035999953746796
+    ]
+  },
+  {
+    "xy": [
+      425,
+      126
+    ],
+    "name": "Independent twin-circular collar | center_panel",
+    "hit": [
+      0.0,
+      -0.05665376037359238,
+      0.04033999890089035
+    ]
+  },
+  {
+    "xy": [
+      425,
+      148
+    ],
+    "name": "Independent twin-circular collar | center_panel",
+    "hit": [
+      0.0,
+      -0.05849994346499443,
+      0.020319998264312744
+    ]
+  },
+  {
+    "xy": [
+      425,
+      170
+    ],
+    "name": "V82 dark ornamental center 1",
+    "hit": [
+      0.0,
+      -0.06334995478391647,
+      0.0003000001306645572
+    ]
+  },
+  {
+    "xy": [
+      425,
+      192
+    ],
+    "name": "Independent twin-circular collar | center_panel",
+    "hit": [
+      0.0,
+      -0.05849968269467354,
+      -0.01972000114619732
+    ]
+  },
+  {
+    "xy": [
+      425,
+      214
+    ],
+    "name": "Independent twin-circular collar | center_panel",
+    "hit": [
+      0.0,
+      -0.05511350557208061,
+      -0.039739999920129776
+    ]
+  },
+  {
+    "xy": [
+      425,
+      236
+    ],
+    "name": "V105 true upper continuous dark zipper extension",
+    "hit": [
+      0.0,
+      -0.06528568267822266,
+      -0.05976000055670738
+    ]
+  },
+  {
+    "xy": [
+      425,
+      258
+    ],
+    "name": "V29 dark zipper fabric tape independent front garment strip",
+    "hit": [
+      0.0,
+      -0.0768897533416748,
+      -0.07977999746799469
+    ]
+  },
+  {
+    "xy": [
+      425,
+      280
+    ],
+    "name": "V105 dark central decorative notch",
+    "hit": [
+      0.0,
+      -0.09722161293029785,
+      -0.0997999981045723
+    ]
+  },
+  {
+    "xy": [
+      425,
+      302
+    ],
+    "name": "V29 dark zipper fabric tape independent front garment strip",
+    "hit": [
+      0.0,
+      -0.0953216552734375,
+      -0.1198199987411499
+    ]
+  },
+  {
+    "xy": [
+      425,
+      324
+    ],
+    "name": "V29 dark zipper fabric tape independent front garment strip",
+    "hit": [
+      0.0,
+      -0.1023104190826416,
+      -0.1398400068283081
+    ]
+  },
+  {
+    "xy": [
+      425,
+      346
+    ],
+    "name": "V29 dark zipper fabric tape independent front garment strip",
+    "hit": [
+      0.0,
+      -0.10747027397155762,
+      -0.15986000001430511
+    ]
+  },
+  {
+    "xy": [
+      425,
+      368
+    ],
+    "name": "V29 dark zipper fabric tape independent front garment strip",
+    "hit": [
+      0.0,
+      -0.11094915866851807,
+      -0.17987999320030212
+    ]
+  },
+  {
+    "xy": [
+      425,
+      390
+    ],
+    "name": "V29 dark zipper fabric tape independent front garment strip",
+    "hit": [
+      0.0,
+      -0.11314928531646729,
+      -0.19990000128746033
+    ]
+  },
+  {
+    "xy": [
+      425,
+      412
+    ],
+    "name": "V29 dark zipper fabric tape independent front garment strip",
+    "hit": [
+      0.0,
+      -0.11408615112304688,
+      -0.21991999447345734
+    ]
+  },
+  {
+    "xy": [
+      425,
+      434
+    ],
+    "name": "Wider fitted black central belly mount",
+    "hit": [
+      0.0,
+      -0.11738671362400055,
+      -0.23994000256061554
+    ]
+  },
+  {
+    "xy": [
+      425,
+      456
+    ],
+    "name": "V21 abdomen | front_plate",
+    "hit": [
+      0.0,
+      -0.1297365427017212,
+      -0.25995999574661255
+    ]
+  },
+  {
+    "xy": [
+      425,
+      478
+    ],
+    "name": "V21 abdomen | front_plate",
+    "hit": [
+      0.0,
+      -0.13031937181949615,
+      -0.27998000383377075
+    ]
+  },
+  {
+    "xy": [
+      425,
+      500
+    ],
+    "name": "V21 abdomen | front_plate",
+    "hit": [
+      0.0,
+      -0.13031937181949615,
+      -0.30000001192092896
+    ]
+  },
+  {
+    "xy": [
+      425,
+      522
+    ],
+    "name": "V21 abdomen | front_plate",
+    "hit": [
+      0.0,
+      -0.13031937181949615,
+      -0.32001999020576477
+    ]
+  },
+  {
+    "xy": [
+      425,
+      544
+    ],
+    "name": "V21 abdomen | front_plate",
+    "hit": [
+      0.0,
+      -0.13031937181949615,
+      -0.340039998292923
+    ]
+  },
+  {
+    "xy": [
+      425,
+      566
+    ],
+    "name": "V21 abdomen | front_plate",
+    "hit": [
+      0.0,
+      -0.1300770491361618,
+      -0.3600600063800812
+    ]
+  },
+  {
+    "xy": [
+      425,
+      588
+    ],
+    "name": "Wider fitted black central belly mount",
+    "hit": [
+      0.0,
+      -0.11149848997592926,
+      -0.3800800144672394
+    ]
+  },
+  {
+    "xy": [
+      425,
+      610
+    ],
+    "name": "Wider fitted black central belly mount",
+    "hit": [
+      0.0,
+      -0.11165060102939606,
+      -0.4000999927520752
+    ]
+  },
+  {
+    "xy": [
+      425,
+      632
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.0,
+      -0.10784494876861572,
+      -0.4201200008392334
+    ]
+  },
+  {
+    "xy": [
+      425,
+      654
+    ],
+    "name": "Complete fitted waist belt",
+    "hit": [
+      0.0,
+      -0.12246990203857422,
+      -0.4401400089263916
+    ]
+  },
+  {
+    "xy": [
+      425,
+      676
+    ],
+    "name": "V24 independent dark angled front waist panel",
+    "hit": [
+      0.0,
+      -0.1151663064956665,
+      -0.4601599872112274
+    ]
+  },
+  {
+    "xy": [
+      425,
+      698
+    ],
+    "name": "V24 independent dark angled front waist panel",
+    "hit": [
+      0.0,
+      -0.11160862445831299,
+      -0.4801799952983856
+    ]
+  },
+  {
+    "xy": [
+      425,
+      720
+    ],
+    "name": "V24 independent dark angled front waist panel",
+    "hit": [
+      0.0,
+      -0.10642123222351074,
+      -0.5001999735832214
+    ]
+  },
+  {
+    "xy": [
+      425,
+      742
+    ],
+    "name": "V24 independent dark angled front waist panel",
+    "hit": [
+      0.0,
+      -0.1019357442855835,
+      -0.5202199816703796
+    ]
+  },
+  {
+    "xy": [
+      425,
+      764
+    ],
+    "name": "V24 independent dark angled front waist panel",
+    "hit": [
+      0.0,
+      -0.09817671775817871,
+      -0.5402399897575378
+    ]
+  },
+  {
+    "xy": [
+      425,
+      786
+    ],
+    "name": "V24 independent dark angled front waist panel",
+    "hit": [
+      0.0,
+      -0.09282469749450684,
+      -0.560259997844696
+    ]
+  },
+  {
+    "xy": [
+      425,
+      808
+    ],
+    "name": "V24 independent dark angled front waist panel",
+    "hit": [
+      0.0,
+      -0.08536171913146973,
+      -0.5802800059318542
+    ]
+  },
+  {
+    "xy": [
+      425,
+      830
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.0,
+      -0.07184553146362305,
+      -0.6003000140190125
+    ]
+  },
+  {
+    "xy": [
+      425,
+      852
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.0,
+      -0.06246495246887207,
+      -0.6203200221061707
+    ]
+  },
+  {
+    "xy": [
+      425,
+      874
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.0,
+      -0.04374814033508301,
+      -0.6403399705886841
+    ]
+  },
+  {
+    "xy": [
+      447,
+      60
+    ],
+    "name": "Continuous organic body and flexible suit",
+    "hit": [
+      0.020020000636577606,
+      -0.10435330867767334,
+      0.10040000081062317
+    ]
+  },
+  {
+    "xy": [
+      447,
+      82
+    ],
+    "name": "Continuous organic body and flexible suit",
+    "hit": [
+      0.020020000636577606,
+      -0.10162413120269775,
+      0.08038000017404556
+    ]
+  },
+  {
+    "xy": [
+      447,
+      104
+    ],
+    "name": "Continuous organic body and flexible suit",
+    "hit": [
+      0.020020000636577606,
+      -0.08806586265563965,
+      0.06035999953746796
+    ]
+  },
+  {
+    "xy": [
+      447,
+      126
+    ],
+    "name": "V129 independent fine collar decorative binding 24",
+    "hit": [
+      0.020020000636577606,
+      -0.04221916198730469,
+      0.04033999890089035
+    ]
+  },
+  {
+    "xy": [
+      447,
+      148
+    ],
+    "name": "V47 independently fitted narrow high collar",
+    "hit": [
+      0.020020000636577606,
+      -0.034098148345947266,
+      0.020320000126957893
+    ]
+  },
+  {
+    "xy": [
+      447,
+      170
+    ],
+    "name": "V47 independently fitted narrow high collar",
+    "hit": [
+      0.020020000636577606,
+      -0.031177282333374023,
+      0.0003000000142492354
+    ]
+  },
+  {
+    "xy": [
+      447,
+      192
+    ],
+    "name": "V47 independently fitted narrow high collar",
+    "hit": [
+      0.020020000636577606,
+      -0.03664231300354004,
+      -0.01971999928355217
+    ]
+  },
+  {
+    "xy": [
+      447,
+      214
+    ],
+    "name": "Continuous organic body and flexible suit",
+    "hit": [
+      0.020020000636577606,
+      -0.04599952697753906,
+      -0.039739999920129776
+    ]
+  },
+  {
+    "xy": [
+      447,
+      236
+    ],
+    "name": "Continuous organic body and flexible suit",
+    "hit": [
+      0.020020000636577606,
+      -0.060144662857055664,
+      -0.05976000055670738
+    ]
+  },
+  {
+    "xy": [
+      447,
+      258
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.020020000636577606,
+      -0.07316040992736816,
+      -0.07977999746799469
+    ]
+  },
+  {
+    "xy": [
+      447,
+      280
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.020020000636577606,
+      -0.08453726768493652,
+      -0.0997999981045723
+    ]
+  },
+  {
+    "xy": [
+      447,
+      302
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.020020000636577606,
+      -0.09409189224243164,
+      -0.1198199987411499
+    ]
+  },
+  {
+    "xy": [
+      447,
+      324
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.020020000636577606,
+      -0.10176002979278564,
+      -0.1398400068283081
+    ]
+  },
+  {
+    "xy": [
+      447,
+      346
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.020020000636577606,
+      -0.1075979471206665,
+      -0.15986000001430511
+    ]
+  },
+  {
+    "xy": [
+      447,
+      368
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.020020000636577606,
+      -0.11025404930114746,
+      -0.17987999320030212
+    ]
+  },
+  {
+    "xy": [
+      447,
+      390
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.020020000636577606,
+      -0.11083018779754639,
+      -0.19990000128746033
+    ]
+  },
+  {
+    "xy": [
+      447,
+      412
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.020020000636577606,
+      -0.11149346828460693,
+      -0.21991999447345734
+    ]
+  },
+  {
+    "xy": [
+      447,
+      434
+    ],
+    "name": "Wider fitted black central belly mount",
+    "hit": [
+      0.020020000636577606,
+      -0.11911298334598541,
+      -0.23994000256061554
+    ]
+  },
+  {
+    "xy": [
+      447,
+      456
+    ],
+    "name": "V21 abdomen | front_plate",
+    "hit": [
+      0.020020000636577606,
+      -0.1297367364168167,
+      -0.25995999574661255
+    ]
+  },
+  {
+    "xy": [
+      447,
+      478
+    ],
+    "name": "V21 abdomen | upper_status_ring",
+    "hit": [
+      0.020020000636577606,
+      -0.13411499559879303,
+      -0.27997997403144836
+    ]
+  },
+  {
+    "xy": [
+      447,
+      500
+    ],
+    "name": "V21 abdomen | front_plate",
+    "hit": [
+      0.020020000636577606,
+      -0.13031937181949615,
+      -0.30000001192092896
+    ]
+  },
+  {
+    "xy": [
+      447,
+      522
+    ],
+    "name": "V21 abdomen | recess_ring",
+    "hit": [
+      0.020019998773932457,
+      -0.13138167560100555,
+      -0.3200199604034424
+    ]
+  },
+  {
+    "xy": [
+      447,
+      544
+    ],
+    "name": "V21 abdomen | front_plate",
+    "hit": [
+      0.020020000636577606,
+      -0.13031937181949615,
+      -0.340039998292923
+    ]
+  },
+  {
+    "xy": [
+      447,
+      566
+    ],
+    "name": "V21 abdomen | front_plate",
+    "hit": [
+      0.020020000636577606,
+      -0.1300770491361618,
+      -0.3600600063800812
+    ]
+  },
+  {
+    "xy": [
+      447,
+      588
+    ],
+    "name": "Wider fitted black central belly mount",
+    "hit": [
+      0.020020000636577606,
+      -0.11159302294254303,
+      -0.3800800144672394
+    ]
+  },
+  {
+    "xy": [
+      447,
+      610
+    ],
+    "name": "Wider fitted black central belly mount",
+    "hit": [
+      0.020020000636577606,
+      -0.1139313131570816,
+      -0.4000999927520752
+    ]
+  },
+  {
+    "xy": [
+      447,
+      632
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.020020000636577606,
+      -0.11058831214904785,
+      -0.4201200008392334
+    ]
+  },
+  {
+    "xy": [
+      447,
+      654
+    ],
+    "name": "V107 asymmetric subtle decorative waist clasp | silver_curved_f",
+    "hit": [
+      0.020019996911287308,
+      -0.13751225173473358,
+      -0.440140038728714
+    ]
+  },
+  {
+    "xy": [
+      447,
+      676
+    ],
+    "name": "V24 independent dark angled front waist panel",
+    "hit": [
+      0.020020000636577606,
+      -0.11496281623840332,
+      -0.4601599872112274
+    ]
+  },
+  {
+    "xy": [
+      447,
+      698
+    ],
+    "name": "V24 independent dark angled front waist panel",
+    "hit": [
+      0.020020000636577606,
+      -0.11141085624694824,
+      -0.4801799952983856
+    ]
+  },
+  {
+    "xy": [
+      447,
+      720
+    ],
+    "name": "V24 independent dark angled front waist panel",
+    "hit": [
+      0.020020000636577606,
+      -0.10655820369720459,
+      -0.5001999735832214
+    ]
+  },
+  {
+    "xy": [
+      447,
+      742
+    ],
+    "name": "V24 independent dark angled front waist panel",
+    "hit": [
+      0.020020000636577606,
+      -0.10208296775817871,
+      -0.5202199816703796
+    ]
+  },
+  {
+    "xy": [
+      447,
+      764
+    ],
+    "name": "V24 independent dark angled front waist panel",
+    "hit": [
+      0.020020000636577606,
+      -0.09804177284240723,
+      -0.5402399897575378
+    ]
+  },
+  {
+    "xy": [
+      447,
+      786
+    ],
+    "name": "V24 independent dark angled front waist panel",
+    "hit": [
+      0.020020000636577606,
+      -0.09218645095825195,
+      -0.560259997844696
+    ]
+  },
+  {
+    "xy": [
+      447,
+      808
+    ],
+    "name": "V24 independent dark angled front waist panel",
+    "hit": [
+      0.020020000636577606,
+      -0.08400487899780273,
+      -0.5802800059318542
+    ]
+  },
+  {
+    "xy": [
+      447,
+      830
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.020020000636577606,
+      -0.06867623329162598,
+      -0.6003000140190125
+    ]
+  },
+  {
+    "xy": [
+      447,
+      852
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.020020000636577606,
+      -0.0542600154876709,
+      -0.6203200221061707
+    ]
+  },
+  {
+    "xy": [
+      447,
+      874
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.020020000636577606,
+      -0.046172142028808594,
+      -0.6403399705886841
+    ]
+  },
+  {
+    "xy": [
+      469,
+      60
+    ],
+    "name": "Continuous organic body and flexible suit",
+    "hit": [
+      0.04004000127315521,
+      -0.09039878845214844,
+      0.10040000081062317
+    ]
+  },
+  {
+    "xy": [
+      469,
+      82
+    ],
+    "name": "Continuous organic body and flexible suit",
+    "hit": [
+      0.04004000127315521,
+      -0.0713491439819336,
+      0.08038000017404556
+    ]
+  },
+  {
+    "xy": [
+      469,
+      104
+    ],
+    "name": "Continuous organic body and flexible suit",
+    "hit": [
+      0.04004000127315521,
+      -0.025605440139770508,
+      0.06035999953746796
+    ]
+  },
+  {
+    "xy": [
+      469,
+      126
+    ],
+    "name": "V47 independently fitted narrow high collar",
+    "hit": [
+      0.04004000127315521,
+      -0.02404618263244629,
+      0.04033999890089035
+    ]
+  },
+  {
+    "xy": [
+      469,
+      148
+    ],
+    "name": "V47 independently fitted narrow high collar",
+    "hit": [
+      0.04004000127315521,
+      -0.020578384399414062,
+      0.020320000126957893
+    ]
+  },
+  {
+    "xy": [
+      469,
+      170
+    ],
+    "name": "V47 independently fitted narrow high collar",
+    "hit": [
+      0.04004000127315521,
+      -0.02031230926513672,
+      0.0003000000142492354
+    ]
+  },
+  {
+    "xy": [
+      469,
+      192
+    ],
+    "name": "R V15 rounded layered ornamental collar pod | case",
+    "hit": [
+      0.04003995656967163,
+      -0.05415523052215576,
+      -0.019720064476132393
+    ]
+  },
+  {
+    "xy": [
+      469,
+      214
+    ],
+    "name": "Continuous organic body and flexible suit",
+    "hit": [
+      0.04004000127315521,
+      -0.04270005226135254,
+      -0.039739999920129776
+    ]
+  },
+  {
+    "xy": [
+      469,
+      236
+    ],
+    "name": "Continuous organic body and flexible suit",
+    "hit": [
+      0.04004000127315521,
+      -0.05734419822692871,
+      -0.05976000055670738
+    ]
+  },
+  {
+    "xy": [
+      469,
+      258
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.04004000127315521,
+      -0.07303762435913086,
+      -0.07977999746799469
+    ]
+  },
+  {
+    "xy": [
+      469,
+      280
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.04004000127315521,
+      -0.08736658096313477,
+      -0.0997999981045723
+    ]
+  },
+  {
+    "xy": [
+      469,
+      302
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.04004000127315521,
+      -0.09782075881958008,
+      -0.1198199987411499
+    ]
+  },
+  {
+    "xy": [
+      469,
+      324
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.04004000127315521,
+      -0.10867774486541748,
+      -0.1398400068283081
+    ]
+  },
+  {
+    "xy": [
+      469,
+      346
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.04004000127315521,
+      -0.11863291263580322,
+      -0.15986000001430511
+    ]
+  },
+  {
+    "xy": [
+      469,
+      368
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.04004000127315521,
+      -0.12261521816253662,
+      -0.17987999320030212
+    ]
+  },
+  {
+    "xy": [
+      469,
+      390
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.04004000127315521,
+      -0.11998140811920166,
+      -0.19990000128746033
+    ]
+  },
+  {
+    "xy": [
+      469,
+      412
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.04004000127315521,
+      -0.11297833919525146,
+      -0.21991999447345734
+    ]
+  },
+  {
+    "xy": [
+      469,
+      434
+    ],
+    "name": "Wider fitted black central belly mount",
+    "hit": [
+      0.04004000127315521,
+      -0.11645890772342682,
+      -0.23994000256061554
+    ]
+  },
+  {
+    "xy": [
+      469,
+      456
+    ],
+    "name": "V21 abdomen | case",
+    "hit": [
+      0.040039997547864914,
+      -0.1242908462882042,
+      -0.25995999574661255
+    ]
+  },
+  {
+    "xy": [
+      469,
+      478
+    ],
+    "name": "V21 abdomen | case",
+    "hit": [
+      0.040039997547864914,
+      -0.1242908462882042,
+      -0.27998000383377075
+    ]
+  },
+  {
+    "xy": [
+      469,
+      500
+    ],
+    "name": "V21 abdomen | case",
+    "hit": [
+      0.040039997547864914,
+      -0.12429066002368927,
+      -0.30000001192092896
+    ]
+  },
+  {
+    "xy": [
+      469,
+      522
+    ],
+    "name": "V21 abdomen | case",
+    "hit": [
+      0.040039997547864914,
+      -0.12429066002368927,
+      -0.32001999020576477
+    ]
+  },
+  {
+    "xy": [
+      469,
+      544
+    ],
+    "name": "V21 abdomen | case",
+    "hit": [
+      0.040039997547864914,
+      -0.12429066002368927,
+      -0.340039998292923
+    ]
+  },
+  {
+    "xy": [
+      469,
+      566
+    ],
+    "name": "V21 abdomen | case",
+    "hit": [
+      0.040039997547864914,
+      -0.1242908462882042,
+      -0.3600600063800812
+    ]
+  },
+  {
+    "xy": [
+      469,
+      588
+    ],
+    "name": "Wider fitted black central belly mount",
+    "hit": [
+      0.04004000127315521,
+      -0.10753251612186432,
+      -0.3800800144672394
+    ]
+  },
+  {
+    "xy": [
+      469,
+      610
+    ],
+    "name": "Wider fitted black central belly mount",
+    "hit": [
+      0.04004000127315521,
+      -0.11057008802890778,
+      -0.4000999927520752
+    ]
+  },
+  {
+    "xy": [
+      469,
+      632
+    ],
+    "name": "V107 asymmetric subtle decorative waist clasp | bright_edge",
+    "hit": [
+      0.04003997519612312,
+      -0.13400594890117645,
+      -0.4201200306415558
+    ]
+  },
+  {
+    "xy": [
+      469,
+      654
+    ],
+    "name": "V107 asymmetric subtle decorative waist clasp | dark_inset",
+    "hit": [
+      0.04004000872373581,
+      -0.13551807403564453,
+      -0.440140038728714
+    ]
+  },
+  {
+    "xy": [
+      469,
+      676
+    ],
+    "name": "V24 independent dark angled front waist panel",
+    "hit": [
+      0.04004000127315521,
+      -0.11249816417694092,
+      -0.4601599872112274
+    ]
+  },
+  {
+    "xy": [
+      469,
+      698
+    ],
+    "name": "V24 independent dark angled front waist panel",
+    "hit": [
+      0.04004000127315521,
+      -0.1090703010559082,
+      -0.4801799952983856
+    ]
+  },
+  {
+    "xy": [
+      469,
+      720
+    ],
+    "name": "V24 independent dark angled front waist panel",
+    "hit": [
+      0.04004000127315521,
+      -0.10429394245147705,
+      -0.5001999735832214
+    ]
+  },
+  {
+    "xy": [
+      469,
+      742
+    ],
+    "name": "R subtle metallic edge front seam 2",
+    "hit": [
+      0.04004000127315521,
+      -0.10842299461364746,
+      -0.5202199816703796
+    ]
+  },
+  {
+    "xy": [
+      469,
+      764
+    ],
+    "name": "V24 independent dark angled front waist panel",
+    "hit": [
+      0.04004000127315521,
+      -0.09600496292114258,
+      -0.5402399897575378
+    ]
+  },
+  {
+    "xy": [
+      469,
+      786
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.04004000127315521,
+      -0.08676838874816895,
+      -0.560259997844696
+    ]
+  },
+  {
+    "xy": [
+      469,
+      808
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.04004000127315521,
+      -0.07849526405334473,
+      -0.5802800059318542
+    ]
+  },
+  {
+    "xy": [
+      469,
+      830
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.04004000127315521,
+      -0.07262396812438965,
+      -0.6003000140190125
+    ]
+  },
+  {
+    "xy": [
+      469,
+      852
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.04004000127315521,
+      -0.07392668724060059,
+      -0.6203200221061707
+    ]
+  },
+  {
+    "xy": [
+      469,
+      874
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.04004000127315521,
+      -0.07947874069213867,
+      -0.6403399705886841
+    ]
+  },
+  {
+    "xy": [
+      491,
+      60
+    ],
+    "name": "Continuous organic body and flexible suit",
+    "hit": [
+      0.06005999818444252,
+      -0.0615234375,
+      0.10040000081062317
+    ]
+  },
+  {
+    "xy": [
+      491,
+      82
+    ],
+    "name": "R natural shorter nape wave 0",
+    "hit": [
+      0.06005999818444252,
+      0.07651305198669434,
+      0.08038000017404556
+    ]
+  },
+  {
+    "xy": [
+      491,
+      104
+    ],
+    "name": "R natural shorter nape wave 1",
+    "hit": [
+      0.06005999818444252,
+      0.07641100883483887,
+      0.06035999953746796
+    ]
+  },
+  {
+    "xy": [
+      491,
+      126
+    ],
+    "name": "V25 high gathered individually tapering wavy lock 09 real filam",
+    "hit": [
+      0.06005999818444252,
+      0.14769387245178223,
+      0.04033999890089035
+    ]
+  },
+  {
+    "xy": [
+      491,
+      148
+    ],
+    "name": "V47 independently fitted narrow high collar",
+    "hit": [
+      0.06005999818444252,
+      0.012478351593017578,
+      0.020320000126957893
+    ]
+  },
+  {
+    "xy": [
+      491,
+      170
+    ],
+    "name": "R V15 rounded layered ornamental collar pod | gasket",
+    "hit": [
+      0.060059987008571625,
+      -0.05617568641901016,
+      0.00029995664954185486
+    ]
+  },
+  {
+    "xy": [
+      491,
+      192
+    ],
+    "name": "R V15 rounded layered ornamental collar pod | silver_inner",
+    "hit": [
+      0.06005990132689476,
+      -0.06281577050685883,
+      -0.019720064476132393
+    ]
+  },
+  {
+    "xy": [
+      491,
+      214
+    ],
+    "name": "R V15 rounded layered ornamental collar pod | outer_bezel",
+    "hit": [
+      0.06005997955799103,
+      -0.05692371353507042,
+      -0.03974008560180664
+    ]
+  },
+  {
+    "xy": [
+      491,
+      236
+    ],
+    "name": "Continuous organic body and flexible suit",
+    "hit": [
+      0.06005999818444252,
+      -0.05176687240600586,
+      -0.05976000055670738
+    ]
+  },
+  {
+    "xy": [
+      491,
+      258
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.06005999818444252,
+      -0.07041239738464355,
+      -0.07977999746799469
+    ]
+  },
+  {
+    "xy": [
+      491,
+      280
+    ],
+    "name": "R V104 individual asymmetrical decorative chest clasp | dark_mo",
+    "hit": [
+      0.0600600391626358,
+      -0.09427434206008911,
+      -0.0997999832034111
+    ]
+  },
+  {
+    "xy": [
+      491,
+      302
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.06005999818444252,
+      -0.09911298751831055,
+      -0.1198199987411499
+    ]
+  },
+  {
+    "xy": [
+      491,
+      324
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.06005999818444252,
+      -0.1136174201965332,
+      -0.1398400068283081
+    ]
+  },
+  {
+    "xy": [
+      491,
+      346
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.06005999818444252,
+      -0.122123122215271,
+      -0.15986000001430511
+    ]
+  },
+  {
+    "xy": [
+      491,
+      368
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.06005999818444252,
+      -0.13161718845367432,
+      -0.17987999320030212
+    ]
+  },
+  {
+    "xy": [
+      491,
+      390
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.06005999818444252,
+      -0.1300053596496582,
+      -0.19990000128746033
+    ]
+  },
+  {
+    "xy": [
+      491,
+      412
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.06005999818444252,
+      -0.11782729625701904,
+      -0.21991999447345734
+    ]
+  },
+  {
+    "xy": [
+      491,
+      434
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.06005999818444252,
+      -0.10256528854370117,
+      -0.23994000256061554
+    ]
+  },
+  {
+    "xy": [
+      491,
+      456
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.06005999818444252,
+      -0.10148203372955322,
+      -0.25995999574661255
+    ]
+  },
+  {
+    "xy": [
+      491,
+      478
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.06005999818444252,
+      -0.10303604602813721,
+      -0.27998000383377075
+    ]
+  },
+  {
+    "xy": [
+      491,
+      500
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.06005999818444252,
+      -0.10189294815063477,
+      -0.30000001192092896
+    ]
+  },
+  {
+    "xy": [
+      491,
+      522
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.06005999818444252,
+      -0.09862899780273438,
+      -0.32001999020576477
+    ]
+  },
+  {
+    "xy": [
+      491,
+      544
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.06005999818444252,
+      -0.09521269798278809,
+      -0.340039998292923
+    ]
+  },
+  {
+    "xy": [
+      491,
+      566
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.06005999818444252,
+      -0.09153604507446289,
+      -0.3600600063800812
+    ]
+  },
+  {
+    "xy": [
+      491,
+      588
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.06005999818444252,
+      -0.0913851261138916,
+      -0.3800800144672394
+    ]
+  },
+  {
+    "xy": [
+      491,
+      610
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.06005999818444252,
+      -0.09506464004516602,
+      -0.4000999927520752
+    ]
+  },
+  {
+    "xy": [
+      491,
+      632
+    ],
+    "name": "V107 asymmetric subtle decorative waist clasp | silver_curved_f",
+    "hit": [
+      0.06005995720624924,
+      -0.13104093074798584,
+      -0.4201200306415558
+    ]
+  },
+  {
+    "xy": [
+      491,
+      654
+    ],
+    "name": "Complete fitted waist belt",
+    "hit": [
+      0.06005999818444252,
+      -0.11323285102844238,
+      -0.4401400089263916
+    ]
+  },
+  {
+    "xy": [
+      491,
+      676
+    ],
+    "name": "V24 independent dark angled front waist panel",
+    "hit": [
+      0.06005999818444252,
+      -0.10653269290924072,
+      -0.4601599872112274
+    ]
+  },
+  {
+    "xy": [
+      491,
+      698
+    ],
+    "name": "V24 independent dark angled front waist panel",
+    "hit": [
+      0.06005999818444252,
+      -0.10408151149749756,
+      -0.4801799952983856
+    ]
+  },
+  {
+    "xy": [
+      491,
+      720
+    ],
+    "name": "V24 independent dark angled front waist panel",
+    "hit": [
+      0.06005999818444252,
+      -0.09950470924377441,
+      -0.5001999735832214
+    ]
+  },
+  {
+    "xy": [
+      491,
+      742
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.06005999818444252,
+      -0.09074831008911133,
+      -0.5202199816703796
+    ]
+  },
+  {
+    "xy": [
+      491,
+      764
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.06005999818444252,
+      -0.08821392059326172,
+      -0.5402399897575378
+    ]
+  },
+  {
+    "xy": [
+      491,
+      786
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.06005999818444252,
+      -0.08540463447570801,
+      -0.560259997844696
+    ]
+  },
+  {
+    "xy": [
+      491,
+      808
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.06005999818444252,
+      -0.08387064933776855,
+      -0.5802800059318542
+    ]
+  },
+  {
+    "xy": [
+      491,
+      830
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.06005999818444252,
+      -0.08445906639099121,
+      -0.6003000140190125
+    ]
+  },
+  {
+    "xy": [
+      491,
+      852
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.06005999818444252,
+      -0.08824443817138672,
+      -0.6203200221061707
+    ]
+  },
+  {
+    "xy": [
+      491,
+      874
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.06005999818444252,
+      -0.09413409233093262,
+      -0.6403399705886841
+    ]
+  },
+  {
+    "xy": [
+      513,
+      60
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      513,
+      82
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      513,
+      104
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      513,
+      126
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      513,
+      148
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      513,
+      170
+    ],
+    "name": "R V15 rounded layered ornamental collar pod | inner_red",
+    "hit": [
+      0.0800800547003746,
+      -0.041738737374544144,
+      0.00029999949038028717
+    ]
+  },
+  {
+    "xy": [
+      513,
+      192
+    ],
+    "name": "R V15 rounded layered ornamental collar pod | core_dome",
+    "hit": [
+      0.08007998019456863,
+      -0.047777771949768066,
+      -0.019720027223229408
+    ]
+  },
+  {
+    "xy": [
+      513,
+      214
+    ],
+    "name": "R V15 rounded layered ornamental collar pod | gasket",
+    "hit": [
+      0.08008000254631042,
+      -0.04393903166055679,
+      -0.03974004089832306
+    ]
+  },
+  {
+    "xy": [
+      513,
+      236
+    ],
+    "name": "Continuous organic body and flexible suit",
+    "hit": [
+      0.08008000254631042,
+      -0.04585099220275879,
+      -0.05976000055670738
+    ]
+  },
+  {
+    "xy": [
+      513,
+      258
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.08008000254631042,
+      -0.06487512588500977,
+      -0.07977999746799469
+    ]
+  },
+  {
+    "xy": [
+      513,
+      280
+    ],
+    "name": "R V104 individual asymmetrical decorative chest clasp | mid_dar",
+    "hit": [
+      0.08008003979921341,
+      -0.10353821516036987,
+      -0.0997999832034111
+    ]
+  },
+  {
+    "xy": [
+      513,
+      302
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.08008000254631042,
+      -0.10115230083465576,
+      -0.1198199987411499
+    ]
+  },
+  {
+    "xy": [
+      513,
+      324
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.08008000254631042,
+      -0.11524176597595215,
+      -0.1398400068283081
+    ]
+  },
+  {
+    "xy": [
+      513,
+      346
+    ],
+    "name": "R bright coupler clasp.001",
+    "hit": [
+      0.08007999509572983,
+      -0.15897224843502045,
+      -0.1598600149154663
+    ]
+  },
+  {
+    "xy": [
+      513,
+      368
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.08008000254631042,
+      -0.13077616691589355,
+      -0.17987999320030212
+    ]
+  },
+  {
+    "xy": [
+      513,
+      390
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.08008000254631042,
+      -0.13218331336975098,
+      -0.19990000128746033
+    ]
+  },
+  {
+    "xy": [
+      513,
+      412
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.08008000254631042,
+      -0.1200946569442749,
+      -0.21991999447345734
+    ]
+  },
+  {
+    "xy": [
+      513,
+      434
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.08008000254631042,
+      -0.0914301872253418,
+      -0.23994000256061554
+    ]
+  },
+  {
+    "xy": [
+      513,
+      456
+    ],
+    "name": "R subtle metallic edge front seam 1",
+    "hit": [
+      0.08008000254631042,
+      -0.09381890296936035,
+      -0.25995999574661255
+    ]
+  },
+  {
+    "xy": [
+      513,
+      478
+    ],
+    "name": "R subtle metallic edge front seam 1",
+    "hit": [
+      0.08008000254631042,
+      -0.09269189834594727,
+      -0.27998000383377075
+    ]
+  },
+  {
+    "xy": [
+      513,
+      500
+    ],
+    "name": "R fitted curved silver cable 0",
+    "hit": [
+      0.08008000254631042,
+      -0.10512685775756836,
+      -0.30000001192092896
+    ]
+  },
+  {
+    "xy": [
+      513,
+      522
+    ],
+    "name": "R fine sculpted black front seam 1",
+    "hit": [
+      0.08008000254631042,
+      -0.08734130859375,
+      -0.32001999020576477
+    ]
+  },
+  {
+    "xy": [
+      513,
+      544
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.08008000254631042,
+      -0.0801994800567627,
+      -0.340039998292923
+    ]
+  },
+  {
+    "xy": [
+      513,
+      566
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.08008000254631042,
+      -0.07827949523925781,
+      -0.3600600063800812
+    ]
+  },
+  {
+    "xy": [
+      513,
+      588
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.08008000254631042,
+      -0.07701992988586426,
+      -0.3800800144672394
+    ]
+  },
+  {
+    "xy": [
+      513,
+      610
+    ],
+    "name": "R layered belt decorative small port 0",
+    "hit": [
+      0.08008000999689102,
+      -0.11625798046588898,
+      -0.4000999927520752
+    ]
+  },
+  {
+    "xy": [
+      513,
+      632
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.08008000254631042,
+      -0.0874321460723877,
+      -0.4201200008392334
+    ]
+  },
+  {
+    "xy": [
+      513,
+      654
+    ],
+    "name": "Complete fitted waist belt",
+    "hit": [
+      0.08008000254631042,
+      -0.1036139726638794,
+      -0.4401400089263916
+    ]
+  },
+  {
+    "xy": [
+      513,
+      676
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.08008000254631042,
+      -0.0940704345703125,
+      -0.4601599872112274
+    ]
+  },
+  {
+    "xy": [
+      513,
+      698
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.08008000254631042,
+      -0.09291744232177734,
+      -0.4801799952983856
+    ]
+  },
+  {
+    "xy": [
+      513,
+      720
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.08008000254631042,
+      -0.08961892127990723,
+      -0.5001999735832214
+    ]
+  },
+  {
+    "xy": [
+      513,
+      742
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.08008000254631042,
+      -0.0858619213104248,
+      -0.5202199816703796
+    ]
+  },
+  {
+    "xy": [
+      513,
+      764
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.08008000254631042,
+      -0.08400583267211914,
+      -0.5402399897575378
+    ]
+  },
+  {
+    "xy": [
+      513,
+      786
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.08008000254631042,
+      -0.08642721176147461,
+      -0.560259997844696
+    ]
+  },
+  {
+    "xy": [
+      513,
+      808
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.08008000254631042,
+      -0.08852958679199219,
+      -0.5802800059318542
+    ]
+  },
+  {
+    "xy": [
+      513,
+      830
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.08008000254631042,
+      -0.0906977653503418,
+      -0.6003000140190125
+    ]
+  },
+  {
+    "xy": [
+      513,
+      852
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.08008000254631042,
+      -0.09461355209350586,
+      -0.6203200221061707
+    ]
+  },
+  {
+    "xy": [
+      513,
+      874
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.08008000254631042,
+      -0.0987246036529541,
+      -0.6403399705886841
+    ]
+  },
+  {
+    "xy": [
+      535,
+      60
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      535,
+      82
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      535,
+      104
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      535,
+      126
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      535,
+      148
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      535,
+      170
+    ],
+    "name": "V47 independently fitted narrow high collar",
+    "hit": [
+      0.10010000318288803,
+      0.0382845401763916,
+      0.0003000000142492354
+    ]
+  },
+  {
+    "xy": [
+      535,
+      192
+    ],
+    "name": "Continuous organic body and flexible suit",
+    "hit": [
+      0.10010000318288803,
+      0.00031757354736328125,
+      -0.01971999928355217
+    ]
+  },
+  {
+    "xy": [
+      535,
+      214
+    ],
+    "name": "R fitted front harness",
+    "hit": [
+      0.10010000318288803,
+      -0.03759774938225746,
+      -0.039739999920129776
+    ]
+  },
+  {
+    "xy": [
+      535,
+      236
+    ],
+    "name": "R V47 actual corrugated fitted upper harness band -1",
+    "hit": [
+      0.10010000318288803,
+      -0.061269283294677734,
+      -0.05976000055670738
+    ]
+  },
+  {
+    "xy": [
+      535,
+      258
+    ],
+    "name": "R V47 actual corrugated fitted upper harness band -1",
+    "hit": [
+      0.10010000318288803,
+      -0.0749673843383789,
+      -0.07977999746799469
+    ]
+  },
+  {
+    "xy": [
+      535,
+      280
+    ],
+    "name": "R V47 actual corrugated fitted upper harness band -1",
+    "hit": [
+      0.10010000318288803,
+      -0.08692097663879395,
+      -0.0997999981045723
+    ]
+  },
+  {
+    "xy": [
+      535,
+      302
+    ],
+    "name": "R V47 actual corrugated fitted upper harness band -1",
+    "hit": [
+      0.10010000318288803,
+      -0.10290670394897461,
+      -0.1198199987411499
+    ]
+  },
+  {
+    "xy": [
+      535,
+      324
+    ],
+    "name": "R V47 actual corrugated fitted upper harness band -1",
+    "hit": [
+      0.10010000318288803,
+      -0.11600446701049805,
+      -0.1398400068283081
+    ]
+  },
+  {
+    "xy": [
+      535,
+      346
+    ],
+    "name": "R bright coupler clasp.001",
+    "hit": [
+      0.10009998828172684,
+      -0.1588214486837387,
+      -0.1598600149154663
+    ]
+  },
+  {
+    "xy": [
+      535,
+      368
+    ],
+    "name": "R fitted front harness",
+    "hit": [
+      0.10010000318288803,
+      -0.1310947835445404,
+      -0.17987999320030212
+    ]
+  },
+  {
+    "xy": [
+      535,
+      390
+    ],
+    "name": "R fitted front harness",
+    "hit": [
+      0.10010000318288803,
+      -0.13302740454673767,
+      -0.19990000128746033
+    ]
+  },
+  {
+    "xy": [
+      535,
+      412
+    ],
+    "name": "R fitted front harness",
+    "hit": [
+      0.10010000318288803,
+      -0.11908027529716492,
+      -0.21991999447345734
+    ]
+  },
+  {
+    "xy": [
+      535,
+      434
+    ],
+    "name": "R bright coupler clasp.002",
+    "hit": [
+      0.10010001063346863,
+      -0.10646169632673264,
+      -0.23994000256061554
+    ]
+  },
+  {
+    "xy": [
+      535,
+      456
+    ],
+    "name": "R harness sculpted coupler.002",
+    "hit": [
+      0.10009998828172684,
+      -0.100293830037117,
+      -0.25995999574661255
+    ]
+  },
+  {
+    "xy": [
+      535,
+      478
+    ],
+    "name": "R fitted front harness",
+    "hit": [
+      0.10010000318288803,
+      -0.08148416876792908,
+      -0.27998000383377075
+    ]
+  },
+  {
+    "xy": [
+      535,
+      500
+    ],
+    "name": "R fitted front harness",
+    "hit": [
+      0.10010000318288803,
+      -0.08098897337913513,
+      -0.30000001192092896
+    ]
+  },
+  {
+    "xy": [
+      535,
+      522
+    ],
+    "name": "R silver chest clasp.003",
+    "hit": [
+      0.10009999573230743,
+      -0.08131136000156403,
+      -0.32002002000808716
+    ]
+  },
+  {
+    "xy": [
+      535,
+      544
+    ],
+    "name": "R fitted front harness",
+    "hit": [
+      0.10010000318288803,
+      -0.07493862509727478,
+      -0.340039998292923
+    ]
+  },
+  {
+    "xy": [
+      535,
+      566
+    ],
+    "name": "R fitted front harness",
+    "hit": [
+      0.10010000318288803,
+      -0.07111653685569763,
+      -0.3600600063800812
+    ]
+  },
+  {
+    "xy": [
+      535,
+      588
+    ],
+    "name": "R fitted front harness",
+    "hit": [
+      0.10010000318288803,
+      -0.07321342825889587,
+      -0.3800800144672394
+    ]
+  },
+  {
+    "xy": [
+      535,
+      610
+    ],
+    "name": "R fitted front harness",
+    "hit": [
+      0.10010000318288803,
+      -0.07872065901756287,
+      -0.4000999927520752
+    ]
+  },
+  {
+    "xy": [
+      535,
+      632
+    ],
+    "name": "R V29 curved independent decorative waist pouch | raised_cap",
+    "hit": [
+      0.10009998828172684,
+      -0.09609290212392807,
+      -0.4201200306415558
+    ]
+  },
+  {
+    "xy": [
+      535,
+      654
+    ],
+    "name": "R V29 curved independent decorative waist pouch | raised_cap",
+    "hit": [
+      0.10010004043579102,
+      -0.09589218348264694,
+      -0.440140038728714
+    ]
+  },
+  {
+    "xy": [
+      535,
+      676
+    ],
+    "name": "R stepped belt angular case 2",
+    "hit": [
+      0.10010001063346863,
+      -0.11034230142831802,
+      -0.4601600170135498
+    ]
+  },
+  {
+    "xy": [
+      535,
+      698
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.10010000318288803,
+      -0.08324241638183594,
+      -0.4801799952983856
+    ]
+  },
+  {
+    "xy": [
+      535,
+      720
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.10010000318288803,
+      -0.08292579650878906,
+      -0.5001999735832214
+    ]
+  },
+  {
+    "xy": [
+      535,
+      742
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.10010000318288803,
+      -0.0818033218383789,
+      -0.5202199816703796
+    ]
+  },
+  {
+    "xy": [
+      535,
+      764
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.10010000318288803,
+      -0.08190441131591797,
+      -0.5402399897575378
+    ]
+  },
+  {
+    "xy": [
+      535,
+      786
+    ],
+    "name": "R fine sculpted black front seam 2",
+    "hit": [
+      0.10010000318288803,
+      -0.0862281322479248,
+      -0.560259997844696
+    ]
+  },
+  {
+    "xy": [
+      535,
+      808
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.10010000318288803,
+      -0.0881655216217041,
+      -0.5802800059318542
+    ]
+  },
+  {
+    "xy": [
+      535,
+      830
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.10010000318288803,
+      -0.09126615524291992,
+      -0.6003000140190125
+    ]
+  },
+  {
+    "xy": [
+      535,
+      852
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.10010000318288803,
+      -0.09494447708129883,
+      -0.6203200221061707
+    ]
+  },
+  {
+    "xy": [
+      535,
+      874
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.10010000318288803,
+      -0.09841370582580566,
+      -0.6403399705886841
+    ]
+  },
+  {
+    "xy": [
+      557,
+      60
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      557,
+      82
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      557,
+      104
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      557,
+      126
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      557,
+      148
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      557,
+      170
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      557,
+      192
+    ],
+    "name": "Continuous organic body and flexible suit",
+    "hit": [
+      0.12011999636888504,
+      0.001806020736694336,
+      -0.01971999928355217
+    ]
+  },
+  {
+    "xy": [
+      557,
+      214
+    ],
+    "name": "Continuous organic body and flexible suit",
+    "hit": [
+      0.12011999636888504,
+      -0.020141124725341797,
+      -0.039739999920129776
+    ]
+  },
+  {
+    "xy": [
+      557,
+      236
+    ],
+    "name": "Continuous organic body and flexible suit",
+    "hit": [
+      0.12011999636888504,
+      -0.03682541847229004,
+      -0.05976000055670738
+    ]
+  },
+  {
+    "xy": [
+      557,
+      258
+    ],
+    "name": "R fitted front harness",
+    "hit": [
+      0.12011999636888504,
+      -0.0638340413570404,
+      -0.07977999746799469
+    ]
+  },
+  {
+    "xy": [
+      557,
+      280
+    ],
+    "name": "R fitted front harness",
+    "hit": [
+      0.12011999636888504,
+      -0.07630524039268494,
+      -0.0997999981045723
+    ]
+  },
+  {
+    "xy": [
+      557,
+      302
+    ],
+    "name": "R fitted front harness",
+    "hit": [
+      0.12011999636888504,
+      -0.08776125311851501,
+      -0.1198199987411499
+    ]
+  },
+  {
+    "xy": [
+      557,
+      324
+    ],
+    "name": "R silver chest clasp.001",
+    "hit": [
+      0.12011998891830444,
+      -0.12307827919721603,
+      -0.1398400068283081
+    ]
+  },
+  {
+    "xy": [
+      557,
+      346
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.12011999636888504,
+      -0.0973663330078125,
+      -0.15986000001430511
+    ]
+  },
+  {
+    "xy": [
+      557,
+      368
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.12011999636888504,
+      -0.1031574010848999,
+      -0.17987999320030212
+    ]
+  },
+  {
+    "xy": [
+      557,
+      390
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.12011999636888504,
+      -0.09352898597717285,
+      -0.19990000128746033
+    ]
+  },
+  {
+    "xy": [
+      557,
+      412
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.12011999636888504,
+      -0.027676105499267578,
+      -0.21991999447345734
+    ]
+  },
+  {
+    "xy": [
+      557,
+      434
+    ],
+    "name": "R harness sculpted coupler.002",
+    "hit": [
+      0.12011999636888504,
+      -0.10005064308643341,
+      -0.23994000256061554
+    ]
+  },
+  {
+    "xy": [
+      557,
+      456
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      557,
+      478
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      557,
+      500
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      557,
+      522
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      557,
+      544
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      557,
+      566
+    ],
+    "name": "R bright coupler clasp.003",
+    "hit": [
+      0.12011998146772385,
+      -0.03707383573055267,
+      -0.36006003618240356
+    ]
+  },
+  {
+    "xy": [
+      557,
+      588
+    ],
+    "name": "R harness sculpted coupler.003",
+    "hit": [
+      0.12011999636888504,
+      -0.03009607084095478,
+      -0.3800800144672394
+    ]
+  },
+  {
+    "xy": [
+      557,
+      610
+    ],
+    "name": "R brushed metal inlaid belt upper cap 0",
+    "hit": [
+      0.12011998891830444,
+      -0.08698360621929169,
+      -0.4001000225543976
+    ]
+  },
+  {
+    "xy": [
+      557,
+      632
+    ],
+    "name": "R V29 curved independent decorative waist pouch | raised_cap",
+    "hit": [
+      0.12012000381946564,
+      -0.08916664123535156,
+      -0.4201200008392334
+    ]
+  },
+  {
+    "xy": [
+      557,
+      654
+    ],
+    "name": "R V29 curved independent decorative waist pouch | raised_cap",
+    "hit": [
+      0.12012003362178802,
+      -0.09044448286294937,
+      -0.4401399791240692
+    ]
+  },
+  {
+    "xy": [
+      557,
+      676
+    ],
+    "name": "R stepped belt angular case 2",
+    "hit": [
+      0.12011998891830444,
+      -0.11270860582590103,
+      -0.4601600170135498
+    ]
+  },
+  {
+    "xy": [
+      557,
+      698
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.12011999636888504,
+      -0.0662851333618164,
+      -0.4801799952983856
+    ]
+  },
+  {
+    "xy": [
+      557,
+      720
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.12011999636888504,
+      -0.07068634033203125,
+      -0.5001999735832214
+    ]
+  },
+  {
+    "xy": [
+      557,
+      742
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.12011999636888504,
+      -0.0730447769165039,
+      -0.5202199816703796
+    ]
+  },
+  {
+    "xy": [
+      557,
+      764
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.12011999636888504,
+      -0.07577824592590332,
+      -0.5402399897575378
+    ]
+  },
+  {
+    "xy": [
+      557,
+      786
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.12011999636888504,
+      -0.07914876937866211,
+      -0.560259997844696
+    ]
+  },
+  {
+    "xy": [
+      557,
+      808
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.12011999636888504,
+      -0.08240437507629395,
+      -0.5802800059318542
+    ]
+  },
+  {
+    "xy": [
+      557,
+      830
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.12011999636888504,
+      -0.0859065055847168,
+      -0.6003000140190125
+    ]
+  },
+  {
+    "xy": [
+      557,
+      852
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.12011999636888504,
+      -0.08904838562011719,
+      -0.6203200221061707
+    ]
+  },
+  {
+    "xy": [
+      557,
+      874
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.12011999636888504,
+      -0.09169387817382812,
+      -0.6403399705886841
+    ]
+  },
+  {
+    "xy": [
+      579,
+      60
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      579,
+      82
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      579,
+      104
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      579,
+      126
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      579,
+      148
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      579,
+      170
+    ],
+    "name": "R V46 arched asymmetric layered shoulder | upper_scarlet_sculpt",
+    "hit": [
+      0.14014001190662384,
+      -0.0015391111373901367,
+      0.00029999762773513794
+    ]
+  },
+  {
+    "xy": [
+      579,
+      192
+    ],
+    "name": "R V46 arched asymmetric layered shoulder | upper_scarlet_sculpt",
+    "hit": [
+      0.14014001190662384,
+      -0.03506845980882645,
+      -0.019720003008842468
+    ]
+  },
+  {
+    "xy": [
+      579,
+      214
+    ],
+    "name": "Continuous organic body and flexible suit",
+    "hit": [
+      0.14013999700546265,
+      -0.01679396629333496,
+      -0.039739999920129776
+    ]
+  },
+  {
+    "xy": [
+      579,
+      236
+    ],
+    "name": "Continuous organic body and flexible suit",
+    "hit": [
+      0.14013999700546265,
+      -0.03273344039916992,
+      -0.05976000055670738
+    ]
+  },
+  {
+    "xy": [
+      579,
+      258
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.14013999700546265,
+      -0.04357457160949707,
+      -0.07977999746799469
+    ]
+  },
+  {
+    "xy": [
+      579,
+      280
+    ],
+    "name": "R fitted curved silver cable 0",
+    "hit": [
+      0.14013999700546265,
+      -0.07619500160217285,
+      -0.0997999981045723
+    ]
+  },
+  {
+    "xy": [
+      579,
+      302
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.14013999700546265,
+      -0.057750701904296875,
+      -0.1198199987411499
+    ]
+  },
+  {
+    "xy": [
+      579,
+      324
+    ],
+    "name": "R fitted curved silver cable 1",
+    "hit": [
+      0.14013999700546265,
+      -0.08622622489929199,
+      -0.1398400068283081
+    ]
+  },
+  {
+    "xy": [
+      579,
+      346
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.14013999700546265,
+      -0.03041696548461914,
+      -0.15986000001430511
+    ]
+  },
+  {
+    "xy": [
+      579,
+      368
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      579,
+      390
+    ],
+    "name": "R fitted curved silver cable 0",
+    "hit": [
+      0.14013999700546265,
+      -0.07176899909973145,
+      -0.19990000128746033
+    ]
+  },
+  {
+    "xy": [
+      579,
+      412
+    ],
+    "name": "R fitted curved silver cable 1",
+    "hit": [
+      0.14013999700546265,
+      -0.016707181930541992,
+      -0.21991999447345734
+    ]
+  },
+  {
+    "xy": [
+      579,
+      434
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      579,
+      456
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      579,
+      478
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      579,
+      500
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      579,
+      522
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      579,
+      544
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      579,
+      566
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      579,
+      588
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      579,
+      610
+    ],
+    "name": "R rear hip curved case",
+    "hit": [
+      0.14013999700546265,
+      0.03249536454677582,
+      -0.4000999927520752
+    ]
+  },
+  {
+    "xy": [
+      579,
+      632
+    ],
+    "name": "R belt vivid red marker",
+    "hit": [
+      0.14013999700546265,
+      -0.08846201747655869,
+      -0.4201200008392334
+    ]
+  },
+  {
+    "xy": [
+      579,
+      654
+    ],
+    "name": "R V29 curved independent decorative waist pouch | raised_cap",
+    "hit": [
+      0.14014007151126862,
+      -0.08320333808660507,
+      -0.4401399791240692
+    ]
+  },
+  {
+    "xy": [
+      579,
+      676
+    ],
+    "name": "R stepped belt angular case 2",
+    "hit": [
+      0.14013999700546265,
+      -0.11273077875375748,
+      -0.4601600170135498
+    ]
+  },
+  {
+    "xy": [
+      579,
+      698
+    ],
+    "name": "R stepped belt angular case 2",
+    "hit": [
+      0.14013999700546265,
+      -0.11170247942209244,
+      -0.480180025100708
+    ]
+  },
+  {
+    "xy": [
+      579,
+      720
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.14013999700546265,
+      -0.04501223564147949,
+      -0.5001999735832214
+    ]
+  },
+  {
+    "xy": [
+      579,
+      742
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.14013999700546265,
+      -0.05163216590881348,
+      -0.5202199816703796
+    ]
+  },
+  {
+    "xy": [
+      579,
+      764
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.14013999700546265,
+      -0.060417890548706055,
+      -0.5402399897575378
+    ]
+  },
+  {
+    "xy": [
+      579,
+      786
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.14013999700546265,
+      -0.06450104713439941,
+      -0.560259997844696
+    ]
+  },
+  {
+    "xy": [
+      579,
+      808
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.14013999700546265,
+      -0.06949138641357422,
+      -0.5802800059318542
+    ]
+  },
+  {
+    "xy": [
+      579,
+      830
+    ],
+    "name": "R fine sculpted black front seam 2",
+    "hit": [
+      0.14013999700546265,
+      -0.07470393180847168,
+      -0.6003000140190125
+    ]
+  },
+  {
+    "xy": [
+      579,
+      852
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.14013999700546265,
+      -0.07519412040710449,
+      -0.6203200221061707
+    ]
+  },
+  {
+    "xy": [
+      579,
+      874
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.14013999700546265,
+      -0.07675337791442871,
+      -0.6403399705886841
+    ]
+  },
+  {
+    "xy": [
+      601,
+      60
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      601,
+      82
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      601,
+      104
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      601,
+      126
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      601,
+      148
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      601,
+      170
+    ],
+    "name": "R V46 arched asymmetric layered shoulder | upper_scarlet_sculpt",
+    "hit": [
+      0.16016000509262085,
+      -0.019408343359827995,
+      0.00029999762773513794
+    ]
+  },
+  {
+    "xy": [
+      601,
+      192
+    ],
+    "name": "R V46 arched asymmetric layered shoulder | lower_dark_laminate",
+    "hit": [
+      0.16016000509262085,
+      -0.017944609746336937,
+      -0.019720003008842468
+    ]
+  },
+  {
+    "xy": [
+      601,
+      214
+    ],
+    "name": "Continuous organic body and flexible suit",
+    "hit": [
+      0.16016000509262085,
+      -0.009280681610107422,
+      -0.039739999920129776
+    ]
+  },
+  {
+    "xy": [
+      601,
+      236
+    ],
+    "name": "Continuous organic body and flexible suit",
+    "hit": [
+      0.16016000509262085,
+      -0.024138689041137695,
+      -0.05976000055670738
+    ]
+  },
+  {
+    "xy": [
+      601,
+      258
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.16016000509262085,
+      -0.032865047454833984,
+      -0.07977999746799469
+    ]
+  },
+  {
+    "xy": [
+      601,
+      280
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.16016000509262085,
+      -0.035097360610961914,
+      -0.0997999981045723
+    ]
+  },
+  {
+    "xy": [
+      601,
+      302
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.16016000509262085,
+      -0.02730536460876465,
+      -0.1198199987411499
+    ]
+  },
+  {
+    "xy": [
+      601,
+      324
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.16016000509262085,
+      -0.014923810958862305,
+      -0.1398400068283081
+    ]
+  },
+  {
+    "xy": [
+      601,
+      346
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.16016000509262085,
+      -0.012578487396240234,
+      -0.15986000001430511
+    ]
+  },
+  {
+    "xy": [
+      601,
+      368
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.16016000509262085,
+      -0.007561683654785156,
+      -0.17987999320030212
+    ]
+  },
+  {
+    "xy": [
+      601,
+      390
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.16016000509262085,
+      -0.00034546852111816406,
+      -0.19990000128746033
+    ]
+  },
+  {
+    "xy": [
+      601,
+      412
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      601,
+      434
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      601,
+      456
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      601,
+      478
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.16016000509262085,
+      -0.02027153968811035,
+      -0.27998000383377075
+    ]
+  },
+  {
+    "xy": [
+      601,
+      500
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.16016000509262085,
+      -0.025616168975830078,
+      -0.30000001192092896
+    ]
+  },
+  {
+    "xy": [
+      601,
+      522
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.16016000509262085,
+      -0.02529764175415039,
+      -0.32001999020576477
+    ]
+  },
+  {
+    "xy": [
+      601,
+      544
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      601,
+      566
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      601,
+      588
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      601,
+      610
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      601,
+      632
+    ],
+    "name": "R stepped belt angular case 1",
+    "hit": [
+      0.16016001999378204,
+      -0.01696654222905636,
+      -0.4201200306415558
+    ]
+  },
+  {
+    "xy": [
+      601,
+      654
+    ],
+    "name": "R stepped belt angular case 1",
+    "hit": [
+      0.16016001999378204,
+      -0.018694600090384483,
+      -0.4401400089263916
+    ]
+  },
+  {
+    "xy": [
+      601,
+      676
+    ],
+    "name": "R rear hip curved case",
+    "hit": [
+      0.16016000509262085,
+      0.030662640929222107,
+      -0.4601599872112274
+    ]
+  },
+  {
+    "xy": [
+      601,
+      698
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      601,
+      720
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      601,
+      742
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      601,
+      764
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.16016000509262085,
+      -0.021063804626464844,
+      -0.5402399897575378
+    ]
+  },
+  {
+    "xy": [
+      601,
+      786
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.16016000509262085,
+      -0.03138589859008789,
+      -0.560259997844696
+    ]
+  },
+  {
+    "xy": [
+      601,
+      808
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.16016000509262085,
+      -0.04021000862121582,
+      -0.5802800059318542
+    ]
+  },
+  {
+    "xy": [
+      601,
+      830
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.16016000509262085,
+      -0.04546761512756348,
+      -0.6003000140190125
+    ]
+  },
+  {
+    "xy": [
+      601,
+      852
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.16016000509262085,
+      -0.04855179786682129,
+      -0.6203200221061707
+    ]
+  },
+  {
+    "xy": [
+      601,
+      874
+    ],
+    "name": "R diagonal belt metallic clasp",
+    "hit": [
+      0.16016001999378204,
+      -0.07224477827548981,
+      -0.6403399109840393
+    ]
+  },
+  {
+    "xy": [
+      623,
+      60
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      623,
+      82
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      623,
+      104
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      623,
+      126
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      623,
+      148
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      623,
+      170
+    ],
+    "name": "R V46 arched asymmetric layered shoulder | upper_scarlet_sculpt",
+    "hit": [
+      0.18017999827861786,
+      -0.009371733292937279,
+      0.00029999762773513794
+    ]
+  },
+  {
+    "xy": [
+      623,
+      192
+    ],
+    "name": "R V124 dark lower shoulder welt front",
+    "hit": [
+      0.18017999827861786,
+      -0.056517839431762695,
+      -0.01971999928355217
+    ]
+  },
+  {
+    "xy": [
+      623,
+      214
+    ],
+    "name": "R V46 arched asymmetric layered shoulder | lower_dark_laminate",
+    "hit": [
+      0.18017999827861786,
+      -0.048247456550598145,
+      -0.039740003645420074
+    ]
+  },
+  {
+    "xy": [
+      623,
+      236
+    ],
+    "name": "Continuous organic body and flexible suit",
+    "hit": [
+      0.18017999827861786,
+      -0.012753963470458984,
+      -0.05976000055670738
+    ]
+  },
+  {
+    "xy": [
+      623,
+      258
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.18017999827861786,
+      -0.02071857452392578,
+      -0.07977999746799469
+    ]
+  },
+  {
+    "xy": [
+      623,
+      280
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.18017999827861786,
+      -0.023006200790405273,
+      -0.0997999981045723
+    ]
+  },
+  {
+    "xy": [
+      623,
+      302
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.18017999827861786,
+      -0.025385379791259766,
+      -0.1198199987411499
+    ]
+  },
+  {
+    "xy": [
+      623,
+      324
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.18017999827861786,
+      -0.028626680374145508,
+      -0.1398400068283081
+    ]
+  },
+  {
+    "xy": [
+      623,
+      346
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.18017999827861786,
+      -0.02953624725341797,
+      -0.15986000001430511
+    ]
+  },
+  {
+    "xy": [
+      623,
+      368
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.18017999827861786,
+      -0.031092166900634766,
+      -0.17987999320030212
+    ]
+  },
+  {
+    "xy": [
+      623,
+      390
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.18017999827861786,
+      -0.0318605899810791,
+      -0.19990000128746033
+    ]
+  },
+  {
+    "xy": [
+      623,
+      412
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.18017999827861786,
+      -0.03287339210510254,
+      -0.21991999447345734
+    ]
+  },
+  {
+    "xy": [
+      623,
+      434
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.18017999827861786,
+      -0.03473067283630371,
+      -0.23994000256061554
+    ]
+  },
+  {
+    "xy": [
+      623,
+      456
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.18017999827861786,
+      -0.03503274917602539,
+      -0.25995999574661255
+    ]
+  },
+  {
+    "xy": [
+      623,
+      478
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.18017999827861786,
+      -0.03832697868347168,
+      -0.27998000383377075
+    ]
+  },
+  {
+    "xy": [
+      623,
+      500
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.18017999827861786,
+      -0.04132699966430664,
+      -0.30000001192092896
+    ]
+  },
+  {
+    "xy": [
+      623,
+      522
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.18017999827861786,
+      -0.04416298866271973,
+      -0.32001999020576477
+    ]
+  },
+  {
+    "xy": [
+      623,
+      544
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.18017999827861786,
+      -0.04248809814453125,
+      -0.340039998292923
+    ]
+  },
+  {
+    "xy": [
+      623,
+      566
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.18017999827861786,
+      -0.03977823257446289,
+      -0.3600600063800812
+    ]
+  },
+  {
+    "xy": [
+      623,
+      588
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.18017999827861786,
+      -0.033934593200683594,
+      -0.3800800144672394
+    ]
+  },
+  {
+    "xy": [
+      623,
+      610
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      623,
+      632
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      623,
+      654
+    ],
+    "name": "R stepped belt angular case 1",
+    "hit": [
+      0.18018001317977905,
+      -0.017861803993582726,
+      -0.4401400089263916
+    ]
+  },
+  {
+    "xy": [
+      623,
+      676
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      623,
+      698
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      623,
+      720
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      623,
+      742
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      623,
+      764
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      623,
+      786
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      623,
+      808
+    ],
+    "name": "R V15 fitted thigh decorative carrier | base",
+    "hit": [
+      0.18017999827861786,
+      -0.02748745307326317,
+      -0.5802800059318542
+    ]
+  },
+  {
+    "xy": [
+      623,
+      830
+    ],
+    "name": "R V15 fitted thigh decorative carrier | base",
+    "hit": [
+      0.18017999827861786,
+      -0.02985113486647606,
+      -0.6003000140190125
+    ]
+  },
+  {
+    "xy": [
+      623,
+      852
+    ],
+    "name": "R V15 fitted thigh decorative carrier | base",
+    "hit": [
+      0.18017999827861786,
+      -0.02964061126112938,
+      -0.6203200221061707
+    ]
+  },
+  {
+    "xy": [
+      623,
+      874
+    ],
+    "name": "R V15 fitted thigh decorative carrier | base",
+    "hit": [
+      0.18017999827861786,
+      -0.029429849237203598,
+      -0.6403399705886841
+    ]
+  },
+  {
+    "xy": [
+      645,
+      60
+    ],
+    "name": "Lower loose diagonal sweep",
+    "hit": [
+      0.20020000636577606,
+      0.06203794479370117,
+      0.10040000081062317
+    ]
+  },
+  {
+    "xy": [
+      645,
+      82
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      645,
+      104
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      645,
+      126
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      645,
+      148
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      645,
+      170
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      645,
+      192
+    ],
+    "name": "R V156 true shoulder inner silver inlay anterior",
+    "hit": [
+      0.20020000636577606,
+      -0.03278660774230957,
+      -0.01971999928355217
+    ]
+  },
+  {
+    "xy": [
+      645,
+      214
+    ],
+    "name": "R V46 arched asymmetric layered shoulder | upper_scarlet_sculpt",
+    "hit": [
+      0.20020002126693726,
+      -0.05455213040113449,
+      -0.039740003645420074
+    ]
+  },
+  {
+    "xy": [
+      645,
+      236
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      645,
+      258
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.20020000636577606,
+      -0.0049173831939697266,
+      -0.07977999746799469
+    ]
+  },
+  {
+    "xy": [
+      645,
+      280
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.20020000636577606,
+      -0.010379552841186523,
+      -0.0997999981045723
+    ]
+  },
+  {
+    "xy": [
+      645,
+      302
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.20020000636577606,
+      -0.01572561264038086,
+      -0.1198199987411499
+    ]
+  },
+  {
+    "xy": [
+      645,
+      324
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.20020000636577606,
+      -0.02215862274169922,
+      -0.1398400068283081
+    ]
+  },
+  {
+    "xy": [
+      645,
+      346
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.20020000636577606,
+      -0.028040170669555664,
+      -0.15986000001430511
+    ]
+  },
+  {
+    "xy": [
+      645,
+      368
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.20020000636577606,
+      -0.03405952453613281,
+      -0.17987999320030212
+    ]
+  },
+  {
+    "xy": [
+      645,
+      390
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.20020000636577606,
+      -0.03856921195983887,
+      -0.19990000128746033
+    ]
+  },
+  {
+    "xy": [
+      645,
+      412
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.20020000636577606,
+      -0.04109382629394531,
+      -0.21991999447345734
+    ]
+  },
+  {
+    "xy": [
+      645,
+      434
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.20020000636577606,
+      -0.044080257415771484,
+      -0.23994000256061554
+    ]
+  },
+  {
+    "xy": [
+      645,
+      456
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.20020000636577606,
+      -0.04728984832763672,
+      -0.25995999574661255
+    ]
+  },
+  {
+    "xy": [
+      645,
+      478
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.20020000636577606,
+      -0.049462318420410156,
+      -0.27998000383377075
+    ]
+  },
+  {
+    "xy": [
+      645,
+      500
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.20020000636577606,
+      -0.053774118423461914,
+      -0.30000001192092896
+    ]
+  },
+  {
+    "xy": [
+      645,
+      522
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.20020000636577606,
+      -0.0544583797454834,
+      -0.32001999020576477
+    ]
+  },
+  {
+    "xy": [
+      645,
+      544
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.20020000636577606,
+      -0.05241060256958008,
+      -0.340039998292923
+    ]
+  },
+  {
+    "xy": [
+      645,
+      566
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.20020000636577606,
+      -0.049932241439819336,
+      -0.3600600063800812
+    ]
+  },
+  {
+    "xy": [
+      645,
+      588
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.20020000636577606,
+      -0.04627656936645508,
+      -0.3800800144672394
+    ]
+  },
+  {
+    "xy": [
+      645,
+      610
+    ],
+    "name": "V38 dense anatomical sculpted flexible suit shell",
+    "hit": [
+      0.20020000636577606,
+      -0.039934396743774414,
+      -0.4000999927520752
+    ]
+  },
+  {
+    "xy": [
+      645,
+      632
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      645,
+      654
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      645,
+      676
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      645,
+      698
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      645,
+      720
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      645,
+      742
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      645,
+      764
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      645,
+      786
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      645,
+      808
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      645,
+      830
+    ],
+    "name": "R V15 fitted thigh decorative carrier | central_dark_ring",
+    "hit": [
+      0.20020000636577606,
+      -0.013951953500509262,
+      -0.6003000140190125
+    ]
+  },
+  {
+    "xy": [
+      645,
+      852
+    ],
+    "name": null,
+    "hit": null
+  },
+  {
+    "xy": [
+      645,
+      874
+    ],
+    "name": "R V15 fitted thigh decorative carrier | recessed_red_stripe",
+    "hit": [
+      0.20020000636577606,
+      -0.01591866835951805,
+      -0.6403399705886841
+    ]
+  }
+]

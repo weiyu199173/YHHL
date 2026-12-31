@@ -1,0 +1,67 @@
+{
+  "actual_new_independent_cosmetic_pads": 4,
+  "sides": {
+    "L": [
+      {
+        "actual_clip_band_gap_mm": 3.3916791435331106,
+        "actual_clip_point": [
+          -0.09376858174800873,
+          -0.002375559415668249,
+          0.26375120878219604
+        ],
+        "actual_band_point": [
+          -0.09060794115066528,
+          -0.0025722128339111805,
+          0.2625366449356079
+        ],
+        "overlap_each_end_mm": 0.8
+      },
+      {
+        "actual_clip_band_gap_mm": 4.693572875112295,
+        "actual_clip_point": [
+          -0.09050076454877853,
+          0.0015911185182631016,
+          0.2727857530117035
+        ],
+        "actual_band_point": [
+          -0.08643835783004761,
+          0.0004559808876365423,
+          0.27072712779045105
+        ],
+        "overlap_each_end_mm": 0.8
+      }
+    ],
+    "R": [
+      {
+        "actual_clip_band_gap_mm": 3.4099596086889505,
+        "actual_clip_point": [
+          0.09372644126415253,
+          -0.002166545018553734,
+          0.2638675570487976
+        ],
+        "actual_band_point": [
+          0.09054279327392578,
+          -0.002516176551580429,
+          0.26269710063934326
+        ],
+        "overlap_each_end_mm": 0.8
+      },
+      {
+        "actual_clip_band_gap_mm": 4.803850781172514,
+        "actual_clip_point": [
+          0.09008664637804031,
+          0.0002834170591086149,
+          0.27393049001693726
+        ],
+        "actual_band_point": [
+          0.08607808500528336,
+          0.0006820924463681877,
+          0.271313339471817
+        ],
+        "overlap_each_end_mm": 0.8
+      }
+    ]
+  },
+  "prior_band_and_clip_meshes_unchanged": true,
+  "draft_not_accepted": true
+}

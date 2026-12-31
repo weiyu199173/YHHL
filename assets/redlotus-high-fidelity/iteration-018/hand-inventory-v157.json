@@ -1,0 +1,716 @@
+[
+  {
+    "name": "L V32 exact-anatomy dorsal scarlet glove plate",
+    "type": "MESH",
+    "lo": [
+      -0.33012688159942627,
+      -0.058542557060718536,
+      -0.6043635010719299
+    ],
+    "hi": [
+      -0.29893866181373596,
+      0.003500008024275303,
+      -0.5563780665397644
+    ],
+    "collections": [
+      "09 Left glove and individual finger panels"
+    ],
+    "verts": 69,
+    "materials": [
+      "V32 real fitted glove red enamel"
+    ]
+  },
+  {
+    "name": "L V32 independent finger 2 phalanx 1 dorsal panel",
+    "type": "MESH",
+    "lo": [
+      -0.31660977005958557,
+      -0.052123408764600754,
+      -0.6381974816322327
+    ],
+    "hi": [
+      -0.29657140374183655,
+      -0.032981351017951965,
+      -0.6210185885429382
+    ],
+    "collections": [
+      "09 Left glove and individual finger panels"
+    ],
+    "verts": 52,
+    "materials": [
+      "V32 real fitted glove red enamel"
+    ]
+  },
+  {
+    "name": "L V32 independent finger 2 phalanx 2 dorsal panel",
+    "type": "MESH",
+    "lo": [
+      -0.30667075514793396,
+      -0.0490039587020874,
+      -0.6545962691307068
+    ],
+    "hi": [
+      -0.2879572808742523,
+      -0.03400060534477234,
+      -0.6386553049087524
+    ],
+    "collections": [
+      "09 Left glove and individual finger panels"
+    ],
+    "verts": 32,
+    "materials": [
+      "V32 dark brushed finger shell seam"
+    ]
+  },
+  {
+    "name": "L V32 independent finger 2 phalanx 3 dorsal panel",
+    "type": "MESH",
+    "lo": [
+      -0.298733651638031,
+      -0.0450732596218586,
+      -0.6764540076255798
+    ],
+    "hi": [
+      -0.28407055139541626,
+      -0.03185843676328659,
+      -0.6553184390068054
+    ],
+    "collections": [
+      "09 Left glove and individual finger panels"
+    ],
+    "verts": 63,
+    "materials": [
+      "V32 dark brushed finger shell seam"
+    ]
+  },
+  {
+    "name": "L V32 independent finger 3 phalanx 1 dorsal panel",
+    "type": "MESH",
+    "lo": [
+      -0.3249831795692444,
+      -0.03305497765541077,
+      -0.6414978504180908
+    ],
+    "hi": [
+      -0.3011746406555176,
+      -0.014166618697345257,
+      -0.6199837923049927
+    ],
+    "collections": [
+      "09 Left glove and individual finger panels"
+    ],
+    "verts": 35,
+    "materials": [
+      "V32 real fitted glove red enamel"
+    ]
+  },
+  {
+    "name": "L V32 independent finger 3 phalanx 2 dorsal panel",
+    "type": "MESH",
+    "lo": [
+      -0.31323373317718506,
+      -0.023506000638008118,
+      -0.662383496761322
+    ],
+    "hi": [
+      -0.2941698431968689,
+      -0.0076505327597260475,
+      -0.6448962092399597
+    ],
+    "collections": [
+      "09 Left glove and individual finger panels"
+    ],
+    "verts": 35,
+    "materials": [
+      "V32 dark brushed finger shell seam"
+    ]
+  },
+  {
+    "name": "L V32 independent finger 3 phalanx 3 dorsal panel",
+    "type": "MESH",
+    "lo": [
+      -0.3067660927772522,
+      -0.01750064827501774,
+      -0.6847008466720581
+    ],
+    "hi": [
+      -0.2945818603038788,
+      -0.002286123111844063,
+      -0.6650291681289673
+    ],
+    "collections": [
+      "09 Left glove and individual finger panels"
+    ],
+    "verts": 82,
+    "materials": [
+      "V32 dark brushed finger shell seam"
+    ]
+  },
+  {
+    "name": "L V32 independent finger 4 phalanx 1 dorsal panel",
+    "type": "MESH",
+    "lo": [
+      -0.3304058313369751,
+      -0.017428763210773468,
+      -0.6349227428436279
+    ],
+    "hi": [
+      -0.3083209693431854,
+      0.003907009027898312,
+      -0.6136618256568909
+    ],
+    "collections": [
+      "09 Left glove and individual finger panels"
+    ],
+    "verts": 48,
+    "materials": [
+      "V32 real fitted glove red enamel"
+    ]
+  },
+  {
+    "name": "L V32 independent finger 4 phalanx 2 dorsal panel",
+    "type": "MESH",
+    "lo": [
+      -0.32102006673812866,
+      -0.007043623365461826,
+      -0.651451826095581
+    ],
+    "hi": [
+      -0.30302268266677856,
+      0.01008355338126421,
+      -0.635200023651123
+    ],
+    "collections": [
+      "09 Left glove and individual finger panels"
+    ],
+    "verts": 28,
+    "materials": [
+      "V32 dark brushed finger shell seam"
+    ]
+  },
+  {
+    "name": "L V32 independent finger 4 phalanx 3 dorsal panel",
+    "type": "MESH",
+    "lo": [
+      -0.3127254247665405,
+      0.0025879289023578167,
+      -0.6716082096099854
+    ],
+    "hi": [
+      -0.2989037036895752,
+      0.018838874995708466,
+      -0.6519114971160889
+    ],
+    "collections": [
+      "09 Left glove and individual finger panels"
+    ],
+    "verts": 64,
+    "materials": [
+      "V32 dark brushed finger shell seam"
+    ]
+  },
+  {
+    "name": "L V32 independent finger 5 phalanx 1 dorsal panel",
+    "type": "MESH",
+    "lo": [
+      -0.3293476402759552,
+      -0.0013602573890239,
+      -0.6239470839500427
+    ],
+    "hi": [
+      -0.31196317076683044,
+      0.014444427564740181,
+      -0.6070261001586914
+    ],
+    "collections": [
+      "09 Left glove and individual finger panels"
+    ],
+    "verts": 44,
+    "materials": [
+      "V32 real fitted glove red enamel"
+    ]
+  },
+  {
+    "name": "L V32 independent finger 5 phalanx 2 dorsal panel",
+    "type": "MESH",
+    "lo": [
+      -0.32251325249671936,
+      0.0064612580463290215,
+      -0.6338355541229248
+    ],
+    "hi": [
+      -0.30781784653663635,
+      0.02150166779756546,
+      -0.6225823163986206
+    ],
+    "collections": [
+      "09 Left glove and individual finger panels"
+    ],
+    "verts": 37,
+    "materials": [
+      "V32 dark brushed finger shell seam"
+    ]
+  },
+  {
+    "name": "L V32 independent finger 5 phalanx 3 dorsal panel",
+    "type": "MESH",
+    "lo": [
+      -0.3157336115837097,
+      0.01428547129034996,
+      -0.6473657488822937
+    ],
+    "hi": [
+      -0.3004736006259918,
+      0.030020054429769516,
+      -0.6329496502876282
+    ],
+    "collections": [
+      "09 Left glove and individual finger panels"
+    ],
+    "verts": 67,
+    "materials": [
+      "V32 dark brushed finger shell seam"
+    ]
+  },
+  {
+    "name": "L V32 independent finger 1 phalanx 3 dorsal panel",
+    "type": "MESH",
+    "lo": [
+      -0.2837313115596771,
+      -0.061742015182971954,
+      -0.6300182938575745
+    ],
+    "hi": [
+      -0.258096307516098,
+      -0.04953688010573387,
+      -0.608676016330719
+    ],
+    "collections": [
+      "09 Left glove and individual finger panels"
+    ],
+    "verts": 62,
+    "materials": [
+      "V32 dark brushed finger shell seam"
+    ]
+  },
+  {
+    "name": "L V32 independent finger 1 phalanx 2 dorsal panel",
+    "type": "MESH",
+    "lo": [
+      -0.2949866056442261,
+      -0.060644038021564484,
+      -0.6106235980987549
+    ],
+    "hi": [
+      -0.2733500003814697,
+      -0.04627593234181404,
+      -0.5880315899848938
+    ],
+    "collections": [
+      "09 Left glove and individual finger panels"
+    ],
+    "verts": 29,
+    "materials": [
+      "V32 dark brushed finger shell seam"
+    ]
+  },
+  {
+    "name": "L V32 independent finger 1 phalanx 1 dorsal panel",
+    "type": "MESH",
+    "lo": [
+      -0.30218201875686646,
+      -0.058986399322748184,
+      -0.585537850856781
+    ],
+    "hi": [
+      -0.2827377915382385,
+      -0.05349535495042801,
+      -0.5654287338256836
+    ],
+    "collections": [
+      "09 Left glove and individual finger panels"
+    ],
+    "verts": 10,
+    "materials": [
+      "V32 real fitted glove red enamel"
+    ]
+  },
+  {
+    "name": "L V101 actually fitted graphite central glove inset",
+    "type": "MESH",
+    "lo": [
+      -0.3294692635536194,
+      -0.04947345703840256,
+      -0.5942145586013794
+    ],
+    "hi": [
+      -0.31461769342422485,
+      -0.01277204416692257,
+      -0.5645669102668762
+    ],
+    "collections": [
+      "09 Left glove and individual finger panels"
+    ],
+    "verts": 513,
+    "materials": [
+      "V101 satin graphite decorative glove insert"
+    ]
+  },
+  {
+    "name": "R V32 exact-anatomy dorsal scarlet glove plate",
+    "type": "MESH",
+    "lo": [
+      0.2989160418510437,
+      -0.05854562669992447,
+      -0.6044180393218994
+    ],
+    "hi": [
+      0.33013367652893066,
+      0.003558613359928131,
+      -0.5563778281211853
+    ],
+    "collections": [
+      "09 Right glove and individual finger panels"
+    ],
+    "verts": 69,
+    "materials": [
+      "V32 real fitted glove red enamel"
+    ]
+  },
+  {
+    "name": "R V32 independent finger 2 phalanx 1 dorsal panel",
+    "type": "MESH",
+    "lo": [
+      0.2969578504562378,
+      -0.052118368446826935,
+      -0.6381273865699768
+    ],
+    "hi": [
+      0.3165969252586365,
+      -0.03331810235977173,
+      -0.6210501194000244
+    ],
+    "collections": [
+      "09 Right glove and individual finger panels"
+    ],
+    "verts": 52,
+    "materials": [
+      "V32 real fitted glove red enamel"
+    ]
+  },
+  {
+    "name": "R V32 independent finger 2 phalanx 2 dorsal panel",
+    "type": "MESH",
+    "lo": [
+      0.28768837451934814,
+      -0.049031198024749756,
+      -0.6546533703804016
+    ],
+    "hi": [
+      0.3066752851009369,
+      -0.03345340117812157,
+      -0.6386315822601318
+    ],
+    "collections": [
+      "09 Right glove and individual finger panels"
+    ],
+    "verts": 32,
+    "materials": [
+      "V32 dark brushed finger shell seam"
+    ]
+  },
+  {
+    "name": "R V32 independent finger 2 phalanx 3 dorsal panel",
+    "type": "MESH",
+    "lo": [
+      0.284018874168396,
+      -0.04507756233215332,
+      -0.6763983368873596
+    ],
+    "hi": [
+      0.2987380623817444,
+      -0.03203656151890755,
+      -0.655310869216919
+    ],
+    "collections": [
+      "09 Right glove and individual finger panels"
+    ],
+    "verts": 63,
+    "materials": [
+      "V32 dark brushed finger shell seam"
+    ]
+  },
+  {
+    "name": "R V32 independent finger 3 phalanx 1 dorsal panel",
+    "type": "MESH",
+    "lo": [
+      0.3011891543865204,
+      -0.03302881121635437,
+      -0.6414690017700195
+    ],
+    "hi": [
+      0.32504910230636597,
+      -0.014188334345817566,
+      -0.6199734210968018
+    ],
+    "collections": [
+      "09 Right glove and individual finger panels"
+    ],
+    "verts": 35,
+    "materials": [
+      "V32 real fitted glove red enamel"
+    ]
+  },
+  {
+    "name": "R V32 independent finger 3 phalanx 2 dorsal panel",
+    "type": "MESH",
+    "lo": [
+      0.29416918754577637,
+      -0.023447738960385323,
+      -0.6623973846435547
+    ],
+    "hi": [
+      0.3132324516773224,
+      -0.007676417473703623,
+      -0.6449066996574402
+    ],
+    "collections": [
+      "09 Right glove and individual finger panels"
+    ],
+    "verts": 35,
+    "materials": [
+      "V32 dark brushed finger shell seam"
+    ]
+  },
+  {
+    "name": "R V32 independent finger 3 phalanx 3 dorsal panel",
+    "type": "MESH",
+    "lo": [
+      0.2945880889892578,
+      -0.017504708841443062,
+      -0.6845641136169434
+    ],
+    "hi": [
+      0.30679699778556824,
+      -0.0022145695984363556,
+      -0.6650202870368958
+    ],
+    "collections": [
+      "09 Right glove and individual finger panels"
+    ],
+    "verts": 82,
+    "materials": [
+      "V32 dark brushed finger shell seam"
+    ]
+  },
+  {
+    "name": "R V32 independent finger 4 phalanx 1 dorsal panel",
+    "type": "MESH",
+    "lo": [
+      0.30853593349456787,
+      -0.01743745431303978,
+      -0.6348787546157837
+    ],
+    "hi": [
+      0.33038708567619324,
+      0.0036683115176856518,
+      -0.6137341856956482
+    ],
+    "collections": [
+      "09 Right glove and individual finger panels"
+    ],
+    "verts": 48,
+    "materials": [
+      "V32 real fitted glove red enamel"
+    ]
+  },
+  {
+    "name": "R V32 independent finger 4 phalanx 2 dorsal panel",
+    "type": "MESH",
+    "lo": [
+      0.30315423011779785,
+      -0.006901789456605911,
+      -0.6514127850532532
+    ],
+    "hi": [
+      0.3208966851234436,
+      0.010141076520085335,
+      -0.6352710723876953
+    ],
+    "collections": [
+      "09 Right glove and individual finger panels"
+    ],
+    "verts": 28,
+    "materials": [
+      "V32 dark brushed finger shell seam"
+    ]
+  },
+  {
+    "name": "R V32 independent finger 4 phalanx 3 dorsal panel",
+    "type": "MESH",
+    "lo": [
+      0.2988955080509186,
+      0.002659901976585388,
+      -0.6716716885566711
+    ],
+    "hi": [
+      0.312703013420105,
+      0.018835462629795074,
+      -0.6519119143486023
+    ],
+    "collections": [
+      "09 Right glove and individual finger panels"
+    ],
+    "verts": 64,
+    "materials": [
+      "V32 dark brushed finger shell seam"
+    ]
+  },
+  {
+    "name": "R V32 independent finger 5 phalanx 1 dorsal panel",
+    "type": "MESH",
+    "lo": [
+      0.3121259808540344,
+      -0.0012519017327576876,
+      -0.6239197254180908
+    ],
+    "hi": [
+      0.3293024003505707,
+      0.014261108823120594,
+      -0.6071195006370544
+    ],
+    "collections": [
+      "09 Right glove and individual finger panels"
+    ],
+    "verts": 44,
+    "materials": [
+      "V32 real fitted glove red enamel"
+    ]
+  },
+  {
+    "name": "R V32 independent finger 5 phalanx 2 dorsal panel",
+    "type": "MESH",
+    "lo": [
+      0.30812346935272217,
+      0.006438398268073797,
+      -0.6338988542556763
+    ],
+    "hi": [
+      0.3226551115512848,
+      0.02142852172255516,
+      -0.6223471164703369
+    ],
+    "collections": [
+      "09 Right glove and individual finger panels"
+    ],
+    "verts": 37,
+    "materials": [
+      "V32 dark brushed finger shell seam"
+    ]
+  },
+  {
+    "name": "R V32 independent finger 5 phalanx 3 dorsal panel",
+    "type": "MESH",
+    "lo": [
+      0.30043932795524597,
+      0.01419226173311472,
+      -0.6472348570823669
+    ],
+    "hi": [
+      0.31570494174957275,
+      0.030000075697898865,
+      -0.6329712271690369
+    ],
+    "collections": [
+      "09 Right glove and individual finger panels"
+    ],
+    "verts": 67,
+    "materials": [
+      "V32 dark brushed finger shell seam"
+    ]
+  },
+  {
+    "name": "R V32 independent finger 1 phalanx 3 dorsal panel",
+    "type": "MESH",
+    "lo": [
+      0.25774359703063965,
+      -0.061703793704509735,
+      -0.6300424337387085
+    ],
+    "hi": [
+      0.28370243310928345,
+      -0.04952551797032356,
+      -0.608704686164856
+    ],
+    "collections": [
+      "09 Right glove and individual finger panels"
+    ],
+    "verts": 62,
+    "materials": [
+      "V32 dark brushed finger shell seam"
+    ]
+  },
+  {
+    "name": "R V32 independent finger 1 phalanx 2 dorsal panel",
+    "type": "MESH",
+    "lo": [
+      0.27264830470085144,
+      -0.06064984202384949,
+      -0.6109441518783569
+    ],
+    "hi": [
+      0.2950146496295929,
+      -0.04600467532873154,
+      -0.5880841612815857
+    ],
+    "collections": [
+      "09 Right glove and individual finger panels"
+    ],
+    "verts": 29,
+    "materials": [
+      "V32 dark brushed finger shell seam"
+    ]
+  },
+  {
+    "name": "R V32 independent finger 1 phalanx 1 dorsal panel",
+    "type": "MESH",
+    "lo": [
+      0.2826937437057495,
+      -0.0589861124753952,
+      -0.5855408310890198
+    ],
+    "hi": [
+      0.30218058824539185,
+      -0.053495317697525024,
+      -0.5653188824653625
+    ],
+    "collections": [
+      "09 Right glove and individual finger panels"
+    ],
+    "verts": 10,
+    "materials": [
+      "V32 real fitted glove red enamel"
+    ]
+  },
+  {
+    "name": "R V101 actually fitted graphite central glove inset",
+    "type": "MESH",
+    "lo": [
+      0.31538718938827515,
+      -0.04876262694597244,
+      -0.5942739248275757
+    ],
+    "hi": [
+      0.3294854462146759,
+      -0.012418256141245365,
+      -0.5645654201507568
+    ],
+    "collections": [
+      "09 Right glove and individual finger panels"
+    ],
+    "verts": 513,
+    "materials": [
+      "V101 satin graphite decorative glove insert"
+    ]
+  }
+]

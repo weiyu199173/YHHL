@@ -1,0 +1,23 @@
+{
+  "actual_face_vertices": 2336,
+  "max_displacement_mm": 5.519241120900309,
+  "actual_associated_deformed_points": {
+    "Independent brows": 72,
+    "Independent lashes": 203,
+    "L tiny lower eyelid wetline": 28,
+    "R tiny lower eyelid wetline": 28,
+    "V53 fitted cheek inlay outer": 7,
+    "L V71 individual fine actual brow shafts": 992,
+    "R V71 individual fine actual brow shafts": 825,
+    "L separate real individual eyebrow hairs": 735,
+    "R separate real individual eyebrow hairs": 654,
+    "L V151 asymmetric sculpted temple loose lock 0": 172,
+    "L V151 real independent loose hair fibers 0": 1019,
+    "L V151 asymmetric sculpted temple loose lock 1": 6,
+    "L V151 real independent loose hair fibers 1": 35
+  },
+  "actual_pigment_vertices": 785,
+  "eye_globes_unchanged": true,
+  "manual_artistic_comparison_not_biometric": true,
+  "draft_not_accepted": true
+}

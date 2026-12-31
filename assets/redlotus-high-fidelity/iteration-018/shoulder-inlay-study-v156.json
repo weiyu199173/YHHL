@@ -1,0 +1,47 @@
+{
+  "actual_new_independent_inlaid_curves": 4,
+  "sides": {
+    "R": {
+      "anterior": {
+        "actual_support_points": 68,
+        "max_successive_spacing_mm": 2.577391709223211,
+        "actual_surface_slice_width_mm": [
+          25.95870206489677,
+          36.017699115044245
+        ],
+        "actual_normal_offset_mm": 1
+      },
+      "posterior": {
+        "actual_support_points": 68,
+        "max_successive_spacing_mm": 2.577376535593546,
+        "actual_surface_slice_width_mm": [
+          25.95870206489677,
+          36.017699115044245
+        ],
+        "actual_normal_offset_mm": 1
+      }
+    },
+    "L": {
+      "anterior": {
+        "actual_support_points": 68,
+        "max_successive_spacing_mm": 2.577391709223211,
+        "actual_surface_slice_width_mm": [
+          25.95870206489677,
+          35.693215339233035
+        ],
+        "actual_normal_offset_mm": 1
+      },
+      "posterior": {
+        "actual_support_points": 68,
+        "max_successive_spacing_mm": 2.577376535593546,
+        "actual_surface_slice_width_mm": [
+          25.95870206489677,
+          35.693215339233035
+        ],
+        "actual_normal_offset_mm": 1
+      }
+    }
+  },
+  "existing_shell_and_wide_edge_trim_preserved": true,
+  "draft_not_accepted": true
+}

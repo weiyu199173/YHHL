@@ -1,0 +1,36 @@
+{
+  "actual_original_independent_curves_reposed": 4,
+  "paths": {
+    "High elegant upper loop": {
+      "actual_new_control_points": 7,
+      "actual_anchor_max_displacement_mm": 0,
+      "actual_max_free_point_movement_mm": 40.76719211272952,
+      "original_radius_mm": 1.2,
+      "actual_new_emission_strength": 0.05
+    },
+    "Wide diagonal rear loop": {
+      "actual_new_control_points": 7,
+      "actual_anchor_max_displacement_mm": 0,
+      "actual_max_free_point_movement_mm": 47.987942163145064,
+      "original_radius_mm": 1.55,
+      "actual_new_emission_strength": 0.1
+    },
+    "Lower loose diagonal sweep": {
+      "actual_new_control_points": 7,
+      "actual_anchor_max_displacement_mm": 0,
+      "actual_max_free_point_movement_mm": 20.999999570172452,
+      "original_radius_mm": 1.65,
+      "actual_new_emission_strength": 0.14
+    },
+    "Opposite deep wrap": {
+      "actual_new_control_points": 7,
+      "actual_anchor_max_displacement_mm": 0,
+      "actual_max_free_point_movement_mm": 21.255649665960423,
+      "original_radius_mm": 1.45,
+      "actual_new_emission_strength": 0.1
+    }
+  },
+  "original_mount_endpoints_preserved": true,
+  "manual_reference_comparison": true,
+  "draft_not_accepted": true
+}

@@ -1,0 +1,11 @@
+{
+  "actual_costume_color_finish_points_by_area": {
+    "jacket": 10317,
+    "thigh": 10822,
+    "other": 7817
+  },
+  "minimum_red_channel_scale": 0.7199640927778653,
+  "maximum_red_delta": 0.10770302463551917,
+  "original_rigid_armor_original_skin_and_packed_textures_unchanged": true,
+  "draft_not_accepted": true
+}

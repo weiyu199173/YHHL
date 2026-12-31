@@ -1,0 +1,34 @@
+{
+  "existing_independent_pouch_parts_reposed": {
+    "L": {
+      "actual_independent_existing_parts": 11,
+      "actual_belt_anchor": [
+        -0.11608853936195374,
+        -0.07292872667312622,
+        -0.43957269191741943
+      ],
+      "relative_scale_xyz": [
+        1.12,
+        1.04,
+        1.18
+      ]
+    },
+    "R": {
+      "actual_independent_existing_parts": 11,
+      "actual_belt_anchor": [
+        0.11636186391115189,
+        -0.0694093108177185,
+        -0.432735800743103
+      ],
+      "relative_scale_xyz": [
+        1.06,
+        1.04,
+        1.16
+      ]
+    }
+  },
+  "existing_clasp_parts_reposed": 7,
+  "new_true_supported_flexible_carrier_vertices": 609,
+  "original_body_and_abdomen_case_unchanged": true,
+  "draft_not_accepted": true
+}

@@ -1,0 +1,18 @@
+{
+  "actual_archived_old_step_belt_parts": 36,
+  "actual_archived_old_center_clasp": 5,
+  "actual_rounded_original_waist_pouch_parts_preserved": 22,
+  "new_independent_Bob_cosmetic_meshes": 7,
+  "actual_belt_mount_intersection": [
+    0.037629593163728714,
+    -0.11985784769058228,
+    -0.4315250515937805
+  ],
+  "old_clasp_center": [
+    0.037629593163728714,
+    -0.12444514036178589,
+    -0.4315250515937805
+  ],
+  "actual_original_belt_retained": true,
+  "draft_not_accepted": true
+}

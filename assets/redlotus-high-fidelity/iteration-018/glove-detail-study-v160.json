@@ -1,0 +1,119 @@
+{
+  "actual_supported_independent_inlays": 16,
+  "results": [
+    {
+      "name": "R V160 independent fitted visual finger inlay digit 1 phalanx 2",
+      "status": "fitted",
+      "actual_supported_vertices": 77,
+      "actual_surface_offset_mm": 0.55,
+      "original_finger_shell": "R V32 independent finger 1 phalanx 2 dorsal panel"
+    },
+    {
+      "name": "R V160 independent fitted visual finger inlay digit 1 phalanx 3",
+      "status": "fitted",
+      "actual_supported_vertices": 77,
+      "actual_surface_offset_mm": 0.55,
+      "original_finger_shell": "R V32 independent finger 1 phalanx 3 dorsal panel"
+    },
+    {
+      "name": "R V160 independent fitted visual finger inlay digit 2 phalanx 2",
+      "status": "fitted",
+      "actual_supported_vertices": 77,
+      "actual_surface_offset_mm": 0.55,
+      "original_finger_shell": "R V32 independent finger 2 phalanx 2 dorsal panel"
+    },
+    {
+      "name": "R V160 independent fitted visual finger inlay digit 2 phalanx 3",
+      "status": "fitted",
+      "actual_supported_vertices": 77,
+      "actual_surface_offset_mm": 0.55,
+      "original_finger_shell": "R V32 independent finger 2 phalanx 3 dorsal panel"
+    },
+    {
+      "name": "R V160 independent fitted visual finger inlay digit 3 phalanx 2",
+      "status": "fitted",
+      "actual_supported_vertices": 77,
+      "actual_surface_offset_mm": 0.55,
+      "original_finger_shell": "R V32 independent finger 3 phalanx 2 dorsal panel"
+    },
+    {
+      "name": "R V160 independent fitted visual finger inlay digit 3 phalanx 3",
+      "status": "fitted",
+      "actual_supported_vertices": 77,
+      "actual_surface_offset_mm": 0.55,
+      "original_finger_shell": "R V32 independent finger 3 phalanx 3 dorsal panel"
+    },
+    {
+      "name": "R V160 independent fitted visual finger inlay digit 4 phalanx 2",
+      "status": "fitted",
+      "actual_supported_vertices": 77,
+      "actual_surface_offset_mm": 0.55,
+      "original_finger_shell": "R V32 independent finger 4 phalanx 2 dorsal panel"
+    },
+    {
+      "name": "R V160 independent fitted visual finger inlay digit 5 phalanx 2",
+      "status": "fitted",
+      "actual_supported_vertices": 77,
+      "actual_surface_offset_mm": 0.55,
+      "original_finger_shell": "R V32 independent finger 5 phalanx 2 dorsal panel"
+    },
+    {
+      "name": "L V160 independent fitted visual finger inlay digit 1 phalanx 2",
+      "status": "fitted",
+      "actual_supported_vertices": 77,
+      "actual_surface_offset_mm": 0.55,
+      "original_finger_shell": "L V32 independent finger 1 phalanx 2 dorsal panel"
+    },
+    {
+      "name": "L V160 independent fitted visual finger inlay digit 1 phalanx 3",
+      "status": "fitted",
+      "actual_supported_vertices": 77,
+      "actual_surface_offset_mm": 0.55,
+      "original_finger_shell": "L V32 independent finger 1 phalanx 3 dorsal panel"
+    },
+    {
+      "name": "L V160 independent fitted visual finger inlay digit 2 phalanx 2",
+      "status": "fitted",
+      "actual_supported_vertices": 77,
+      "actual_surface_offset_mm": 0.55,
+      "original_finger_shell": "L V32 independent finger 2 phalanx 2 dorsal panel"
+    },
+    {
+      "name": "L V160 independent fitted visual finger inlay digit 2 phalanx 3",
+      "status": "fitted",
+      "actual_supported_vertices": 77,
+      "actual_surface_offset_mm": 0.55,
+      "original_finger_shell": "L V32 independent finger 2 phalanx 3 dorsal panel"
+    },
+    {
+      "name": "L V160 independent fitted visual finger inlay digit 3 phalanx 2",
+      "status": "fitted",
+      "actual_supported_vertices": 77,
+      "actual_surface_offset_mm": 0.55,
+      "original_finger_shell": "L V32 independent finger 3 phalanx 2 dorsal panel"
+    },
+    {
+      "name": "L V160 independent fitted visual finger inlay digit 3 phalanx 3",
+      "status": "fitted",
+      "actual_supported_vertices": 77,
+      "actual_surface_offset_mm": 0.55,
+      "original_finger_shell": "L V32 independent finger 3 phalanx 3 dorsal panel"
+    },
+    {
+      "name": "L V160 independent fitted visual finger inlay digit 4 phalanx 2",
+      "status": "fitted",
+      "actual_supported_vertices": 77,
+      "actual_surface_offset_mm": 0.55,
+      "original_finger_shell": "L V32 independent finger 4 phalanx 2 dorsal panel"
+    },
+    {
+      "name": "L V160 independent fitted visual finger inlay digit 5 phalanx 2",
+      "status": "fitted",
+      "actual_supported_vertices": 77,
+      "actual_surface_offset_mm": 0.55,
+      "original_finger_shell": "L V32 independent finger 5 phalanx 2 dorsal panel"
+    }
+  ],
+  "original_anatomy_and_all_phalanx_shells_unchanged": true,
+  "draft_not_accepted": true
+}

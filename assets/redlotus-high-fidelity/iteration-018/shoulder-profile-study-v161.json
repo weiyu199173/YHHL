@@ -1,0 +1,50 @@
+{
+  "actual_reposed_cosmetic_shouldercaps": {
+    "R": {
+      "actual_independent_objects": 15,
+      "actual_mesh_curve_points": 4907,
+      "maximum_movement_mm": 22.154421045755004,
+      "details": {
+        "R V46 arched asymmetric layered shoulder | upper_scarlet_sculpt": 616,
+        "R V46 arched asymmetric layered shoulder | outer_end_border": 444,
+        "R V46 arched asymmetric layered shoulder | inner_end_border": 481,
+        "R V46 arched asymmetric layered shoulder | lower_dark_laminate": 438,
+        "R V46 arched asymmetric layered shoulder | red_lower_front_lame": 168,
+        "R V46 arched asymmetric layered shoulder | red_lower_rear_lamel": 168,
+        "R V124 smooth continuous front-back shoulder silver trim front": 803,
+        "R V124 dark lower shoulder welt front": 73,
+        "R V124 smooth continuous front-back shoulder silver trim back": 792,
+        "R V124 dark lower shoulder welt back": 72,
+        "R V124 smooth silver upper shoulder insert": 648,
+        "R V124 graphite top shoulder welt 0": 27,
+        "R V124 graphite top shoulder welt -1": 41,
+        "R V156 true shoulder inner silver inlay anterior": 68,
+        "R V156 true shoulder inner silver inlay posterior": 68
+      }
+    },
+    "L": {
+      "actual_independent_objects": 15,
+      "actual_mesh_curve_points": 4907,
+      "maximum_movement_mm": 22.154421045755004,
+      "details": {
+        "L V46 arched asymmetric layered shoulder | upper_scarlet_sculpt": 616,
+        "L V46 arched asymmetric layered shoulder | outer_end_border": 444,
+        "L V46 arched asymmetric layered shoulder | inner_end_border": 481,
+        "L V46 arched asymmetric layered shoulder | lower_dark_laminate": 438,
+        "L V46 arched asymmetric layered shoulder | red_lower_front_lame": 168,
+        "L V46 arched asymmetric layered shoulder | red_lower_rear_lamel": 168,
+        "L V124 smooth continuous front-back shoulder silver trim front": 803,
+        "L V124 dark lower shoulder welt front": 73,
+        "L V124 smooth continuous front-back shoulder silver trim back": 792,
+        "L V124 dark lower shoulder welt back": 72,
+        "L V124 smooth silver upper shoulder insert": 648,
+        "L V124 graphite top shoulder welt 0": 27,
+        "L V124 graphite top shoulder welt -1": 41,
+        "L V156 true shoulder inner silver inlay anterior": 68,
+        "L V156 true shoulder inner silver inlay posterior": 68
+      }
+    }
+  },
+  "original_organic_body_and_sleeves_unchanged": true,
+  "draft_not_accepted": true
+}
