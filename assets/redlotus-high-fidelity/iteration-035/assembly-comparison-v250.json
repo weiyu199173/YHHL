@@ -1,0 +1,28 @@
+{
+  "baseline": 1506,
+  "candidate": 1510,
+  "common_equal": 1500,
+  "common_changed": [],
+  "removed": [
+    "L thin separate curved upper lashes",
+    "L tiny lower eyelid wetline",
+    "R thin separate curved upper lashes",
+    "R tiny lower eyelid wetline",
+    "V231 independent individual rooted anatomical brow L",
+    "V231 independent individual rooted anatomical brow R"
+  ],
+  "added": [
+    "V249 L actual lower mucosal edge",
+    "V249 L actual upper lid margin",
+    "V249 L separate tear film meniscus",
+    "V249 R actual lower mucosal edge",
+    "V249 R actual upper lid margin",
+    "V249 R separate tear film meniscus",
+    "V250 L actual aperture-rooted upper lashes",
+    "V250 R actual aperture-rooted upper lashes",
+    "V250 balanced surface-rooted brow L",
+    "V250 balanced surface-rooted brow R"
+  ],
+  "body_keys_match": true,
+  "actual_face_keys": 44
+}

@@ -1,0 +1,102 @@
+{
+  "v247-eye-detail-240mm-24spp.png": {
+    "dimensions": [
+      960,
+      540
+    ],
+    "sha256": "3a94362890ec29d5e55d92b29f4d985b02aa0c87e022026a97fbddc88bea8dda",
+    "actual_samples": 24,
+    "denoised": false,
+    "rendered_from_editable_geometry": true
+  },
+  "v247-macro-165mm-24spp.png": {
+    "dimensions": [
+      800,
+      960
+    ],
+    "sha256": "31602cdaf260fa6630b8dcdf67e6bd7f787700c4c03840c0ff288dcbb2294c16",
+    "actual_samples": 24,
+    "denoised": false,
+    "rendered_from_editable_geometry": true
+  },
+  "v248-macro-165mm-24spp.png": {
+    "dimensions": [
+      800,
+      960
+    ],
+    "sha256": "2bef279b8387ffc5b9e31ceba1bd86cb6499bbf963e8f34c663f77f799c284c6",
+    "actual_samples": 24,
+    "denoised": false,
+    "rendered_from_editable_geometry": true
+  },
+  "v249-macro-165mm-24spp.png": {
+    "dimensions": [
+      800,
+      960
+    ],
+    "sha256": "86c035a0676304569f31254cbb0851fb38fb3e8b5b131b4a2a2ad625b4735d01",
+    "actual_samples": 24,
+    "denoised": false,
+    "rendered_from_editable_geometry": true
+  },
+  "v250-back.png": {
+    "dimensions": [
+      840,
+      1220
+    ],
+    "sha256": "c39fcba33bad31ccd9fba3a7c8970c9c95a082aaa2a5a06ccd81a6f0c9e55696",
+    "actual_samples": 20,
+    "denoised": false,
+    "rendered_from_editable_geometry": true
+  },
+  "v250-eye-detail-240mm-24spp.png": {
+    "dimensions": [
+      960,
+      540
+    ],
+    "sha256": "ea1cc59d6c735a09f7c4ba5408b0089fc4e124f28b2e53a19053a4467018ab59",
+    "actual_samples": 24,
+    "denoised": false,
+    "rendered_from_editable_geometry": true
+  },
+  "v250-front.png": {
+    "dimensions": [
+      840,
+      1220
+    ],
+    "sha256": "12917ccec7695cfc2220678d8ef8bbb47feb4599cbbcac1832263d3ceaf8eec1",
+    "actual_samples": 20,
+    "denoised": false,
+    "rendered_from_editable_geometry": true
+  },
+  "v250-macro-165mm-24spp.png": {
+    "dimensions": [
+      800,
+      960
+    ],
+    "sha256": "6e5daaf0f7ac07027d24baedf52a596038f1c04b32e78f795a8a1d2b80369186",
+    "actual_samples": 24,
+    "denoised": false,
+    "rendered_from_editable_geometry": true
+  },
+  "v250-macro-165mm-48spp.png": {
+    "dimensions": [
+      800,
+      960
+    ],
+    "sha256": "0ec6c208bc56aff495b70bff3c23a70f866d42d84c15082cdf6b753942a12cff",
+    "actual_samples": 48,
+    "denoised": false,
+    "rendered_from_editable_geometry": true
+  },
+  "v250-side.png": {
+    "dimensions": [
+      840,
+      1220
+    ],
+    "sha256": "9cd1b9dc9b2880a2063b9ac4ca8d4d1160cee94172ff0c0aa694bb227fc00f11",
+    "actual_samples": 20,
+    "denoised": false,
+    "rendered_from_editable_geometry": true
+  }
+}

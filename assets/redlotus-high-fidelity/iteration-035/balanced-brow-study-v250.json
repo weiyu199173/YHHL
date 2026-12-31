@@ -1,0 +1,28 @@
+{
+  "L": {
+    "actual_original_fibers": 1618,
+    "actual_over_thinned_v248_fibers": 1056,
+    "actual_new_balanced_fibers": 1394,
+    "root_bins": 94,
+    "actual_failed_roots": 0,
+    "actual_median_original_vertical_tip_extent_m": 0.0011198446154594421,
+    "actual_median_new_vertical_tip_extent_m": 0.0007992535829544067,
+    "actual_median_length_m": 0.0028333789158993304,
+    "actual_radius_m": 3.7000001611886546e-05,
+    "root_surface_lift_m": 5.5e-05,
+    "source_and_v248_archived": true
+  },
+  "R": {
+    "actual_original_fibers": 1616,
+    "actual_over_thinned_v248_fibers": 1051,
+    "actual_new_balanced_fibers": 1395,
+    "root_bins": 94,
+    "actual_failed_roots": 0,
+    "actual_median_original_vertical_tip_extent_m": 0.0011097192764282227,
+    "actual_median_new_vertical_tip_extent_m": 0.0007879137992858887,
+    "actual_median_length_m": 0.0027161944635284577,
+    "actual_radius_m": 3.7000001611886546e-05,
+    "root_surface_lift_m": 5.5e-05,
+    "source_and_v248_archived": true
+  }
+}

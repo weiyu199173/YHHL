@@ -1,0 +1,38 @@
+{
+  "L": {
+    "old_fibers": 1618,
+    "actual_new_fibers": 1056,
+    "actual_stratified_root_bins": 94,
+    "actual_roots_failed_surface": 0,
+    "max_root_xz_error_m": 0.0,
+    "median_vertical_tip_extent_old_m": 0.0011174529790878296,
+    "median_vertical_tip_extent_new_m": 0.0006306171417236328,
+    "median_old_length_m": 0.003211337942298487,
+    "median_new_length_m": 0.0025032747319450564,
+    "surface_lift_range_m": [
+      2e-05,
+      0.000185
+    ],
+    "old_bevel_radius_m": 4.099999932805076e-05,
+    "new_bevel_radius_m": 2.950000089185778e-05,
+    "archived_original": "V231 independent individual rooted anatomical brow L"
+  },
+  "R": {
+    "old_fibers": 1616,
+    "actual_new_fibers": 1051,
+    "actual_stratified_root_bins": 94,
+    "actual_roots_failed_surface": 0,
+    "max_root_xz_error_m": 0.0,
+    "median_vertical_tip_extent_old_m": 0.0011294186115264893,
+    "median_vertical_tip_extent_new_m": 0.0006338953971862793,
+    "median_old_length_m": 0.003085549741332139,
+    "median_new_length_m": 0.002392543885767142,
+    "surface_lift_range_m": [
+      2e-05,
+      0.000185
+    ],
+    "old_bevel_radius_m": 4.099999932805076e-05,
+    "new_bevel_radius_m": 2.950000089185778e-05,
+    "archived_original": "V231 independent individual rooted anatomical brow R"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "L": {
+    "actual_native_lash_mesh_preserved": "Independent lashes",
+    "old_supplemental_fibers": 58,
+    "actual_new_fibers": 76,
+    "rejected_root_samples": 0,
+    "max_root_skin_lift_m": 1.800060272216797e-05,
+    "length_range_m": [
+      0.001661796930926192,
+      0.0044618463156295635
+    ],
+    "median_length_m": 0.0032937444135951698,
+    "upper_aperture_contour_samples": 103
+  },
+  "R": {
+    "actual_native_lash_mesh_preserved": "Independent lashes",
+    "old_supplemental_fibers": 58,
+    "actual_new_fibers": 76,
+    "rejected_root_samples": 0,
+    "max_root_skin_lift_m": 1.800060272216797e-05,
+    "length_range_m": [
+      0.001682931764718786,
+      0.004467440098521774
+    ],
+    "median_length_m": 0.0033491303621047486,
+    "upper_aperture_contour_samples": 109
+  }
+}
