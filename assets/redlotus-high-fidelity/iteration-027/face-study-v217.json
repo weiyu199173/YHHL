@@ -1,0 +1,54 @@
+{
+  "parent": "V216",
+  "eye_layer_changes": {
+    "outer_max_reflection": [
+      0.2199999988079071,
+      0.085
+    ],
+    "outer_roughness": [
+      0.10000000149011612,
+      0.16
+    ],
+    "inner_specular": [
+      0.11999999731779099,
+      0.045
+    ]
+  },
+  "mouth_before": {
+    "mouth-angles-up": 0.6000000238418579,
+    "mouth-lowerlip-volume-decr": 0.07999999821186066,
+    "mouth-upperlip-volume-decr": 0.019999999552965164,
+    "mouth-cupidsbow-incr": 0.33000001311302185
+  },
+  "mouth_after": {
+    "mouth-angles-up": 0.37,
+    "mouth-lowerlip-volume-decr": 0.15,
+    "mouth-upperlip-volume-decr": 0.04,
+    "mouth-cupidsbow-incr": 0.36
+  },
+  "changed_vertices": 522,
+  "max_delta_m": 0.0013546342779339035,
+  "bounds_world_m": [
+    [
+      -0.032498471438884735,
+      0.032709214836359024
+    ],
+    [
+      -0.1143484115600586,
+      -0.07971929758787155
+    ],
+    [
+      0.0736146941781044,
+      0.10912352055311203
+    ]
+  ],
+  "native_shape_keys": 34,
+  "packed_hashes": {
+    "brown_eye.png": "4659691c7295ad6206c78b003e5fd0e5f91dcd53032fa914a229bb48cabe424b",
+    "eyebrow001.png": "9940f7d0b1b223709a19b05156ba6f6e9e4dbdbced02d7574f4d51d72c58967b",
+    "eyelashes01.png": "4b69c0fff2648874460e9caf80c31413c444218a5c50afebc425aeaa65484a35",
+    "ponytail01_diffuse.png": "dcb364300cac06ce8bef91b2f7c0970baf310898bbdd06b0c6b884ee9306eb97",
+    "young_lightskinned_female_diffuse3.png": "1d82f782b7d2da732229633bd2d14754d873fff53cdb1d088977bcf67ae19dde"
+  },
+  "no_user_acceptance": true
+}

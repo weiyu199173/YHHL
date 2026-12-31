@@ -1,0 +1,32 @@
+{
+  "parent": "V217",
+  "purpose": "isolate source of broad iris highlights; disable original optical reflections and transmission without changing base color or geometry",
+  "original_sockets": {
+    "Specular IOR Level": {
+      "value": 0.04500000178813934,
+      "linked": false
+    },
+    "Coat Weight": {
+      "value": 0.30000001192092896,
+      "linked": false
+    },
+    "Transmission Weight": {
+      "value": 0.0,
+      "linked": false
+    },
+    "Sheen Weight": {
+      "value": 0.0,
+      "linked": false
+    },
+    "Metallic": {
+      "value": 0.0,
+      "linked": false
+    },
+    "Emission Strength": {
+      "value": 0.0,
+      "linked": false
+    }
+  },
+  "outer_reflection_limit": 0,
+  "diagnostic_only": true
+}

@@ -1,0 +1,32 @@
+{
+  "source": "V212",
+  "actual_skin_material": "CC0 skin \u2013 native UV",
+  "previous": {
+    "subsurface_weight": 0.20999999344348907,
+    "subsurface_scale": 0.0044999998062849045,
+    "specular_ior": 0.3400000035762787,
+    "previous_normal_source_node": "Bump.001",
+    "previous_roughness_source_node": "Math.009"
+  },
+  "new_subsurface_weight": 0.16,
+  "new_subsurface_scale_m": 0.0032,
+  "new_specular_ior_level": 0.31,
+  "new_pore_voronoi_scale_per_m": 2700,
+  "new_pore_bump_strength": 0.2,
+  "new_pore_bump_distance_m": 7.5e-05,
+  "new_local_roughness_scale_per_m": 520,
+  "new_roughness_variation": [
+    -0.037,
+    0.037
+  ],
+  "new_nodes_count": 8,
+  "actual_packed_images_sha256": {
+    "brown_eye.png": "4659691c7295ad6206c78b003e5fd0e5f91dcd53032fa914a229bb48cabe424b",
+    "eyebrow001.png": "9940f7d0b1b223709a19b05156ba6f6e9e4dbdbced02d7574f4d51d72c58967b",
+    "eyelashes01.png": "4b69c0fff2648874460e9caf80c31413c444218a5c50afebc425aeaa65484a35",
+    "ponytail01_diffuse.png": "dcb364300cac06ce8bef91b2f7c0970baf310898bbdd06b0c6b884ee9306eb97",
+    "young_lightskinned_female_diffuse3.png": "1d82f782b7d2da732229633bd2d14754d873fff53cdb1d088977bcf67ae19dde"
+  },
+  "body_morph_count": 34,
+  "draft_not_accepted": true
+}
