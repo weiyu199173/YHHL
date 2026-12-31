@@ -1,0 +1,35 @@
+{
+  "blend_sha256": "e61fb3d7d03d6e0c4f2bcca4e648665efd142349ebf6e09bf8570496a4fcd794",
+  "bytes": 30828926,
+  "objects": 1105,
+  "mesh_objects": 850,
+  "curve_objects": 183,
+  "evaluated_mesh_triangles_excluding_curve_conversion": 1262680,
+  "images": {
+    "brown_eye.png": {
+      "sha256": "4659691c7295ad6206c78b003e5fd0e5f91dcd53032fa914a229bb48cabe424b",
+      "bytes": 610817,
+      "license": "CC0 system assets"
+    },
+    "eyebrow001.png": {
+      "sha256": "9940f7d0b1b223709a19b05156ba6f6e9e4dbdbced02d7574f4d51d72c58967b",
+      "bytes": 89619,
+      "license": "CC0 system assets"
+    },
+    "eyelashes01.png": {
+      "sha256": "4b69c0fff2648874460e9caf80c31413c444218a5c50afebc425aeaa65484a35",
+      "bytes": 91600,
+      "license": "CC0 system assets"
+    },
+    "ponytail01_diffuse.png": {
+      "sha256": "dcb364300cac06ce8bef91b2f7c0970baf310898bbdd06b0c6b884ee9306eb97",
+      "bytes": 3910782,
+      "license": "CC0 system assets"
+    },
+    "young_lightskinned_female_diffuse3.png": {
+      "sha256": "1d82f782b7d2da732229633bd2d14754d873fff53cdb1d088977bcf67ae19dde",
+      "bytes": 3884420,
+      "license": "CC0 system assets"
+    }
+  }
+}

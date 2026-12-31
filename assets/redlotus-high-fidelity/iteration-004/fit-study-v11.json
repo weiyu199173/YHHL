@@ -1,0 +1,43 @@
+{
+  "adaptive_panels": [
+    [
+      "R upper side",
+      5
+    ],
+    [
+      "R lower side",
+      6
+    ],
+    [
+      "R side rail",
+      5
+    ],
+    [
+      "R forearm",
+      5
+    ],
+    [
+      "L upper side",
+      5
+    ],
+    [
+      "L lower side",
+      6
+    ],
+    [
+      "L side rail",
+      5
+    ],
+    [
+      "L forearm",
+      5
+    ]
+  ],
+  "controls": 463,
+  "face_vertices": 3860,
+  "mean_delta_mm": 0.6828943279526211,
+  "max_delta_mm": 2.315304724849063,
+  "previous_v10_projection_residual": 0.01198637452971135,
+  "individual_brow_and_lash_fibers": 536,
+  "draft_not_accepted": true
+}
