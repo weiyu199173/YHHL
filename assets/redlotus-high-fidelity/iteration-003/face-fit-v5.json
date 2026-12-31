@@ -1,0 +1,9 @@
+{
+  "control_hits": 464,
+  "vertices": 3851,
+  "mean_delta_mm": 0.8340282021101364,
+  "max_delta_mm": 2.784360054639175,
+  "new_surface_hair_strands": 4500,
+  "v3_measured_normalized_projection_residual": 0.015522470590560679,
+  "v1_measured_normalized_projection_residual": 0.0395509678027955
+}
