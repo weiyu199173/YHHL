@@ -1,0 +1,25 @@
+{
+  "source": "V252",
+  "candidate": "V254",
+  "baseline": 1510,
+  "candidate_count": 1516,
+  "common_equal": 1507,
+  "common_changed": [],
+  "removed": [
+    "V82 collar decorative outside bright ring 0",
+    "V82 collar decorative outside bright ring 1",
+    "V82 collar decorative outside bright ring 2"
+  ],
+  "added": [
+    "V254 collar bezel 0 independent enamel inlay",
+    "V254 collar bezel 0 independent fine inner trim",
+    "V254 collar bezel 0 machined recessed annulus",
+    "V254 collar bezel 1 independent enamel inlay",
+    "V254 collar bezel 1 independent fine inner trim",
+    "V254 collar bezel 1 machined recessed annulus",
+    "V254 collar bezel 2 independent enamel inlay",
+    "V254 collar bezel 2 independent fine inner trim",
+    "V254 collar bezel 2 machined recessed annulus"
+  ],
+  "actual_body_key_count": 44
+}

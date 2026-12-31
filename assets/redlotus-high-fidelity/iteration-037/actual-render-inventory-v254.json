@@ -1,0 +1,74 @@
+{
+  "v252-upperbody-84mm-16spp.png": {
+    "actual_dimensions": [
+      780,
+      960
+    ],
+    "sha256": "3b4fba2dc30b07e1077a3e0aaf05776d6b6cc5539d2e01ef80faa83cc6656281",
+    "actual_samples": 16,
+    "denoised": false
+  },
+  "v253-collar-123mm-16spp.png": {
+    "actual_dimensions": [
+      900,
+      680
+    ],
+    "sha256": "811e9b350532dca60723dfc8a28fce8920a41a803b15422a1feacff81ce2f0d9",
+    "actual_samples": 16,
+    "denoised": false
+  },
+  "v253-upperbody-84mm-16spp.png": {
+    "actual_dimensions": [
+      780,
+      960
+    ],
+    "sha256": "73f6ebf05ec24e8e4531d0de6d75379cc13dbc3f5b2746d85eaa95d440eecc71",
+    "actual_samples": 16,
+    "denoised": false
+  },
+  "v254-back.png": {
+    "actual_dimensions": [
+      840,
+      1220
+    ],
+    "sha256": "7b55349479f3217103401616b0f4b2e9d765151dfb6109a29111c3b0bc017d92",
+    "actual_samples": 20,
+    "denoised": false
+  },
+  "v254-collar-123mm-16spp.png": {
+    "actual_dimensions": [
+      900,
+      680
+    ],
+    "sha256": "5309ce1fc3f61cb6118c6f50f917478b97f2359c20db4e0b97e1447f34a35dc2",
+    "actual_samples": 16,
+    "denoised": false
+  },
+  "v254-front.png": {
+    "actual_dimensions": [
+      840,
+      1220
+    ],
+    "sha256": "491a56035d73aa9692f174181d580ab6db1df6c44bfaa9e7d00a775d1b961859",
+    "actual_samples": 20,
+    "denoised": false
+  },
+  "v254-side.png": {
+    "actual_dimensions": [
+      840,
+      1220
+    ],
+    "sha256": "d0c67cfd44ad46d694eb96158f492726a41d644976f67a78c807994d78c9fb27",
+    "actual_samples": 20,
+    "denoised": false
+  },
+  "v254-upperbody-84mm-16spp.png": {
+    "actual_dimensions": [
+      780,
+      960
+    ],
+    "sha256": "6290af8bbfdd1c0bf7b90af6ffaffc8096557d2cfe525b7cd8515b19b6a13425",
+    "actual_samples": 16,
+    "denoised": false
+  }
+}

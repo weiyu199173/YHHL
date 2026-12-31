@@ -1,0 +1,31 @@
+{
+  "actual_master": "254",
+  "actual_native_parts_exported": 4,
+  "actual_imported_eye_meshes": 4,
+  "actual_reimported_cornea_parent_pairs": [
+    [
+      "V244 native isolated L outer cornea.001",
+      "V244 native isolated L inner globe.001"
+    ],
+    [
+      "V244 native isolated R outer cornea.001",
+      "V244 native isolated R inner globe.001"
+    ]
+  ],
+  "actual_gaze_probe": {
+    "L": {
+      "nine_degree_actual_cornea_vertex_motion_m": 0.002081747505727656,
+      "opposite_eye_transform_error": 0.0,
+      "restored_cornea_transform_error": 0.0
+    },
+    "R": {
+      "nine_degree_actual_cornea_vertex_motion_m": 0.0019349002968337874,
+      "opposite_eye_transform_error": 0.0,
+      "restored_cornea_transform_error": 0.0
+    }
+  },
+  "actual_standard_glTF_transmission_extension": true,
+  "actual_glb_byte_count": 662104,
+  "actual_glb_sha256": "67e532359433e5249ff0255c57e64a52c91eb1f736712d926212eb15bd3d16c4",
+  "scope": "native geometry, UV, hierarchy and standard PBR proxy; not full complex Cycles material or full expression rig; temporary gaze not saved"
+}

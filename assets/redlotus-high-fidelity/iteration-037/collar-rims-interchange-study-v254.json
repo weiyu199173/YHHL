@@ -1,0 +1,172 @@
+{
+  "actual_source": "V254",
+  "actual_native_mesh_objects": 9,
+  "actual_reimported_objects": 9,
+  "objects": {
+    "V254 collar bezel 0 independent enamel inlay": {
+      "verts": 384,
+      "polys": 384,
+      "world_bbox": [
+        [
+          -0.005816999822854996,
+          -0.06334993243217468,
+          0.026638001203536987
+        ],
+        [
+          0.005816999822854996,
+          -0.06326993554830551,
+          0.03827200084924698
+        ]
+      ],
+      "actual_reimported_bbox_error_m": 0.0,
+      "actual_reimported_vertex_count": 384
+    },
+    "V254 collar bezel 0 independent fine inner trim": {
+      "verts": 384,
+      "polys": 384,
+      "world_bbox": [
+        [
+          -0.004679998382925987,
+          -0.0635199323296547,
+          0.027775002643465996
+        ],
+        [
+          0.004679998382925987,
+          -0.06336992979049683,
+          0.03713499754667282
+        ]
+      ],
+      "actual_reimported_bbox_error_m": 0.0,
+      "actual_reimported_vertex_count": 384
+    },
+    "V254 collar bezel 0 machined recessed annulus": {
+      "verts": 1056,
+      "polys": 1056,
+      "world_bbox": [
+        [
+          -0.006450000684708357,
+          -0.06349993497133255,
+          0.02600499987602234
+        ],
+        [
+          0.006450000684708357,
+          -0.060429930686950684,
+          0.03890500217676163
+        ]
+      ],
+      "actual_reimported_bbox_error_m": 0.0,
+      "actual_reimported_vertex_count": 1056
+    },
+    "V254 collar bezel 1 independent enamel inlay": {
+      "verts": 384,
+      "polys": 384,
+      "world_bbox": [
+        [
+          -0.007849960587918758,
+          -0.06334999203681946,
+          -0.006576655898243189
+        ],
+        [
+          0.007849960587918758,
+          -0.06326999515295029,
+          0.00912326481193304
+        ]
+      ],
+      "actual_reimported_bbox_error_m": 0.0,
+      "actual_reimported_vertex_count": 384
+    },
+    "V254 collar bezel 1 independent fine inner trim": {
+      "verts": 384,
+      "polys": 384,
+      "world_bbox": [
+        [
+          -0.006357999984174967,
+          -0.06351999193429947,
+          -0.005084695760160685
+        ],
+        [
+          0.006357999984174967,
+          -0.0633699893951416,
+          0.007631304208189249
+        ]
+      ],
+      "actual_reimported_bbox_error_m": 0.0,
+      "actual_reimported_vertex_count": 384
+    },
+    "V254 collar bezel 1 machined recessed annulus": {
+      "verts": 1056,
+      "polys": 1056,
+      "world_bbox": [
+        [
+          -0.00865000020712614,
+          -0.06349999457597733,
+          -0.007376695983111858
+        ],
+        [
+          0.00865000020712614,
+          -0.06042999029159546,
+          0.009923304431140423
+        ]
+      ],
+      "actual_reimported_bbox_error_m": 0.0,
+      "actual_reimported_vertex_count": 1056
+    },
+    "V254 collar bezel 2 independent enamel inlay": {
+      "verts": 384,
+      "polys": 384,
+      "world_bbox": [
+        [
+          -0.006302279885858297,
+          -0.06334993243217468,
+          -0.0362037755548954
+        ],
+        [
+          0.006302279885858297,
+          -0.06326993554830551,
+          -0.02359921671450138
+        ]
+      ],
+      "actual_reimported_bbox_error_m": 0.0,
+      "actual_reimported_vertex_count": 384
+    },
+    "V254 collar bezel 2 independent fine inner trim": {
+      "verts": 384,
+      "polys": 384,
+      "world_bbox": [
+        [
+          -0.005133999977260828,
+          -0.0635199323296547,
+          -0.03503549471497536
+        ],
+        [
+          0.005133999977260828,
+          -0.06336992979049683,
+          -0.024767495691776276
+        ]
+      ],
+      "actual_reimported_bbox_error_m": 0.0,
+      "actual_reimported_vertex_count": 384
+    },
+    "V254 collar bezel 2 machined recessed annulus": {
+      "verts": 1056,
+      "polys": 1056,
+      "world_bbox": [
+        [
+          -0.006949999835342169,
+          -0.06349993497133255,
+          -0.03685149550437927
+        ],
+        [
+          0.006949999835342169,
+          -0.060429930686950684,
+          -0.02295149676501751
+        ]
+      ],
+      "actual_reimported_bbox_error_m": 0.0,
+      "actual_reimported_vertex_count": 1056
+    }
+  },
+  "actual_glb_byte_count": 155764,
+  "actual_glb_sha256": "fa74b88ef42921be988ba4934f91e033507edd8f0197c2cce5f74dc0765bac00",
+  "scope": "independent decorative collar bezels and inlays geometry/PBR roundtrip; not full rig or final LOD"
+}
