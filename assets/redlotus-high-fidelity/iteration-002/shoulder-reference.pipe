@@ -1,0 +1,15 @@
+# Original detachable decorative curved pauldron, red lacquer with silver inset edge, from front/side/back reference.
+_caprows = [[(rx*cos(radians(a)),ry*sin(radians(a)),z-.008*cos(radians(a))) for a in linspace(-122,122,80)] for rx,ry,z in [(.019,.022,.043),(.033,.040,.032),(.051,.052,.010),(.059,.060,-.019),(.057,.058,-.039)]]
+cap = sheet(rows=_caprows,t=.004) | smooth() | mat("red lacquer metal",color="#AE142A",metallic=.68,roughness=.24,clearcoat=.85)
+outer_edge = tube(spline(_caprows[-1],n=2),r=.0020) | mat("silver metal",color="#A8B7C4",metallic=.93,roughness=.25,aniso=.28)
+upper_overlay = sheet(rows=[[(rx*cos(radians(a)),ry*sin(radians(a)),z-.004*cos(radians(a))) for a in linspace(-70,70,52)] for rx,ry,z in [(.025,.028,.043),(.037,.040,.037),(.049,.047,.019),(.056,.051,-.003)]],t=.003) | smooth() | mat("red enamel",color="#C02739",metallic=.68,roughness=.26,clearcoat=.84)
+overlay_edge_a = tube(spline([(.025*cos(radians(-70)),.028*sin(radians(-70)),.043),(.037*cos(radians(-70)),.040*sin(radians(-70)),.037),(.049*cos(radians(-70)),.047*sin(radians(-70)),.019),(.056*cos(radians(-70)),.051*sin(radians(-70)),-.003)],n=8),r=.0015) | mirror(y) | mat("steel",color="#B0BAC3",metallic=.91,roughness=.28)
+central_inset = box(.015,.026,.004,at=(.048,0,.019)) | fillet(all,.002,segs=5) | rot(0,-22,0,origin=(.048,0,.019)) | mat("dark steel",color="#42515D",metallic=.85,roughness=.31)
+inset_relief = box(.011,.021,.0018,at=(.050,0,.021)) | fillet(all,.001,segs=4) | rot(0,-22,0,origin=(.050,0,.021)) | mat("brushed steel",color="#81919D",metallic=.91,roughness=.27)
+inner_lining = sheet(rows=[[(rx*cos(radians(a)),ry*sin(radians(a)),z-.007*cos(radians(a))) for a in linspace(-116,116,68)] for rx,ry,z in [(.020,.022,.040),(.031,.037,.026),(.048,.048,.006),(.055,.056,-.023),(.054,.055,-.036)]],t=.0025) | smooth() | mat("black flexible lining",color="#242830",roughness=.58)
+world(color="#171D27",strength=.28)
+light("area",at=(.28,-.22,.30),look=(.03,0,0),power=8,size=.24)
+light("area",at=(.22,.30,.14),look=(.03,0,0),power=4,size=.2,color="#D5E4F0")
+light("area",at=(-.14,.08,.20),look=(.03,0,0),power=6,size=.18,color="#BFD6E8")
+camera((.28,-.35,.16),(.034,0,0),fov=23,aperture=.003,focus=.44)
+render(size=(1000,1000),spp=56,ground=true,tonemap="agx",bloom=.04)
