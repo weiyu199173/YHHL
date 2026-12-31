@@ -1,0 +1,30 @@
+{
+  "actual_before": {
+    "Subsurface Weight": 0.10999999940395355,
+    "Subsurface Radius": [
+      1.0,
+      0.20000000298023224,
+      0.10000000149011612
+    ],
+    "Subsurface Scale": 0.05000000074505806,
+    "Specular IOR Level": 0.36000001430511475,
+    "Coat Weight": 0.0,
+    "Coat Roughness": 0.029999999329447746
+  },
+  "actual_after": {
+    "Subsurface Weight": 0.17000000178813934,
+    "Subsurface Radius": [
+      1.0,
+      0.4000000059604645,
+      0.23000000417232513
+    ],
+    "Subsurface Scale": 0.006000000052154064,
+    "Specular IOR Level": 0.41999998688697815,
+    "Coat Weight": 0.02500000037252903,
+    "Coat Roughness": 0.3199999928474426
+  },
+  "actual_original_roughness_chain_preserved_multiplier": 0.96,
+  "actual_original_cc0_native_uv_and_makeup_and_normals_unchanged": true,
+  "actual_skin_geometry_unchanged": true,
+  "draft_not_accepted": true
+}

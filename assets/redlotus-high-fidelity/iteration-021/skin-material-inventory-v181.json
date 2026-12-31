@@ -1,0 +1,411 @@
+[
+  {
+    "material": "Synthetic red and black flexible suit",
+    "inputs": {
+      "Base Color": {
+        "value": [
+          0.44999998807907104,
+          0.026000000536441803,
+          0.03799999877810478,
+          1.0
+        ],
+        "linked": true
+      },
+      "Roughness": {
+        "value": 0.38999998569488525,
+        "linked": true
+      },
+      "Subsurface Weight": {
+        "value": 0.0,
+        "linked": false
+      },
+      "Subsurface Radius": {
+        "value": [
+          1.0,
+          0.20000000298023224,
+          0.10000000149011612
+        ],
+        "linked": false
+      },
+      "Subsurface Scale": {
+        "value": 0.05000000074505806,
+        "linked": false
+      },
+      "Specular IOR Level": {
+        "value": 0.5,
+        "linked": false
+      },
+      "IOR": {
+        "value": 1.5,
+        "linked": false
+      },
+      "Coat Weight": {
+        "value": 0.0,
+        "linked": true
+      },
+      "Coat Roughness": {
+        "value": 0.33000001311302185,
+        "linked": false
+      },
+      "Normal": {
+        "value": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "linked": true
+      }
+    },
+    "links": [
+      [
+        "Base Color",
+        "Color Attribute",
+        "Color"
+      ],
+      [
+        "Roughness",
+        "Map Range",
+        "Result"
+      ],
+      [
+        "Coat Weight",
+        "Map Range.001",
+        "Result"
+      ],
+      [
+        "Normal",
+        "Bump.001",
+        "Normal"
+      ]
+    ],
+    "nodes": [
+      {
+        "name": "Principled BSDF",
+        "label": "",
+        "type": "BSDF_PRINCIPLED"
+      },
+      {
+        "name": "Material Output",
+        "label": "",
+        "type": "OUTPUT_MATERIAL"
+      },
+      {
+        "name": "Color Attribute",
+        "label": "",
+        "type": "VERTEX_COLOR"
+      },
+      {
+        "name": "Noise Texture",
+        "label": "",
+        "type": "TEX_NOISE"
+      },
+      {
+        "name": "Texture Coordinate",
+        "label": "",
+        "type": "TEX_COORD"
+      },
+      {
+        "name": "Bump",
+        "label": "",
+        "type": "BUMP"
+      },
+      {
+        "name": "Separate Color",
+        "label": "",
+        "type": "SEPARATE_COLOR"
+      },
+      {
+        "name": "Map Range",
+        "label": "",
+        "type": "MAP_RANGE"
+      },
+      {
+        "name": "Map Range.001",
+        "label": "",
+        "type": "MAP_RANGE"
+      },
+      {
+        "name": "Texture Coordinate.001",
+        "label": "",
+        "type": "TEX_COORD"
+      },
+      {
+        "name": "Vector Math",
+        "label": "",
+        "type": "VECT_MATH"
+      },
+      {
+        "name": "Noise Texture.001",
+        "label": "",
+        "type": "TEX_NOISE"
+      },
+      {
+        "name": "Bump.001",
+        "label": "",
+        "type": "BUMP"
+      }
+    ]
+  },
+  {
+    "material": "CC0 skin \u2013 native UV",
+    "inputs": {
+      "Base Color": {
+        "value": [
+          0.800000011920929,
+          0.800000011920929,
+          0.800000011920929,
+          1.0
+        ],
+        "linked": true
+      },
+      "Roughness": {
+        "value": 0.5,
+        "linked": true
+      },
+      "Subsurface Weight": {
+        "value": 0.10999999940395355,
+        "linked": false
+      },
+      "Subsurface Radius": {
+        "value": [
+          1.0,
+          0.20000000298023224,
+          0.10000000149011612
+        ],
+        "linked": false
+      },
+      "Subsurface Scale": {
+        "value": 0.05000000074505806,
+        "linked": false
+      },
+      "Specular IOR Level": {
+        "value": 0.36000001430511475,
+        "linked": false
+      },
+      "IOR": {
+        "value": 1.5,
+        "linked": false
+      },
+      "Coat Weight": {
+        "value": 0.0,
+        "linked": false
+      },
+      "Coat Roughness": {
+        "value": 0.029999999329447746,
+        "linked": false
+      },
+      "Normal": {
+        "value": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "linked": true
+      }
+    },
+    "links": [
+      [
+        "Base Color",
+        "Mix (Legacy).007",
+        "Color"
+      ],
+      [
+        "Roughness",
+        "Clamp",
+        "Result"
+      ],
+      [
+        "Normal",
+        "Bump.001",
+        "Normal"
+      ]
+    ],
+    "nodes": [
+      {
+        "name": "Material Output",
+        "label": "",
+        "type": "OUTPUT_MATERIAL"
+      },
+      {
+        "name": "Principled BSDF",
+        "label": "",
+        "type": "BSDF_PRINCIPLED"
+      },
+      {
+        "name": "Image Texture",
+        "label": "",
+        "type": "TEX_IMAGE"
+      },
+      {
+        "name": "Mix (Legacy)",
+        "label": "",
+        "type": "MIX_RGB"
+      },
+      {
+        "name": "Color Attribute",
+        "label": "",
+        "type": "VERTEX_COLOR"
+      },
+      {
+        "name": "Separate Color",
+        "label": "",
+        "type": "SEPARATE_COLOR"
+      },
+      {
+        "name": "Mix (Legacy).001",
+        "label": "",
+        "type": "MIX_RGB"
+      },
+      {
+        "name": "Mix (Legacy).002",
+        "label": "",
+        "type": "MIX_RGB"
+      },
+      {
+        "name": "Mix (Legacy).003",
+        "label": "",
+        "type": "MIX_RGB"
+      },
+      {
+        "name": "Texture Coordinate",
+        "label": "",
+        "type": "TEX_COORD"
+      },
+      {
+        "name": "Noise Texture",
+        "label": "",
+        "type": "TEX_NOISE"
+      },
+      {
+        "name": "Map Range",
+        "label": "",
+        "type": "MAP_RANGE"
+      },
+      {
+        "name": "Mix (Legacy).004",
+        "label": "",
+        "type": "MIX_RGB"
+      },
+      {
+        "name": "Bump",
+        "label": "",
+        "type": "BUMP"
+      },
+      {
+        "name": "Map Range.001",
+        "label": "",
+        "type": "MAP_RANGE"
+      },
+      {
+        "name": "Mix",
+        "label": "",
+        "type": "MIX"
+      },
+      {
+        "name": "Texture Coordinate.001",
+        "label": "",
+        "type": "TEX_COORD"
+      },
+      {
+        "name": "Noise Texture.001",
+        "label": "",
+        "type": "TEX_NOISE"
+      },
+      {
+        "name": "Map Range.002",
+        "label": "",
+        "type": "MAP_RANGE"
+      },
+      {
+        "name": "Mix (Legacy).005",
+        "label": "",
+        "type": "MIX_RGB"
+      },
+      {
+        "name": "Separate Color.001",
+        "label": "",
+        "type": "SEPARATE_COLOR"
+      },
+      {
+        "name": "Texture Coordinate.002",
+        "label": "",
+        "type": "TEX_COORD"
+      },
+      {
+        "name": "Vector Math",
+        "label": "",
+        "type": "VECT_MATH"
+      },
+      {
+        "name": "Noise Texture.002",
+        "label": "",
+        "type": "TEX_NOISE"
+      },
+      {
+        "name": "Math",
+        "label": "",
+        "type": "MATH"
+      },
+      {
+        "name": "Bump.001",
+        "label": "",
+        "type": "BUMP"
+      },
+      {
+        "name": "Texture Coordinate.003",
+        "label": "",
+        "type": "TEX_COORD"
+      },
+      {
+        "name": "Noise Texture.003",
+        "label": "",
+        "type": "TEX_NOISE"
+      },
+      {
+        "name": "Map Range.003",
+        "label": "",
+        "type": "MAP_RANGE"
+      },
+      {
+        "name": "Mix (Legacy).006",
+        "label": "",
+        "type": "MIX_RGB"
+      },
+      {
+        "name": "Color Attribute.001",
+        "label": "V116 actual local skin response",
+        "type": "VERTEX_COLOR"
+      },
+      {
+        "name": "Separate Color.002",
+        "label": "",
+        "type": "SEPARATE_COLOR"
+      },
+      {
+        "name": "Math.001",
+        "label": "",
+        "type": "MATH"
+      },
+      {
+        "name": "Math.002",
+        "label": "",
+        "type": "MATH"
+      },
+      {
+        "name": "Clamp",
+        "label": "",
+        "type": "CLAMP"
+      },
+      {
+        "name": "Math.003",
+        "label": "",
+        "type": "MATH"
+      },
+      {
+        "name": "Mix (Legacy).007",
+        "label": "",
+        "type": "MIX_RGB"
+      }
+    ]
+  }
+]

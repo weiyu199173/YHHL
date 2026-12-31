@@ -1,0 +1,11 @@
+{
+  "actual_face_vertices": 1351,
+  "maximum_actual_displacement_mm": 3.3990811852467098,
+  "actual_attached_cheek_parts": {
+    "V53 fitted cheek inlay outer": 171,
+    "V53 fitted cheek inlay inner": 162
+  },
+  "eye_globes_and_brows_unchanged": true,
+  "manual_fictional_art_direction_no_source_pixels": true,
+  "draft_not_accepted": true
+}

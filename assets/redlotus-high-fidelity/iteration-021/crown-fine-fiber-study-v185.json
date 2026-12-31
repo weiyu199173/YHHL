@@ -1,0 +1,43 @@
+{
+  "actual_support_mesh_vertices": 23724,
+  "actual_new_independent_fiber_groups": [
+    {
+      "actual_fiber_group": 0,
+      "actual_supported_fiber_paths": 36,
+      "actual_points": 1847,
+      "discarded_missing_samples": 0,
+      "maximum_actual_path_segment_mm": 6.636742609444954
+    },
+    {
+      "actual_fiber_group": 1,
+      "actual_supported_fiber_paths": 36,
+      "actual_points": 1925,
+      "discarded_missing_samples": 0,
+      "maximum_actual_path_segment_mm": 8.928199903559747
+    },
+    {
+      "actual_fiber_group": 2,
+      "actual_supported_fiber_paths": 36,
+      "actual_points": 2500,
+      "discarded_missing_samples": 50,
+      "maximum_actual_path_segment_mm": 6.563836512000656
+    },
+    {
+      "actual_fiber_group": 3,
+      "actual_supported_fiber_paths": 36,
+      "actual_points": 2545,
+      "discarded_missing_samples": 50,
+      "maximum_actual_path_segment_mm": 2.044036265255814
+    },
+    {
+      "actual_fiber_group": 4,
+      "actual_supported_fiber_paths": 36,
+      "actual_points": 2608,
+      "discarded_missing_samples": 7,
+      "maximum_actual_path_segment_mm": 3.142003964301438
+    }
+  ],
+  "existing_hair_and_face_preserved": true,
+  "no_reference_pixels": true,
+  "draft_not_accepted": true
+}

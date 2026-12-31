@@ -1,0 +1,10 @@
+{
+  "actual_garment_surface_vertices": {
+    "sleeve": 2761,
+    "jacket": 320
+  },
+  "maximum_actual_displacement_mm": 2.381019523464968,
+  "actual_local_finish_vertices": 3081,
+  "underlying_body_and_rigid_armor_unchanged": true,
+  "draft_not_accepted": true
+}

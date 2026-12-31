@@ -1,0 +1,10 @@
+# Iteration 021 — actual editable V186
+Parent archive: V181, iteration 020, 94876cf9a44a3db21ea406ecedf9418cbcb55d1a. No change to main.
+- V182: actual exposed red sleeve and jacket geometry deformed locally perpendicular to existing surface. 2,761 sleeve vertices and 320 jacket vertices; maximum displacement 2.381 mm. 3,081 local fabric finish attribute values adjusted. Body and rigid parts retained.
+- V183: existing licensed native UV skin shader optical scattering distance changed from 50 mm to 6 mm; SSS amount .11→.17, spectral radius, specular and coat tuned. Original native UV/CC0 maps and normals preserved; no geometry changed in this step.
+- V184: localized hand-directed contour sculpt of existing organic character mesh. 1,351 changed vertices, maximum displacement 3.399 mm; 171 outer and 162 inner existing cheek ornament points follow the deformation. Eye globes and brows unchanged. No facial recognition or source pixels.
+- V185R: first V185 failed continuous support threshold and was not saved. Revised swept guides yielded five separately editable fiber groups containing 180 actual fine hair paths, 11,425 supported points, on 23,724 existing hair support vertices. Missing samples excluded; all old hair retained. Geometry, not hair cards or reference projection.
+- V186: source-inspired contrast between glossy red cloth and softer black inserts; existing color-driven material map red endpoint roughness .29→.225 and coat .58→.70; coat roughness .36→.20; micro bump .075→.055. Native color fields preserved. Added 1,744 real elbow fold vertices (max 2.012 mm) on existing flexible shell, no changes to underbody or hard armor.
+- This is still a draft high-poly mother model. Likeness, expression, layered outfit and material realism remain unapproved. UV/LOD baking waits for user-approved high-poly geometry. Prior successful independent armor and decorative ring geometry kept.
+
+No private source reference, photo pixels, audio, secrets or application configuration included. Five existing exact CC0 images are checked against V181.
