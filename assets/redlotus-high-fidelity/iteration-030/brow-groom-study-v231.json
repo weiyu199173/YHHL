@@ -1,0 +1,39 @@
+{
+  "parent": "V229",
+  "purpose": "replace rigid polygon brow and overlapping older fiber layers with surface-conforming tapered hair fibers",
+  "old_objects_archived_not_deleted": [
+    "Independent brows",
+    "L V71 individual fine actual brow shafts",
+    "R V71 individual fine actual brow shafts",
+    "L separate real individual eyebrow hairs",
+    "R separate real individual eyebrow hairs"
+  ],
+  "new_actual_individual_brow_splines": [
+    1618,
+    1616
+  ],
+  "actual_vertices_of_face_unchanged": true,
+  "true_surface_ray_conforming": true,
+  "root_world_bounds": [
+    [
+      -0.062254875898361206,
+      0.061870377510786057
+    ],
+    [
+      -0.10972125083208084,
+      -0.08429845422506332
+    ],
+    [
+      0.17347337305545807,
+      0.18279476463794708
+    ]
+  ],
+  "packed_original_texture_hashes": {
+    "brown_eye.png": "4659691c7295ad6206c78b003e5fd0e5f91dcd53032fa914a229bb48cabe424b",
+    "eyebrow001.png": "9940f7d0b1b223709a19b05156ba6f6e9e4dbdbced02d7574f4d51d72c58967b",
+    "eyelashes01.png": "4b69c0fff2648874460e9caf80c31413c444218a5c50afebc425aeaa65484a35",
+    "ponytail01_diffuse.png": "dcb364300cac06ce8bef91b2f7c0970baf310898bbdd06b0c6b884ee9306eb97",
+    "young_lightskinned_female_diffuse3.png": "1d82f782b7d2da732229633bd2d14754d873fff53cdb1d088977bcf67ae19dde"
+  },
+  "draft_not_accepted": true
+}

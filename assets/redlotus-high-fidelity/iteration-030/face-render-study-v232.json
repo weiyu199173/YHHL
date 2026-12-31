@@ -1,0 +1,116 @@
+{
+  "same_camera": true,
+  "exploratory_ROIs_xyxy": {
+    "brows": {
+      "viewer_left_brow": [
+        160,
+        270,
+        350,
+        315
+      ],
+      "viewer_right_brow": [
+        444,
+        269,
+        650,
+        315
+      ]
+    },
+    "eyes": {
+      "viewer_left_eye": [
+        209,
+        328,
+        321,
+        378
+      ],
+      "viewer_right_eye": [
+        474,
+        328,
+        583,
+        378
+      ]
+    }
+  },
+  "results": {
+    "V229": {
+      "viewer_left_brow": {
+        "mean_luma": 145.01633761403508,
+        "fraction_luma_lt_100": 0.26421052631578945,
+        "fraction_luma_lt_75": 0.15964912280701754
+      },
+      "viewer_right_brow": {
+        "mean_luma": 142.95219244406923,
+        "fraction_luma_lt_100": 0.20187842971718026,
+        "fraction_luma_lt_75": 0.08315745040101309
+      },
+      "viewer_left_eye": {
+        "bright_low_chroma_pixel_count": 980,
+        "maximum_column_bright_low_chroma_span": 32
+      },
+      "viewer_right_eye": {
+        "bright_low_chroma_pixel_count": 1188,
+        "maximum_column_bright_low_chroma_span": 34
+      }
+    },
+    "V230": {
+      "viewer_left_brow": {
+        "mean_luma": 147.44396643274854,
+        "fraction_luma_lt_100": 0.20456140350877192,
+        "fraction_luma_lt_75": 0.13812865497076024
+      },
+      "viewer_right_brow": {
+        "mean_luma": 150.43189983115238,
+        "fraction_luma_lt_100": 0.12568594343604897,
+        "fraction_luma_lt_75": 0.06426762346981849
+      },
+      "viewer_left_eye": {
+        "bright_low_chroma_pixel_count": 980,
+        "maximum_column_bright_low_chroma_span": 32
+      },
+      "viewer_right_eye": {
+        "bright_low_chroma_pixel_count": 1188,
+        "maximum_column_bright_low_chroma_span": 34
+      }
+    },
+    "V231": {
+      "viewer_left_brow": {
+        "mean_luma": 137.79844318128653,
+        "fraction_luma_lt_100": 0.29578947368421055,
+        "fraction_luma_lt_75": 0.22046783625730995
+      },
+      "viewer_right_brow": {
+        "mean_luma": 139.6477360489658,
+        "fraction_luma_lt_100": 0.2350147741663149,
+        "fraction_luma_lt_75": 0.17275221612494723
+      },
+      "viewer_left_eye": {
+        "bright_low_chroma_pixel_count": 980,
+        "maximum_column_bright_low_chroma_span": 32
+      },
+      "viewer_right_eye": {
+        "bright_low_chroma_pixel_count": 1188,
+        "maximum_column_bright_low_chroma_span": 34
+      }
+    },
+    "V232": {
+      "viewer_left_brow": {
+        "mean_luma": 138.9274427134503,
+        "fraction_luma_lt_100": 0.29883040935672517,
+        "fraction_luma_lt_75": 0.22245614035087719
+      },
+      "viewer_right_brow": {
+        "mean_luma": 140.45733343182778,
+        "fraction_luma_lt_100": 0.2352258336850992,
+        "fraction_luma_lt_75": 0.17264668636555508
+      },
+      "viewer_left_eye": {
+        "bright_low_chroma_pixel_count": 797,
+        "maximum_column_bright_low_chroma_span": 28
+      },
+      "viewer_right_eye": {
+        "bright_low_chroma_pixel_count": 967,
+        "maximum_column_bright_low_chroma_span": 30
+      }
+    }
+  },
+  "not_an_aesthetic_or_anatomical_score": true
+}
