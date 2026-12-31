@@ -1,0 +1,33 @@
+{
+  "parent": "V227",
+  "reason": "alternative to V228 whole-head reweight, localized cheek and jaw instead",
+  "actual_base_vertices_modified": 302,
+  "max_actual_delta_mm": 2.664098767798239,
+  "max_inward_mm": 2.655437681823969,
+  "max_lift_mm": 0.8876821375451982,
+  "bounds_world_m": [
+    [
+      -0.07293853908777237,
+      0.07278578728437424
+    ],
+    [
+      -0.10300251096487045,
+      -0.022960228845477104
+    ],
+    [
+      0.05528287589550018,
+      0.12632988393306732
+    ]
+  ],
+  "new_reversible_key": "V229 \u2022 localized tapered mandibular transition",
+  "preserved_prior_keys": 39,
+  "five_original_packed_texture_sha256": {
+    "brown_eye.png": "4659691c7295ad6206c78b003e5fd0e5f91dcd53032fa914a229bb48cabe424b",
+    "eyebrow001.png": "9940f7d0b1b223709a19b05156ba6f6e9e4dbdbced02d7574f4d51d72c58967b",
+    "eyelashes01.png": "4b69c0fff2648874460e9caf80c31413c444218a5c50afebc425aeaa65484a35",
+    "ponytail01_diffuse.png": "dcb364300cac06ce8bef91b2f7c0970baf310898bbdd06b0c6b884ee9306eb97",
+    "young_lightskinned_female_diffuse3.png": "1d82f782b7d2da732229633bd2d14754d873fff53cdb1d088977bcf67ae19dde"
+  },
+  "untouched_lips_eye_body_and_mechanical_parts": true,
+  "draft_not_accepted": true
+}

@@ -1,0 +1,221 @@
+{
+  "method": "fixed ROIs in same actual camera/lighting, descriptive render pixels only; not aesthetic scores or private reference comparisons; jaw ROIs selected post hoc after V228/V229 comparison",
+  "macros": {
+    "224": {
+      "cheek": {
+        "median_rgb": [
+          208.0,
+          163.0,
+          159.0
+        ],
+        "median_r_minus_g": 45.0
+      },
+      "forehead": {
+        "median_rgb": [
+          228.0,
+          208.0,
+          202.0
+        ],
+        "median_r_minus_g": 20.0
+      },
+      "lip": {
+        "median_rgb": [
+          181.0,
+          99.0,
+          100.0
+        ],
+        "median_r_minus_g": 82.0
+      },
+      "lower_face_skin_width_y694_715_median_px": 349.5,
+      "exploratory_mandible_roi_y600_619_median_px": 446.0,
+      "exploratory_mandible_roi_y620_639_median_px": 416.0
+    },
+    "225": {
+      "cheek": {
+        "median_rgb": [
+          207.0,
+          161.0,
+          157.0
+        ],
+        "median_r_minus_g": 46.0
+      },
+      "forehead": {
+        "median_rgb": [
+          228.0,
+          208.0,
+          202.0
+        ],
+        "median_r_minus_g": 20.0
+      },
+      "lip": {
+        "median_rgb": [
+          181.0,
+          99.0,
+          100.0
+        ],
+        "median_r_minus_g": 82.0
+      },
+      "lower_face_skin_width_y694_715_median_px": 349.0,
+      "exploratory_mandible_roi_y600_619_median_px": 446.0,
+      "exploratory_mandible_roi_y620_639_median_px": 416.0
+    },
+    "226": {
+      "cheek": {
+        "median_rgb": [
+          197.0,
+          156.0,
+          151.0
+        ],
+        "median_r_minus_g": 41.0
+      },
+      "forehead": {
+        "median_rgb": [
+          223.0,
+          204.0,
+          196.0
+        ],
+        "median_r_minus_g": 19.0
+      },
+      "lip": {
+        "median_rgb": [
+          163.0,
+          86.0,
+          87.0
+        ],
+        "median_r_minus_g": 75.0
+      },
+      "lower_face_skin_width_y694_715_median_px": 349.0,
+      "exploratory_mandible_roi_y600_619_median_px": 446.0,
+      "exploratory_mandible_roi_y620_639_median_px": 416.0
+    },
+    "227": {
+      "cheek": {
+        "median_rgb": [
+          197.0,
+          156.0,
+          151.0
+        ],
+        "median_r_minus_g": 41.0
+      },
+      "forehead": {
+        "median_rgb": [
+          223.0,
+          204.0,
+          196.0
+        ],
+        "median_r_minus_g": 19.0
+      },
+      "lip": {
+        "median_rgb": [
+          163.0,
+          86.0,
+          87.0
+        ],
+        "median_r_minus_g": 75.0
+      },
+      "lower_face_skin_width_y694_715_median_px": 349.0,
+      "exploratory_mandible_roi_y600_619_median_px": 446.0,
+      "exploratory_mandible_roi_y620_639_median_px": 416.0
+    },
+    "228": {
+      "cheek": {
+        "median_rgb": [
+          198.0,
+          157.0,
+          152.0
+        ],
+        "median_r_minus_g": 40.0
+      },
+      "forehead": {
+        "median_rgb": [
+          223.0,
+          204.0,
+          196.0
+        ],
+        "median_r_minus_g": 19.0
+      },
+      "lip": {
+        "median_rgb": [
+          163.0,
+          86.0,
+          87.0
+        ],
+        "median_r_minus_g": 75.0
+      },
+      "lower_face_skin_width_y694_715_median_px": 352.5,
+      "exploratory_mandible_roi_y600_619_median_px": 462.5,
+      "exploratory_mandible_roi_y620_639_median_px": 432.5
+    },
+    "229": {
+      "cheek": {
+        "median_rgb": [
+          197.0,
+          156.0,
+          151.0
+        ],
+        "median_r_minus_g": 41.0
+      },
+      "forehead": {
+        "median_rgb": [
+          223.0,
+          204.0,
+          196.0
+        ],
+        "median_r_minus_g": 19.0
+      },
+      "lip": {
+        "median_rgb": [
+          163.0,
+          86.0,
+          87.0
+        ],
+        "median_r_minus_g": 75.0
+      },
+      "lower_face_skin_width_y694_715_median_px": 349.0,
+      "exploratory_mandible_roi_y600_619_median_px": 436.5,
+      "exploratory_mandible_roi_y620_639_median_px": 403.0
+    }
+  },
+  "profiles": {
+    "226": {
+      "nose_min_x": 108,
+      "nose_median_edge_x": 111.0,
+      "roi": [
+        85,
+        380,
+        160,
+        426
+      ]
+    },
+    "227": {
+      "nose_min_x": 105,
+      "nose_median_edge_x": 108.0,
+      "roi": [
+        85,
+        380,
+        160,
+        426
+      ]
+    },
+    "228": {
+      "nose_min_x": 105,
+      "nose_median_edge_x": 108.0,
+      "roi": [
+        85,
+        380,
+        160,
+        426
+      ]
+    },
+    "229": {
+      "nose_min_x": 105,
+      "nose_median_edge_x": 108.0,
+      "roi": [
+        85,
+        380,
+        160,
+        426
+      ]
+    }
+  }
+}

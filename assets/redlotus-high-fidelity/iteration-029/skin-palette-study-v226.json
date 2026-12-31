@@ -1,0 +1,86 @@
+{
+  "parent": "V225",
+  "actual_material": "CC0 skin \u2013 native UV",
+  "changes": [
+    {
+      "node": "Mix (Legacy)",
+      "socket": "Color2",
+      "before": [
+        0.7926499843597412,
+        0.6953999996185303,
+        0.6983749866485596,
+        1.0
+      ],
+      "after": [
+        0.6650000214576721,
+        0.625,
+        0.5899999737739563,
+        1.0
+      ]
+    },
+    {
+      "node": "Mix (Legacy).001",
+      "socket": "Color2",
+      "before": [
+        0.2131500095129013,
+        0.04992000386118889,
+        0.05538000166416168,
+        1.0
+      ],
+      "after": [
+        0.16500000655651093,
+        0.054999999701976776,
+        0.05999999865889549,
+        1.0
+      ]
+    },
+    {
+      "node": "Mix (Legacy).002",
+      "socket": "Color2",
+      "before": [
+        0.2131500095129013,
+        0.04992000386118889,
+        0.05538000166416168,
+        1.0
+      ],
+      "after": [
+        0.1509999930858612,
+        0.039000000804662704,
+        0.04500000178813934,
+        1.0
+      ]
+    },
+    {
+      "node": "Mix (Legacy).007",
+      "socket": "Color2",
+      "before": [
+        0.4300000071525574,
+        0.0949999988079071,
+        0.10499999672174454,
+        1.0
+      ],
+      "after": [
+        0.32499998807907104,
+        0.11500000208616257,
+        0.11599999666213989,
+        1.0
+      ]
+    },
+    {
+      "node": "Math.003",
+      "socket": "unlinked multiplier of original cheek-mask",
+      "before": 0.15000000596046448,
+      "after": 0.09300000220537186
+    }
+  ],
+  "five_original_packed_texture_hashes": {
+    "brown_eye.png": "4659691c7295ad6206c78b003e5fd0e5f91dcd53032fa914a229bb48cabe424b",
+    "eyebrow001.png": "9940f7d0b1b223709a19b05156ba6f6e9e4dbdbced02d7574f4d51d72c58967b",
+    "eyelashes01.png": "4b69c0fff2648874460e9caf80c31413c444218a5c50afebc425aeaa65484a35",
+    "ponytail01_diffuse.png": "dcb364300cac06ce8bef91b2f7c0970baf310898bbdd06b0c6b884ee9306eb97",
+    "young_lightskinned_female_diffuse3.png": "1d82f782b7d2da732229633bd2d14754d873fff53cdb1d088977bcf67ae19dde"
+  },
+  "geometry_38_shape_keys_unchanged": true,
+  "physical_lighting_unchanged_for_macro_render": true,
+  "draft_not_accepted": true
+}

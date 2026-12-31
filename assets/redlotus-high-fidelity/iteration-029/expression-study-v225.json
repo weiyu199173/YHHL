@@ -1,0 +1,73 @@
+{
+  "source": "V224 and original native CC0 targets pinned a8bc2d54ff0ac92e78ff71431b1023eda42bf482",
+  "actual_native_editable_keys": 38,
+  "previous_rebalanced_weights": {
+    "Native face \u2022 chin-height-decr": 0.38999998569488525,
+    "Native face \u2022 l-cheek-volume-incr": 0.18400000035762787,
+    "Native face \u2022 r-cheek-volume-incr": 0.18400000035762787,
+    "Native face \u2022 l-cheek-trans-up": 0.20239999890327454,
+    "Native face \u2022 r-cheek-trans-up": 0.20239999890327454,
+    "Native face \u2022 nose-point-width-decr": 0.3312000036239624,
+    "Native face \u2022 nose-width2-decr": 0.20239999890327454,
+    "Native face \u2022 nose-scale-horiz-decr": 0.23000000417232513,
+    "Native face \u2022 nose-scale-vert-decr": 0.3312000036239624,
+    "Native face \u2022 nose-point-up": 0.23000000417232513,
+    "Native face \u2022 nose-greek-decr": 0.14720000326633453,
+    "Native face \u2022 l-eye-height2-decr": 0.03999999910593033,
+    "Native face \u2022 r-eye-height2-decr": 0.03999999910593033,
+    "Native face \u2022 l-eye-corner2-up": 0.27000001072883606,
+    "Native face \u2022 r-eye-corner2-up": 0.27000001072883606,
+    "Native face \u2022 eyebrows-trans-up": 0.11999999731779099,
+    "Native face \u2022 chin-width-decr": 0.2113695740699768,
+    "Native face \u2022 chin-triangle": 0.10463645309209824
+  },
+  "new_rebalanced_weights": {
+    "eyebrows-trans-up": 0.045,
+    "l-eye-height2-decr": 0.35,
+    "r-eye-height2-decr": 0.35,
+    "l-eye-corner2-up": 0.2,
+    "r-eye-corner2-up": 0.2,
+    "l-cheek-volume-incr": 0.1,
+    "r-cheek-volume-incr": 0.1,
+    "l-cheek-trans-up": 0.27,
+    "r-cheek-trans-up": 0.27,
+    "chin-height-decr": 0.3,
+    "chin-width-decr": 0.31,
+    "chin-triangle": 0.17,
+    "nose-point-width-decr": 0.42,
+    "nose-width2-decr": 0.28,
+    "nose-scale-horiz-decr": 0.28,
+    "nose-scale-vert-decr": 0.2,
+    "nose-point-up": 0.1,
+    "nose-greek-decr": 0.055
+  },
+  "new_anatomical_keys": [
+    {
+      "native_target": "eyes/l-eye-height1-decr",
+      "source_sha256": "d1d9f77ff6efc9ccdfcc88beafc8a3be8170b3ea386b7a44b414df1f41e84daf",
+      "native_vertices": 95,
+      "selected_weight": 0.3,
+      "max_applied_delta_mm": 0.5175452350121323,
+      "actual_follower_points": 73
+    },
+    {
+      "native_target": "eyes/r-eye-height1-decr",
+      "source_sha256": "0e561d96be0453c209ff7cbffdd86cdd73e790a11fc7c0cc8e2e36a1143c46ef",
+      "native_vertices": 79,
+      "selected_weight": 0.3,
+      "max_applied_delta_mm": 0.5175452350121323,
+      "actual_follower_points": 81
+    }
+  ],
+  "actual_max_difference_from_V224_mm": 1.727341165864501,
+  "body_below_head_unchanged_error_mm": 0,
+  "independent_original_eyeballs_unchanged": true,
+  "actual_texture_sha256": {
+    "brown_eye.png": "4659691c7295ad6206c78b003e5fd0e5f91dcd53032fa914a229bb48cabe424b",
+    "eyebrow001.png": "9940f7d0b1b223709a19b05156ba6f6e9e4dbdbced02d7574f4d51d72c58967b",
+    "eyelashes01.png": "4b69c0fff2648874460e9caf80c31413c444218a5c50afebc425aeaa65484a35",
+    "ponytail01_diffuse.png": "dcb364300cac06ce8bef91b2f7c0970baf310898bbdd06b0c6b884ee9306eb97",
+    "young_lightskinned_female_diffuse3.png": "1d82f782b7d2da732229633bd2d14754d873fff53cdb1d088977bcf67ae19dde"
+  },
+  "draft_not_accepted": true
+}

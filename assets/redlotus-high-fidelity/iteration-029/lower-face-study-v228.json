@@ -1,0 +1,52 @@
+{
+  "parent": "v227",
+  "old_weights": {
+    "Native face \u2022 soft-jaw-shape": 0.6299999952316284,
+    "Native face \u2022 chin-height-decr": 0.30000001192092896,
+    "Native face \u2022 head-oval": 0.1899999976158142,
+    "Native face \u2022 l-cheek-volume-incr": 0.10000000149011612,
+    "Native face \u2022 r-cheek-volume-incr": 0.10000000149011612,
+    "Native face \u2022 l-cheek-trans-up": 0.27000001072883606,
+    "Native face \u2022 r-cheek-trans-up": 0.27000001072883606,
+    "Native face \u2022 chin-width-decr": 0.3100000023841858,
+    "Native face \u2022 chin-triangle": 0.17000000178813934
+  },
+  "new_weights": {
+    "soft-jaw-shape": 0.88,
+    "chin-width-decr": 0.5,
+    "chin-triangle": 0.3,
+    "chin-height-decr": 0.22,
+    "head-oval": 0.28,
+    "l-cheek-volume-incr": 0.055,
+    "r-cheek-volume-incr": 0.055,
+    "l-cheek-trans-up": 0.33,
+    "r-cheek-trans-up": 0.33
+  },
+  "actual_changed_base_vertices": 2563,
+  "actual_max_difference_mm": 2.706988972043251,
+  "body_below_head_unchanged_mm": 0,
+  "changed_region_world_m": [
+    [
+      -0.09403567016124725,
+      0.0941435843706131
+    ],
+    [
+      -0.11510019749403,
+      0.0428554005920887
+    ],
+    [
+      0.04747946932911873,
+      0.267074853181839
+    ]
+  ],
+  "independent_eyeballs_unchanged": true,
+  "actual_shape_key_count": 39,
+  "five_packed_image_sha": {
+    "brown_eye.png": "4659691c7295ad6206c78b003e5fd0e5f91dcd53032fa914a229bb48cabe424b",
+    "eyebrow001.png": "9940f7d0b1b223709a19b05156ba6f6e9e4dbdbced02d7574f4d51d72c58967b",
+    "eyelashes01.png": "4b69c0fff2648874460e9caf80c31413c444218a5c50afebc425aeaa65484a35",
+    "ponytail01_diffuse.png": "dcb364300cac06ce8bef91b2f7c0970baf310898bbdd06b0c6b884ee9306eb97",
+    "young_lightskinned_female_diffuse3.png": "1d82f782b7d2da732229633bd2d14754d873fff53cdb1d088977bcf67ae19dde"
+  },
+  "draft_not_accepted": true
+}
