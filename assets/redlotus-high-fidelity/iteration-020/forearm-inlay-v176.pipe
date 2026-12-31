@@ -1,0 +1,15 @@
+# Purely cosmetic fictional costume inlay: concentric visual medallion and four tiny dark
+# embossing bars. Original digital ornament, no electronics, no real mechanism.
+disc=cyl(.0102,.0017,axis=z,segs=96)|fillet(rim,.0005,segs=5)|mat("satin graphite ornamental disk",color="#37434C",metallic=.57,roughness=.33)
+rim=torus(.0079,.00085,segs=96)|move(0,0,.0019)|mat("soft dark brushed silver circle",color="#82929F",metallic=.76,roughness=.30)
+inner=cyl(.00605,.0010,axis=z,segs=96,at=(0,0,.0018))|mat("deep graphite visual circle",color="#26323C",metallic=.48,roughness=.37)
+center=torus(.0038,.00048,segs=96)|move(0,0,.00245)|mat("subtle dark silver inner ring",color="#4E616C",metallic=.64,roughness=.36)
+bar1=box(.0110,.0027,.0010,at=(0,.018,.0001))|fillet(all,.00045,segs=4)|mat("dark decorative embossed line",color="#4A5660",metallic=.59,roughness=.34)
+bar2=box(.0110,.0027,.0010,at=(0,.023,.0001))|fillet(all,.00045,segs=4)|mat("dark decorative embossed line",color="#4A5660",metallic=.59,roughness=.34)
+bar3=box(.0100,.0027,.0010,at=(0,.028,.0001))|fillet(all,.00045,segs=4)|mat("dark decorative embossed line",color="#4A5660",metallic=.59,roughness=.34)
+bar4=box(.0090,.0027,.0010,at=(0,.033,.0001))|fillet(all,.00045,segs=4)|mat("dark decorative embossed line",color="#4A5660",metallic=.59,roughness=.34)
+world(color="#252B33",strength=.3)
+light("area",at=(.05,-.07,.08),look=(0,.014,.002),power=.28,size=.08)
+light("area",at=(-.06,.06,.07),look=(0,.014,.002),power=.16,size=.06,color="#CFE5F3")
+camera((.05,-.065,.095),(0,.013,.001),fov=29)
+render(size=(720,720),spp=40,ground=true,tonemap="agx")

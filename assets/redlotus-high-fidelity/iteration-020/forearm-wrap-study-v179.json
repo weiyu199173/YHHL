@@ -1,0 +1,29 @@
+{
+  "actual_sides": {
+    "R": {
+      "actual_replacement_supported_vertices": 2706,
+      "actual_new_extension_supported_vertices": 724,
+      "actual_width_average_mm": [
+        30.167749687416915,
+        40.42478458113866
+      ],
+      "actual_rows_without_extension": 0,
+      "actual_existing_medallion_vertices_refitted": 11040,
+      "actual_inlay_misses": 0,
+      "original_front_and_rear_armor_preserved": true
+    },
+    "L": {
+      "actual_replacement_supported_vertices": 2706,
+      "actual_new_extension_supported_vertices": 725,
+      "actual_width_average_mm": [
+        30.167757546248502,
+        40.424795111973
+      ],
+      "actual_rows_without_extension": 0,
+      "actual_existing_medallion_vertices_refitted": 11040,
+      "actual_inlay_misses": 0,
+      "original_front_and_rear_armor_preserved": true
+    }
+  },
+  "draft_not_accepted": true
+}

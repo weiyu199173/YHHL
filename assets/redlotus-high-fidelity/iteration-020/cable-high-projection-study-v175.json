@@ -1,0 +1,15 @@
+{
+  "actual_existing_independent_curves": {
+    "High elegant upper loop": {
+      "actual_path_samples": 241,
+      "actual_fixed_endpoint_displacement_mm": 0,
+      "actual_side_depth_separation_at_quarter_mm": 70.61257213354111,
+      "actual_front_vertical_separation_at_quarter_mm": 38.016706705093384,
+      "actual_max_hair_clearance_depth_shift_mm": 0,
+      "actual_max_neighbour_distance_mm": 4.251359508134479
+    }
+  },
+  "actual_original_anchors_preserved": true,
+  "actual_side_projection_determinant_m2": 0.004796,
+  "draft_not_accepted": true
+}

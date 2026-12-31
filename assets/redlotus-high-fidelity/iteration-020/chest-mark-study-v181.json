@@ -1,0 +1,32 @@
+{
+  "actual_independent_surface_applique_parts": [
+    {
+      "actual_supported_vertices": 95,
+      "real_surface_offset_mm": 0.7,
+      "name": "V181 separate fitted chest graphic stripe 0"
+    },
+    {
+      "actual_supported_vertices": 95,
+      "real_surface_offset_mm": 0.7,
+      "name": "V181 separate fitted chest graphic stripe 1"
+    },
+    {
+      "actual_supported_vertices": 95,
+      "real_surface_offset_mm": 0.7,
+      "name": "V181 separate fitted chest graphic stripe 2"
+    },
+    {
+      "actual_supported_vertices": 95,
+      "real_surface_offset_mm": 0.7,
+      "name": "V181 separate fitted chest graphic stripe 3"
+    },
+    {
+      "actual_supported_vertices": 95,
+      "real_surface_offset_mm": 0.7,
+      "name": "V181 separate fitted chest graphic stripe 4"
+    }
+  ],
+  "source_reference_manual_comparison_not_text_or_texture_projection": true,
+  "original_body_geometry_unchanged": true,
+  "draft_not_accepted": true
+}

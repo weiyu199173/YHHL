@@ -1,0 +1,18 @@
+{
+  "actual_sides": {
+    "R": {
+      "actual_original_cuff_faces_reused": 3557,
+      "actual_separate_rim_vertices": 2065,
+      "actual_band_axial_width_mm": 2.355779055505991,
+      "actual_radial_offset_mm": 0.9
+    },
+    "L": {
+      "actual_original_cuff_faces_reused": 3557,
+      "actual_separate_rim_vertices": 2060,
+      "actual_band_axial_width_mm": 2.352013485506177,
+      "actual_radial_offset_mm": 0.9
+    }
+  },
+  "original_cuffs_and_existing_parts_unchanged": true,
+  "draft_not_accepted": true
+}

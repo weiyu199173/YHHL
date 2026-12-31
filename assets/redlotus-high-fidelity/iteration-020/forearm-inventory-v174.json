@@ -1,0 +1,1514 @@
+[
+  {
+    "name": "L forearm silver shell | inner_shell",
+    "min": [
+      -0.3330746293067932,
+      -0.06801129132509232,
+      -0.5496161580085754
+    ],
+    "max": [
+      -0.1703384518623352,
+      0.009676016867160797,
+      -0.27439960837364197
+    ],
+    "type": "MESH",
+    "verts": 1080,
+    "materials": [
+      "black composite.002"
+    ],
+    "collections": [
+      "08 Left forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "L forearm silver shell | upper_cuff",
+    "min": [
+      -0.26530933380126953,
+      -0.057351116091012955,
+      -0.3346662223339081
+    ],
+    "max": [
+      -0.16754433512687683,
+      0.011999870650470257,
+      -0.2798249423503876
+    ],
+    "type": "MESH",
+    "verts": 8192,
+    "materials": [
+      "red lacquer.002"
+    ],
+    "collections": [
+      "08 Left forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "L forearm silver shell | lower_cuff",
+    "min": [
+      -0.32756251096725464,
+      -0.06426605582237244,
+      -0.5304077863693237
+    ],
+    "max": [
+      -0.26274383068084717,
+      -0.009420442394912243,
+      -0.49892520904541016
+    ],
+    "type": "MESH",
+    "verts": 8192,
+    "materials": [
+      "dark steel.010"
+    ],
+    "collections": [
+      "08 Left forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "L forearm silver shell | upper_cuff_plate",
+    "min": [
+      -0.24558402597904205,
+      -0.06333518773317337,
+      -0.33518585562705994
+    ],
+    "max": [
+      -0.19667591154575348,
+      -0.05223672464489937,
+      -0.2789328396320343
+    ],
+    "type": "MESH",
+    "verts": 136,
+    "materials": [
+      "brushed aluminum.009"
+    ],
+    "collections": [
+      "08 Left forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "L forearm silver shell | upper_inset",
+    "min": [
+      -0.23694579303264618,
+      -0.06442175060510635,
+      -0.3252400755882263
+    ],
+    "max": [
+      -0.20518659055233002,
+      -0.059132710099220276,
+      -0.28811484575271606
+    ],
+    "type": "MESH",
+    "verts": 104,
+    "materials": [
+      "black metal.011"
+    ],
+    "collections": [
+      "08 Left forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "L forearm silver shell | status_socket",
+    "min": [
+      -0.2902812361717224,
+      -0.06826356798410416,
+      -0.47866198420524597
+    ],
+    "max": [
+      -0.2671537399291992,
+      -0.0625937432050705,
+      -0.45180994272232056
+    ],
+    "type": "MESH",
+    "verts": 320,
+    "materials": [
+      "steel.021"
+    ],
+    "collections": [
+      "08 Left forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "L forearm silver shell | status_ring",
+    "min": [
+      -0.2891085147857666,
+      -0.06917611509561539,
+      -0.4770834147930145
+    ],
+    "max": [
+      -0.2683313488960266,
+      -0.0656786635518074,
+      -0.45305103063583374
+    ],
+    "type": "MESH",
+    "verts": 2592,
+    "materials": [
+      "black metal.012"
+    ],
+    "collections": [
+      "08 Left forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "L forearm silver shell | status_center",
+    "min": [
+      -0.2854340076446533,
+      -0.06990166008472443,
+      -0.47252771258354187
+    ],
+    "max": [
+      -0.27213990688323975,
+      -0.06694068759679794,
+      -0.45716458559036255
+    ],
+    "type": "MESH",
+    "verts": 256,
+    "materials": [
+      "dark glass.006"
+    ],
+    "collections": [
+      "08 Left forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "L forearm silver shell | side_panel",
+    "min": [
+      -0.3108416199684143,
+      -0.040905844420194626,
+      -0.47536930441856384
+    ],
+    "max": [
+      -0.2013125717639923,
+      -0.0138900987803936,
+      -0.35059425234794617
+    ],
+    "type": "MESH",
+    "verts": 144,
+    "materials": [
+      "black metal.013"
+    ],
+    "collections": [
+      "08 Left forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "L forearm silver shell | side_led",
+    "min": [
+      -0.30871519446372986,
+      -0.036258164793252945,
+      -0.46640491485595703
+    ],
+    "max": [
+      -0.20005404949188232,
+      -0.02403651364147663,
+      -0.35288670659065247
+    ],
+    "type": "MESH",
+    "verts": 1024,
+    "materials": [
+      "red indicator.003"
+    ],
+    "collections": [
+      "08 Left forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "L forearm silver shell | side_fasteners",
+    "min": [
+      -0.3120194971561432,
+      -0.029067184776067734,
+      -0.47325846552848816
+    ],
+    "max": [
+      -0.19657939672470093,
+      -0.017254633828997612,
+      -0.3468891680240631
+    ],
+    "type": "MESH",
+    "verts": 144,
+    "materials": [
+      "steel.022"
+    ],
+    "collections": [
+      "08 Left forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "L separately detachable rear forearm housing",
+    "min": [
+      -0.3239211440086365,
+      -0.019654572010040283,
+      -0.5327509641647339
+    ],
+    "max": [
+      -0.19708235561847687,
+      0.031985826790332794,
+      -0.29841136932373047
+    ],
+    "type": "MESH",
+    "verts": 125,
+    "materials": [
+      "V8 black hard-surface rear panel"
+    ],
+    "collections": [
+      "08 Left forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "L rear outer forearm silver rim",
+    "min": [
+      -0.32583171129226685,
+      -0.011743862181901932,
+      -0.5114155411720276
+    ],
+    "max": [
+      -0.2476578652858734,
+      0.024475790560245514,
+      -0.3008170425891876
+    ],
+    "type": "CURVE",
+    "verts": null,
+    "materials": [
+      "V8 brushed satin silver rear details"
+    ],
+    "collections": [
+      "08 Left forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "L rear wrist red marker",
+    "min": [
+      -0.30078408122062683,
+      0.006785922218114138,
+      -0.5280278325080872
+    ],
+    "max": [
+      -0.286557674407959,
+      0.009985924698412418,
+      -0.5140944123268127
+    ],
+    "type": "MESH",
+    "verts": 128,
+    "materials": [
+      "V8 red status light"
+    ],
+    "collections": [
+      "08 Left forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "L long fitted brushed outer forearm accent",
+    "min": [
+      -0.32869601249694824,
+      -0.050577662885189056,
+      -0.5047571063041687
+    ],
+    "max": [
+      -0.2612021565437317,
+      -0.011251836083829403,
+      -0.3113507926464081
+    ],
+    "type": "MESH",
+    "verts": 155,
+    "materials": [
+      "V11 satin bright side silver armor"
+    ],
+    "collections": [
+      "08 Left forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "L long fitted brushed outer forearm accent separate edge border",
+    "min": [
+      -0.3283436596393585,
+      -0.05112100765109062,
+      -0.5053017139434814
+    ],
+    "max": [
+      -0.2614569067955017,
+      -0.010496832430362701,
+      -0.31071096658706665
+    ],
+    "type": "CURVE",
+    "verts": null,
+    "materials": [
+      "V11 fine gunmetal edge"
+    ],
+    "collections": [
+      "08 Left forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "L V20 separately mounted precision forearm overlay | outer_silv",
+    "min": [
+      -0.3122348189353943,
+      -0.07912265509366989,
+      -0.5444639325141907
+    ],
+    "max": [
+      -0.21487878262996674,
+      -0.048570115119218826,
+      -0.2745014727115631
+    ],
+    "type": "MESH",
+    "verts": 136,
+    "materials": [
+      "brushed aluminum.015"
+    ],
+    "collections": [
+      "08 Left forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "L V20 separately mounted precision forearm overlay | edge_left",
+    "min": [
+      -0.31417590379714966,
+      -0.06989667564630508,
+      -0.5384107828140259
+    ],
+    "max": [
+      -0.26239845156669617,
+      -0.0483904667198658,
+      -0.2740485966205597
+    ],
+    "type": "MESH",
+    "verts": 636,
+    "materials": [
+      "dark steel.027"
+    ],
+    "collections": [
+      "08 Left forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "L V20 separately mounted precision forearm overlay | edge_right",
+    "min": [
+      -0.2646663784980774,
+      -0.0699189156293869,
+      -0.5445581078529358
+    ],
+    "max": [
+      -0.2128889411687851,
+      -0.04841270670294762,
+      -0.2801958918571472
+    ],
+    "type": "MESH",
+    "verts": 636,
+    "materials": [
+      "dark steel.027"
+    ],
+    "collections": [
+      "08 Left forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "L V20 separately mounted precision forearm overlay | channel_ba",
+    "min": [
+      -0.2701326012611389,
+      -0.07596810162067413,
+      -0.40972521901130676
+    ],
+    "max": [
+      -0.24267375469207764,
+      -0.07025318592786789,
+      -0.2939445376396179
+    ],
+    "type": "MESH",
+    "verts": 64,
+    "materials": [
+      "anodized graphite.001"
+    ],
+    "collections": [
+      "08 Left forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "L V20 separately mounted precision forearm overlay | channel_ce",
+    "min": [
+      -0.2666712999343872,
+      -0.07733207195997238,
+      -0.402103066444397
+    ],
+    "max": [
+      -0.24612440168857574,
+      -0.0730079784989357,
+      -0.3014659881591797
+    ],
+    "type": "MESH",
+    "verts": 72,
+    "materials": [
+      "brushed steel.018"
+    ],
+    "collections": [
+      "08 Left forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "L V20 separately mounted precision forearm overlay | slot_ribs",
+    "min": [
+      -0.26716142892837524,
+      -0.07846274971961975,
+      -0.39794009923934937
+    ],
+    "max": [
+      -0.24562737345695496,
+      -0.07455448806285858,
+      -0.30556347966194153
+    ],
+    "type": "MESH",
+    "verts": 864,
+    "materials": [
+      "dark steel.028"
+    ],
+    "collections": [
+      "08 Left forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "L V20 separately mounted precision forearm overlay | lower_circ",
+    "min": [
+      -0.28066161274909973,
+      -0.07703762501478195,
+      -0.49048349261283875
+    ],
+    "max": [
+      -0.26318541169166565,
+      -0.06919541954994202,
+      -0.4631837010383606
+    ],
+    "type": "MESH",
+    "verts": 384,
+    "materials": [
+      "dark steel.029"
+    ],
+    "collections": [
+      "08 Left forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "L V20 separately mounted precision forearm overlay | lower_sock",
+    "min": [
+      -0.2797089219093323,
+      -0.07808481901884079,
+      -0.48886552453041077
+    ],
+    "max": [
+      -0.2641178369522095,
+      -0.07597386837005615,
+      -0.4646103084087372
+    ],
+    "type": "MESH",
+    "verts": 4608,
+    "materials": [
+      "silver.003"
+    ],
+    "collections": [
+      "08 Left forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "L V20 separately mounted precision forearm overlay | lower_",
+    "min": [
+      -0.27640247344970703,
+      -0.07863403856754303,
+      -0.4837125241756439
+    ],
+    "max": [
+      -0.26742058992385864,
+      -0.07686621695756912,
+      -0.469728022813797
+    ],
+    "type": "MESH",
+    "verts": 256,
+    "materials": [
+      "black graphite.001"
+    ],
+    "collections": [
+      "08 Left forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "L V20 separately mounted precision forearm overlay | rear_edge_",
+    "min": [
+      -0.2486051619052887,
+      -0.0733337253332138,
+      -0.4548652470111847
+    ],
+    "max": [
+      -0.2363588958978653,
+      -0.06613004952669144,
+      -0.37567633390426636
+    ],
+    "type": "MESH",
+    "verts": 288,
+    "materials": [
+      "red lacquer.005"
+    ],
+    "collections": [
+      "08 Left forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "L V20 separately mounted precision forearm overlay | rim_screws",
+    "min": [
+      -0.29592931270599365,
+      -0.07554001361131668,
+      -0.5186176896095276
+    ],
+    "max": [
+      -0.23039135336875916,
+      -0.06359049677848816,
+      -0.29392009973526
+    ],
+    "type": "MESH",
+    "verts": 768,
+    "materials": [
+      "dark steel.030"
+    ],
+    "collections": [
+      "08 Left forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "L V28 fitted front graphite forearm inset",
+    "min": [
+      -0.2811735272407532,
+      -0.07917112857103348,
+      -0.5299015045166016
+    ],
+    "max": [
+      -0.22366629540920258,
+      -0.06867995858192444,
+      -0.295348197221756
+    ],
+    "type": "MESH",
+    "verts": 217,
+    "materials": [
+      "V28 black ceramic forearm inset"
+    ],
+    "collections": [
+      "08 Left forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "L V28 fitted front graphite forearm inset chamfered dark silver",
+    "min": [
+      -0.2819696366786957,
+      -0.0781012624502182,
+      -0.5306504964828491
+    ],
+    "max": [
+      -0.22316260635852814,
+      -0.06875097006559372,
+      -0.29450541734695435
+    ],
+    "type": "CURVE",
+    "verts": null,
+    "materials": [
+      "V28 graphite metal chamfer"
+    ],
+    "collections": [
+      "08 Left forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "L red optical decorative forearm detail 0",
+    "min": [
+      -0.23887181282043457,
+      -0.0787167027592659,
+      -0.337543249130249
+    ],
+    "max": [
+      -0.23323839902877808,
+      -0.07671669870615005,
+      -0.33190983533859253
+    ],
+    "type": "MESH",
+    "verts": 96,
+    "materials": [
+      "V28 fine red visual tint"
+    ],
+    "collections": [
+      "08 Left forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "L red optical decorative forearm detail 4",
+    "min": [
+      -0.2627556025981903,
+      -0.07864118367433548,
+      -0.48803430795669556
+    ],
+    "max": [
+      -0.2571221888065338,
+      -0.07664117962121964,
+      -0.48240089416503906
+    ],
+    "type": "MESH",
+    "verts": 96,
+    "materials": [
+      "V28 fine red visual tint"
+    ],
+    "collections": [
+      "08 Left forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "L V140 broader actual curved rear silver forearm cosmetic panel",
+    "min": [
+      -0.3236558437347412,
+      -0.02236439287662506,
+      -0.522117018699646
+    ],
+    "max": [
+      -0.2201336920261383,
+      0.03644634038209915,
+      -0.29480403661727905
+    ],
+    "type": "MESH",
+    "verts": 2059,
+    "materials": [
+      "V140 broad satin silver rear cosmetic forearm panel"
+    ],
+    "collections": [
+      "08 Left forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "L V140 physical graphite inner forearm panel edge",
+    "min": [
+      -0.29701054096221924,
+      0.005405636504292488,
+      -0.5217543244361877
+    ],
+    "max": [
+      -0.21976369619369507,
+      0.03682228922843933,
+      -0.2946004271507263
+    ],
+    "type": "CURVE",
+    "verts": null,
+    "materials": [
+      "V140 charcoal cosmetic panel welt"
+    ],
+    "collections": [
+      "08 Left forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "L V32 exact-anatomy dorsal scarlet glove plate",
+    "min": [
+      -0.33012688159942627,
+      -0.05854257941246033,
+      -0.6043635010719299
+    ],
+    "max": [
+      -0.2989386022090912,
+      0.0035000075586140156,
+      -0.5563780665397644
+    ],
+    "type": "MESH",
+    "verts": 69,
+    "materials": [
+      "V32 real fitted glove red enamel"
+    ],
+    "collections": [
+      "09 Left glove and individual finger panels"
+    ]
+  },
+  {
+    "name": "L V32 exact-anatomy fitted wrist cuff",
+    "min": [
+      -0.32410603761672974,
+      -0.06130216643214226,
+      -0.5602736473083496
+    ],
+    "max": [
+      -0.28524819016456604,
+      -0.03064209222793579,
+      -0.5350061655044556
+    ],
+    "type": "MESH",
+    "verts": 44,
+    "materials": [
+      "V32 black fitted glove cuff"
+    ],
+    "collections": [
+      "09 Left glove and individual finger panels"
+    ]
+  },
+  {
+    "name": "L V101 actually fitted graphite central glove inset",
+    "min": [
+      -0.3294692635536194,
+      -0.04947345703840256,
+      -0.5942145586013794
+    ],
+    "max": [
+      -0.31461769342422485,
+      -0.01277204416692257,
+      -0.5645669102668762
+    ],
+    "type": "MESH",
+    "verts": 513,
+    "materials": [
+      "V101 satin graphite decorative glove insert"
+    ],
+    "collections": [
+      "09 Left glove and individual finger panels"
+    ]
+  },
+  {
+    "name": "R forearm silver shell | inner_shell",
+    "min": [
+      0.1703384518623352,
+      -0.06801129132509232,
+      -0.5496161580085754
+    ],
+    "max": [
+      0.3330746293067932,
+      0.009676016867160797,
+      -0.27439960837364197
+    ],
+    "type": "MESH",
+    "verts": 1080,
+    "materials": [
+      "black composite"
+    ],
+    "collections": [
+      "08 Right forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "R forearm silver shell | upper_cuff",
+    "min": [
+      0.16754433512687683,
+      -0.057351116091012955,
+      -0.3346662223339081
+    ],
+    "max": [
+      0.26530933380126953,
+      0.011999870650470257,
+      -0.2798249423503876
+    ],
+    "type": "MESH",
+    "verts": 8192,
+    "materials": [
+      "red lacquer"
+    ],
+    "collections": [
+      "08 Right forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "R forearm silver shell | lower_cuff",
+    "min": [
+      0.26274383068084717,
+      -0.06426605582237244,
+      -0.5304077863693237
+    ],
+    "max": [
+      0.32756251096725464,
+      -0.009420442394912243,
+      -0.49892520904541016
+    ],
+    "type": "MESH",
+    "verts": 8192,
+    "materials": [
+      "dark steel.002"
+    ],
+    "collections": [
+      "08 Right forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "R forearm silver shell | upper_cuff_plate",
+    "min": [
+      0.19667591154575348,
+      -0.06333518773317337,
+      -0.33518585562705994
+    ],
+    "max": [
+      0.24558402597904205,
+      -0.05223672464489937,
+      -0.2789328396320343
+    ],
+    "type": "MESH",
+    "verts": 136,
+    "materials": [
+      "brushed aluminum.003"
+    ],
+    "collections": [
+      "08 Right forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "R forearm silver shell | upper_inset",
+    "min": [
+      0.20518659055233002,
+      -0.06442175060510635,
+      -0.3252400755882263
+    ],
+    "max": [
+      0.23694579303264618,
+      -0.059132710099220276,
+      -0.28811484575271606
+    ],
+    "type": "MESH",
+    "verts": 104,
+    "materials": [
+      "black metal.003"
+    ],
+    "collections": [
+      "08 Right forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "R forearm silver shell | status_socket",
+    "min": [
+      0.2671537399291992,
+      -0.06826356798410416,
+      -0.47866198420524597
+    ],
+    "max": [
+      0.2902812361717224,
+      -0.0625937432050705,
+      -0.45180994272232056
+    ],
+    "type": "MESH",
+    "verts": 320,
+    "materials": [
+      "steel.008"
+    ],
+    "collections": [
+      "08 Right forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "R forearm silver shell | status_ring",
+    "min": [
+      0.2683313488960266,
+      -0.06917611509561539,
+      -0.4770834147930145
+    ],
+    "max": [
+      0.2891085147857666,
+      -0.0656786635518074,
+      -0.45305103063583374
+    ],
+    "type": "MESH",
+    "verts": 2592,
+    "materials": [
+      "black metal.004"
+    ],
+    "collections": [
+      "08 Right forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "R forearm silver shell | status_center",
+    "min": [
+      0.27213990688323975,
+      -0.06990166008472443,
+      -0.47252771258354187
+    ],
+    "max": [
+      0.2854340076446533,
+      -0.06694068759679794,
+      -0.45716458559036255
+    ],
+    "type": "MESH",
+    "verts": 256,
+    "materials": [
+      "dark glass.001"
+    ],
+    "collections": [
+      "08 Right forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "R forearm silver shell | side_panel",
+    "min": [
+      0.2013125717639923,
+      -0.040905844420194626,
+      -0.47536930441856384
+    ],
+    "max": [
+      0.3108416199684143,
+      -0.0138900987803936,
+      -0.35059425234794617
+    ],
+    "type": "MESH",
+    "verts": 144,
+    "materials": [
+      "black metal.005"
+    ],
+    "collections": [
+      "08 Right forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "R forearm silver shell | side_led",
+    "min": [
+      0.20005404949188232,
+      -0.036258164793252945,
+      -0.46640491485595703
+    ],
+    "max": [
+      0.30871519446372986,
+      -0.02403651364147663,
+      -0.35288670659065247
+    ],
+    "type": "MESH",
+    "verts": 1024,
+    "materials": [
+      "red indicator.001"
+    ],
+    "collections": [
+      "08 Right forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "R forearm silver shell | side_fasteners",
+    "min": [
+      0.19657939672470093,
+      -0.029067184776067734,
+      -0.47325846552848816
+    ],
+    "max": [
+      0.3120194971561432,
+      -0.017254633828997612,
+      -0.3468891680240631
+    ],
+    "type": "MESH",
+    "verts": 144,
+    "materials": [
+      "steel.009"
+    ],
+    "collections": [
+      "08 Right forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "R separately detachable rear forearm housing",
+    "min": [
+      0.1970823109149933,
+      -0.01965441182255745,
+      -0.5327511429786682
+    ],
+    "max": [
+      0.323921263217926,
+      0.03198588639497757,
+      -0.29841136932373047
+    ],
+    "type": "MESH",
+    "verts": 125,
+    "materials": [
+      "V8 black hard-surface rear panel"
+    ],
+    "collections": [
+      "08 Right forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "R rear outer forearm silver rim",
+    "min": [
+      0.2476578801870346,
+      -0.011743953451514244,
+      -0.5114156603813171
+    ],
+    "max": [
+      0.32583171129226685,
+      0.02447568252682686,
+      -0.3008170425891876
+    ],
+    "type": "CURVE",
+    "verts": null,
+    "materials": [
+      "V8 brushed satin silver rear details"
+    ],
+    "collections": [
+      "08 Right forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "R rear wrist red marker",
+    "min": [
+      0.286557674407959,
+      0.006785924080759287,
+      -0.5280277729034424
+    ],
+    "max": [
+      0.3007841110229492,
+      0.009985926561057568,
+      -0.5140944123268127
+    ],
+    "type": "MESH",
+    "verts": 128,
+    "materials": [
+      "V8 red status light"
+    ],
+    "collections": [
+      "08 Right forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "R long fitted brushed outer forearm accent",
+    "min": [
+      0.2612021565437317,
+      -0.05057768151164055,
+      -0.5047571063041687
+    ],
+    "max": [
+      0.3286963701248169,
+      -0.011251864954829216,
+      -0.3113507628440857
+    ],
+    "type": "MESH",
+    "verts": 155,
+    "materials": [
+      "V11 satin bright side silver armor"
+    ],
+    "collections": [
+      "08 Right forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "R long fitted brushed outer forearm accent separate edge border",
+    "min": [
+      0.2614569664001465,
+      -0.0511210560798645,
+      -0.5053017139434814
+    ],
+    "max": [
+      0.32834091782569885,
+      -0.010496832430362701,
+      -0.31071120500564575
+    ],
+    "type": "CURVE",
+    "verts": null,
+    "materials": [
+      "V11 fine gunmetal edge"
+    ],
+    "collections": [
+      "08 Right forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "R V20 separately mounted precision forearm overlay | outer_silv",
+    "min": [
+      0.21487878262996674,
+      -0.07912265509366989,
+      -0.5444639325141907
+    ],
+    "max": [
+      0.3122348189353943,
+      -0.048570115119218826,
+      -0.2745014727115631
+    ],
+    "type": "MESH",
+    "verts": 136,
+    "materials": [
+      "brushed aluminum.014"
+    ],
+    "collections": [
+      "08 Right forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "R V20 separately mounted precision forearm overlay | edge_left",
+    "min": [
+      0.2128889411687851,
+      -0.0699189156293869,
+      -0.5445581078529358
+    ],
+    "max": [
+      0.2646663784980774,
+      -0.04841270670294762,
+      -0.2801958918571472
+    ],
+    "type": "MESH",
+    "verts": 636,
+    "materials": [
+      "dark steel.023"
+    ],
+    "collections": [
+      "08 Right forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "R V20 separately mounted precision forearm overlay | edge_right",
+    "min": [
+      0.26239845156669617,
+      -0.06989667564630508,
+      -0.5384107828140259
+    ],
+    "max": [
+      0.31417590379714966,
+      -0.0483904667198658,
+      -0.2740485966205597
+    ],
+    "type": "MESH",
+    "verts": 636,
+    "materials": [
+      "dark steel.023"
+    ],
+    "collections": [
+      "08 Right forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "R V20 separately mounted precision forearm overlay | channel_ba",
+    "min": [
+      0.24267375469207764,
+      -0.07596810162067413,
+      -0.40972521901130676
+    ],
+    "max": [
+      0.2701326012611389,
+      -0.07025318592786789,
+      -0.2939445376396179
+    ],
+    "type": "MESH",
+    "verts": 64,
+    "materials": [
+      "anodized graphite"
+    ],
+    "collections": [
+      "08 Right forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "R V20 separately mounted precision forearm overlay | channel_ce",
+    "min": [
+      0.24612440168857574,
+      -0.07733207195997238,
+      -0.402103066444397
+    ],
+    "max": [
+      0.2666712999343872,
+      -0.0730079784989357,
+      -0.3014659881591797
+    ],
+    "type": "MESH",
+    "verts": 72,
+    "materials": [
+      "brushed steel.017"
+    ],
+    "collections": [
+      "08 Right forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "R V20 separately mounted precision forearm overlay | slot_ribs",
+    "min": [
+      0.24562737345695496,
+      -0.07846274971961975,
+      -0.39794009923934937
+    ],
+    "max": [
+      0.26716142892837524,
+      -0.07455448806285858,
+      -0.30556347966194153
+    ],
+    "type": "MESH",
+    "verts": 864,
+    "materials": [
+      "dark steel.024"
+    ],
+    "collections": [
+      "08 Right forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "R V20 separately mounted precision forearm overlay | lower_circ",
+    "min": [
+      0.26318541169166565,
+      -0.07703762501478195,
+      -0.49048349261283875
+    ],
+    "max": [
+      0.28066161274909973,
+      -0.06919541954994202,
+      -0.4631837010383606
+    ],
+    "type": "MESH",
+    "verts": 384,
+    "materials": [
+      "dark steel.025"
+    ],
+    "collections": [
+      "08 Right forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "R V20 separately mounted precision forearm overlay | lower_sock",
+    "min": [
+      0.2641178369522095,
+      -0.07808481901884079,
+      -0.48886552453041077
+    ],
+    "max": [
+      0.2797089219093323,
+      -0.07597386837005615,
+      -0.4646103084087372
+    ],
+    "type": "MESH",
+    "verts": 4608,
+    "materials": [
+      "silver.001"
+    ],
+    "collections": [
+      "08 Right forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "R V20 separately mounted precision forearm overlay | lower_",
+    "min": [
+      0.26742058992385864,
+      -0.07863403856754303,
+      -0.4837125241756439
+    ],
+    "max": [
+      0.27640247344970703,
+      -0.07686621695756912,
+      -0.469728022813797
+    ],
+    "type": "MESH",
+    "verts": 256,
+    "materials": [
+      "black graphite"
+    ],
+    "collections": [
+      "08 Right forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "R V20 separately mounted precision forearm overlay | rear_edge_",
+    "min": [
+      0.27928921580314636,
+      -0.07331444323062897,
+      -0.4495348632335663
+    ],
+    "max": [
+      0.29153549671173096,
+      -0.066110759973526,
+      -0.37034592032432556
+    ],
+    "type": "MESH",
+    "verts": 288,
+    "materials": [
+      "red lacquer.004"
+    ],
+    "collections": [
+      "08 Right forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "R V20 separately mounted precision forearm overlay | rim_screws",
+    "min": [
+      0.23039135336875916,
+      -0.07554001361131668,
+      -0.5186176896095276
+    ],
+    "max": [
+      0.29592931270599365,
+      -0.06359049677848816,
+      -0.29392009973526
+    ],
+    "type": "MESH",
+    "verts": 768,
+    "materials": [
+      "dark steel.026"
+    ],
+    "collections": [
+      "08 Right forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "R V28 fitted front graphite forearm inset",
+    "min": [
+      0.22366638481616974,
+      -0.0791710689663887,
+      -0.5299015045166016
+    ],
+    "max": [
+      0.2811734080314636,
+      -0.06867997348308563,
+      -0.29534822702407837
+    ],
+    "type": "MESH",
+    "verts": 217,
+    "materials": [
+      "V28 black ceramic forearm inset"
+    ],
+    "collections": [
+      "08 Right forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "R V28 fitted front graphite forearm inset chamfered dark silver",
+    "min": [
+      0.22316260635852814,
+      -0.07810135930776596,
+      -0.5306504964828491
+    ],
+    "max": [
+      0.28196966648101807,
+      -0.06875097751617432,
+      -0.29450541734695435
+    ],
+    "type": "CURVE",
+    "verts": null,
+    "materials": [
+      "V28 graphite metal chamfer"
+    ],
+    "collections": [
+      "08 Right forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "R red optical decorative forearm detail 0",
+    "min": [
+      0.23323839902877808,
+      -0.07871652394533157,
+      -0.337543249130249
+    ],
+    "max": [
+      0.23887181282043457,
+      -0.07671651989221573,
+      -0.33190983533859253
+    ],
+    "type": "MESH",
+    "verts": 96,
+    "materials": [
+      "V28 fine red visual tint"
+    ],
+    "collections": [
+      "08 Right forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "R red optical decorative forearm detail 4",
+    "min": [
+      0.2571221888065338,
+      -0.07864124327898026,
+      -0.48803430795669556
+    ],
+    "max": [
+      0.2627556025981903,
+      -0.07664123922586441,
+      -0.48240089416503906
+    ],
+    "type": "MESH",
+    "verts": 96,
+    "materials": [
+      "V28 fine red visual tint"
+    ],
+    "collections": [
+      "08 Right forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "R V140 broader actual curved rear silver forearm cosmetic panel",
+    "min": [
+      0.2201336771249771,
+      -0.022364530712366104,
+      -0.5221167802810669
+    ],
+    "max": [
+      0.3236570656299591,
+      0.036465395241975784,
+      -0.2948041558265686
+    ],
+    "type": "MESH",
+    "verts": 2059,
+    "materials": [
+      "V140 broad satin silver rear cosmetic forearm panel"
+    ],
+    "collections": [
+      "08 Right forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "R V140 physical graphite inner forearm panel edge",
+    "min": [
+      0.21976366639137268,
+      0.0054070306941866875,
+      -0.5217545628547668
+    ],
+    "max": [
+      0.2970101237297058,
+      0.03684317320585251,
+      -0.29460033774375916
+    ],
+    "type": "CURVE",
+    "verts": null,
+    "materials": [
+      "V140 charcoal cosmetic panel welt"
+    ],
+    "collections": [
+      "08 Right forearm & wrist costume panels"
+    ]
+  },
+  {
+    "name": "R V32 exact-anatomy dorsal scarlet glove plate",
+    "min": [
+      0.2989160120487213,
+      -0.058545637875795364,
+      -0.6044180393218994
+    ],
+    "max": [
+      0.33013367652893066,
+      0.003558613359928131,
+      -0.5563778281211853
+    ],
+    "type": "MESH",
+    "verts": 69,
+    "materials": [
+      "V32 real fitted glove red enamel"
+    ],
+    "collections": [
+      "09 Right glove and individual finger panels"
+    ]
+  },
+  {
+    "name": "R V32 exact-anatomy fitted wrist cuff",
+    "min": [
+      0.28531119227409363,
+      -0.0612509660422802,
+      -0.5602679252624512
+    ],
+    "max": [
+      0.32410526275634766,
+      -0.030666373670101166,
+      -0.5349931120872498
+    ],
+    "type": "MESH",
+    "verts": 44,
+    "materials": [
+      "V32 black fitted glove cuff"
+    ],
+    "collections": [
+      "09 Right glove and individual finger panels"
+    ]
+  },
+  {
+    "name": "R V101 actually fitted graphite central glove inset",
+    "min": [
+      0.31538718938827515,
+      -0.04876262694597244,
+      -0.5942739248275757
+    ],
+    "max": [
+      0.3294854462146759,
+      -0.012418256141245365,
+      -0.5645654201507568
+    ],
+    "type": "MESH",
+    "verts": 513,
+    "materials": [
+      "V101 satin graphite decorative glove insert"
+    ],
+    "collections": [
+      "09 Right glove and individual finger panels"
+    ]
+  }
+]

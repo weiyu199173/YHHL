@@ -1,0 +1,2222 @@
+[
+  {
+    "name": "R fitted front harness",
+    "min": [
+      0.07223550230264664,
+      -0.1359131634235382,
+      -0.4223918318748474
+    ],
+    "max": [
+      0.13028478622436523,
+      -0.007573034148663282,
+      -0.013750504702329636
+    ],
+    "type": "MESH",
+    "materials": [
+      "Black woven harness"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "R fitted rear harness",
+    "min": [
+      0.07010895758867264,
+      0.011849096044898033,
+      -0.4230515956878662
+    ],
+    "max": [
+      0.1274365782737732,
+      0.10746707022190094,
+      -0.01791190914809704
+    ],
+    "type": "MESH",
+    "materials": [
+      "Black woven harness"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "R silver chest clasp.001",
+    "min": [
+      0.09924469888210297,
+      -0.12405969202518463,
+      -0.15214017033576965
+    ],
+    "max": [
+      0.12153703719377518,
+      -0.1149897351861,
+      -0.1308586746454239
+    ],
+    "type": "MESH",
+    "materials": [
+      "Bright satin silver"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "R silver chest clasp.002",
+    "min": [
+      0.08851595968008041,
+      -0.1043599396944046,
+      -0.24760830402374268
+    ],
+    "max": [
+      0.10480581223964691,
+      -0.09736630320549011,
+      -0.2302389293909073
+    ],
+    "type": "MESH",
+    "materials": [
+      "V108 lower visual subdued V51 selective subdued Bright satin si"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "R silver chest clasp.003",
+    "min": [
+      0.09182104468345642,
+      -0.0818755179643631,
+      -0.3330962061882019
+    ],
+    "max": [
+      0.10769546031951904,
+      -0.07502011954784393,
+      -0.318836510181427
+    ],
+    "type": "MESH",
+    "materials": [
+      "V108 lower visual subdued V51 selective subdued Bright sati"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "L fitted front harness",
+    "min": [
+      -0.13017268478870392,
+      -0.13591349124908447,
+      -0.4224797189235687
+    ],
+    "max": [
+      -0.07223527878522873,
+      -0.007581405341625214,
+      -0.013737838715314865
+    ],
+    "type": "MESH",
+    "materials": [
+      "Black woven harness"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "L fitted rear harness",
+    "min": [
+      -0.1274365484714508,
+      0.01184915378689766,
+      -0.42305243015289307
+    ],
+    "max": [
+      -0.07010893523693085,
+      0.10746701806783676,
+      -0.01791190728545189
+    ],
+    "type": "MESH",
+    "materials": [
+      "Black woven harness"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "L silver chest clasp.001",
+    "min": [
+      -0.12153703719377518,
+      -0.12405950576066971,
+      -0.15214015543460846
+    ],
+    "max": [
+      -0.09924469888210297,
+      -0.11498954892158508,
+      -0.1308586448431015
+    ],
+    "type": "MESH",
+    "materials": [
+      "Bright satin silver"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "L silver chest clasp.002",
+    "min": [
+      -0.10480577498674393,
+      -0.10435992479324341,
+      -0.24760833382606506
+    ],
+    "max": [
+      -0.08851592242717743,
+      -0.09736628830432892,
+      -0.23023894429206848
+    ],
+    "type": "MESH",
+    "materials": [
+      "V108 lower visual subdued V51 selective subdued Bright sati.001"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "L silver chest clasp.003",
+    "min": [
+      -0.10769547522068024,
+      -0.08187544345855713,
+      -0.3330961763858795
+    ],
+    "max": [
+      -0.09182104468345642,
+      -0.07502004504203796,
+      -0.3188364803791046
+    ],
+    "type": "MESH",
+    "materials": [
+      "V108 lower visual subdued V51 selective subdued Bright sati.002"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "R harness sculpted coupler.001",
+    "min": [
+      0.07229659706354141,
+      -0.15297572314739227,
+      -0.18459971249103546
+    ],
+    "max": [
+      0.10702642053365707,
+      -0.13497571647167206,
+      -0.14305712282657623
+    ],
+    "type": "MESH",
+    "materials": [
+      "V4 satin carbon case"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "R bright coupler clasp.001",
+    "min": [
+      0.07713821530342102,
+      -0.1590481847524643,
+      -0.17012695968151093
+    ],
+    "max": [
+      0.10218514502048492,
+      -0.14904819428920746,
+      -0.15132524073123932
+    ],
+    "type": "MESH",
+    "materials": [
+      "V108 lower visual subdued V4 edge bright titanium.001"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "R harness sculpted coupler.002",
+    "min": [
+      0.08919844031333923,
+      -0.10029388964176178,
+      -0.27135366201400757
+    ],
+    "max": [
+      0.12488000839948654,
+      -0.08229388296604156,
+      -0.22778423130512238
+    ],
+    "type": "MESH",
+    "materials": [
+      "V4 satin carbon case"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "R bright coupler clasp.002",
+    "min": [
+      0.09462231397628784,
+      -0.10646146535873413,
+      -0.25505489110946655
+    ],
+    "max": [
+      0.11966924369335175,
+      -0.0964614599943161,
+      -0.23625318706035614
+    ],
+    "type": "MESH",
+    "materials": [
+      "V108 lower visual subdued V4 edge bright titanium.002"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "R harness sculpted coupler.003",
+    "min": [
+      0.10728699713945389,
+      -0.031410254538059235,
+      -0.3842184841632843
+    ],
+    "max": [
+      0.13991309702396393,
+      -0.0133938267827034,
+      -0.34907349944114685
+    ],
+    "type": "MESH",
+    "materials": [
+      "V4 satin carbon case"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "R bright coupler clasp.003",
+    "min": [
+      0.11126374453306198,
+      -0.0370778813958168,
+      -0.3722951412200928
+    ],
+    "max": [
+      0.13538506627082825,
+      -0.027072740718722343,
+      -0.3560011386871338
+    ],
+    "type": "MESH",
+    "materials": [
+      "V108 lower visual subdued V4 edge bright titanium.003"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "L harness sculpted coupler.001",
+    "min": [
+      -0.10702641308307648,
+      -0.15297573804855347,
+      -0.18459977209568024
+    ],
+    "max": [
+      -0.07229658961296082,
+      -0.13497573137283325,
+      -0.143057182431221
+    ],
+    "type": "MESH",
+    "materials": [
+      "V4 satin carbon case"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "L bright coupler clasp.001",
+    "min": [
+      -0.10218513756990433,
+      -0.1590481996536255,
+      -0.1701270043849945
+    ],
+    "max": [
+      -0.07713820785284042,
+      -0.14904820919036865,
+      -0.1513252854347229
+    ],
+    "type": "MESH",
+    "materials": [
+      "V108 lower visual subdued V4 edge bright titanium.004"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "L harness sculpted coupler.002",
+    "min": [
+      -0.12487998604774475,
+      -0.10029394924640656,
+      -0.27135372161865234
+    ],
+    "max": [
+      -0.08919841796159744,
+      -0.08229395747184753,
+      -0.22778426110744476
+    ],
+    "type": "MESH",
+    "materials": [
+      "V4 satin carbon case"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "L bright coupler clasp.002",
+    "min": [
+      -0.11966922134160995,
+      -0.1064615324139595,
+      -0.25505492091178894
+    ],
+    "max": [
+      -0.09462229162454605,
+      -0.09646152704954147,
+      -0.23625320196151733
+    ],
+    "type": "MESH",
+    "materials": [
+      "V108 lower visual subdued V4 edge bright titanium.005"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "L harness sculpted coupler.003",
+    "min": [
+      -0.13991311192512512,
+      -0.0314103327691555,
+      -0.3842185437679291
+    ],
+    "max": [
+      -0.10728702694177628,
+      -0.013393905013799667,
+      -0.3490735590457916
+    ],
+    "type": "MESH",
+    "materials": [
+      "V4 satin carbon case"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "L bright coupler clasp.003",
+    "min": [
+      -0.13538506627082825,
+      -0.03707796335220337,
+      -0.37229517102241516
+    ],
+    "max": [
+      -0.11126375943422318,
+      -0.02707282267510891,
+      -0.35600119829177856
+    ],
+    "type": "MESH",
+    "materials": [
+      "V108 lower visual subdued V4 edge bright titanium.006"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "R separate flexible rear harness rib 00",
+    "min": [
+      0.056988425552845,
+      0.10671310126781464,
+      -0.039615899324417114
+    ],
+    "max": [
+      0.0889260321855545,
+      0.12071309983730316,
+      -0.026224635541439056
+    ],
+    "type": "MESH",
+    "materials": [
+      "V8 black hard-surface rear panel"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "R tiny silver rivet at rear harness rib",
+    "min": [
+      0.079857237637043,
+      0.12346310168504715,
+      -0.03623654693365097
+    ],
+    "max": [
+      0.08405723422765732,
+      0.12596310675144196,
+      -0.031743522733449936
+    ],
+    "type": "MESH",
+    "materials": [
+      "V8 brushed satin silver rear details"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "R separate flexible rear harness rib 01",
+    "min": [
+      0.06328383833169937,
+      0.11088618636131287,
+      -0.05247753486037254
+    ],
+    "max": [
+      0.09522145241498947,
+      0.12488618493080139,
+      -0.03908626735210419
+    ],
+    "type": "MESH",
+    "materials": [
+      "V8 black hard-surface rear panel"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "R separate flexible rear harness rib 02",
+    "min": [
+      0.06842486560344696,
+      0.11447861790657043,
+      -0.06838051229715347
+    ],
+    "max": [
+      0.10036247968673706,
+      0.12847861647605896,
+      -0.054989248514175415
+    ],
+    "type": "MESH",
+    "materials": [
+      "V8 black hard-surface rear panel"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "R separate flexible rear harness rib 03",
+    "min": [
+      0.07341177761554718,
+      0.11537287384271622,
+      -0.08293450623750687
+    ],
+    "max": [
+      0.10543394833803177,
+      0.12937287986278534,
+      -0.0690481960773468
+    ],
+    "type": "MESH",
+    "materials": [
+      "V8 black hard-surface rear panel"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "R separate flexible rear harness rib 04",
+    "min": [
+      0.07876421511173248,
+      0.11450903117656708,
+      -0.09807819128036499
+    ],
+    "max": [
+      0.11080923676490784,
+      0.1285090297460556,
+      -0.08406848460435867
+    ],
+    "type": "MESH",
+    "materials": [
+      "V8 black hard-surface rear panel"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "R tiny silver rivet at rear harness rib.001",
+    "min": [
+      0.10168684273958206,
+      0.131259024143219,
+      -0.09451331943273544
+    ],
+    "max": [
+      0.10588683933019638,
+      0.1337590217590332,
+      -0.08980562537908554
+    ],
+    "type": "MESH",
+    "materials": [
+      "V8 brushed satin silver rear details"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "R separate flexible rear harness rib 05",
+    "min": [
+      0.08203724771738052,
+      0.11300130188465118,
+      -0.11106567829847336
+    ],
+    "max": [
+      0.11405610293149948,
+      0.1270013004541397,
+      -0.09705677628517151
+    ],
+    "type": "MESH",
+    "materials": [
+      "V8 black hard-surface rear panel"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "R separate flexible rear harness rib 06",
+    "min": [
+      0.08646979182958603,
+      0.11054477840662003,
+      -0.12467249482870102
+    ],
+    "max": [
+      0.11838044971227646,
+      0.12454477697610855,
+      -0.11066599935293198
+    ],
+    "type": "MESH",
+    "materials": [
+      "V8 black hard-surface rear panel"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "R separate flexible rear harness rib 07",
+    "min": [
+      0.08808816224336624,
+      0.10699702054262161,
+      -0.13923777639865875
+    ],
+    "max": [
+      0.11997677385807037,
+      0.12099701911211014,
+      -0.12523213028907776
+    ],
+    "type": "MESH",
+    "materials": [
+      "V8 black hard-surface rear panel"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "R separate flexible rear harness rib 08",
+    "min": [
+      0.08910349011421204,
+      0.10310368239879608,
+      -0.15211080014705658
+    ],
+    "max": [
+      0.1210179328918457,
+      0.1171036809682846,
+      -0.13810501992702484
+    ],
+    "type": "MESH",
+    "materials": [
+      "V8 black hard-surface rear panel"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "R tiny silver rivet at rear harness rib.002",
+    "min": [
+      0.11202127486467361,
+      0.1198536828160286,
+      -0.14850662648677826
+    ],
+    "max": [
+      0.11617150157690048,
+      0.1223536804318428,
+      -0.14379893243312836
+    ],
+    "type": "MESH",
+    "materials": [
+      "V8 brushed satin silver rear details"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "R separate flexible rear harness rib 09",
+    "min": [
+      0.0906895324587822,
+      0.09788735955953598,
+      -0.16504748165607452
+    ],
+    "max": [
+      0.1226436197757721,
+      0.1118873581290245,
+      -0.15104110538959503
+    ],
+    "type": "MESH",
+    "materials": [
+      "V8 black hard-surface rear panel"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "R separate flexible rear harness rib 10",
+    "min": [
+      0.0895887240767479,
+      0.0940350815653801,
+      -0.17700597643852234
+    ],
+    "max": [
+      0.1216033399105072,
+      0.10803508013486862,
+      -0.16299769282341003
+    ],
+    "type": "MESH",
+    "materials": [
+      "V8 black hard-surface rear panel"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "R separate flexible rear harness rib 11",
+    "min": [
+      0.08865232020616531,
+      0.09009946882724762,
+      -0.18919707834720612
+    ],
+    "max": [
+      0.12069062143564224,
+      0.10409946739673615,
+      -0.17518776655197144
+    ],
+    "type": "MESH",
+    "materials": [
+      "V8 black hard-surface rear panel"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "R separate flexible rear harness rib 12",
+    "min": [
+      0.08576995879411697,
+      0.08712830394506454,
+      -0.20113424956798553
+    ],
+    "max": [
+      0.11781460046768188,
+      0.10112830251455307,
+      -0.187124565243721
+    ],
+    "type": "MESH",
+    "materials": [
+      "V8 black hard-surface rear panel"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "R tiny silver rivet at rear harness rib.003",
+    "min": [
+      0.10869259387254715,
+      0.10387830436229706,
+      -0.19750110805034637
+    ],
+    "max": [
+      0.11289244890213013,
+      0.10637830942869186,
+      -0.19279341399669647
+    ],
+    "type": "MESH",
+    "materials": [
+      "V8 brushed satin silver rear details"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "R separate flexible rear harness rib 13",
+    "min": [
+      0.08187645673751831,
+      0.08433093130588531,
+      -0.21341930329799652
+    ],
+    "max": [
+      0.11392170935869217,
+      0.09833092987537384,
+      -0.19940955936908722
+    ],
+    "type": "MESH",
+    "materials": [
+      "V8 black hard-surface rear panel"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "R separate flexible rear harness rib 14",
+    "min": [
+      0.07794872671365738,
+      0.08109229803085327,
+      -0.2255452424287796
+    ],
+    "max": [
+      0.10999399423599243,
+      0.0950922966003418,
+      -0.2115355134010315
+    ],
+    "type": "MESH",
+    "materials": [
+      "V8 black hard-surface rear panel"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "R separate flexible rear harness rib 15",
+    "min": [
+      0.07257425040006638,
+      0.07777733355760574,
+      -0.23761498928070068
+    ],
+    "max": [
+      0.10461951047182083,
+      0.09177733212709427,
+      -0.22360526025295258
+    ],
+    "type": "MESH",
+    "materials": [
+      "V8 black hard-surface rear panel"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "L separate flexible rear harness rib 00",
+    "min": [
+      -0.08892607688903809,
+      0.10671297460794449,
+      -0.03961588069796562
+    ],
+    "max": [
+      -0.056988462805747986,
+      0.12071297317743301,
+      -0.026224615052342415
+    ],
+    "type": "MESH",
+    "materials": [
+      "V8 black hard-surface rear panel"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "L tiny silver rivet at rear harness rib",
+    "min": [
+      -0.0840572640299797,
+      0.123462975025177,
+      -0.03623652830719948
+    ],
+    "max": [
+      -0.07985726743936539,
+      0.1259629726409912,
+      -0.031743504106998444
+    ],
+    "type": "MESH",
+    "materials": [
+      "V8 brushed satin silver rear details"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "L separate flexible rear harness rib 01",
+    "min": [
+      -0.09522145241498947,
+      0.11088629812002182,
+      -0.05247751250863075
+    ],
+    "max": [
+      -0.06328383833169937,
+      0.12488629668951035,
+      -0.039086248725652695
+    ],
+    "type": "MESH",
+    "materials": [
+      "V8 black hard-surface rear panel"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "L separate flexible rear harness rib 02",
+    "min": [
+      -0.10036246478557587,
+      0.11447861790657043,
+      -0.06838051974773407
+    ],
+    "max": [
+      -0.06842485070228577,
+      0.12847861647605896,
+      -0.054989252239465714
+    ],
+    "type": "MESH",
+    "materials": [
+      "V8 black hard-surface rear panel"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "L separate flexible rear harness rib 03",
+    "min": [
+      -0.10543393343687057,
+      0.11537275463342667,
+      -0.08293449878692627
+    ],
+    "max": [
+      -0.07341176271438599,
+      0.1293727606534958,
+      -0.0690481886267662
+    ],
+    "type": "MESH",
+    "materials": [
+      "V8 black hard-surface rear panel"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "L separate flexible rear harness rib 04",
+    "min": [
+      -0.11080922186374664,
+      0.11450891941785812,
+      -0.09807819128036499
+    ],
+    "max": [
+      -0.07876420021057129,
+      0.12850892543792725,
+      -0.08406848460435867
+    ],
+    "type": "MESH",
+    "materials": [
+      "V8 black hard-surface rear panel"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "L tiny silver rivet at rear harness rib.001",
+    "min": [
+      -0.10588682442903519,
+      0.13125891983509064,
+      -0.09451331943273544
+    ],
+    "max": [
+      -0.10168682783842087,
+      0.13375891745090485,
+      -0.08980562537908554
+    ],
+    "type": "MESH",
+    "materials": [
+      "V8 brushed satin silver rear details"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "L separate flexible rear harness rib 05",
+    "min": [
+      -0.11405608803033829,
+      0.11300136148929596,
+      -0.11106569319963455
+    ],
+    "max": [
+      -0.08203723281621933,
+      0.12700136005878448,
+      -0.0970567986369133
+    ],
+    "type": "MESH",
+    "materials": [
+      "V8 black hard-surface rear panel"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "L separate flexible rear harness rib 06",
+    "min": [
+      -0.11838046461343765,
+      0.11054477095603943,
+      -0.12467248737812042
+    ],
+    "max": [
+      -0.08646980673074722,
+      0.12454476952552795,
+      -0.11066599190235138
+    ],
+    "type": "MESH",
+    "materials": [
+      "V8 black hard-surface rear panel"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "L separate flexible rear harness rib 07",
+    "min": [
+      -0.11997679620981216,
+      0.10699701309204102,
+      -0.13923774659633636
+    ],
+    "max": [
+      -0.08808818459510803,
+      0.12099701166152954,
+      -0.12523210048675537
+    ],
+    "type": "MESH",
+    "materials": [
+      "V8 black hard-surface rear panel"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "L separate flexible rear harness rib 08",
+    "min": [
+      -0.12101790308952332,
+      0.10310374945402145,
+      -0.15211081504821777
+    ],
+    "max": [
+      -0.08910346031188965,
+      0.11710374802350998,
+      -0.13810503482818604
+    ],
+    "type": "MESH",
+    "materials": [
+      "V8 black hard-surface rear panel"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "L tiny silver rivet at rear harness rib.002",
+    "min": [
+      -0.1161714717745781,
+      0.11985374987125397,
+      -0.14850664138793945
+    ],
+    "max": [
+      -0.11202124506235123,
+      0.12235374748706818,
+      -0.14379894733428955
+    ],
+    "type": "MESH",
+    "materials": [
+      "V8 brushed satin silver rear details"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "L separate flexible rear harness rib 09",
+    "min": [
+      -0.12264358997344971,
+      0.09788743406534195,
+      -0.16504748165607452
+    ],
+    "max": [
+      -0.09068950265645981,
+      0.11188743263483047,
+      -0.15104110538959503
+    ],
+    "type": "MESH",
+    "materials": [
+      "V8 black hard-surface rear panel"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "L separate flexible rear harness rib 10",
+    "min": [
+      -0.1216033399105072,
+      0.09403514117002487,
+      -0.17700599133968353
+    ],
+    "max": [
+      -0.0895887240767479,
+      0.1080351397395134,
+      -0.16299770772457123
+    ],
+    "type": "MESH",
+    "materials": [
+      "V8 black hard-surface rear panel"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "L separate flexible rear harness rib 11",
+    "min": [
+      -0.12069065123796463,
+      0.0900995209813118,
+      -0.18919706344604492
+    ],
+    "max": [
+      -0.0886523500084877,
+      0.10409951955080032,
+      -0.17518775165081024
+    ],
+    "type": "MESH",
+    "materials": [
+      "V8 black hard-surface rear panel"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "L separate flexible rear harness rib 12",
+    "min": [
+      -0.11781463027000427,
+      0.08712822943925858,
+      -0.20113423466682434
+    ],
+    "max": [
+      -0.08576998859643936,
+      0.1011282280087471,
+      -0.18712455034255981
+    ],
+    "type": "MESH",
+    "materials": [
+      "V8 black hard-surface rear panel"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "L tiny silver rivet at rear harness rib.003",
+    "min": [
+      -0.11289247870445251,
+      0.10387822985649109,
+      -0.19750110805034637
+    ],
+    "max": [
+      -0.10869262367486954,
+      0.1063782349228859,
+      -0.19279341399669647
+    ],
+    "type": "MESH",
+    "materials": [
+      "V8 brushed satin silver rear details"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "L separate flexible rear harness rib 13",
+    "min": [
+      -0.11392173171043396,
+      0.08433085680007935,
+      -0.21341931819915771
+    ],
+    "max": [
+      -0.0818764790892601,
+      0.09833085536956787,
+      -0.1994095891714096
+    ],
+    "type": "MESH",
+    "materials": [
+      "V8 black hard-surface rear panel"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "L separate flexible rear harness rib 14",
+    "min": [
+      -0.10999402403831482,
+      0.08109234273433685,
+      -0.2255452275276184
+    ],
+    "max": [
+      -0.07794875651597977,
+      0.09509234130382538,
+      -0.2115354835987091
+    ],
+    "type": "MESH",
+    "materials": [
+      "V8 black hard-surface rear panel"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "L separate flexible rear harness rib 15",
+    "min": [
+      -0.10461949557065964,
+      0.07777734100818634,
+      -0.23761500418186188
+    ],
+    "max": [
+      -0.07257423549890518,
+      0.09177733957767487,
+      -0.22360527515411377
+    ],
+    "type": "MESH",
+    "materials": [
+      "V8 black hard-surface rear panel"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "Wider fitted black central belly mount",
+    "min": [
+      -0.05583527684211731,
+      -0.11922598630189896,
+      -0.401909202337265
+    ],
+    "max": [
+      0.05584678053855896,
+      -0.10164003819227219,
+      -0.23273785412311554
+    ],
+    "type": "MESH",
+    "materials": [
+      "V21 graphite visual hardware"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "R belly case narrow black side relief 0",
+    "min": [
+      0.0460791178047657,
+      -0.12409581243991852,
+      -0.27690935134887695
+    ],
+    "max": [
+      0.057079117745161057,
+      -0.11509580910205841,
+      -0.25790935754776
+    ],
+    "type": "MESH",
+    "materials": [
+      "V21 graphite visual hardware"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "R belly case narrow black side relief 1",
+    "min": [
+      0.04415363073348999,
+      -0.12382066249847412,
+      -0.30687081813812256
+    ],
+    "max": [
+      0.055153630673885345,
+      -0.11482065916061401,
+      -0.2878708243370056
+    ],
+    "type": "MESH",
+    "materials": [
+      "V21 graphite visual hardware"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "R belly case narrow black side relief 2",
+    "min": [
+      0.04262007027864456,
+      -0.12027573585510254,
+      -0.3371976315975189
+    ],
+    "max": [
+      0.05362007021903992,
+      -0.11127573251724243,
+      -0.318197637796402
+    ],
+    "type": "MESH",
+    "materials": [
+      "V21 graphite visual hardware"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "R belly case narrow black side relief 3",
+    "min": [
+      0.04347198083996773,
+      -0.11519311368465424,
+      -0.3675936460494995
+    ],
+    "max": [
+      0.05447198078036308,
+      -0.10619311034679413,
+      -0.34859365224838257
+    ],
+    "type": "MESH",
+    "materials": [
+      "V21 graphite visual hardware"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "R belly case narrow black side relief 4",
+    "min": [
+      0.044785235077142715,
+      -0.11379850655794144,
+      -0.3902893364429474
+    ],
+    "max": [
+      0.05578523501753807,
+      -0.10479850322008133,
+      -0.37128934264183044
+    ],
+    "type": "MESH",
+    "materials": [
+      "V21 graphite visual hardware"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "L belly case narrow black side relief 0",
+    "min": [
+      -0.05707910284399986,
+      -0.12409581989049911,
+      -0.27690932154655457
+    ],
+    "max": [
+      -0.04607910290360451,
+      -0.11509581655263901,
+      -0.2579093277454376
+    ],
+    "type": "MESH",
+    "materials": [
+      "V21 graphite visual hardware"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "L belly case narrow black side relief 1",
+    "min": [
+      -0.05515362694859505,
+      -0.1238207221031189,
+      -0.30687081813812256
+    ],
+    "max": [
+      -0.04415362700819969,
+      -0.11482071876525879,
+      -0.2878708243370056
+    ],
+    "type": "MESH",
+    "materials": [
+      "V21 graphite visual hardware"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "L belly case narrow black side relief 2",
+    "min": [
+      -0.053620073944330215,
+      -0.12027573585510254,
+      -0.3371976315975189
+    ],
+    "max": [
+      -0.04262007400393486,
+      -0.11127573251724243,
+      -0.318197637796402
+    ],
+    "type": "MESH",
+    "materials": [
+      "V21 graphite visual hardware"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "L belly case narrow black side relief 3",
+    "min": [
+      -0.054472003132104874,
+      -0.11519303917884827,
+      -0.3675936758518219
+    ],
+    "max": [
+      -0.04347200319170952,
+      -0.10619303584098816,
+      -0.34859368205070496
+    ],
+    "type": "MESH",
+    "materials": [
+      "V21 graphite visual hardware"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "L belly case narrow black side relief 4",
+    "min": [
+      -0.05578520894050598,
+      -0.11379857361316681,
+      -0.390289306640625
+    ],
+    "max": [
+      -0.044785209000110626,
+      -0.1047985702753067,
+      -0.37128931283950806
+    ],
+    "type": "MESH",
+    "materials": [
+      "V21 graphite visual hardware"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "V21 abdomen | case",
+    "min": [
+      -0.042824309319257736,
+      -0.1255449801683426,
+      -0.3727946877479553
+    ],
+    "max": [
+      0.043844494968652725,
+      -0.11072498559951782,
+      -0.24864749610424042
+    ],
+    "type": "MESH",
+    "materials": [
+      "black composite.005"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "V21 abdomen | outer_rim",
+    "min": [
+      -0.0387251079082489,
+      -0.12843269109725952,
+      -0.36810991168022156
+    ],
+    "max": [
+      0.03974529355764389,
+      -0.12453269958496094,
+      -0.2533322870731354
+    ],
+    "type": "MESH",
+    "materials": [
+      "dark steel.031"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "V21 abdomen | front_plate",
+    "min": [
+      -0.035211507230997086,
+      -0.13031934201717377,
+      -0.3628394901752472
+    ],
+    "max": [
+      0.036231692880392075,
+      -0.12719933688640594,
+      -0.25860270857810974
+    ],
+    "type": "MESH",
+    "materials": [
+      "dark glass composite.001"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "V21 abdomen | recess_ring",
+    "min": [
+      -0.019991163164377213,
+      -0.13162094354629517,
+      -0.34382063150405884
+    ],
+    "max": [
+      0.02100083976984024,
+      -0.1292809545993805,
+      -0.3028286397457123
+    ],
+    "type": "MESH",
+    "materials": [
+      "dark steel.032"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "V21 abdomen | emblem_ring",
+    "min": [
+      -0.01600908301770687,
+      -0.13281850516796112,
+      -0.33983856439590454
+    ],
+    "max": [
+      0.0170187596231699,
+      -0.13110250234603882,
+      -0.3068107068538666
+    ],
+    "type": "MESH",
+    "materials": [
+      "red status.012"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "V21 abdomen | emblem_spiral",
+    "min": [
+      -0.010755670256912708,
+      -0.13222458958625793,
+      -0.33314287662506104
+    ],
+    "max": [
+      0.01020820252597332,
+      -0.1310545802116394,
+      -0.310520201921463
+    ],
+    "type": "MESH",
+    "materials": [
+      "red marking.002"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "V21 abdomen | case_screws",
+    "min": [
+      -0.034274548292160034,
+      -0.13086210191249847,
+      -0.3583889305591583
+    ],
+    "max": [
+      0.03529473394155502,
+      -0.12969210743904114,
+      -0.2630532681941986
+    ],
+    "type": "MESH",
+    "materials": [
+      "metal.003"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "V21 abdomen | edge_main",
+    "min": [
+      -0.03362131863832474,
+      -0.13337279856204987,
+      -0.3540554940700531
+    ],
+    "max": [
+      -0.025422915816307068,
+      -0.13025279343128204,
+      -0.26738670468330383
+    ],
+    "type": "MESH",
+    "materials": [
+      "black metal.019"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "V21 abdomen | edge_leds",
+    "min": [
+      -0.03220805153250694,
+      -0.13571587204933167,
+      -0.29345619678497314
+    ],
+    "max": [
+      -0.02846021205186844,
+      -0.13438986241817474,
+      -0.2735458016395569
+    ],
+    "type": "MESH",
+    "materials": [
+      "teal status.001"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "V21 abdomen | edge_red",
+    "min": [
+      -0.031024659052491188,
+      -0.1344994306564331,
+      -0.30363085865974426
+    ],
+    "max": [
+      -0.026339856907725334,
+      -0.1333138346672058,
+      -0.2989460825920105
+    ],
+    "type": "MESH",
+    "materials": [
+      "red indicator.005"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "V21 abdomen | upper_status_ring",
+    "min": [
+      0.007400426082313061,
+      -0.13418076932430267,
+      -0.2893069088459015
+    ],
+    "max": [
+      0.021103467792272568,
+      -0.13285475969314575,
+      -0.27560386061668396
+    ],
+    "type": "MESH",
+    "materials": [
+      "dark teal metal.001"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "V21 abdomen | upper_metal_bracket",
+    "min": [
+      -0.026470819488167763,
+      -0.13672003149986267,
+      -0.26456594467163086
+    ],
+    "max": [
+      0.01349062193185091,
+      -0.12970003485679626,
+      -0.24805912375450134
+    ],
+    "type": "MESH",
+    "materials": [
+      "brushed steel.019"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "V21 abdomen | side_attachment",
+    "min": [
+      0.037850793451070786,
+      -0.12371701747179031,
+      -0.35098329186439514
+    ],
+    "max": [
+      0.047220390290021896,
+      -0.11201701313257217,
+      -0.2830536961555481
+    ],
+    "type": "MESH",
+    "materials": [
+      "black rubber.013"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "R V47 actual corrugated fitted upper harness band -1",
+    "min": [
+      0.057035140693187714,
+      -0.11837232112884521,
+      -0.14513300359249115
+    ],
+    "max": [
+      0.11866725981235504,
+      -0.007830963470041752,
+      -0.007242133840918541
+    ],
+    "type": "MESH",
+    "materials": [
+      "V47 dark ribbed shoulder harness"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "R V47 actual corrugated fitted upper harness band 1",
+    "min": [
+      0.05725705251097679,
+      0.08853444457054138,
+      -0.14334990084171295
+    ],
+    "max": [
+      0.1186608299612999,
+      0.11894261837005615,
+      -0.007701462134718895
+    ],
+    "type": "MESH",
+    "materials": [
+      "V47 dark ribbed shoulder harness"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "L V47 actual corrugated fitted upper harness band -1",
+    "min": [
+      -0.1186734139919281,
+      -0.11878100037574768,
+      -0.14519907534122467
+    ],
+    "max": [
+      -0.05703513324260712,
+      -0.007830861955881119,
+      -0.007242127321660519
+    ],
+    "type": "MESH",
+    "materials": [
+      "V47 dark ribbed shoulder harness"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "L V47 actual corrugated fitted upper harness band 1",
+    "min": [
+      -0.1186627596616745,
+      0.08853461593389511,
+      -0.14342622458934784
+    ],
+    "max": [
+      -0.057256992906332016,
+      0.11889481544494629,
+      -0.0077014099806547165
+    ],
+    "type": "MESH",
+    "materials": [
+      "V47 dark ribbed shoulder harness"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "R V104 individual asymmetrical decorative chest clasp | dark_mo",
+    "min": [
+      0.05312884598970413,
+      -0.0950499102473259,
+      -0.11703462898731232
+    ],
+    "max": [
+      0.10047530382871628,
+      -0.08048447221517563,
+      -0.08026355504989624
+    ],
+    "type": "MESH",
+    "materials": [
+      "dark flexible cosmetic backing"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "R V104 individual asymmetrical decorative chest clasp | silver_",
+    "min": [
+      0.05883518606424332,
+      -0.10608307272195816,
+      -0.11298143863677979
+    ],
+    "max": [
+      0.09710461646318436,
+      -0.08378637582063675,
+      -0.08329489827156067
+    ],
+    "type": "MESH",
+    "materials": [
+      "satin silver decorative casing"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "R V104 individual asymmetrical decorative chest clasp | mid_dar",
+    "min": [
+      0.0678774043917656,
+      -0.10479040443897247,
+      -0.10920440405607224
+    ],
+    "max": [
+      0.08480745553970337,
+      -0.08571627736091614,
+      -0.08857154846191406
+    ],
+    "type": "MESH",
+    "materials": [
+      "dark graphite decorative band"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "R V104 individual asymmetrical decorative chest clasp | left_si",
+    "min": [
+      0.06009913608431816,
+      -0.1066315621137619,
+      -0.11304723471403122
+    ],
+    "max": [
+      0.07305601984262466,
+      -0.08769852668046951,
+      -0.09372638911008835
+    ],
+    "type": "MESH",
+    "materials": [
+      "silver polished edge"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "R V104 individual asymmetrical decorative chest clasp | right_s",
+    "min": [
+      0.08288378268480301,
+      -0.1021709218621254,
+      -0.1025499477982521
+    ],
+    "max": [
+      0.09584066271781921,
+      -0.08323788642883301,
+      -0.08322910219430923
+    ],
+    "type": "MESH",
+    "materials": [
+      "silver polished edge"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "R V104 individual asymmetrical decorative chest clasp | dark_sm",
+    "min": [
+      0.0737043246626854,
+      -0.10404244810342789,
+      -0.11044242978096008
+    ],
+    "max": [
+      0.08461453765630722,
+      -0.09959010034799576,
+      -0.1028200089931488
+    ],
+    "type": "MESH",
+    "materials": [
+      "dark etched ornament"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "R V104 individual asymmetrical decorative chest clasp | dar",
+    "min": [
+      0.06685906648635864,
+      -0.10409700125455856,
+      -0.0955614373087883
+    ],
+    "max": [
+      0.07776927947998047,
+      -0.09964465349912643,
+      -0.08793901652097702
+    ],
+    "type": "MESH",
+    "materials": [
+      "dark etched ornament"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "R V104 individual asymmetrical decorative chest clasp | ornamen",
+    "min": [
+      0.08191027492284775,
+      -0.09844698756933212,
+      -0.11485623568296432
+    ],
+    "max": [
+      0.10123542696237564,
+      -0.08425510674715042,
+      -0.09492246061563492
+    ],
+    "type": "MESH",
+    "materials": [
+      "silver side decoration"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "R V104 individual asymmetrical decorative chest clasp | side_da",
+    "min": [
+      0.08771062642335892,
+      -0.09829600155353546,
+      -0.11563907563686371
+    ],
+    "max": [
+      0.10151974856853485,
+      -0.0843575969338417,
+      -0.10736716538667679
+    ],
+    "type": "MESH",
+    "materials": [
+      "graphite end trim"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "R V104 individual asymmetrical decorative chest clasp | tiny_re",
+    "min": [
+      0.08562161773443222,
+      -0.10132326930761337,
+      -0.0896051898598671
+    ],
+    "max": [
+      0.09102094918489456,
+      -0.09935291111469269,
+      -0.08516748249530792
+    ],
+    "type": "MESH",
+    "materials": [
+      "subtle red cosmetic enamel"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "L V104 individual asymmetrical decorative chest clasp | dark_mo",
+    "min": [
+      -0.10730717331171036,
+      -0.09117858856916428,
+      -0.11572129279375076
+    ],
+    "max": [
+      -0.05229698494076729,
+      -0.07383426278829575,
+      -0.06957689672708511
+    ],
+    "type": "MESH",
+    "materials": [
+      "dark flexible cosmetic backing.001"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "L V104 individual asymmetrical decorative chest clasp | silver_",
+    "min": [
+      -0.1034502387046814,
+      -0.10399573296308517,
+      -0.110576331615448
+    ],
+    "max": [
+      -0.058874569833278656,
+      -0.07771510630846024,
+      -0.07353156805038452
+    ],
+    "type": "MESH",
+    "materials": [
+      "satin silver decorative casing.001"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "L V104 individual asymmetrical decorative chest clasp | mid_dar",
+    "min": [
+      -0.09355936199426651,
+      -0.1017802432179451,
+      -0.10289419442415237
+    ],
+    "max": [
+      -0.07235362380743027,
+      -0.07919374853372574,
+      -0.07907837629318237
+    ],
+    "type": "MESH",
+    "materials": [
+      "dark graphite decorative band.001"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "L V104 individual asymmetrical decorative chest clasp | left_si",
+    "min": [
+      -0.10218530148267746,
+      -0.09949886053800583,
+      -0.09544170647859573
+    ],
+    "max": [
+      -0.08525674790143967,
+      -0.07705406844615936,
+      -0.07371887564659119
+    ],
+    "type": "MESH",
+    "materials": [
+      "silver polished edge.001"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "L V104 individual asymmetrical decorative chest clasp | right_s",
+    "min": [
+      -0.07706806063652039,
+      -0.10465677082538605,
+      -0.11038903146982193
+    ],
+    "max": [
+      -0.06013951078057289,
+      -0.08221197873353958,
+      -0.08866620063781738
+    ],
+    "type": "MESH",
+    "materials": [
+      "silver polished edge.001"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "L V104 individual asymmetrical decorative chest clasp | dark_sm",
+    "min": [
+      -0.09705332666635513,
+      -0.09984379261732101,
+      -0.10248564183712006
+    ],
+    "max": [
+      -0.08452166616916656,
+      -0.09459587931632996,
+      -0.09273935109376907
+    ],
+    "type": "MESH",
+    "materials": [
+      "dark etched ornament.001"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "L V104 individual asymmetrical decorative chest clasp | dar",
+    "min": [
+      -0.08736006915569305,
+      -0.10025200992822647,
+      -0.08605638891458511
+    ],
+    "max": [
+      -0.07482840120792389,
+      -0.09500409662723541,
+      -0.07631009817123413
+    ],
+    "type": "MESH",
+    "materials": [
+      "dark etched ornament.001"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "L V104 individual asymmetrical decorative chest clasp | ornamen",
+    "min": [
+      -0.08968237042427063,
+      -0.09891893714666367,
+      -0.1217738464474678
+    ],
+    "max": [
+      -0.06622868776321411,
+      -0.0820804014801979,
+      -0.09810709953308105
+    ],
+    "type": "MESH",
+    "materials": [
+      "silver side decoration.001"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "L V104 individual asymmetrical decorative chest clasp | side_da",
+    "min": [
+      -0.09011417627334595,
+      -0.09845597296953201,
+      -0.12262576073408127
+    ],
+    "max": [
+      -0.07441311329603195,
+      -0.08218050748109818,
+      -0.11185897141695023
+    ],
+    "type": "MESH",
+    "materials": [
+      "graphite end trim.001"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "L V104 individual asymmetrical decorative chest clasp | tiny_re",
+    "min": [
+      -0.06997895240783691,
+      -0.10361415892839432,
+      -0.09617090225219727
+    ],
+    "max": [
+      -0.06365713477134705,
+      -0.10126835852861404,
+      -0.09066681563854218
+    ],
+    "type": "MESH",
+    "materials": [
+      "subtle red cosmetic enamel.001"
+    ],
+    "collections": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ]
+  },
+  {
+    "name": "V163 true fitted lower abdomen independent dark carrier",
+    "min": [
+      -0.03238849714398384,
+      -0.11502216011285782,
+      -0.42315053939819336
+    ],
+    "max": [
+      0.037885766476392746,
+      -0.10512761026620865,
+      -0.3749590814113617
+    ],
+    "type": "MESH",
+    "materials": [
+      "V163 charcoal flexible lower cosmetic belly panel"
+    ],
+    "collections": [
+      "06 Waist & pelvis accessories"
+    ]
+  }
+]

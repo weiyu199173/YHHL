@@ -1,0 +1,31 @@
+{
+  "actual_new_supported_independent_inlays": {
+    "R": [
+      {
+        "actual_support_vertices": 1201,
+        "minimum_actual_outward_normal": 0.7491529583930969,
+        "offset_mm": 0.85
+      },
+      {
+        "actual_support_vertices": 1201,
+        "minimum_actual_outward_normal": 0.7617273926734924,
+        "offset_mm": 1.5
+      }
+    ],
+    "L": [
+      {
+        "actual_support_vertices": 1201,
+        "minimum_actual_outward_normal": 0.7491751313209534,
+        "offset_mm": 0.85
+      },
+      {
+        "actual_support_vertices": 1201,
+        "minimum_actual_outward_normal": 0.7617420554161072,
+        "offset_mm": 1.5
+      }
+    ]
+  },
+  "old_oval_inset_per_side_archived": true,
+  "actual_original_glove_shells_and_finger_plates_unchanged": true,
+  "draft_not_accepted": true
+}

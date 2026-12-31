@@ -1,0 +1,78 @@
+{
+  "actual_sides": {
+    "L": [
+      {
+        "actual_old_cover": "L bright coupler clasp.001",
+        "actual_carbon_support": "L harness sculpted coupler.001",
+        "actual_support_point": [
+          -0.08966167271137238,
+          -0.15297573804855347,
+          -0.1607261449098587
+        ],
+        "actual_new_independent_parts": 4
+      },
+      {
+        "actual_old_cover": "L bright coupler clasp.002",
+        "actual_carbon_support": "L harness sculpted coupler.002",
+        "actual_support_point": [
+          -0.107145756483078,
+          -0.10029387474060059,
+          -0.24565407633781433
+        ],
+        "actual_new_independent_parts": 4
+      },
+      {
+        "actual_old_cover": "L bright coupler clasp.003",
+        "actual_carbon_support": "L harness sculpted coupler.003",
+        "actual_support_point": [
+          -0.12332440912723541,
+          -0.03140103816986084,
+          -0.36414816975593567
+        ],
+        "actual_new_independent_parts": 4
+      }
+    ],
+    "R": [
+      {
+        "actual_old_cover": "R bright coupler clasp.001",
+        "actual_carbon_support": "R harness sculpted coupler.001",
+        "actual_support_point": [
+          0.08966168016195297,
+          -0.15297573804855347,
+          -0.16072610020637512
+        ],
+        "actual_new_independent_parts": 4
+      },
+      {
+        "actual_old_cover": "R bright coupler clasp.002",
+        "actual_carbon_support": "R harness sculpted coupler.002",
+        "actual_support_point": [
+          0.1071457788348198,
+          -0.10029381513595581,
+          -0.24565404653549194
+        ],
+        "actual_new_independent_parts": 4
+      },
+      {
+        "actual_old_cover": "R bright coupler clasp.003",
+        "actual_carbon_support": "R harness sculpted coupler.003",
+        "actual_support_point": [
+          0.12332439422607422,
+          -0.031399548053741455,
+          -0.3641481399536133
+        ],
+        "actual_new_independent_parts": 4
+      }
+    ]
+  },
+  "actual_archived_bright_covers": 6,
+  "actual_new_independent_Bob_meshes": 24,
+  "actual_lower_clasps_finish_only": [
+    "R silver chest clasp.002",
+    "R silver chest clasp.003",
+    "L silver chest clasp.002",
+    "L silver chest clasp.003"
+  ],
+  "original_harness_and_upper_chest_parts_unchanged": true,
+  "draft_not_accepted": true
+}

@@ -1,0 +1,102 @@
+{
+  "actual_sides": {
+    "R": {
+      "actual_plate": "R long fitted brushed outer forearm accent",
+      "actual_independent_parts": [
+        {
+          "name": "R V176 independent conformal Bob forearm cosmetic inlay | disc",
+          "actual_supported_vertices": 1152,
+          "actual_support_misses": 0
+        },
+        {
+          "name": "R V176 independent conformal Bob forearm cosmetic inlay | rim",
+          "actual_supported_vertices": 4608,
+          "actual_support_misses": 0
+        },
+        {
+          "name": "R V176 independent conformal Bob forearm cosmetic inlay | inner",
+          "actual_supported_vertices": 384,
+          "actual_support_misses": 0
+        },
+        {
+          "name": "R V176 independent conformal Bob forearm cosmetic inlay | cente",
+          "actual_supported_vertices": 4608,
+          "actual_support_misses": 0
+        },
+        {
+          "name": "R V176 independent conformal Bob forearm cosmetic inlay | bar1",
+          "actual_supported_vertices": 72,
+          "actual_support_misses": 0
+        },
+        {
+          "name": "R V176 independent conformal Bob forearm cosmetic inlay | bar2",
+          "actual_supported_vertices": 72,
+          "actual_support_misses": 0
+        },
+        {
+          "name": "R V176 independent conformal Bob forearm cosmetic inlay | bar3",
+          "actual_supported_vertices": 72,
+          "actual_support_misses": 0
+        },
+        {
+          "name": "R V176 independent conformal Bob forearm cosmetic inlay | bar4",
+          "actual_supported_vertices": 72,
+          "actual_support_misses": 0
+        }
+      ],
+      "actual_slice_width_min_mm": 21.38341275276616,
+      "zero_support_misses": true,
+      "actual_center_side_ray_hit": "R V176 independent conformal Bob forearm cosmetic inlay | inner"
+    },
+    "L": {
+      "actual_plate": "L long fitted brushed outer forearm accent",
+      "actual_independent_parts": [
+        {
+          "name": "L V176 independent conformal Bob forearm cosmetic inlay | disc",
+          "actual_supported_vertices": 1152,
+          "actual_support_misses": 0
+        },
+        {
+          "name": "L V176 independent conformal Bob forearm cosmetic inlay | rim",
+          "actual_supported_vertices": 4608,
+          "actual_support_misses": 0
+        },
+        {
+          "name": "L V176 independent conformal Bob forearm cosmetic inlay | inner",
+          "actual_supported_vertices": 384,
+          "actual_support_misses": 0
+        },
+        {
+          "name": "L V176 independent conformal Bob forearm cosmetic inlay | cente",
+          "actual_supported_vertices": 4608,
+          "actual_support_misses": 0
+        },
+        {
+          "name": "L V176 independent conformal Bob forearm cosmetic inlay | bar1",
+          "actual_supported_vertices": 72,
+          "actual_support_misses": 0
+        },
+        {
+          "name": "L V176 independent conformal Bob forearm cosmetic inlay | bar2",
+          "actual_supported_vertices": 72,
+          "actual_support_misses": 0
+        },
+        {
+          "name": "L V176 independent conformal Bob forearm cosmetic inlay | bar3",
+          "actual_supported_vertices": 72,
+          "actual_support_misses": 0
+        },
+        {
+          "name": "L V176 independent conformal Bob forearm cosmetic inlay | bar4",
+          "actual_supported_vertices": 72,
+          "actual_support_misses": 0
+        }
+      ],
+      "actual_slice_width_min_mm": 21.38341832323931,
+      "zero_support_misses": true,
+      "actual_center_side_ray_hit": "L V176 independent conformal Bob forearm cosmetic inlay | inner"
+    }
+  },
+  "original_forearm_armor_and_organic_body_unchanged": true,
+  "draft_not_accepted": true
+}

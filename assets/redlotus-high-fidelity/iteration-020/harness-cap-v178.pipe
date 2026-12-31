@@ -1,0 +1,10 @@
+# Small original digital costume harness trim, no physical hardware mechanism.
+base=extrude2d([(-.011,-.006),(-.009,-.008),(.009,-.008),(.011,-.005),(.011,.006),(.009,.008),(-.009,.008),(-.011,.005)],.0023)|fillet(rim,.0007,segs=5)|mat("dark graphite rounded cosmetic cap",color="#29343E",metallic=.44,roughness=.39)
+face=extrude2d([(-.009,-.0045),(-.007,-.006),(.007,-.006),(.009,-.004),(.009,.004),(.007,.006),(-.007,.006),(-.009,.004)],.0008)|move(0,0,.0022)|fillet(rim,.00035,segs=4)|mat("satin charcoal ornamental face",color="#35434F",metallic=.49,roughness=.36)
+silver=box(.012,.0019,.00055,at=(.001,.0038,.0031))|fillet(all,.0003,segs=4)|mat("small muted brushed metal strip",color="#8999A3",metallic=.74,roughness=.34)
+red=sphere(.00165,segs=48)|scale(1,1,.35)|move(-.006,-.002,.003)|mat("tiny scarlet ornamental marker",color="#BC1B2D",emissive="#C92839",emission=.42,roughness=.31)
+world(color="#232C33",strength=.28)
+light("area",at=(.04,-.06,.07),look=(0,0,.002),power=.19,size=.07)
+light("area",at=(-.04,.03,.055),look=(0,0,.002),power=.11,size=.05,color="#CDE3F5")
+camera((.04,-.05,.06),(0,0,.002),fov=25)
+render(size=(680,680),spp=36,ground=true,tonemap="agx")

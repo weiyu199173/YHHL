@@ -1,0 +1,8 @@
+OK [8504.58ms] parts=4
+- base: F=90 WT=ok vol=0.000000771 bbox=[-0.011,-0.008,0]..[0.011,0.008,0.0023]
+- face: F=74 WT=ok vol=0.0000001636 bbox=[-0.009,-0.006,0.0022]..[0.009,0.006,0.003]
+- silver: F=50 WT=ok vol=0.00000001147 bbox=[-0.005,0.00285,0.002825]..[0.007,0.00475,0.003375]
+- red: F=1152 WT=ok vol=0.000000006539 bbox=[-0.00765,-0.00365,0.002423]..[-0.00435,-0.00035,0.003577]
+render 680x680 spp=36 bounces=6 tris=2644 lights=2 threads=9 bvh=24.0ms trace=6943.7ms denoise=865.3ms
+wrote modules/harness-cap-v178.glb
+wrote modules/harness-cap-v178.png

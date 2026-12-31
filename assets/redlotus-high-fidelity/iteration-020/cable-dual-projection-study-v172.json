@@ -1,0 +1,38 @@
+{
+  "actual_existing_independent_curves": {
+    "High elegant upper loop": {
+      "actual_path_samples": 241,
+      "actual_fixed_endpoint_displacement_mm": 0,
+      "actual_side_depth_separation_at_quarter_mm": 103.56509685516357,
+      "actual_front_vertical_separation_at_quarter_mm": 0.0,
+      "actual_max_hair_clearance_depth_shift_mm": 0,
+      "actual_max_neighbour_distance_mm": 4.532381435782316
+    },
+    "Wide diagonal rear loop": {
+      "actual_path_samples": 241,
+      "actual_fixed_endpoint_displacement_mm": 0,
+      "actual_side_depth_separation_at_quarter_mm": 101.99593007564545,
+      "actual_front_vertical_separation_at_quarter_mm": 0.0,
+      "actual_max_hair_clearance_depth_shift_mm": 0,
+      "actual_max_neighbour_distance_mm": 4.961279315105432
+    },
+    "Lower loose diagonal sweep": {
+      "actual_path_samples": 241,
+      "actual_fixed_endpoint_displacement_mm": 0,
+      "actual_side_depth_separation_at_quarter_mm": 92.58092194795609,
+      "actual_front_vertical_separation_at_quarter_mm": 0.0,
+      "actual_max_hair_clearance_depth_shift_mm": 0,
+      "actual_max_neighbour_distance_mm": 5.128809380516213
+    },
+    "Opposite deep wrap": {
+      "actual_path_samples": 241,
+      "actual_fixed_endpoint_displacement_mm": 0,
+      "actual_side_depth_separation_at_quarter_mm": 97.28842228651047,
+      "actual_front_vertical_separation_at_quarter_mm": 0.0,
+      "actual_max_hair_clearance_depth_shift_mm": 0,
+      "actual_max_neighbour_distance_mm": 4.990983540702553
+    }
+  },
+  "actual_original_anchors_preserved": true,
+  "draft_not_accepted": true
+}
