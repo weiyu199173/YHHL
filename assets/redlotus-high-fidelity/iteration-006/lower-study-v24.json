@@ -1,0 +1,21 @@
+{
+  "color_points_changed": 341,
+  "new_independent_objects": 61,
+  "side_stats": {
+    "R": {
+      "knee_depth_shift_mm": 8.23,
+      "front_plate_sample_points": 100,
+      "shin_vertices_reshaped": 10296,
+      "new_boot_laces": 5,
+      "fitted_thigh_ring_samples": 144
+    },
+    "L": {
+      "knee_depth_shift_mm": 8.23,
+      "front_plate_sample_points": 100,
+      "shin_vertices_reshaped": 10296,
+      "new_boot_laces": 5,
+      "fitted_thigh_ring_samples": 144
+    }
+  },
+  "draft_not_accepted": true
+}

@@ -1,0 +1,31 @@
+{
+  "changed_studio_lights": {
+    "V30 key broad cinematic softbox": [
+      155,
+      1.7
+    ],
+    "V30 cyan-gray fill": [
+      58,
+      1.6
+    ],
+    "V30 warm edge upper rear": [
+      104,
+      1.15
+    ],
+    "V30 cool strip reflected silver": [
+      49,
+      1.5
+    ],
+    "V30 low level soft front bounce": [
+      18,
+      1.7
+    ],
+    "V30 rear neutral costume fill": [
+      63,
+      1.8
+    ]
+  },
+  "exposure": -0.11999999731779099,
+  "reason": "V30 actual front was overexposed; V31 lighting correction only, geometry unchanged",
+  "draft_not_accepted": true
+}

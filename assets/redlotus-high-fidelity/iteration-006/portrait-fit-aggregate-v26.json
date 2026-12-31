@@ -1,0 +1,41 @@
+{
+  "23": {
+    "landmark_count": 478,
+    "normalized_mean_2D_projection_residual_percent": 2.8458791605521867,
+    "width_measurements": {
+      "outer_cheeks": {
+        "render_width_divided_by_eye_span": 1.444628327437274,
+        "reference_width_divided_by_eye_span": 1.5953831100563942
+      },
+      "jaw": {
+        "render_width_divided_by_eye_span": 1.1028640653113606,
+        "reference_width_divided_by_eye_span": 1.2434507539110085
+      },
+      "outer_lower_cheeks": {
+        "render_width_divided_by_eye_span": 1.232300450726563,
+        "reference_width_divided_by_eye_span": 1.397100115849121
+      }
+    },
+    "detector_lip_gap_px": 1.5833144236080585
+  },
+  "26": {
+    "landmark_count": 478,
+    "normalized_mean_2D_projection_residual_percent": 1.6088499408382777,
+    "width_measurements": {
+      "outer_cheeks": {
+        "render_width_divided_by_eye_span": 1.5504759807639328,
+        "reference_width_divided_by_eye_span": 1.5953831100563942
+      },
+      "jaw": {
+        "render_width_divided_by_eye_span": 1.2094540529267312,
+        "reference_width_divided_by_eye_span": 1.2434507539110085
+      },
+      "outer_lower_cheeks": {
+        "render_width_divided_by_eye_span": 1.364160927999331,
+        "reference_width_divided_by_eye_span": 1.3971001158491207
+      }
+    },
+    "detector_lip_gap_px": 2.802534615774725
+  },
+  "limitation": "Same portrait camera and identical annotation method; source concept has different camera perspective and inconsistent views. Not identity match, 3D accuracy, or user acceptance. Only numeric aggregate, no original source images or raw facial coordinates."
+}

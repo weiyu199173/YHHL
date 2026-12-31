@@ -1,0 +1,31 @@
+{
+  "visible_character_mesh_curve_objects_by_region": {
+    "00 Organic body and flexible suit": 1,
+    "01 Face, eyes & forehead ornament": 18,
+    "05 Torso \u2022 jacket, harness, belly casing, spine": 282,
+    "03 Round headphones and crown decorative cables": 262,
+    "10C Right boot and ankle decorative trim": 75,
+    "08 Right forearm & wrist costume panels": 36,
+    "10B Right knee & shin shell": 53,
+    "08 Left forearm & wrist costume panels": 36,
+    "10B Left knee & shin shell": 53,
+    "10C Left boot and ankle decorative trim": 74,
+    "04 Neck collar and circular ornaments": 76,
+    "06 Waist & pelvis accessories": 85,
+    "11 Other separate visual details": 8,
+    "07 Right shoulder, sleeve & elbow ornament": 42,
+    "07 Left shoulder, sleeve & elbow ornament": 42,
+    "10A Right thigh and slanted leg band": 23,
+    "10A Left thigh and slanted leg band": 23,
+    "02 Hair \u2022 discrete sculpted locks and individual fibers": 134,
+    "09 Right glove and individual finger panels": 15,
+    "09 Left glove and individual finger panels": 15
+  },
+  "hidden_previous_study_objects": 340,
+  "preexisting_geometry_object_count": 1693,
+  "all_preexisting_mesh_curve_world_transforms_and_topology_unchanged": true,
+  "named_cameras": 5,
+  "new_physical_studio_lights": 6,
+  "no_rig_or_bake_yet": true,
+  "draft_not_accepted": true
+}

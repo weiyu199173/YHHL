@@ -1,0 +1,18 @@
+# Red Lotus decorative waist pouch casing, entirely visual digital costume accessory.
+# Curved black enclosure, silver retaining edge, separate stylized red enamel insignia and surface detailing.
+base = box(.056,.046,.017,at=(0,0,0)) | fillet(all,.008,segs=7) | mat("charcoal polymer",color="#22272D",metallic=.32,roughness=.48)
+raised_cap = box(.055,.041,.011,at=(0,.001,.010)) | fillet(all,.007,segs=7) | mat("black polished composite",color="#32383E",metallic=.55,roughness=.36,clearcoat=.16)
+edge_l = tube(spline([(-.023,.016,.011),(-.026,.003,.014),(-.024,-.012,.014),(-.016,-.018,.012)],n=12),r=.0012) | mat("dark satin silver",color="#66757C",metallic=.91,roughness=.30)
+edge_r = tube(spline([(.023,.016,.011),(.026,.003,.014),(.024,-.012,.014),(.016,-.018,.012)],n=12),r=.0012) | mat("dark satin silver",color="#66757C",metallic=.91,roughness=.30)
+upper_metal_clip = box(.034,.008,.005,at=(0,.017,.016)) | fillet(all,.0016,segs=5) | mat("brushed silver",color="#A2AFB9",metallic=.9,roughness=.30)
+upper_dark_slot = box(.025,.0025,.0016,at=(0,.017,.019)) | fillet(all,.0006,segs=3) | mat("black steel",color="#343C45",metallic=.8,roughness=.34)
+round_decorative_socket = cyl(.0085,.0028,at=(-.008,-.004,.016),segs=96) | fillet(rim,.0008,segs=4) | mat("dark steel",color="#343A41",metallic=.82,roughness=.30)
+small_enamel_ring = torus(.0065,.00095,segs=96) | move(-.008,-.004,.0178) | mat("crimson coat",color="#A92135",metallic=.58,roughness=.27)
+inner_lacquer = cyl(.0044,.0018,at=(-.008,-.004,.0178),segs=64) | mat("dark ruby",color="#73182C",metallic=.48,roughness=.28)
+small_inset_shoulder = box(.012,.007,.0028,at=(.012,-.005,.016)) | fillet(all,.0012,segs=4) | mat("satin steel",color="#89949C",metallic=.88,roughness=.31)
+small_red_dot = cyl(.0018,.0012,segs=48,at=(.014,-.013,.0158)) | mat("small red glass decor",color="#9F1127",emissive="#D92231",emission=.35,roughness=.25)
+world(color="#222A33",strength=.3)
+light("area",at=(.16,-.18,.25),look=(0,0,0),power=4,size=.15)
+light("area",at=(-.13,.10,.21),look=(0,0,0),power=4,size=.13,color="#D5E8FF")
+camera((.14,-.15,.24),(0,0,.008),fov=20)
+render(size=(900,900),spp=64,ground=true,tonemap="agx",bloom=.025)

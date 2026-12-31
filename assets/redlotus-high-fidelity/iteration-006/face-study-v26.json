@@ -1,0 +1,9 @@
+{
+  "face_surface_vertices_changed": 3477,
+  "max_shift_mm": 9.104128717585146,
+  "mean_shift_mm": 1.9021907485767926,
+  "surface_associated_objects_updated": 67,
+  "rear_sleeve_color_points": 612,
+  "fit_limitations": "source is a concept image with different perspective; widths approximately measured in eye normalized projection, not a scan or acceptance",
+  "draft_not_accepted": true
+}

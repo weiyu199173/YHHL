@@ -1,0 +1,17 @@
+# Red Lotus forehead decorative medallion, purely visual costume ornament.
+# Ten independently editable geometric parts; no electronics, sensing or functional mechanism.
+backplate = cyl(.0051,.0011,segs=96,at=(0,0,0)) | fillet(rim,.00032,segs=5) | mat("deep graphite",color="#30323A",metallic=.52,roughness=.35)
+outer_rim = pipe(.0050,.0042,.00065,segs=96,at=(0,0,.0008)) | fillet(rim,.00015,segs=4) | mat("bright polished silver",color="#C6D6DC",metallic=.86,roughness=.23)
+inner_dark_ring = pipe(.0042,.00375,.0006,segs=96,at=(0,0,.0011)) | mat("wine dark",color="#5C1630",metallic=.53,roughness=.30)
+red_outer_trace = tube([(0.00445*cos(radians(a)),0.00445*sin(radians(a)),.00115) for a in linspace(32,249,70)],r=.00019) | mat("ruby lacquer",color="#AB2840",metallic=.45,roughness=.25)
+glass_base = sphere(.00365,segs=96) | scale(1,1,.27) | move(0,0,.0012) | mat("cyan glass decorative",color="#2EABBC",emissive="#35C7CF",emission=.38,metallic=.18,roughness=.20,clearcoat=.32)
+fine_bright_arc = tube([(0.00291*cos(radians(a)),0.00291*sin(radians(a)),.0020) for a in linspace(32,184,48)],r=.00015) | mat("silvery cyan enamel",color="#C3F1F1",metallic=.42,roughness=.25)
+decorative_center_swirl = tube([(r*cos(a),r*sin(a),.00218) for a,r in [(t*pi/180, .0009+.0014*t/245) for t in linspace(0,245,55)]],r=.00013) | mat("pale frosted cyan",color="#D4F7F3",emissive="#8AD8DE",emission=.28,roughness=.25)
+tiny_metal_notches = box(.00055,.0003,.0003,at=[(.00425*cos(radians(a)),.00425*sin(radians(a)),.0012) for a in [65,155,245,335]]) | fillet(all,.00007,segs=2) | mat("fine dark steel",color="#68737D",metallic=.9,roughness=.3)
+connector_tab_left = box(.0019,.00075,.00055,at=(-.0052,.0012,.0005)) | fillet(all,.00017,segs=3) | mat("metallic dark red",color="#641B32",metallic=.6,roughness=.32)
+connector_tab_right = box(.0014,.00075,.00055,at=(.0050,-.0008,.0005)) | fillet(all,.00017,segs=3) | mat("dark steel",color="#68737D",metallic=.88,roughness=.31)
+world(color="#1B2430",strength=.35)
+light("area",at=(.012,-.014,.018),look=(0,0,0),power=.035,size=.018)
+light("area",at=(-.012,.009,.011),look=(0,0,0),power=.025,size=.015,color="#D5E7FF")
+camera((.012,-.014,.025),(0,0,.001),fov=25)
+render(size=(800,800),spp=64)

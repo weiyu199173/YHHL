@@ -1,0 +1,13 @@
+warning: parts "dark_back_ring" and "scarlet_convex_outer" almost touch (gap 0.0003); join them with add() or move one
+OK [67058.01ms] parts=8
+- lower_cushion: F=1250 WT=ok vol=0.00001967 bbox=[-0.024,-0.02064,-0.0095]..[0.024,0.02064,0.0035]
+- dark_back_ring: F=1152 WT=ok g=1 vol=0.000001522 bbox=[-0.0232,-0.01995,0.0024]..[0.0232,0.01995,0.006]
+- scarlet_convex_outer: F=896 WT=ok vol=0.0000163 bbox=[-0.022,-0.01892,0.005]..[0.022,0.01892,0.021]
+- steel_border_top: F=878 WT=ok vol=0.000000124 bbox=[-0.02092,0.004688,0.0106]..[0.02103,0.019,0.0124]
+- steel_border_bottom: F=878 WT=ok vol=0.0000001232 bbox=[-0.02103,-0.019,0.0106]..[0.02081,-0.004688,0.0124]
+- small_side_dark_inlay: F=42 WT=ok vol=0.0000001886 bbox=[0.01186,-0.0101,0.01059]..[0.02069,0.005526,0.01378]
+- silver_glint: F=42 WT=ok vol=0.00000003055 bbox=[0.01307,-0.008259,0.01413]..[0.01762,0.003945,0.01538]
+- small_red_highlight: F=338 WT=ok vol=0.00000003729 bbox=[-0.0155,-0.0075,0.015]..[-0.0105,-0.0025,0.017]
+render 900x900 spp=64 bounces=12 tris=11048 lights=2 threads=9 bvh=58.0ms trace=65768.3ms denoise=655.5ms
+wrote elbow-visual-v28.glb
+wrote elbow-visual-v28.png

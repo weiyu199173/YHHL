@@ -1,0 +1,27 @@
+{
+  "new_own_objects": 30,
+  "glove_color_points": 2930,
+  "side_stats": {
+    "R": {
+      "shoulder_face_rows": [
+        5,
+        5
+      ],
+      "independent_bob_elbow_meshes": 8,
+      "forearm_inset_rows": 7,
+      "forearm_upper_lip_rows": 4,
+      "front_glove_rows": 3
+    },
+    "L": {
+      "shoulder_face_rows": [
+        5,
+        5
+      ],
+      "independent_bob_elbow_meshes": 8,
+      "forearm_inset_rows": 7,
+      "forearm_upper_lip_rows": 4,
+      "front_glove_rows": 3
+    }
+  },
+  "draft_not_accepted": true
+}
