@@ -1,0 +1,47 @@
+{
+  "v254-upperbody-84mm-16spp.png": {
+    "actual_dimensions": [
+      780,
+      960
+    ],
+    "sha256": "6290af8bbfdd1c0bf7b90af6ffaffc8096557d2cfe525b7cd8515b19b6a13425",
+    "actual_samples": 16,
+    "denoised": false
+  },
+  "v255-back.png": {
+    "actual_dimensions": [
+      840,
+      1220
+    ],
+    "sha256": "81370feb1610454a8a55d968b77e354b1a62108791d3048c1c3b20fa86a43afb",
+    "actual_samples": 20,
+    "denoised": false
+  },
+  "v255-front.png": {
+    "actual_dimensions": [
+      840,
+      1220
+    ],
+    "sha256": "0a265939786630d1e37b8b64fd005f07158c500d3a06a28c57a8271925d22904",
+    "actual_samples": 20,
+    "denoised": false
+  },
+  "v255-side.png": {
+    "actual_dimensions": [
+      840,
+      1220
+    ],
+    "sha256": "f641c1cb0619942c776501dc7b70f67277dd34982eb35ee92a9042011ceb98d2",
+    "actual_samples": 20,
+    "denoised": false
+  },
+  "v255-upperbody-84mm-16spp.png": {
+    "actual_dimensions": [
+      780,
+      960
+    ],
+    "sha256": "d544a9bd5ae05637aa132d7578a80de9d41bbe89b111db41d6ee58eec2c6ed41",
+    "actual_samples": 16,
+    "denoised": false
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "actual_source": "V255",
+  "actual_evaluated_shell_vertices": 48042,
+  "actual_evaluated_shell_polygons": 47758,
+  "actual_exported_meshes": 1,
+  "actual_imported_meshes": 1,
+  "actual_glb_byte_count": 3816728,
+  "actual_glb_sha256": "2142ee66482a3a4441b05d1afeb8c1bf9372e31653c13ad7128f8917096a3415",
+  "actual_reimported_world_bbox_max_error_m": 0.0,
+  "actual_exported_vertex_color_semantics": [
+    [
+      "POSITION",
+      "NORMAL",
+      "TEXCOORD_0",
+      "COLOR_0",
+      "COLOR_1",
+      "COLOR_2",
+      "COLOR_3"
+    ]
+  ],
+  "scope": "evaluated separate visible shell geometry and simple PBR proxy; procedural graph retained only in master, not final rig or atlas"
+}

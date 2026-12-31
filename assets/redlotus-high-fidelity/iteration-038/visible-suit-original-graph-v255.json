@@ -1,0 +1,1802 @@
+{
+  "name": "V38 fine leather fabric with sculpted folds",
+  "node_count": 33,
+  "nodes": [
+    {
+      "name": "Principled BSDF",
+      "type": "ShaderNodeBsdfPrincipled",
+      "inputs": [
+        {
+          "name": "Base Color",
+          "value": [
+            0.44999998807907104,
+            0.026000000536441803,
+            0.03799999877810478,
+            1.0
+          ],
+          "linked": true,
+          "source": "Color Attribute"
+        },
+        {
+          "name": "Metallic",
+          "value": 0.11999999731779099,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Roughness",
+          "value": 0.38999998569488525,
+          "linked": true,
+          "source": "Math.003"
+        },
+        {
+          "name": "IOR",
+          "value": 1.5,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Alpha",
+          "value": 1.0,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Normal",
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "linked": true,
+          "source": "Bump.002"
+        },
+        {
+          "name": "Weight",
+          "value": 0.0,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Diffuse Roughness",
+          "value": 0.0,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Subsurface Weight",
+          "value": 0.0,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Subsurface Radius",
+          "value": [
+            1.0,
+            0.20000000298023224,
+            0.10000000149011612
+          ],
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Subsurface Scale",
+          "value": 0.05000000074505806,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Subsurface IOR",
+          "value": 1.399999976158142,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Subsurface Anisotropy",
+          "value": 0.0,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Specular IOR Level",
+          "value": 0.3100000023841858,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Specular Tint",
+          "value": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Anisotropic",
+          "value": 0.0,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Anisotropic Rotation",
+          "value": 0.0,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Tangent",
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Transmission Weight",
+          "value": 0.0,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Coat Weight",
+          "value": 0.08500000089406967,
+          "linked": true,
+          "source": "Math.004"
+        },
+        {
+          "name": "Coat Roughness",
+          "value": 0.20000000298023224,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Coat IOR",
+          "value": 1.5,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Coat Tint",
+          "value": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Coat Normal",
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Sheen Weight",
+          "value": 0.0,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Sheen Roughness",
+          "value": 0.5,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Sheen Tint",
+          "value": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Emission Color",
+          "value": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Emission Strength",
+          "value": 0.0,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Thin Film Thickness",
+          "value": 0.0,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Thin Film IOR",
+          "value": 1.3300000429153442,
+          "linked": false,
+          "source": null
+        }
+      ],
+      "layer_name": null
+    },
+    {
+      "name": "Material Output",
+      "type": "ShaderNodeOutputMaterial",
+      "inputs": [
+        {
+          "name": "Surface",
+          "value": null,
+          "linked": true,
+          "source": "Principled BSDF"
+        },
+        {
+          "name": "Volume",
+          "value": null,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Displacement",
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Thickness",
+          "value": 0.0,
+          "linked": false,
+          "source": null
+        }
+      ],
+      "layer_name": null
+    },
+    {
+      "name": "Color Attribute",
+      "type": "ShaderNodeVertexColor",
+      "inputs": [],
+      "layer_name": "CostumeColor"
+    },
+    {
+      "name": "Noise Texture",
+      "type": "ShaderNodeTexNoise",
+      "inputs": [
+        {
+          "name": "Vector",
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "linked": true,
+          "source": "Texture Coordinate"
+        },
+        {
+          "name": "W",
+          "value": 0.0,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Scale",
+          "value": 650.0,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Detail",
+          "value": 2.0,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Roughness",
+          "value": 0.5,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Lacunarity",
+          "value": 2.0,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Offset",
+          "value": 0.0,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Gain",
+          "value": 1.0,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Distortion",
+          "value": 0.0,
+          "linked": false,
+          "source": null
+        }
+      ],
+      "layer_name": null
+    },
+    {
+      "name": "Texture Coordinate",
+      "type": "ShaderNodeTexCoord",
+      "inputs": [],
+      "layer_name": null
+    },
+    {
+      "name": "Bump",
+      "type": "ShaderNodeBump",
+      "inputs": [
+        {
+          "name": "Strength",
+          "value": 0.11999999731779099,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Distance",
+          "value": 0.0002300000051036477,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Height",
+          "value": 1.0,
+          "linked": true,
+          "source": "Noise Texture"
+        },
+        {
+          "name": "Normal",
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "linked": false,
+          "source": null
+        }
+      ],
+      "layer_name": null
+    },
+    {
+      "name": "Separate Color",
+      "type": "ShaderNodeSeparateColor",
+      "inputs": [
+        {
+          "name": "Color",
+          "value": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "linked": true,
+          "source": "Color Attribute"
+        }
+      ],
+      "layer_name": null
+    },
+    {
+      "name": "Map Range",
+      "type": "ShaderNodeMapRange",
+      "inputs": [
+        {
+          "name": "Value",
+          "value": 1.0,
+          "linked": true,
+          "source": "Separate Color"
+        },
+        {
+          "name": "From Min",
+          "value": 0.014999999664723873,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "From Max",
+          "value": 0.38999998569488525,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "To Min",
+          "value": 0.5600000023841858,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "To Max",
+          "value": 0.22499999403953552,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Steps",
+          "value": 4.0,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Vector",
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "From Min",
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "From Max",
+          "value": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "To Min",
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "To Max",
+          "value": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Steps",
+          "value": [
+            4.0,
+            4.0,
+            4.0
+          ],
+          "linked": false,
+          "source": null
+        }
+      ],
+      "layer_name": null
+    },
+    {
+      "name": "Map Range.001",
+      "type": "ShaderNodeMapRange",
+      "inputs": [
+        {
+          "name": "Value",
+          "value": 1.0,
+          "linked": true,
+          "source": "Separate Color"
+        },
+        {
+          "name": "From Min",
+          "value": 0.019999999552965164,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "From Max",
+          "value": 0.3799999952316284,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "To Min",
+          "value": 0.03999999910593033,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "To Max",
+          "value": 0.699999988079071,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Steps",
+          "value": 4.0,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Vector",
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "From Min",
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "From Max",
+          "value": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "To Min",
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "To Max",
+          "value": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Steps",
+          "value": [
+            4.0,
+            4.0,
+            4.0
+          ],
+          "linked": false,
+          "source": null
+        }
+      ],
+      "layer_name": null
+    },
+    {
+      "name": "Texture Coordinate.001",
+      "type": "ShaderNodeTexCoord",
+      "inputs": [],
+      "layer_name": null
+    },
+    {
+      "name": "Vector Math",
+      "type": "ShaderNodeVectorMath",
+      "inputs": [
+        {
+          "name": "Vector",
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "linked": true,
+          "source": "Texture Coordinate.001"
+        },
+        {
+          "name": "Vector",
+          "value": [
+            620.0,
+            1020.0,
+            2800.0
+          ],
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Vector",
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Scale",
+          "value": 1.0,
+          "linked": false,
+          "source": null
+        }
+      ],
+      "layer_name": null
+    },
+    {
+      "name": "Noise Texture.001",
+      "type": "ShaderNodeTexNoise",
+      "inputs": [
+        {
+          "name": "Vector",
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "linked": true,
+          "source": "Vector Math"
+        },
+        {
+          "name": "W",
+          "value": 0.0,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Scale",
+          "value": 1.0,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Detail",
+          "value": 2.0,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Roughness",
+          "value": 0.5,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Lacunarity",
+          "value": 2.0,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Offset",
+          "value": 0.0,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Gain",
+          "value": 1.0,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Distortion",
+          "value": 0.0,
+          "linked": false,
+          "source": null
+        }
+      ],
+      "layer_name": null
+    },
+    {
+      "name": "Bump.001",
+      "type": "ShaderNodeBump",
+      "inputs": [
+        {
+          "name": "Strength",
+          "value": 0.12999999523162842,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Distance",
+          "value": 0.00018000000272877514,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Height",
+          "value": 1.0,
+          "linked": true,
+          "source": "Noise Texture.001"
+        },
+        {
+          "name": "Normal",
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "linked": true,
+          "source": "Bump"
+        }
+      ],
+      "layer_name": null
+    },
+    {
+      "name": "Texture Coordinate.002",
+      "type": "ShaderNodeTexCoord",
+      "inputs": [],
+      "layer_name": null
+    },
+    {
+      "name": "Vector Math.001",
+      "type": "ShaderNodeVectorMath",
+      "inputs": [
+        {
+          "name": "Vector",
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "linked": true,
+          "source": "Texture Coordinate.002"
+        },
+        {
+          "name": "Vector",
+          "value": [
+            420.0,
+            620.0,
+            1550.0
+          ],
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Vector",
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Scale",
+          "value": 1.0,
+          "linked": false,
+          "source": null
+        }
+      ],
+      "layer_name": null
+    },
+    {
+      "name": "Noise Texture.002",
+      "type": "ShaderNodeTexNoise",
+      "inputs": [
+        {
+          "name": "Vector",
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "linked": true,
+          "source": "Vector Math.001"
+        },
+        {
+          "name": "W",
+          "value": 0.0,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Scale",
+          "value": 1.0,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Detail",
+          "value": 2.200000047683716,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Roughness",
+          "value": 0.5,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Lacunarity",
+          "value": 2.0,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Offset",
+          "value": 0.0,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Gain",
+          "value": 1.0,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Distortion",
+          "value": 0.0,
+          "linked": false,
+          "source": null
+        }
+      ],
+      "layer_name": null
+    },
+    {
+      "name": "Map Range.002",
+      "type": "ShaderNodeMapRange",
+      "inputs": [
+        {
+          "name": "Value",
+          "value": 1.0,
+          "linked": true,
+          "source": "Noise Texture.002"
+        },
+        {
+          "name": "From Min",
+          "value": 0.0,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "From Max",
+          "value": 1.0,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "To Min",
+          "value": 0.8799999952316284,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "To Max",
+          "value": 1.149999976158142,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Steps",
+          "value": 4.0,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Vector",
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "From Min",
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "From Max",
+          "value": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "To Min",
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "To Max",
+          "value": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Steps",
+          "value": [
+            4.0,
+            4.0,
+            4.0
+          ],
+          "linked": false,
+          "source": null
+        }
+      ],
+      "layer_name": null
+    },
+    {
+      "name": "Math",
+      "type": "ShaderNodeMath",
+      "inputs": [
+        {
+          "name": "Value",
+          "value": 0.5,
+          "linked": true,
+          "source": "Map Range"
+        },
+        {
+          "name": "Value",
+          "value": 0.5,
+          "linked": true,
+          "source": "Map Range.002"
+        },
+        {
+          "name": "Value",
+          "value": 0.5,
+          "linked": false,
+          "source": null
+        }
+      ],
+      "layer_name": null
+    },
+    {
+      "name": "Texture Coordinate.003",
+      "type": "ShaderNodeTexCoord",
+      "inputs": [],
+      "layer_name": null
+    },
+    {
+      "name": "Noise Texture.003",
+      "type": "ShaderNodeTexNoise",
+      "inputs": [
+        {
+          "name": "Vector",
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "linked": true,
+          "source": "Texture Coordinate.003"
+        },
+        {
+          "name": "W",
+          "value": 0.0,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Scale",
+          "value": 1900.0,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Detail",
+          "value": 1.7999999523162842,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Roughness",
+          "value": 0.5,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Lacunarity",
+          "value": 2.0,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Offset",
+          "value": 0.0,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Gain",
+          "value": 1.0,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Distortion",
+          "value": 0.0,
+          "linked": false,
+          "source": null
+        }
+      ],
+      "layer_name": null
+    },
+    {
+      "name": "Bump.002",
+      "type": "ShaderNodeBump",
+      "inputs": [
+        {
+          "name": "Strength",
+          "value": 0.054999999701976776,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Distance",
+          "value": 5.500000042957254e-05,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Height",
+          "value": 1.0,
+          "linked": true,
+          "source": "Noise Texture.003"
+        },
+        {
+          "name": "Normal",
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "linked": true,
+          "source": "Bump.001"
+        }
+      ],
+      "layer_name": null
+    },
+    {
+      "name": "Math.001",
+      "type": "ShaderNodeMath",
+      "inputs": [
+        {
+          "name": "Value",
+          "value": 0.5,
+          "linked": true,
+          "source": "Math"
+        },
+        {
+          "name": "Value",
+          "value": 0.04500000178813934,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Value",
+          "value": 0.5,
+          "linked": false,
+          "source": null
+        }
+      ],
+      "layer_name": null
+    },
+    {
+      "name": "Clamp",
+      "type": "ShaderNodeClamp",
+      "inputs": [
+        {
+          "name": "Value",
+          "value": 1.0,
+          "linked": true,
+          "source": "Math.001"
+        },
+        {
+          "name": "Min",
+          "value": 0.33000001311302185,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Max",
+          "value": 0.6600000262260437,
+          "linked": false,
+          "source": null
+        }
+      ],
+      "layer_name": null
+    },
+    {
+      "name": "Color Attribute.001",
+      "type": "ShaderNodeVertexColor",
+      "inputs": [],
+      "layer_name": "V152ActualFabricFinish"
+    },
+    {
+      "name": "Separate Color.001",
+      "type": "ShaderNodeSeparateColor",
+      "inputs": [
+        {
+          "name": "Color",
+          "value": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "linked": true,
+          "source": "Color Attribute.001"
+        }
+      ],
+      "layer_name": null
+    },
+    {
+      "name": "Map Range.003",
+      "type": "ShaderNodeMapRange",
+      "inputs": [
+        {
+          "name": "Value",
+          "value": 1.0,
+          "linked": true,
+          "source": "Separate Color.001"
+        },
+        {
+          "name": "From Min",
+          "value": 0.0,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "From Max",
+          "value": 1.0,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "To Min",
+          "value": 0.8600000143051147,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "To Max",
+          "value": 1.190000057220459,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Steps",
+          "value": 4.0,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Vector",
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "From Min",
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "From Max",
+          "value": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "To Min",
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "To Max",
+          "value": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Steps",
+          "value": [
+            4.0,
+            4.0,
+            4.0
+          ],
+          "linked": false,
+          "source": null
+        }
+      ],
+      "layer_name": null
+    },
+    {
+      "name": "Math.002",
+      "type": "ShaderNodeMath",
+      "inputs": [
+        {
+          "name": "Value",
+          "value": 0.5,
+          "linked": true,
+          "source": "Clamp"
+        },
+        {
+          "name": "Value",
+          "value": 0.5,
+          "linked": true,
+          "source": "Map Range.003"
+        },
+        {
+          "name": "Value",
+          "value": 0.5,
+          "linked": false,
+          "source": null
+        }
+      ],
+      "layer_name": null
+    },
+    {
+      "name": "Color Attribute.002",
+      "type": "ShaderNodeVertexColor",
+      "inputs": [],
+      "layer_name": "V187RegionalTextileFinish"
+    },
+    {
+      "name": "Separate Color.002",
+      "type": "ShaderNodeSeparateColor",
+      "inputs": [
+        {
+          "name": "Color",
+          "value": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "linked": true,
+          "source": "Color Attribute.002"
+        }
+      ],
+      "layer_name": null
+    },
+    {
+      "name": "Math.003",
+      "type": "ShaderNodeMath",
+      "inputs": [
+        {
+          "name": "Value",
+          "value": 0.5,
+          "linked": true,
+          "source": "Math.002"
+        },
+        {
+          "name": "Value",
+          "value": 0.5,
+          "linked": true,
+          "source": "Map Range.004"
+        },
+        {
+          "name": "Value",
+          "value": 0.5,
+          "linked": false,
+          "source": null
+        }
+      ],
+      "layer_name": null
+    },
+    {
+      "name": "Map Range.004",
+      "type": "ShaderNodeMapRange",
+      "inputs": [
+        {
+          "name": "Value",
+          "value": 1.0,
+          "linked": true,
+          "source": "Separate Color.002"
+        },
+        {
+          "name": "From Min",
+          "value": 0.0,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "From Max",
+          "value": 1.0,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "To Min",
+          "value": 1.0,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "To Max",
+          "value": 1.2999999523162842,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Steps",
+          "value": 4.0,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Vector",
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "From Min",
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "From Max",
+          "value": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "To Min",
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "To Max",
+          "value": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Steps",
+          "value": [
+            4.0,
+            4.0,
+            4.0
+          ],
+          "linked": false,
+          "source": null
+        }
+      ],
+      "layer_name": null
+    },
+    {
+      "name": "Math.004",
+      "type": "ShaderNodeMath",
+      "inputs": [
+        {
+          "name": "Value",
+          "value": 0.5,
+          "linked": true,
+          "source": "Map Range.001"
+        },
+        {
+          "name": "Value",
+          "value": 0.5,
+          "linked": true,
+          "source": "Map Range.005"
+        },
+        {
+          "name": "Value",
+          "value": 0.5,
+          "linked": false,
+          "source": null
+        }
+      ],
+      "layer_name": null
+    },
+    {
+      "name": "Map Range.005",
+      "type": "ShaderNodeMapRange",
+      "inputs": [
+        {
+          "name": "Value",
+          "value": 1.0,
+          "linked": true,
+          "source": "Separate Color.002"
+        },
+        {
+          "name": "From Min",
+          "value": 0.0,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "From Max",
+          "value": 1.0,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "To Min",
+          "value": 1.0,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "To Max",
+          "value": 0.46000000834465027,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Steps",
+          "value": 4.0,
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Vector",
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "From Min",
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "From Max",
+          "value": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "To Min",
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "To Max",
+          "value": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "linked": false,
+          "source": null
+        },
+        {
+          "name": "Steps",
+          "value": [
+            4.0,
+            4.0,
+            4.0
+          ],
+          "linked": false,
+          "source": null
+        }
+      ],
+      "layer_name": null
+    }
+  ],
+  "links": [
+    [
+      "Principled BSDF",
+      "BSDF",
+      "Material Output",
+      "Surface"
+    ],
+    [
+      "Color Attribute",
+      "Color",
+      "Principled BSDF",
+      "Base Color"
+    ],
+    [
+      "Texture Coordinate",
+      "Object",
+      "Noise Texture",
+      "Vector"
+    ],
+    [
+      "Noise Texture",
+      "Fac",
+      "Bump",
+      "Height"
+    ],
+    [
+      "Color Attribute",
+      "Color",
+      "Separate Color",
+      "Color"
+    ],
+    [
+      "Separate Color",
+      "Red",
+      "Map Range",
+      "Value"
+    ],
+    [
+      "Separate Color",
+      "Red",
+      "Map Range.001",
+      "Value"
+    ],
+    [
+      "Texture Coordinate.001",
+      "Object",
+      "Vector Math",
+      "Vector"
+    ],
+    [
+      "Vector Math",
+      "Vector",
+      "Noise Texture.001",
+      "Vector"
+    ],
+    [
+      "Noise Texture.001",
+      "Fac",
+      "Bump.001",
+      "Height"
+    ],
+    [
+      "Bump",
+      "Normal",
+      "Bump.001",
+      "Normal"
+    ],
+    [
+      "Texture Coordinate.002",
+      "Object",
+      "Vector Math.001",
+      "Vector"
+    ],
+    [
+      "Vector Math.001",
+      "Vector",
+      "Noise Texture.002",
+      "Vector"
+    ],
+    [
+      "Noise Texture.002",
+      "Fac",
+      "Map Range.002",
+      "Value"
+    ],
+    [
+      "Map Range",
+      "Result",
+      "Math",
+      "Value"
+    ],
+    [
+      "Map Range.002",
+      "Result",
+      "Math",
+      "Value"
+    ],
+    [
+      "Texture Coordinate.003",
+      "Object",
+      "Noise Texture.003",
+      "Vector"
+    ],
+    [
+      "Noise Texture.003",
+      "Fac",
+      "Bump.002",
+      "Height"
+    ],
+    [
+      "Bump.001",
+      "Normal",
+      "Bump.002",
+      "Normal"
+    ],
+    [
+      "Bump.002",
+      "Normal",
+      "Principled BSDF",
+      "Normal"
+    ],
+    [
+      "Math",
+      "Value",
+      "Math.001",
+      "Value"
+    ],
+    [
+      "Math.001",
+      "Value",
+      "Clamp",
+      "Value"
+    ],
+    [
+      "Color Attribute.001",
+      "Color",
+      "Separate Color.001",
+      "Color"
+    ],
+    [
+      "Separate Color.001",
+      "Red",
+      "Map Range.003",
+      "Value"
+    ],
+    [
+      "Clamp",
+      "Result",
+      "Math.002",
+      "Value"
+    ],
+    [
+      "Map Range.003",
+      "Result",
+      "Math.002",
+      "Value"
+    ],
+    [
+      "Color Attribute.002",
+      "Color",
+      "Separate Color.002",
+      "Color"
+    ],
+    [
+      "Math.002",
+      "Value",
+      "Math.003",
+      "Value"
+    ],
+    [
+      "Separate Color.002",
+      "Red",
+      "Map Range.004",
+      "Value"
+    ],
+    [
+      "Map Range.004",
+      "Result",
+      "Math.003",
+      "Value"
+    ],
+    [
+      "Math.003",
+      "Value",
+      "Principled BSDF",
+      "Roughness"
+    ],
+    [
+      "Map Range.001",
+      "Result",
+      "Math.004",
+      "Value"
+    ],
+    [
+      "Separate Color.002",
+      "Red",
+      "Map Range.005",
+      "Value"
+    ],
+    [
+      "Map Range.005",
+      "Result",
+      "Math.004",
+      "Value"
+    ],
+    [
+      "Math.004",
+      "Value",
+      "Principled BSDF",
+      "Coat Weight"
+    ]
+  ]
+}

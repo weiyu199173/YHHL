@@ -1,0 +1,11 @@
+{
+  "source": "V254",
+  "candidate": "V255",
+  "actual_total_visible_independent": 1516,
+  "actual_unchanged_independent_fingerprint_count": 1515,
+  "actual_changed_material_fingerprint_only": [
+    "V38 dense anatomical sculpted flexible suit shell"
+  ],
+  "actual_body_keys": 44,
+  "separate_native_shell_geometry_proof": "visible-shell-invariants-v255.json"
+}

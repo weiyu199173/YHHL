@@ -1,0 +1,111 @@
+{
+  "source": "V254",
+  "candidate": "V255",
+  "actual_ray_hit_shell": "V38 dense anatomical sculpted flexible suit shell",
+  "actual_ray_hit_material": "V38 fine leather fabric with sculpted folds",
+  "actual_hit_count": 8,
+  "actual_ray_samples": 11,
+  "target_slot": 0,
+  "native_shell_vertices": 48042,
+  "native_shell_faces": 47758,
+  "native_shell_uv_layers": [
+    "NativeUV"
+  ],
+  "native_shell_color_attrs": [
+    [
+      "CostumeColor",
+      "POINT",
+      "FLOAT_COLOR",
+      48042
+    ],
+    [
+      "V152ActualFabricFinish",
+      "POINT",
+      "FLOAT_COLOR",
+      48042
+    ],
+    [
+      "V187RegionalTextileFinish",
+      "POINT",
+      "FLOAT_COLOR",
+      48042
+    ]
+  ],
+  "archived_original_material": "V38 fine leather fabric with sculpted folds",
+  "candidate_material": "V255 visible outer cherry lacquer and dry textile",
+  "old_principled": {
+    "Base Color": {
+      "name": "Base Color",
+      "value": [
+        0.44999998807907104,
+        0.026000000536441803,
+        0.03799999877810478,
+        1.0
+      ],
+      "linked": true,
+      "source": "Color Attribute"
+    },
+    "Roughness": {
+      "name": "Roughness",
+      "value": 0.38999998569488525,
+      "linked": true,
+      "source": "Math.003"
+    },
+    "Metallic": {
+      "name": "Metallic",
+      "value": 0.11999999731779099,
+      "linked": false,
+      "source": null
+    },
+    "Coat Weight": {
+      "name": "Coat Weight",
+      "value": 0.08500000089406967,
+      "linked": true,
+      "source": "Math.004"
+    },
+    "Coat Roughness": {
+      "name": "Coat Roughness",
+      "value": 0.20000000298023224,
+      "linked": false,
+      "source": null
+    },
+    "Specular IOR Level": {
+      "name": "Specular IOR Level",
+      "value": 0.3100000023841858,
+      "linked": false,
+      "source": null
+    },
+    "Normal": {
+      "name": "Normal",
+      "value": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "linked": true,
+      "source": "Bump.002"
+    }
+  },
+  "actual_new_shader_nodes": 46,
+  "actual_red_chroma_mask_thresholds": [
+    0.025,
+    0.14
+  ],
+  "red_albedo_multiply": [
+    0.71,
+    0.61,
+    0.66
+  ],
+  "red_roughness_bounds": [
+    0.3,
+    0.42
+  ],
+  "red_coat_weight": 0.21,
+  "red_coat_roughness": 0.27,
+  "red_metallic": 0.025,
+  "red_specular": 0.4,
+  "old_normal_chain_untouched": true,
+  "actual_only_target_slot_edited": true,
+  "geometry_unchanged": true,
+  "scope": "authored visual response on actual visible shell, not calibrated material measurement or final PBR"
+}

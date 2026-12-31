@@ -1,0 +1,75 @@
+{
+  "source": "V254",
+  "candidate": "V255",
+  "actual_native_shell_geometry_equal": true,
+  "material_slots_before": [
+    "V38 fine leather fabric with sculpted folds"
+  ],
+  "material_slots_after": [
+    "V255 visible outer cherry lacquer and dry textile"
+  ],
+  "exact_geometry_and_original_attr_fingerprint": {
+    "vertices": 48042,
+    "polys": 47758,
+    "vertex_hash": "a9dba16793f90dd55a5a3e5115dd2e504833710a1003aa0101cc01fd4d1171bf",
+    "edge_indices": "a8b949e3ba1897f6585b04d79748e56728936035b876dd34c414f04327d58a40",
+    "corner_indices": "94b392d3a7d244a90e1777749b5fa4b1ca2df15af84f83b92f3a54da5a74b435",
+    "poly_material_slots": "99ba139ccf5eb7f4c2ea7f1e368be2c18fb47400fec64bd95f747ccd6c44ef08",
+    "poly_loop_start": "a8370540960d14bcab3e5d9ddff0391442d598a9c5c8a3f6a05069a4e0875609",
+    "poly_loop_total": "5f4e64b6cad0a6648c23690b97fa88fabe946b5d32a9d11c8c9b5ac51442a338",
+    "uv": {
+      "NativeUV": "8375ffc9fcf0b06ab3001cf7c4f433053ea9bce3fe4a2657ef9d5f179eb511de"
+    },
+    "colors": {
+      "CostumeColor": "efa7ac80eae62f18026267005bb843d867d66a7265d1bee74b70cc05093a2ce9",
+      "V152ActualFabricFinish": "1e4adccf2288a2fc356df92010a310eae1b43800deead9a18bf6ba2af22a614d",
+      "V187RegionalTextileFinish": "c78f0612d86ee4005e792407f2ff3ab98d60bda2e677caa15449de407fbdab43"
+    },
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "modifiers": []
+  },
+  "actual_native_chroma_mask": {
+    "vertices": 48042,
+    "full_coverage": 28944,
+    "partial_coverage": 8466,
+    "protected_zero": 10632,
+    "actual_red_dominance_range": [
+      -0.011000001803040504,
+      0.3539999946951866
+    ]
+  },
+  "actual_linked_shader_channels": {
+    "Base Color": "V255 deeper ruby selective albedo",
+    "Roughness": "V255 local red roughness",
+    "Metallic": "V255 local red dielectric polymer",
+    "Coat Weight": "V255 local red clear lacquer coating",
+    "Coat Roughness": "V255 local red coat roughness",
+    "Specular IOR Level": "V255 local red specular level",
+    "Normal": "Bump.002"
+  }
+}

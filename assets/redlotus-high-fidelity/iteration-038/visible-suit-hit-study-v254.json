@@ -1,0 +1,159 @@
+{
+  "left_chest": {
+    "pixel": [
+      310,
+      470
+    ],
+    "actual_hit_object": "V38 dense anatomical sculpted flexible suit shell",
+    "world_hit": [
+      -0.04751083254814148,
+      -0.11070263385772705,
+      -0.14023146033287048
+    ],
+    "evaluation_face_index": 5970,
+    "material_index": 0,
+    "actual_material": "V38 fine leather fabric with sculpted folds"
+  },
+  "left_chest_lower": {
+    "pixel": [
+      325,
+      550
+    ],
+    "actual_hit_object": "V38 dense anatomical sculpted flexible suit shell",
+    "world_hit": [
+      -0.034481972455978394,
+      -0.1152886152267456,
+      -0.20409616827964783
+    ],
+    "evaluation_face_index": 5528,
+    "material_index": 0,
+    "actual_material": "V38 fine leather fabric with sculpted folds"
+  },
+  "right_chest": {
+    "pixel": [
+      430,
+      480
+    ],
+    "actual_hit_object": "V38 dense anatomical sculpted flexible suit shell",
+    "world_hit": [
+      0.05062493681907654,
+      -0.11416232585906982,
+      -0.14541715383529663
+    ],
+    "evaluation_face_index": 28805,
+    "material_index": 0,
+    "actual_material": "V38 fine leather fabric with sculpted folds"
+  },
+  "right_chest_lower": {
+    "pixel": [
+      430,
+      550
+    ],
+    "actual_hit_object": "V38 dense anatomical sculpted flexible suit shell",
+    "world_hit": [
+      0.053007692098617554,
+      -0.12763488292694092,
+      -0.19936171174049377
+    ],
+    "evaluation_face_index": 28450,
+    "material_index": 0,
+    "actual_material": "V38 fine leather fabric with sculpted folds"
+  },
+  "left_sleeve": {
+    "pixel": [
+      145,
+      490
+    ],
+    "actual_hit_object": "L curved upper arm silver cord",
+    "world_hit": [
+      -0.19831982254981995,
+      -0.06703567504882812,
+      -0.16636958718299866
+    ],
+    "evaluation_face_index": 150,
+    "material_index": null,
+    "actual_material": null
+  },
+  "right_sleeve": {
+    "pixel": [
+      632,
+      490
+    ],
+    "actual_hit_object": "V38 dense anatomical sculpted flexible suit shell",
+    "world_hit": [
+      0.20385879278182983,
+      -0.026771903038024902,
+      -0.16161417961120605
+    ],
+    "evaluation_face_index": 23297,
+    "material_index": 0,
+    "actual_material": "V38 fine leather fabric with sculpted folds"
+  },
+  "left_waist": {
+    "pixel": [
+      286,
+      665
+    ],
+    "actual_hit_object": "V38 dense anatomical sculpted flexible suit shell",
+    "world_hit": [
+      -0.0720890462398529,
+      -0.09450435638427734,
+      -0.3043791353702545
+    ],
+    "evaluation_face_index": 13530,
+    "material_index": 0,
+    "actual_material": "V38 fine leather fabric with sculpted folds"
+  },
+  "right_waist": {
+    "pixel": [
+      480,
+      675
+    ],
+    "actual_hit_object": "R fitted front harness",
+    "world_hit": [
+      0.08861277252435684,
+      -0.09397992491722107,
+      -0.30625227093696594
+    ],
+    "evaluation_face_index": 411,
+    "material_index": 0,
+    "actual_material": "Black woven harness"
+  },
+  "left_harness": {
+    "pixel": [
+      222,
+      498
+    ],
+    "no_hit": true
+  },
+  "right_harness": {
+    "pixel": [
+      515,
+      500
+    ],
+    "actual_hit_object": "V38 dense anatomical sculpted flexible suit shell",
+    "world_hit": [
+      0.11718934774398804,
+      -0.10331976413726807,
+      -0.16122624278068542
+    ],
+    "evaluation_face_index": 28603,
+    "material_index": 0,
+    "actual_material": "V38 fine leather fabric with sculpted folds"
+  },
+  "suit_lower": {
+    "pixel": [
+      270,
+      895
+    ],
+    "actual_hit_object": "V38 dense anatomical sculpted flexible suit shell",
+    "world_hit": [
+      -0.08895593881607056,
+      -0.08663535118103027,
+      -0.5034455060958862
+    ],
+    "evaluation_face_index": 16730,
+    "material_index": 0,
+    "actual_material": "V38 fine leather fabric with sculpted folds"
+  }
+}
