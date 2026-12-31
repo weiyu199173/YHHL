@@ -1,0 +1,21 @@
+# Decorative independent angular silver inlay on the original rounded forearm carrier. No actuator functionality.
+# Coordinate: +z toward elbow, -y visible outer front. Bent across x around underlying forearm.
+_rows=[[(-w,-d+.006,z),(-w*.70,-d+.0015,z),(-w*.33,-d-.0015,z),(0,-d-.0027,z),(w*.33,-d-.0015,z),(w*.70,-d+.0015,z),(w,-d+.006,z)] for w,d,z in [(.016,.028,.011),(.022,.033,.022),(.027,.037,.052),(.031,.039,.101),(.031,.040,.139),(.022,.039,.154)]]
+outer_silver_inlay = sheet(rows=_rows,t=.0032) | smooth() | mat("brushed aluminum",color="#A7B6C2",metallic=.92,roughness=.27,aniso=.42,clearcoat=.12)
+edge_left = tube(spline([row[0] for row in _rows],n=10),r=.00135) | mat("dark steel",color="#596874",metallic=.89,roughness=.29)
+edge_right = tube(spline([row[-1] for row in _rows],n=10),r=.00135) | mat("dark steel",color="#596874",metallic=.89,roughness=.29)
+# A raised narrow channel running the upper length, small machined grey ribs and dark circular inset.
+channel_back = box(.013,.0028,.063,at=(0,-.043,.114)) | fillet(all,.0014,segs=4) | mat("anodized graphite",color="#45535E",metallic=.85,roughness=.34)
+channel_central_silver = box(.008,.0018,.055,at=(0,-.045,.114)) | fillet(all,.0008,segs=3) | mat("brushed steel",color="#8999A5",metallic=.91,roughness=.31)
+slot_ribs = box(.010,.0016,.0023,at=[(0,-.0463,z) for z in linspace(.09,.138,12)]) | fillet(all,.00045,segs=3) | mat("dark steel",color="#34434D",metallic=.81,roughness=.34)
+lower_circular_socket = cyl(.007,.007,axis=y,segs=96,at=(0,-.040,.045)) | fillet(rim,.001,segs=4) | mat("dark steel",color="#38454F",metallic=.85,roughness=.3)
+lower_socket_ring = torus(.0055,.00075,segs=96) | rot(90,0,0) | move(0,-.0438,.045) | mat("silver",color="#8A99A6",metallic=.91,roughness=.31)
+lower_socket_cap = cyl(.0036,.0014,axis=y,segs=64,at=(0,-.0445,.045)) | mat("black graphite",color="#232D35",metallic=.74,roughness=.32)
+# fine red small indicator marks and bevel details, source visual design only.
+rear_edge_red_marks = box(.0024,.0016,.0045,at=[(.021,-d,z) for d,z in [(.0365,.061),(.0375,.074),(.039,.087),(.040,.1)]]) | fillet(all,.00035,segs=3) | mat("red lacquer",color="#AD172A",metallic=.61,roughness=.28)
+rim_screws = cyl(.0017,.0018,axis=y,segs=48,at=[(-.012,-.036,.025),(.012,-.036,.025),(-.017,-.0405,.143),(.017,-.0405,.143)]) | mat("dark steel",color="#51606C",metallic=.83,roughness=.32)
+world(color="#171D27",strength=.3)
+light("area",at=(.21,-.24,.33),look=(0,0,.08),power=7,size=.22)
+light("area",at=(-.22,-.16,.12),look=(0,0,.08),power=4,size=.18)
+camera((.16,-.38,.21),(0,0,.08),fov=26)
+render(size=(800,1000),spp=56)

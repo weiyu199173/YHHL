@@ -1,0 +1,17 @@
+OK [8463.10ms] parts=13
+- base: F=94 WT=ok vol=0.00006869 bbox=[-0.021,-0.054,0]..[0.022,0.055,0.016]
+- carrier_recess: F=70 WT=ok vol=0.000009532 bbox=[-0.016,-0.04,0.016]..[0.016,0.044,0.02]
+- outer_silver_left: F=38 WT=ok vol=0.0000006928 bbox=[-0.0205,-0.0497,0.008553]..[-0.01061,0.05155,0.0145]
+- outer_silver_right: F=38 WT=ok vol=0.0000006928 bbox=[0.01061,-0.0497,0.008553]..[0.0205,0.05155,0.0145]
+- upper_panel: F=62 WT=ok vol=0.000001878 bbox=[-0.012,0.013,0.02]..[0.012,0.041,0.023]
+- lower_panel: F=56 WT=ok vol=0.000002908 bbox=[-0.014,-0.038,0.02]..[0.014,0.004,0.0228]
+- recessed_red_stripe: F=42 WT=ok vol=0.000000209 bbox=[-0.009,-0.026,0.0231]..[-0.005,0.004,0.0249]
+- fine_long_rail: F=42 WT=ok vol=0.0000002265 bbox=[0.00635,-0.028,0.0229]..[0.00965,0.004,0.0251]
+- central_dark_ring: F=2592 WT=ok g=1 vol=0.00000007149 bbox=[-0.0054,0.0196,0.0231]..[0.0054,0.0304,0.0249]
+- center_cap: F=66 WT=ok vol=0.00000003957 bbox=[-0.0029,0.0221,0.02355]..[0.0029,0.0279,0.02505]
+- small_fasteners: F=200 WT=ok pieces=4 vol=0.00000002456 bbox=[-0.0134,-0.0434,0.0165]..[0.0134,0.0434,0.0175]
+- mounting_lower: F=54 WT=ok vol=0.000002541 bbox=[-0.0185,-0.044,-0.005]..[0.0185,-0.032,0.001]
+- mounting_upper: F=54 WT=ok vol=0.000002541 bbox=[-0.0185,0.032,-0.005]..[0.0185,0.044,0.001]
+render 900x900 spp=64 bounces=6 tris=7632 lights=2 threads=9 bvh=8.7ms trace=7993.4ms denoise=243.3ms
+wrote thigh-carrier-v15.glb
+wrote thigh-carrier-v15.png

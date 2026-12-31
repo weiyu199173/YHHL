@@ -1,0 +1,42 @@
+{
+  "source_fig_height_m": 1.7,
+  "reference_height_pixels": 1545,
+  "anchor_z_m_before": [
+    -1.42,
+    -1.385,
+    -1.318,
+    -1.16,
+    -0.934,
+    -0.661,
+    -0.609,
+    -0.528,
+    -0.507,
+    -0.428,
+    -0.301,
+    -0.248,
+    -0.066,
+    0.02,
+    0.28
+  ],
+  "anchor_z_m_target": [
+    -1.42,
+    -1.385,
+    -1.276,
+    -1.134,
+    -0.929,
+    -0.7,
+    -0.648,
+    -0.568,
+    -0.548,
+    -0.47,
+    -0.354,
+    -0.276,
+    -0.072,
+    0.02,
+    0.28
+  ],
+  "processed_mesh_objects": 889,
+  "processed_curve_objects": 97,
+  "processed_vertices": 515349,
+  "status": "experimental approximate visual proportions, not verified CAD nor user accepted"
+}

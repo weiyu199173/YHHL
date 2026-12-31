@@ -1,0 +1,25 @@
+# Original digital costume layered pauldron. Angular outline, silver trim, separate scarlet plates and dark underlining.
+_angles=linspace(-114,114,86)
+_rows=[[(rx*cos(radians(a)),ry*sin(radians(a)),z-.007*cos(radians(a))) for a in _angles] for rx,ry,z in [(.019,.023,.039),(.033,.040,.030),(.049,.053,.010),(.057,.060,-.018),(.055,.056,-.039)]]
+lower_carrier = sheet(rows=_rows,t=.0045) | smooth() | mat("dark shell enamel",color="#701420",metallic=.62,roughness=.28,clearcoat=.55)
+lower_edge = tube(spline(_rows[-1],n=4),r=.0020) | mat("dark titanium",color="#64717C",metallic=.87,roughness=.30)
+# Upper distinctly outlined red shell with angulated orbital profile.
+_top=[[(rx*cos(radians(a)),ry*sin(radians(a)),z-.006*cos(radians(a))) for a in linspace(-91,91,72)] for rx,ry,z in [(.025,.028,.047),(.039,.044,.041),(.053,.055,.023),(.060,.061,.005),(.062,.061,-.010)]]
+upper_scarlet_shell = sheet(rows=_top,t=.0027) | smooth() | mat("scarlet lacquer",color="#C02132",metallic=.67,roughness=.22,clearcoat=.78)
+upper_silver_rim_front = tube(spline([row[0] for row in _top],n=8),r=.00225) | mat("satin silver",color="#A9B4BF",metallic=.91,roughness=.27)
+upper_silver_rim_back = tube(spline([row[-1] for row in _top],n=8),r=.00225) | mat("satin silver",color="#A9B4BF",metallic=.91,roughness=.27)
+upper_silver_lower_rim = tube(spline(_top[-1],n=4),r=.0021) | mat("silver edge",color="#B6BEC5",metallic=.93,roughness=.24)
+top_plate_radius = 0.015
+upper_inlaid_dark_patch = box(.014,.025,.0034,at=(.053,0,.025)) | fillet(all,.0018,segs=4) | rot(0,-28,0,origin=(.053,0,.025)) | mat("dark graphite",color="#222B32",metallic=.67,roughness=.38)
+upper_inlaid_silver = box(.010,.019,.0014,at=(.056,0,.0265)) | fillet(all,.0008,segs=3) | rot(0,-28,0,origin=(.056,0,.0265)) | mat("silver",color="#919DA6",metallic=.92,roughness=.31)
+# Smaller independent red layered underside contour, narrow lower edge of source silhouette.
+_under=[[(rx*cos(radians(a)),ry*sin(radians(a)),z-.004*cos(radians(a))) for a in linspace(-99,99,68)] for rx,ry,z in [(.064,.064,-.016),(.064,.066,-.029),(.061,.062,-.042)]]
+lower_secondary_red = sheet(rows=_under,t=.003) | smooth() | mat("red enamel",color="#951A2A",metallic=.63,roughness=.28,clearcoat=.6)
+secondary_silver_edge = tube(spline(_under[-1],n=3),r=.00155) | mat("satin silver",color="#A7AEB8",metallic=.87,roughness=.30)
+lining = sheet(rows=[[(rx*cos(radians(a)),ry*sin(radians(a)),z) for a in [-110,-82,-55,-27,0,27,55,82,110]] for rx,ry,z in [(.024,.028,.034),(.040,.041,.012),(.052,.052,-.019),(.052,.052,-.041)]],t=.0024) | smooth() | mat("dark flexible lining",color="#242830",roughness=.58)
+fasteners = cyl(.0017,.0015,axis=x,segs=48,at=[(.062,-.017,.006),(.062,.017,.006)]) | mat("darkened steel",color="#68717A",metallic=.82,roughness=.32)
+world(color="#171D27",strength=.3)
+light("area",at=(.28,-.22,.3),look=(.03,0,0),power=8,size=.24)
+light("area",at=(.22,.3,.14),look=(.03,0,0),power=4,size=.2)
+camera((.28,-.35,.16),(.034,0,0),fov=23)
+render(size=(900,900),spp=56)

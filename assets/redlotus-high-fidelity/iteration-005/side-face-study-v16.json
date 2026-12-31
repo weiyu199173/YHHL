@@ -1,0 +1,9 @@
+{
+  "hand_digitized_approximate_side_landmarks": 11,
+  "changed_face_vertices": 2965,
+  "mean_absolute_depth_change_mm": 1.1010654819879386,
+  "max_absolute_depth_change_mm": 3.375056556174346,
+  "mean_abs_approximate_profile_residual_before_mm": 3.1128871050748157,
+  "mean_abs_approximate_profile_residual_after_mm": 1.5044740590182324,
+  "limitations": "manual side view, perspective and AI-generated views inconsistent; not a real scan, not user acceptance"
+}

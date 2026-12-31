@@ -1,0 +1,16 @@
+warning: line 11: fillet changed nothing: no such edges (rims face z), or no width
+OK [12371.33ms] parts=11
+- outer_silver_inlay: F=82 WT=ok vol=0.0000269 bbox=[-0.03172,-0.0443,0.01013]..[0.03172,-0.02094,0.1545]
+- edge_left: F=602 WT=ok vol=0.0000008163 bbox=[-0.03364,-0.03536,0.01022]..[-0.0148,-0.02078,0.1547]
+- edge_right: F=602 WT=ok vol=0.0000008163 bbox=[0.0148,-0.03536,0.01022]..[0.03364,-0.02078,0.1547]
+- channel_back: F=50 WT=ok vol=0.000002154 bbox=[-0.0065,-0.0444,0.0825]..[0.0065,-0.0416,0.1455]
+- channel_central_silver: F=42 WT=ok vol=0.0000007517 bbox=[-0.004,-0.0459,0.0865]..[0.004,-0.0441,0.1415]
+- slot_ribs: F=504 WT=ok pieces=12 vol=0.0000004104 bbox=[-0.005,-0.0471,0.08885]..[0.005,-0.0455,0.1392]
+- lower_circular_socket: F=98 WT=ok vol=0.000001077 bbox=[-0.007,-0.0435,0.038]..[0.007,-0.0365,0.052]
+- lower_socket_ring: F=4608 WT=ok g=1 vol=0.00000006085 bbox=[-0.00625,-0.04455,0.03875]..[0.00625,-0.04305,0.05125]
+- lower_socket_cap: F=66 WT=ok vol=0.00000005691 bbox=[-0.0036,-0.0452,0.0414]..[0.0036,-0.0438,0.0486]
+- rear_edge_red_marks: F=168 WT=ok pieces=4 vol=0.00000006536 bbox=[0.0198,-0.0408,0.05875]..[0.0222,-0.0357,0.1023]
+- rim_screws: F=200 WT=ok pieces=4 vol=0.00000006518 bbox=[-0.0187,-0.0414,0.0233]..[0.0187,-0.0351,0.1447]
+render 800x1000 spp=56 bounces=6 tris=15132 lights=2 threads=9 bvh=25.0ms trace=11212.2ms denoise=523.5ms
+wrote forearm-inset-v21.glb
+wrote forearm-inset-v21.png

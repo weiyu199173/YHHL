@@ -1,0 +1,29 @@
+{
+  "mounted_independent_bob_parts_and_actual_foot_faces": [
+    [
+      "R Bob shoulder lamella",
+      12
+    ],
+    [
+      "R Bob fitted actual forearm inlay",
+      11
+    ],
+    [
+      "R exact continuous toe patch faces",
+      111
+    ],
+    [
+      "L Bob shoulder lamella",
+      12
+    ],
+    [
+      "L Bob fitted actual forearm inlay",
+      11
+    ],
+    [
+      "L exact continuous toe patch faces",
+      111
+    ]
+  ],
+  "draft_not_accepted": true
+}

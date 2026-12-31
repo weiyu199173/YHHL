@@ -1,0 +1,16 @@
+OK [12171.31ms] parts=12
+- lower_carrier: F=858 WT=ok vol=0.00007701 bbox=[-0.02407,-0.06225,-0.04621]..[0.05922,0.06225,0.0438]
+- lower_edge: F=4082 WT=ok vol=0.000002658 bbox=[-0.02317,-0.058,-0.04798]..[0.05698,0.058,-0.03417]
+- upper_scarlet_shell: F=718 WT=ok vol=0.00003053 bbox=[-0.001089,-0.06234,-0.01618]..[0.06332,0.06234,0.04835]
+- upper_silver_rim_front: F=386 WT=ok vol=0.000001101 bbox=[-0.003332,-0.06361,-0.009937]..[0.001813,-0.02728,0.04924]
+- upper_silver_rim_back: F=386 WT=ok vol=0.000001101 bbox=[-0.003332,0.02728,-0.009937]..[0.001813,0.06361,0.04924]
+- upper_silver_lower_rim: F=3410 WT=ok vol=0.000002591 bbox=[-0.001284,-0.06309,-0.01809]..[0.06409,0.06309,-0.007805]
+- upper_inlaid_dark_patch: F=50 WT=ok vol=0.000001079 bbox=[0.04664,-0.0125,0.02085]..[0.05936,0.0125,0.02915]
+- upper_inlaid_silver: F=38 WT=ok vol=0.0000002499 bbox=[0.05151,-0.0095,0.02381]..[0.06049,0.0095,0.02919]
+- lower_secondary_red: F=406 WT=ok vol=0.00001742 bbox=[-0.01022,-0.0675,-0.04634]..[0.06548,0.0675,-0.01515]
+- secondary_silver_edge: F=2414 WT=ok vol=0.000001532 bbox=[-0.009779,-0.06355,-0.04755]..[0.06254,0.06355,-0.03983]
+- lining: F=70 WT=ok vol=0.00003121 bbox=[-0.01791,-0.05268,-0.041]..[0.0532,0.05268,0.0347]
+- fasteners: F=100 WT=ok pieces=2 vol=0.00000002716 bbox=[0.06125,-0.0187,0.0043]..[0.06275,0.0187,0.0077]
+render 900x900 spp=56 bounces=6 tris=26100 lights=2 threads=9 bvh=69.8ms trace=11040.1ms denoise=566.6ms
+wrote shoulder-lamella-v22.glb
+wrote shoulder-lamella-v22.png
