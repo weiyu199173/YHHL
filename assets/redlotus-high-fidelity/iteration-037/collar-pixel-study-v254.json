@@ -1,0 +1,27 @@
+{
+  "top_ring": {
+    "MAE_RGB": 19.24527344245654,
+    "pixels_changed_over_16": 1503,
+    "pixels": 5254
+  },
+  "middle_ring": {
+    "MAE_RGB": 18.10716693635383,
+    "pixels_changed_over_16": 2479,
+    "pixels": 9888
+  },
+  "bottom_ring": {
+    "MAE_RGB": 20.663291139240506,
+    "pixels_changed_over_16": 1628,
+    "pixels": 5530
+  },
+  "left_pod_unchanged": {
+    "MAE_RGB": 0.1340721474612688,
+    "pixels_changed_over_16": 121,
+    "pixels": 44215
+  },
+  "right_pod_unchanged": {
+    "MAE_RGB": 0.12431461523917564,
+    "pixels_changed_over_16": 118,
+    "pixels": 52890
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "source": "V252",
+  "candidate": "V253",
+  "old_suit_material_archived": "Synthetic red and black flexible suit",
+  "new_material": "V253 deep cherry technical polymer and matte textile",
+  "native_suit_vertices": 9090,
+  "native_red_color_range": [
+    0.015715494751930237,
+    0.019999999552965164,
+    0.38999998569488525
+  ],
+  "red_polymer_mask_positive_vertices": 2362,
+  "red_polymer_mask_full_vertices": 1554,
+  "blackish_vertices": 6728,
+  "actual_material_nodes": 26,
+  "native_texture_color_attribute_unchanged": true,
+  "actual_mapped_base_multiplier": [
+    0.8,
+    0.76,
+    0.73
+  ],
+  "red_polymer_roughness_center": 0.32,
+  "black_textile_roughness_center": 0.565,
+  "coating_weight_range": [
+    0.045,
+    0.33
+  ],
+  "coating_roughness_range": [
+    0.245,
+    0.46
+  ],
+  "combined_metric_relief_distance_m": 0.00016,
+  "geometry_unchanged": true,
+  "scope": "authored physical shader response, not measured material sample or final atlas"
+}

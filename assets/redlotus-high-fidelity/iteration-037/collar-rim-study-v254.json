@@ -1,0 +1,101 @@
+{
+  "0": {
+    "actual_original_name": "V82 collar decorative outside bright ring 0",
+    "original_bounds_m": [
+      [
+        -0.0064500002190470695,
+        -0.06244993209838867,
+        0.02600499987602234
+      ],
+      [
+        0.0064500002190470695,
+        -0.06054992973804474,
+        0.03890500217676163
+      ]
+    ],
+    "original_center_xz_m": [
+      0.0,
+      0.03245500102639198
+    ],
+    "actual_new_outer_radius_m": 0.006450000684708357,
+    "actual_new_inner_radius_m": 0.004549998234408666,
+    "actual_new_front_y_m": -0.06349993209838867,
+    "actual_new_rear_y_m": -0.06042992973804474,
+    "front_extension_beyond_original_m": 0.0010499999999999954,
+    "actual_recess_depth_m": 0.00023,
+    "new_independent_objects": [
+      "V254 collar bezel 0 machined recessed annulus",
+      "V254 collar bezel 0 independent enamel inlay",
+      "V254 collar bezel 0 independent fine inner trim"
+    ],
+    "actual_new_vertices": 1824,
+    "actual_new_polygons": 1824,
+    "old_archived_not_deleted": true
+  },
+  "1": {
+    "actual_original_name": "V82 collar decorative outside bright ring 1",
+    "original_bounds_m": [
+      [
+        -0.00865000020712614,
+        -0.06244999170303345,
+        -0.007376695983111858
+      ],
+      [
+        0.00865000020712614,
+        -0.060549989342689514,
+        0.009923304431140423
+      ]
+    ],
+    "original_center_xz_m": [
+      0.0,
+      0.0012733042240142822
+    ],
+    "actual_new_outer_radius_m": 0.00865000020712614,
+    "actual_new_inner_radius_m": 0.006228000149130821,
+    "actual_new_front_y_m": -0.06349999170303344,
+    "actual_new_rear_y_m": -0.06042998934268951,
+    "front_extension_beyond_original_m": 0.0010499999999999954,
+    "actual_recess_depth_m": 0.00023,
+    "new_independent_objects": [
+      "V254 collar bezel 1 machined recessed annulus",
+      "V254 collar bezel 1 independent enamel inlay",
+      "V254 collar bezel 1 independent fine inner trim"
+    ],
+    "actual_new_vertices": 1824,
+    "actual_new_polygons": 1824,
+    "old_archived_not_deleted": true
+  },
+  "2": {
+    "actual_original_name": "V82 collar decorative outside bright ring 2",
+    "original_bounds_m": [
+      [
+        -0.006950000301003456,
+        -0.06244993209838867,
+        -0.03685149550437927
+      ],
+      [
+        0.006950000301003456,
+        -0.06054992973804474,
+        -0.02295149676501751
+      ]
+    ],
+    "original_center_xz_m": [
+      0.0,
+      -0.02990149613469839
+    ],
+    "actual_new_outer_radius_m": 0.006949999835342169,
+    "actual_new_inner_radius_m": 0.0050039998814463615,
+    "actual_new_front_y_m": -0.06349993209838867,
+    "actual_new_rear_y_m": -0.06042992973804474,
+    "front_extension_beyond_original_m": 0.0010499999999999954,
+    "actual_recess_depth_m": 0.00023,
+    "new_independent_objects": [
+      "V254 collar bezel 2 machined recessed annulus",
+      "V254 collar bezel 2 independent enamel inlay",
+      "V254 collar bezel 2 independent fine inner trim"
+    ],
+    "actual_new_vertices": 1824,
+    "actual_new_polygons": 1824,
+    "old_archived_not_deleted": true
+  }
+}

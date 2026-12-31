@@ -1,0 +1,137 @@
+{
+  "source": "253",
+  "actual_lens_mm": 123,
+  "samples": 16,
+  "resolution": [
+    900,
+    680
+  ],
+  "lights": [
+    {
+      "name": "V30 key broad cinematic softbox",
+      "pos": [
+        -0.42,
+        -0.72,
+        0.31
+      ],
+      "target": [
+        0,
+        -0.03,
+        -0.018
+      ],
+      "power": 26,
+      "size": 0.4,
+      "color": [
+        1,
+        0.94,
+        0.88
+      ]
+    },
+    {
+      "name": "V30 cyan-gray fill",
+      "pos": [
+        0.46,
+        -0.68,
+        0.15
+      ],
+      "target": [
+        0,
+        -0.03,
+        -0.018
+      ],
+      "power": 14,
+      "size": 0.42,
+      "color": [
+        0.91,
+        0.96,
+        1
+      ]
+    },
+    {
+      "name": "V30 warm edge upper rear",
+      "pos": [
+        0.42,
+        0.45,
+        0.24
+      ],
+      "target": [
+        0,
+        -0.03,
+        -0.018
+      ],
+      "power": 9,
+      "size": 0.35,
+      "color": [
+        1,
+        0.65,
+        0.55
+      ]
+    },
+    {
+      "name": "V30 cool strip reflected silver",
+      "pos": [
+        -0.5,
+        0.4,
+        0.13
+      ],
+      "target": [
+        0,
+        -0.03,
+        -0.018
+      ],
+      "power": 8,
+      "size": 0.45,
+      "color": [
+        0.76,
+        0.87,
+        1
+      ]
+    },
+    {
+      "name": "V30 low level soft front bounce",
+      "pos": [
+        0,
+        -0.62,
+        -0.38
+      ],
+      "target": [
+        0,
+        -0.03,
+        -0.018
+      ],
+      "power": 4,
+      "size": 0.4,
+      "color": [
+        1,
+        0.94,
+        0.9
+      ]
+    },
+    {
+      "name": "V30 rear neutral costume fill",
+      "pos": [
+        0.55,
+        0.55,
+        -0.06
+      ],
+      "target": [
+        0,
+        -0.03,
+        -0.018
+      ],
+      "power": 7,
+      "size": 0.5,
+      "color": [
+        0.88,
+        0.94,
+        1
+      ]
+    }
+  ],
+  "target": [
+    0,
+    -0.03,
+    -0.018
+  ],
+  "disposable_render": true
+}

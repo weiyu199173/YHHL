@@ -1,0 +1,160 @@
+{
+  "V252": {
+    "left_chest_red": {
+      "mean_rgb": [
+        217.218809797168,
+        99.05654420206659,
+        103.7509567546881
+      ],
+      "mean_luma": 124.51677845388443,
+      "bright_luma_gt_225_pixels": 71,
+      "dark_luma_lt_65_pixels": 1341,
+      "MAE_vs_V252": 0.0
+    },
+    "right_chest_red": {
+      "mean_rgb": [
+        211.27125379065146,
+        112.64529959217819,
+        115.57534246575342
+      ],
+      "mean_luma": 133.8247265502457,
+      "bright_luma_gt_225_pixels": 458,
+      "dark_luma_lt_65_pixels": 717,
+      "MAE_vs_V252": 0.0
+    },
+    "left_sleeve_red": {
+      "mean_rgb": [
+        72.16260904848853,
+        42.924832623250154,
+        46.51349158044228
+      ],
+      "mean_luma": 49.3998850679651,
+      "bright_luma_gt_225_pixels": 117,
+      "dark_luma_lt_65_pixels": 6004,
+      "MAE_vs_V252": 0.0
+    },
+    "right_sleeve_red": {
+      "mean_rgb": [
+        137.59558823529412,
+        87.89992522432702,
+        92.9464107676969
+      ],
+      "mean_luma": 98.82957943668993,
+      "bright_luma_gt_225_pixels": 85,
+      "dark_luma_lt_65_pixels": 2151,
+      "MAE_vs_V252": 0.0
+    },
+    "left_harness_mixed": {
+      "mean_rgb": [
+        75.51516483516484,
+        70.04615384615384,
+        73.52615384615385
+      ],
+      "mean_luma": 71.46012158241757,
+      "bright_luma_gt_225_pixels": 29,
+      "dark_luma_lt_65_pixels": 1230,
+      "MAE_vs_V252": 0.0
+    },
+    "right_harness_mixed": {
+      "mean_rgb": [
+        128.84877049180326,
+        71.09918032786885,
+        81.03688524590164
+      ],
+      "mean_luma": 84.09424549180326,
+      "bright_luma_gt_225_pixels": 71,
+      "dark_luma_lt_65_pixels": 1260,
+      "MAE_vs_V252": 0.0
+    },
+    "collar_central": {
+      "mean_rgb": [
+        72.4073550212164,
+        81.80137401495251,
+        88.4417053950293
+      ],
+      "mean_luma": 80.28363750252575,
+      "bright_luma_gt_225_pixels": 114,
+      "dark_luma_lt_65_pixels": 2460,
+      "MAE_vs_V252": 0.0
+    }
+  },
+  "V253": {
+    "left_chest_red": {
+      "mean_rgb": [
+        217.2187141216992,
+        99.05654420206659,
+        103.7510524301569
+      ],
+      "mean_luma": 124.51676502104861,
+      "bright_luma_gt_225_pixels": 71,
+      "dark_luma_lt_65_pixels": 1341,
+      "MAE_vs_V252": 0.00031891822936599057
+    },
+    "right_chest_red": {
+      "mean_rgb": [
+        211.27135836034716,
+        112.645717870961,
+        115.57565617484053
+      ],
+      "mean_luma": 133.8250705845446,
+      "bright_luma_gt_225_pixels": 458,
+      "dark_luma_lt_65_pixels": 717,
+      "MAE_vs_V252": 0.00027885252187249466
+    },
+    "left_sleeve_red": {
+      "mean_rgb": [
+        72.16260904848853,
+        42.925035504159055,
+        46.513897342260094
+      ],
+      "mean_luma": 49.400059464394396,
+      "bright_luma_gt_225_pixels": 117,
+      "dark_luma_lt_65_pixels": 6004,
+      "MAE_vs_V252": 0.0004057618178129438
+    },
+    "right_sleeve_red": {
+      "mean_rgb": [
+        137.59533898305085,
+        87.90017447657029,
+        92.94653539381855
+      ],
+      "mean_luma": 98.82971370887338,
+      "bright_luma_gt_225_pixels": 85,
+      "dark_luma_lt_65_pixels": 2151,
+      "MAE_vs_V252": 0.000290794283815221
+    },
+    "left_harness_mixed": {
+      "mean_rgb": [
+        75.5156043956044,
+        70.0465934065934,
+        73.52703296703297
+      ],
+      "mean_luma": 71.46059287912087,
+      "bright_luma_gt_225_pixels": 29,
+      "dark_luma_lt_65_pixels": 1230,
+      "MAE_vs_V252": 0.0005860805860805861
+    },
+    "right_harness_mixed": {
+      "mean_rgb": [
+        128.84795081967212,
+        71.09877049180328,
+        81.03647540983607
+      ],
+      "mean_luma": 84.09374852459017,
+      "bright_luma_gt_225_pixels": 71,
+      "dark_luma_lt_65_pixels": 1260,
+      "MAE_vs_V252": 0.000546448087431694
+    },
+    "collar_central": {
+      "mean_rgb": [
+        72.62416649828248,
+        82.01576075974944,
+        88.65386946857952
+      ],
+      "mean_luma": 80.49837926853908,
+      "bright_luma_gt_225_pixels": 114,
+      "dark_luma_lt_65_pixels": 2447,
+      "MAE_vs_V252": 0.22401832019936688
+    }
+  }
+}

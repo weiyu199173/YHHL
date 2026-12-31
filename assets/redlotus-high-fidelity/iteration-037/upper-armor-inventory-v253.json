@@ -1,0 +1,4730 @@
+[
+  {
+    "name": "R independent round earcup | base_pad",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.058886006474494934,
+        -0.06776302307844162,
+        0.10906819999217987
+      ],
+      [
+        0.07644201070070267,
+        0.03376302123069763,
+        0.22293178737163544
+      ]
+    ],
+    "materials": [
+      "black leather"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 640,
+    "polys": 636
+  },
+  {
+    "name": "R independent round earcup | pad_seam",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.058646608144044876,
+        -0.06705234944820404,
+        0.10986524820327759
+      ],
+      [
+        0.06072140857577324,
+        0.033052343875169754,
+        0.22213473916053772
+      ]
+    ],
+    "materials": [
+      "black fabric"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 12800,
+    "polys": 25600
+  },
+  {
+    "name": "R independent round earcup | case",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.06965900957584381,
+        -0.0683147981762886,
+        0.10853612422943115
+      ],
+      [
+        0.1087610125541687,
+        0.03431479632854462,
+        0.22346386313438416
+      ]
+    ],
+    "materials": [
+      "black metal"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 640,
+    "polys": 636
+  },
+  {
+    "name": "R independent round earcup | case_outer_trim",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.10700540244579315,
+        -0.06751804053783417,
+        0.11054842174053192
+      ],
+      [
+        0.10971860587596893,
+        0.03351803496479988,
+        0.2214515656232834
+      ]
+    ],
+    "materials": [
+      "steel"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 8192,
+    "polys": 16384
+  },
+  {
+    "name": "R independent round earcup | silver_crescent",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.07364063709974289,
+        -0.07037290930747986,
+        0.11210320889949799
+      ],
+      [
+        0.10876937955617905,
+        -0.03711017221212387,
+        0.21989677846431732
+      ]
+    ],
+    "materials": [
+      "V141 brighter satin visible side R V27 satin earcup curved silv"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 2270,
+    "polys": 3896
+  },
+  {
+    "name": "R independent round earcup | silver_crescent_edge",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.10740441083908081,
+        -0.0675864964723587,
+        0.11488927900791168
+      ],
+      [
+        0.10931961238384247,
+        -0.03717203438282013,
+        0.21711070835590363
+      ]
+    ],
+    "materials": [
+      "steel.001"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 1572,
+    "polys": 3092
+  },
+  {
+    "name": "R independent round earcup | front_status_bezel",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.0856190100312233,
+        -0.06803891062736511,
+        0.18249425292015076
+      ],
+      [
+        0.09599301218986511,
+        -0.06528005003929138,
+        0.19632814824581146
+      ]
+    ],
+    "materials": [
+      "red enamel"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 256,
+    "polys": 252
+  },
+  {
+    "name": "R independent round earcup | front_status_glass",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.08721500635147095,
+        -0.07005839794874191,
+        0.18462254106998444
+      ],
+      [
+        0.09439700841903687,
+        -0.06767474114894867,
+        0.19419986009597778
+      ]
+    ],
+    "materials": [
+      "glass"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 1986,
+    "polys": 3968
+  },
+  {
+    "name": "R independent round earcup | front_service_led",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.0871352106332779,
+        -0.06544558703899384,
+        0.13130883872509003
+      ],
+      [
+        0.09128481149673462,
+        -0.06345920264720917,
+        0.13684239983558655
+      ]
+    ],
+    "materials": [
+      "red indicator"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 192,
+    "polys": 188
+  },
+  {
+    "name": "R independent round earcup | front_fasteners",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.09455660730600357,
+        -0.057555243372917175,
+        0.20398999750614166
+      ],
+      [
+        0.09822741150856018,
+        -0.055899929255247116,
+        0.2088850736618042
+      ]
+    ],
+    "materials": [
+      "brushed steel"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 128,
+    "polys": 124
+  },
+  {
+    "name": "R independent round earcup | front_vent_inset",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.08322501182556152,
+        -0.06985975801944733,
+        0.15163402259349823
+      ],
+      [
+        0.08721500635147095,
+        -0.06787338107824326,
+        0.1697245091199875
+      ]
+    ],
+    "materials": [
+      "black rubber"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 72,
+    "polys": 108
+  },
+  {
+    "name": "R independent round earcup | front_vent_slits",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.08362400531768799,
+        -0.07052189111709595,
+        0.15472005307674408
+      ],
+      [
+        0.08681600540876389,
+        -0.06941834092140198,
+        0.16983091831207275
+      ]
+    ],
+    "materials": [
+      "steel.002"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 144,
+    "polys": 72
+  },
+  {
+    "name": "R independent round earcup | inner_gasket",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.11115500330924988,
+        -0.03776806220412254,
+        0.12810757756233215
+      ],
+      [
+        0.1183370053768158,
+        0.037368062883615494,
+        0.20389240980148315
+      ]
+    ],
+    "materials": [
+      "rubber"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 512,
+    "polys": 508
+  },
+  {
+    "name": "R independent round earcup | disc_housing",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.11554400622844696,
+        -0.03776806220412254,
+        0.12810757756233215
+      ],
+      [
+        0.13708999752998352,
+        0.037368062883615494,
+        0.20389240980148315
+      ]
+    ],
+    "materials": [
+      "black metal.001"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 1026,
+    "polys": 1792
+  },
+  {
+    "name": "R independent round earcup | arc_segments",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.13210250437259674,
+        -0.022107921540737152,
+        0.18405210971832275
+      ],
+      [
+        0.13409750163555145,
+        0.027162030339241028,
+        0.19970542192459106
+      ]
+    ],
+    "materials": [
+      "red enamel.001"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 804,
+    "polys": 1556
+  },
+  {
+    "name": "R independent round earcup | arc_bottom",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.13210250437259674,
+        -0.02722303569316864,
+        0.13229326903820038
+      ],
+      [
+        0.13409750163555145,
+        0.02341485023498535,
+        0.14750002324581146
+      ]
+    ],
+    "materials": [
+      "red enamel.001"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 828,
+    "polys": 1604
+  },
+  {
+    "name": "R independent round earcup | metal_bezel",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.13421720266342163,
+        -0.026934482157230377,
+        0.1390346884727478
+      ],
+      [
+        0.13836680352687836,
+        0.02653447911143303,
+        0.1929652988910675
+      ]
+    ],
+    "materials": [
+      "brushed steel.001"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 8192,
+    "polys": 16384
+  },
+  {
+    "name": "R independent round earcup | inner_disc",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.1362920105457306,
+        -0.022915571928024292,
+        0.14308829605579376
+      ],
+      [
+        0.14108000695705414,
+        0.022515572607517242,
+        0.18891169130802155
+      ]
+    ],
+    "materials": [
+      "black metal.002"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 512,
+    "polys": 508
+  },
+  {
+    "name": "R independent round earcup | inner_ring",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.1404017060995102,
+        -0.020163491368293762,
+        0.14586414396762848
+      ],
+      [
+        0.14175830781459808,
+        0.019763492047786713,
+        0.18613584339618683
+      ]
+    ],
+    "materials": [
+      "steel.003"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 8192,
+    "polys": 16384
+  },
+  {
+    "name": "R independent round earcup | central_cap",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.14028200507164001,
+        -0.016799841076135635,
+        0.14925682544708252
+      ],
+      [
+        0.14906001091003418,
+        0.016399838030338287,
+        0.1827431619167328
+      ]
+    ],
+    "materials": [
+      "brushed black steel"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 898,
+    "polys": 1280
+  },
+  {
+    "name": "R independent round earcup | center_recess",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.14866101741790771,
+        -0.00981043465435505,
+        0.15630657970905304
+      ],
+      [
+        0.1510550081729889,
+        0.00941043347120285,
+        0.17569340765476227
+      ]
+    ],
+    "materials": [
+      "dark glass"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 384,
+    "polys": 380
+  },
+  {
+    "name": "R independent round earcup | center_trim",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.14961859583854675,
+        -0.011383051052689552,
+        0.15472039580345154
+      ],
+      [
+        0.15089541673660278,
+        0.010983049869537354,
+        0.17727959156036377
+      ]
+    ],
+    "materials": [
+      "brushed aluminum.001"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 4608,
+    "polys": 9216
+  },
+  {
+    "name": "R independent round earcup | status_socket",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.11035700887441635,
+        -0.05783113092184067,
+        0.18515461683273315
+      ],
+      [
+        0.11275100708007812,
+        -0.04238151013851166,
+        0.2000526487827301
+      ]
+    ],
+    "materials": [
+      "black rubber.001"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 256,
+    "polys": 252
+  },
+  {
+    "name": "R independent round earcup | status_ring",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.11219240725040436,
+        -0.05783113092184067,
+        0.18515461683273315
+      ],
+      [
+        0.11410760879516602,
+        -0.04238151013851166,
+        0.2000526487827301
+      ]
+    ],
+    "materials": [
+      "red enamel.002"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 2048,
+    "polys": 4096
+  },
+  {
+    "name": "R independent round earcup | status_lens",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.11247649788856506,
+        -0.05540333315730095,
+        0.18749573826789856
+      ],
+      [
+        0.11462152004241943,
+        -0.044809311628341675,
+        0.1977115273475647
+      ]
+    ],
+    "materials": [
+      "glass.001"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 1106,
+    "polys": 2208
+  },
+  {
+    "name": "R independent round earcup | status_lower",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.10995800793170929,
+        -0.053968727588653564,
+        0.12396623194217682
+      ],
+      [
+        0.11155401170253754,
+        -0.04624391719698906,
+        0.1314152628183365
+      ]
+    ],
+    "materials": [
+      "red LED"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 256,
+    "polys": 252
+  },
+  {
+    "name": "R independent round earcup | vent_recess",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.10955901443958282,
+        0.01665809005498886,
+        0.14950573444366455
+      ],
+      [
+        0.111953005194664,
+        0.024382900446653366,
+        0.17398108541965485
+      ]
+    ],
+    "materials": [
+      "black rubber.002"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 72,
+    "polys": 108
+  },
+  {
+    "name": "R independent round earcup | vent_fins",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.1117934063076973,
+        0.017209861427545547,
+        0.15163402259349823
+      ],
+      [
+        0.11291060596704483,
+        0.02383112907409668,
+        0.1729169338941574
+      ]
+    ],
+    "materials": [
+      "steel.004"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 192,
+    "polys": 96
+  },
+  {
+    "name": "R independent round earcup | mount_housing",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.0788080021739006,
+        -0.03248000144958496,
+        0.22690336406230927
+      ],
+      [
+        0.10120800137519836,
+        -0.0015199994668364525,
+        0.23683936893939972
+      ]
+    ],
+    "materials": [
+      "brushed steel.002"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 144,
+    "polys": 204
+  },
+  {
+    "name": "R independent round earcup | mount_plate",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.0806560069322586,
+        -0.02996000088751316,
+        0.23736926913261414
+      ],
+      [
+        0.1009560078382492,
+        -0.004040000960230827,
+        0.2406812608242035
+      ]
+    ],
+    "materials": [
+      "aluminum"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 120,
+    "polys": 156
+  },
+  {
+    "name": "R independent round earcup | mount_pin",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.08580800145864487,
+        -0.030320003628730774,
+        0.2403169572353363
+      ],
+      [
+        0.0942080020904541,
+        -0.0036800019443035126,
+        0.25025296211242676
+      ]
+    ],
+    "materials": [
+      "steel.005"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 256,
+    "polys": 252
+  },
+  {
+    "name": "R independent round earcup | mount_bolts",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.08706800639629364,
+        -0.03248000144958496,
+        0.24180735647678375
+      ],
+      [
+        0.09294800460338593,
+        -0.0015199994668364525,
+        0.2487625628709793
+      ]
+    ],
+    "materials": [
+      "brushed steel.003"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 256,
+    "polys": 248
+  },
+  {
+    "name": "L independent round earcup | base_pad",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.07644201070070267,
+        -0.06776302307844162,
+        0.10906819999217987
+      ],
+      [
+        -0.058886006474494934,
+        0.03376302123069763,
+        0.22293178737163544
+      ]
+    ],
+    "materials": [
+      "black leather.002"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 640,
+    "polys": 636
+  },
+  {
+    "name": "L independent round earcup | pad_seam",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.06072140857577324,
+        -0.06705234944820404,
+        0.10986524820327759
+      ],
+      [
+        -0.058646608144044876,
+        0.033052343875169754,
+        0.22213473916053772
+      ]
+    ],
+    "materials": [
+      "black fabric.001"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 12800,
+    "polys": 25600
+  },
+  {
+    "name": "L independent round earcup | case",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.1087610125541687,
+        -0.0683147981762886,
+        0.10853612422943115
+      ],
+      [
+        -0.06965900957584381,
+        0.03431479632854462,
+        0.22346386313438416
+      ]
+    ],
+    "materials": [
+      "black metal.008"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 640,
+    "polys": 636
+  },
+  {
+    "name": "L independent round earcup | case_outer_trim",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.10971860587596893,
+        -0.06751804053783417,
+        0.11054842174053192
+      ],
+      [
+        -0.10700540244579315,
+        0.03351803496479988,
+        0.2214515656232834
+      ]
+    ],
+    "materials": [
+      "steel.013"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 8192,
+    "polys": 16384
+  },
+  {
+    "name": "L independent round earcup | silver_crescent",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.10876937955617905,
+        -0.07037290930747986,
+        0.11210320889949799
+      ],
+      [
+        -0.07364063709974289,
+        -0.03711017221212387,
+        0.21989677846431732
+      ]
+    ],
+    "materials": [
+      "V141 brighter satin visible side L V27 satin earcup curved silv"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 2270,
+    "polys": 3896
+  },
+  {
+    "name": "L independent round earcup | silver_crescent_edge",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.10931961238384247,
+        -0.0675864964723587,
+        0.11488927900791168
+      ],
+      [
+        -0.10740441083908081,
+        -0.03717203438282013,
+        0.21711070835590363
+      ]
+    ],
+    "materials": [
+      "steel.014"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 1572,
+    "polys": 3092
+  },
+  {
+    "name": "L independent round earcup | front_status_bezel",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.09599301218986511,
+        -0.06803891062736511,
+        0.18249425292015076
+      ],
+      [
+        -0.0856190100312233,
+        -0.06528005003929138,
+        0.19632814824581146
+      ]
+    ],
+    "materials": [
+      "red enamel.004"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 256,
+    "polys": 252
+  },
+  {
+    "name": "L independent round earcup | front_status_glass",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.09439700841903687,
+        -0.07005839794874191,
+        0.18462254106998444
+      ],
+      [
+        -0.08721500635147095,
+        -0.06767474114894867,
+        0.19419986009597778
+      ]
+    ],
+    "materials": [
+      "glass.002"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 1986,
+    "polys": 3968
+  },
+  {
+    "name": "L independent round earcup | front_service_led",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.09128481149673462,
+        -0.06544558703899384,
+        0.13130883872509003
+      ],
+      [
+        -0.0871352106332779,
+        -0.06345920264720917,
+        0.13684239983558655
+      ]
+    ],
+    "materials": [
+      "red indicator.002"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 192,
+    "polys": 188
+  },
+  {
+    "name": "L independent round earcup | front_fasteners",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.09822741150856018,
+        -0.057555243372917175,
+        0.20398999750614166
+      ],
+      [
+        -0.09455660730600357,
+        -0.055899929255247116,
+        0.2088850736618042
+      ]
+    ],
+    "materials": [
+      "brushed steel.007"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 128,
+    "polys": 124
+  },
+  {
+    "name": "L independent round earcup | front_vent_inset",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.08721500635147095,
+        -0.06985975801944733,
+        0.15163402259349823
+      ],
+      [
+        -0.08322501182556152,
+        -0.06787338107824326,
+        0.1697245091199875
+      ]
+    ],
+    "materials": [
+      "black rubber.006"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 72,
+    "polys": 108
+  },
+  {
+    "name": "L independent round earcup | front_vent_slits",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.08681600540876389,
+        -0.07052189111709595,
+        0.15472005307674408
+      ],
+      [
+        -0.08362400531768799,
+        -0.06941834092140198,
+        0.16983091831207275
+      ]
+    ],
+    "materials": [
+      "steel.015"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 144,
+    "polys": 72
+  },
+  {
+    "name": "L independent round earcup | inner_gasket",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.1183370053768158,
+        -0.03776806220412254,
+        0.12810757756233215
+      ],
+      [
+        -0.11115500330924988,
+        0.037368062883615494,
+        0.20389240980148315
+      ]
+    ],
+    "materials": [
+      "rubber.001"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 512,
+    "polys": 508
+  },
+  {
+    "name": "L independent round earcup | disc_housing",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.13708999752998352,
+        -0.03776806220412254,
+        0.12810757756233215
+      ],
+      [
+        -0.11554400622844696,
+        0.037368062883615494,
+        0.20389240980148315
+      ]
+    ],
+    "materials": [
+      "black metal.009"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 1026,
+    "polys": 1792
+  },
+  {
+    "name": "L independent round earcup | arc_segments",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.13409750163555145,
+        -0.022107921540737152,
+        0.18405210971832275
+      ],
+      [
+        -0.13210250437259674,
+        0.027162030339241028,
+        0.19970542192459106
+      ]
+    ],
+    "materials": [
+      "red enamel.005"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 804,
+    "polys": 1556
+  },
+  {
+    "name": "L independent round earcup | arc_bottom",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.13409750163555145,
+        -0.02722303569316864,
+        0.13229326903820038
+      ],
+      [
+        -0.13210250437259674,
+        0.02341485023498535,
+        0.14750002324581146
+      ]
+    ],
+    "materials": [
+      "red enamel.005"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 828,
+    "polys": 1604
+  },
+  {
+    "name": "L independent round earcup | metal_bezel",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.13836680352687836,
+        -0.026934482157230377,
+        0.1390346884727478
+      ],
+      [
+        -0.13421720266342163,
+        0.02653447911143303,
+        0.1929652988910675
+      ]
+    ],
+    "materials": [
+      "brushed steel.008"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 8192,
+    "polys": 16384
+  },
+  {
+    "name": "L independent round earcup | inner_disc",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.14108000695705414,
+        -0.022915571928024292,
+        0.14308829605579376
+      ],
+      [
+        -0.1362920105457306,
+        0.022515572607517242,
+        0.18891169130802155
+      ]
+    ],
+    "materials": [
+      "black metal.010"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 512,
+    "polys": 508
+  },
+  {
+    "name": "L independent round earcup | inner_ring",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.14175830781459808,
+        -0.020163491368293762,
+        0.14586414396762848
+      ],
+      [
+        -0.1404017060995102,
+        0.019763492047786713,
+        0.18613584339618683
+      ]
+    ],
+    "materials": [
+      "steel.016"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 8192,
+    "polys": 16384
+  },
+  {
+    "name": "L independent round earcup | central_cap",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.14906001091003418,
+        -0.016799841076135635,
+        0.14925682544708252
+      ],
+      [
+        -0.14028200507164001,
+        0.016399838030338287,
+        0.1827431619167328
+      ]
+    ],
+    "materials": [
+      "brushed black steel.001"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 898,
+    "polys": 1280
+  },
+  {
+    "name": "L independent round earcup | center_recess",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.1510550081729889,
+        -0.00981043465435505,
+        0.15630657970905304
+      ],
+      [
+        -0.14866101741790771,
+        0.00941043347120285,
+        0.17569340765476227
+      ]
+    ],
+    "materials": [
+      "dark glass.005"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 384,
+    "polys": 380
+  },
+  {
+    "name": "L independent round earcup | center_trim",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.15089541673660278,
+        -0.011383051052689552,
+        0.15472039580345154
+      ],
+      [
+        -0.14961859583854675,
+        0.010983049869537354,
+        0.17727959156036377
+      ]
+    ],
+    "materials": [
+      "brushed aluminum.007"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 4608,
+    "polys": 9216
+  },
+  {
+    "name": "L independent round earcup | status_socket",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.11275100708007812,
+        -0.05783113092184067,
+        0.18515461683273315
+      ],
+      [
+        -0.11035700887441635,
+        -0.04238151013851166,
+        0.2000526487827301
+      ]
+    ],
+    "materials": [
+      "black rubber.007"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 256,
+    "polys": 252
+  },
+  {
+    "name": "L independent round earcup | status_ring",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.11410760879516602,
+        -0.05783113092184067,
+        0.18515461683273315
+      ],
+      [
+        -0.11219240725040436,
+        -0.04238151013851166,
+        0.2000526487827301
+      ]
+    ],
+    "materials": [
+      "red enamel.006"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 2048,
+    "polys": 4096
+  },
+  {
+    "name": "L independent round earcup | status_lens",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.11462152004241943,
+        -0.05540333315730095,
+        0.18749573826789856
+      ],
+      [
+        -0.11247649788856506,
+        -0.044809311628341675,
+        0.1977115273475647
+      ]
+    ],
+    "materials": [
+      "glass.003"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 1106,
+    "polys": 2208
+  },
+  {
+    "name": "L independent round earcup | status_lower",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.11155401170253754,
+        -0.053968727588653564,
+        0.12396623194217682
+      ],
+      [
+        -0.10995800793170929,
+        -0.04624391719698906,
+        0.1314152628183365
+      ]
+    ],
+    "materials": [
+      "red LED.001"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 256,
+    "polys": 252
+  },
+  {
+    "name": "L independent round earcup | vent_recess",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.111953005194664,
+        0.01665809005498886,
+        0.14950573444366455
+      ],
+      [
+        -0.10955901443958282,
+        0.024382900446653366,
+        0.17398108541965485
+      ]
+    ],
+    "materials": [
+      "black rubber.008"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 72,
+    "polys": 108
+  },
+  {
+    "name": "L independent round earcup | vent_fins",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.11291060596704483,
+        0.017209861427545547,
+        0.15163402259349823
+      ],
+      [
+        -0.1117934063076973,
+        0.02383112907409668,
+        0.1729169338941574
+      ]
+    ],
+    "materials": [
+      "steel.017"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 192,
+    "polys": 96
+  },
+  {
+    "name": "L independent round earcup | mount_housing",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.10120800137519836,
+        -0.03248000144958496,
+        0.22690336406230927
+      ],
+      [
+        -0.0788080021739006,
+        -0.0015199994668364525,
+        0.23683936893939972
+      ]
+    ],
+    "materials": [
+      "brushed steel.009"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 144,
+    "polys": 204
+  },
+  {
+    "name": "L independent round earcup | mount_plate",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.1009560078382492,
+        -0.02996000088751316,
+        0.23736926913261414
+      ],
+      [
+        -0.0806560069322586,
+        -0.004040000960230827,
+        0.2406812608242035
+      ]
+    ],
+    "materials": [
+      "aluminum.001"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 120,
+    "polys": 156
+  },
+  {
+    "name": "L independent round earcup | mount_pin",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.0942080020904541,
+        -0.030320003628730774,
+        0.2403169572353363
+      ],
+      [
+        -0.08580800145864487,
+        -0.0036800019443035126,
+        0.25025296211242676
+      ]
+    ],
+    "materials": [
+      "steel.018"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 256,
+    "polys": 252
+  },
+  {
+    "name": "L independent round earcup | mount_bolts",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.09294800460338593,
+        -0.03248000144958496,
+        0.24180735647678375
+      ],
+      [
+        -0.08706800639629364,
+        -0.0015199994668364525,
+        0.2487625628709793
+      ]
+    ],
+    "materials": [
+      "brushed steel.010"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 256,
+    "polys": 248
+  },
+  {
+    "name": "R independent round earcup | rear matching silver_crescent",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.07364063709974289,
+        0.003110172227025032,
+        0.11210320889949799
+      ],
+      [
+        0.10876937955617905,
+        0.03637290373444557,
+        0.21989677846431732
+      ]
+    ],
+    "materials": [
+      "V141 brighter satin visible side R V27 satin earcup curved "
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 2270,
+    "polys": 3896
+  },
+  {
+    "name": "R independent round earcup | rear matching silver_crescent_edge",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.10740441083908081,
+        0.003172030672430992,
+        0.11488927900791168
+      ],
+      [
+        0.10931961238384247,
+        0.033586494624614716,
+        0.21711070835590363
+      ]
+    ],
+    "materials": [
+      "steel.001"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 1572,
+    "polys": 3092
+  },
+  {
+    "name": "R independent round earcup | rear matching front_status_bezel",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.0856190100312233,
+        0.031280048191547394,
+        0.18249425292015076
+      ],
+      [
+        0.09599301218986511,
+        0.034038908779621124,
+        0.19632814824581146
+      ]
+    ],
+    "materials": [
+      "red enamel"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 256,
+    "polys": 252
+  },
+  {
+    "name": "R independent round earcup | rear matching front_status_glass",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.08721500635147095,
+        0.03367473930120468,
+        0.18462254106998444
+      ],
+      [
+        0.09439700841903687,
+        0.036058396100997925,
+        0.19419986009597778
+      ]
+    ],
+    "materials": [
+      "glass"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 1986,
+    "polys": 3968
+  },
+  {
+    "name": "R independent round earcup | rear matching front_service_led",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.0871352106332779,
+        0.02945920079946518,
+        0.13130883872509003
+      ],
+      [
+        0.09128481149673462,
+        0.03144558146595955,
+        0.13684239983558655
+      ]
+    ],
+    "materials": [
+      "red indicator"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 192,
+    "polys": 188
+  },
+  {
+    "name": "R independent round earcup | rear matching front_fasteners",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.09455660730600357,
+        0.021899927407503128,
+        0.20398999750614166
+      ],
+      [
+        0.09822741150856018,
+        0.023555241525173187,
+        0.2088850736618042
+      ]
+    ],
+    "materials": [
+      "brushed steel"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 128,
+    "polys": 124
+  },
+  {
+    "name": "R independent round earcup | rear matching front_vent_inset",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.08322501182556152,
+        0.03387337923049927,
+        0.15163402259349823
+      ],
+      [
+        0.08721500635147095,
+        0.03585975617170334,
+        0.1697245091199875
+      ]
+    ],
+    "materials": [
+      "black rubber"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 72,
+    "polys": 108
+  },
+  {
+    "name": "R independent round earcup | rear matching front_vent_slits",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.08362400531768799,
+        0.03541833907365799,
+        0.15472005307674408
+      ],
+      [
+        0.08681600540876389,
+        0.03652188554406166,
+        0.16983091831207275
+      ]
+    ],
+    "materials": [
+      "steel.002"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 144,
+    "polys": 72
+  },
+  {
+    "name": "L independent round earcup | rear matching silver_crescent",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.10876937955617905,
+        0.003110172227025032,
+        0.11210320889949799
+      ],
+      [
+        -0.07364063709974289,
+        0.03637290373444557,
+        0.21989677846431732
+      ]
+    ],
+    "materials": [
+      "V141 brighter satin visible side L V27 satin earcup curved "
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 2270,
+    "polys": 3896
+  },
+  {
+    "name": "L independent round earcup | rear matching silver_crescent_edge",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.10931961238384247,
+        0.003172030672430992,
+        0.11488927900791168
+      ],
+      [
+        -0.10740441083908081,
+        0.033586494624614716,
+        0.21711070835590363
+      ]
+    ],
+    "materials": [
+      "steel.014"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 1572,
+    "polys": 3092
+  },
+  {
+    "name": "L independent round earcup | rear matching front_status_bezel",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.09599301218986511,
+        0.031280048191547394,
+        0.18249425292015076
+      ],
+      [
+        -0.0856190100312233,
+        0.034038908779621124,
+        0.19632814824581146
+      ]
+    ],
+    "materials": [
+      "red enamel.004"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 256,
+    "polys": 252
+  },
+  {
+    "name": "L independent round earcup | rear matching front_status_glass",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.09439700841903687,
+        0.03367473930120468,
+        0.18462254106998444
+      ],
+      [
+        -0.08721500635147095,
+        0.036058396100997925,
+        0.19419986009597778
+      ]
+    ],
+    "materials": [
+      "glass.002"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 1986,
+    "polys": 3968
+  },
+  {
+    "name": "L independent round earcup | rear matching front_service_led",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.09128481149673462,
+        0.02945920079946518,
+        0.13130883872509003
+      ],
+      [
+        -0.0871352106332779,
+        0.03144558146595955,
+        0.13684239983558655
+      ]
+    ],
+    "materials": [
+      "red indicator.002"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 192,
+    "polys": 188
+  },
+  {
+    "name": "L independent round earcup | rear matching front_fasteners",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.09822741150856018,
+        0.021899927407503128,
+        0.20398999750614166
+      ],
+      [
+        -0.09455660730600357,
+        0.023555241525173187,
+        0.2088850736618042
+      ]
+    ],
+    "materials": [
+      "brushed steel.007"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 128,
+    "polys": 124
+  },
+  {
+    "name": "L independent round earcup | rear matching front_vent_inset",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.08721500635147095,
+        0.03387337923049927,
+        0.15163402259349823
+      ],
+      [
+        -0.08322501182556152,
+        0.03585975617170334,
+        0.1697245091199875
+      ]
+    ],
+    "materials": [
+      "black rubber.006"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 72,
+    "polys": 108
+  },
+  {
+    "name": "L independent round earcup | rear matching front_vent_slits",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.08681600540876389,
+        0.03541833907365799,
+        0.15472005307674408
+      ],
+      [
+        -0.08362400531768799,
+        0.03652188554406166,
+        0.16983091831207275
+      ]
+    ],
+    "materials": [
+      "steel.015"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 144,
+    "polys": 72
+  },
+  {
+    "name": "High elegant upper loop polished small connection collar",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.11150714755058289,
+        0.015960553660988808,
+        0.19923953711986542
+      ],
+      [
+        0.11896267533302307,
+        0.02372889406979084,
+        0.2059374898672104
+      ]
+    ],
+    "materials": [
+      "V12 satin silver detailed brackets"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 144,
+    "polys": 74
+  },
+  {
+    "name": "High elegant upper loop polished small connection collar.001",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.11853025108575821,
+        0.016281789168715477,
+        0.19754433631896973
+      ],
+      [
+        -0.11275861412286758,
+        0.02320765145123005,
+        0.20377716422080994
+      ]
+    ],
+    "materials": [
+      "V12 satin silver detailed brackets"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 144,
+    "polys": 74
+  },
+  {
+    "name": "Wide diagonal rear loop polished small connection collar",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.1343221515417099,
+        0.028000541031360626,
+        0.17822642624378204
+      ],
+      [
+        0.14179755747318268,
+        0.03577869385480881,
+        0.1849229484796524
+      ]
+    ],
+    "materials": [
+      "V12 satin silver detailed brackets"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 144,
+    "polys": 74
+  },
+  {
+    "name": "Wide diagonal rear loop polished small connection collar.001",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.1417979896068573,
+        0.027769669890403748,
+        0.17523059248924255
+      ],
+      [
+        -0.13484081625938416,
+        0.03526134788990021,
+        0.1819067895412445
+      ]
+    ],
+    "materials": [
+      "V12 satin silver detailed brackets"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 144,
+    "polys": 74
+  },
+  {
+    "name": "Lower loose diagonal sweep polished small connection collar",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.1431845873594284,
+        0.02613246999680996,
+        0.1464729905128479
+      ],
+      [
+        -0.13613848388195038,
+        0.03366583585739136,
+        0.15310031175613403
+      ]
+    ],
+    "materials": [
+      "V12 satin silver detailed brackets"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 144,
+    "polys": 74
+  },
+  {
+    "name": "Lower loose diagonal sweep polished small connection collar.001",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.13480833172798157,
+        0.025329524651169777,
+        0.14511623978614807
+      ],
+      [
+        0.1431562602519989,
+        0.03359471634030342,
+        0.15160387754440308
+      ]
+    ],
+    "materials": [
+      "V12 satin silver detailed brackets"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 144,
+    "polys": 74
+  },
+  {
+    "name": "Opposite deep wrap polished small connection collar",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.13517822325229645,
+        0.01582660712301731,
+        0.13203826546669006
+      ],
+      [
+        0.14104346930980682,
+        0.02254081703722477,
+        0.1380830705165863
+      ]
+    ],
+    "materials": [
+      "V12 satin silver detailed brackets"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 144,
+    "polys": 74
+  },
+  {
+    "name": "Opposite deep wrap polished small connection collar.001",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.14168503880500793,
+        0.014817935414612293,
+        0.1332709789276123
+      ],
+      [
+        -0.13434329628944397,
+        0.022517705336213112,
+        0.1399720013141632
+      ]
+    ],
+    "materials": [
+      "V12 satin silver detailed brackets"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 144,
+    "polys": 74
+  },
+  {
+    "name": "R V201 independent Bob conformal red earcup cosmetic marker | b",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.13105729222297668,
+        -0.023711999878287315,
+        0.13728800415992737
+      ],
+      [
+        0.1383400559425354,
+        -0.014287999831140041,
+        0.14671200513839722
+      ]
+    ],
+    "materials": [
+      "dark graphite circular cosmetic marker seating"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 960,
+    "polys": 1916
+  },
+  {
+    "name": "R V201 independent Bob conformal red earcup cosmetic marker | r",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.13324452936649323,
+        -0.023202799260616302,
+        0.13779720664024353
+      ],
+      [
+        0.13964402675628662,
+        -0.01479719951748848,
+        0.14620280265808105
+      ]
+    ],
+    "materials": [
+      "dark red metallic decorative ring"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 3200,
+    "polys": 6400
+  },
+  {
+    "name": "R V201 independent Bob conformal red earcup cosmetic marker | l",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.13440127670764923,
+        -0.02230600081384182,
+        0.13869400322437286
+      ],
+      [
+        0.1395663172006607,
+        -0.01569399982690811,
+        0.14530600607395172
+      ]
+    ],
+    "materials": [
+      "scarlet optical costume dot"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 3122,
+    "polys": 6240
+  },
+  {
+    "name": "R V201 independent Bob conformal red earcup cosmetic marker | t",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.13833993673324585,
+        -0.020937999710440636,
+        0.1491820067167282
+      ],
+      [
+        0.13898003101348877,
+        -0.017061999067664146,
+        0.1530580073595047
+      ]
+    ],
+    "materials": [
+      "muted graphite neighboring embellishment"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 1152,
+    "polys": 2304
+  },
+  {
+    "name": "L V201 independent Bob conformal red earcup cosmetic marker | b",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.1383400559425354,
+        -0.023711999878287315,
+        0.13728800415992737
+      ],
+      [
+        -0.13105729222297668,
+        -0.014287999831140041,
+        0.14671200513839722
+      ]
+    ],
+    "materials": [
+      "dark graphite circular cosmetic marker seating.001"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 960,
+    "polys": 1916
+  },
+  {
+    "name": "L V201 independent Bob conformal red earcup cosmetic marker | r",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.13964402675628662,
+        -0.023202799260616302,
+        0.13779720664024353
+      ],
+      [
+        -0.13324452936649323,
+        -0.01479719951748848,
+        0.14620280265808105
+      ]
+    ],
+    "materials": [
+      "dark red metallic decorative ring.001"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 3200,
+    "polys": 6400
+  },
+  {
+    "name": "L V201 independent Bob conformal red earcup cosmetic marker | l",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.1395663172006607,
+        -0.02230600081384182,
+        0.13869400322437286
+      ],
+      [
+        -0.13440127670764923,
+        -0.01569399982690811,
+        0.14530600607395172
+      ]
+    ],
+    "materials": [
+      "scarlet optical costume dot.001"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 3122,
+    "polys": 6240
+  },
+  {
+    "name": "L V201 independent Bob conformal red earcup cosmetic marker | t",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.13898003101348877,
+        -0.020937999710440636,
+        0.1491820067167282
+      ],
+      [
+        -0.13833993673324585,
+        -0.017061999067664146,
+        0.1530580073595047
+      ]
+    ],
+    "materials": [
+      "muted graphite neighboring embellishment.001"
+    ],
+    "collection": [
+      "03 Round headphones and crown decorative cables"
+    ],
+    "vertices": 1152,
+    "polys": 2304
+  },
+  {
+    "name": "Independent twin-circular collar | center_panel",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.018700001761317253,
+        -0.05849999934434891,
+        -0.03992301970720291
+      ],
+      [
+        0.018700001761317253,
+        -0.04969999939203262,
+        0.04145500063896179
+      ]
+    ],
+    "materials": [
+      "black metal.016"
+    ],
+    "collection": [
+      "04 Neck collar and circular ornaments"
+    ],
+    "vertices": 136,
+    "polys": 188
+  },
+  {
+    "name": "Independent twin-circular collar | center_rings",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.0083600003272295,
+        -0.062130000442266464,
+        -0.00745236873626709
+      ],
+      [
+        0.0083600003272295,
+        -0.05927000194787979,
+        0.013198420405387878
+      ]
+    ],
+    "materials": [
+      "brushed steel.014"
+    ],
+    "collection": [
+      "04 Neck collar and circular ornaments"
+    ],
+    "vertices": 2592,
+    "polys": 5184
+  },
+  {
+    "name": "Independent twin-circular collar | center_core",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.004619999788701534,
+        -0.06290000677108765,
+        -0.0028331130743026733
+      ],
+      [
+        0.004619999788701534,
+        -0.06070000305771828,
+        0.008579164743423462
+      ]
+    ],
+    "materials": [
+      "dark glass.010"
+    ],
+    "collection": [
+      "04 Neck collar and circular ornaments"
+    ],
+    "vertices": 192,
+    "polys": 188
+  },
+  {
+    "name": "Independent twin-circular collar | center_small",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.004400000441819429,
+        -0.06235000118613243,
+        -0.03245069831609726
+      ],
+      [
+        0.004400000441819429,
+        -0.059050001204013824,
+        0.03574000298976898
+      ]
+    ],
+    "materials": [
+      "silver black steel"
+    ],
+    "collection": [
+      "04 Neck collar and circular ornaments"
+    ],
+    "vertices": 384,
+    "polys": 376
+  },
+  {
+    "name": "Independent twin-circular collar | center_fasteners",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.01583999954164028,
+        -0.06026000156998634,
+        -0.02348390594124794
+      ],
+      [
+        0.01583999954164028,
+        -0.05894000083208084,
+        0.023547999560832977
+      ]
+    ],
+    "materials": [
+      "steel.026"
+    ],
+    "collection": [
+      "04 Neck collar and circular ornaments"
+    ],
+    "vertices": 256,
+    "polys": 240
+  },
+  {
+    "name": "Central neck small graphite receptacle",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.005499999970197678,
+        -0.04648203030228615,
+        -0.02225581556558609
+      ],
+      [
+        0.005499999970197678,
+        -0.04148202762007713,
+        -0.010488372296094894
+      ]
+    ],
+    "materials": [
+      "Collar V6 satin graphite"
+    ],
+    "collection": [
+      "04 Neck collar and circular ornaments"
+    ],
+    "vertices": 128,
+    "polys": 66
+  },
+  {
+    "name": "Central neck small silver inset",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.0035000001080334187,
+        -0.048982031643390656,
+        -0.020116280764341354
+      ],
+      [
+        0.0035000001080334187,
+        -0.04698202759027481,
+        -0.01262790709733963
+      ]
+    ],
+    "materials": [
+      "Collar V6 fine silver edges"
+    ],
+    "collection": [
+      "04 Neck collar and circular ornaments"
+    ],
+    "vertices": 128,
+    "polys": 66
+  },
+  {
+    "name": "Central neck small graphite receptacle.001",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.005499999970197678,
+        -0.04548263922333717,
+        -0.004069767892360687
+      ],
+      [
+        0.005499999970197678,
+        -0.04048263654112816,
+        0.007697674911469221
+      ]
+    ],
+    "materials": [
+      "Collar V6 satin graphite"
+    ],
+    "collection": [
+      "04 Neck collar and circular ornaments"
+    ],
+    "vertices": 128,
+    "polys": 66
+  },
+  {
+    "name": "Central neck small silver inset.001",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.0035000001080334187,
+        -0.04798264056444168,
+        -0.001930232741869986
+      ],
+      [
+        0.0035000001080334187,
+        -0.045982636511325836,
+        0.005558139644563198
+      ]
+    ],
+    "materials": [
+      "Collar V6 fine silver edges"
+    ],
+    "collection": [
+      "04 Neck collar and circular ornaments"
+    ],
+    "vertices": 128,
+    "polys": 66
+  },
+  {
+    "name": "Central neck small graphite receptacle.002",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.005499999970197678,
+        -0.050200942903757095,
+        0.013046510517597198
+      ],
+      [
+        0.005499999970197678,
+        -0.04520094022154808,
+        0.02449999935925007
+      ]
+    ],
+    "materials": [
+      "Collar V6 satin graphite"
+    ],
+    "collection": [
+      "04 Neck collar and circular ornaments"
+    ],
+    "vertices": 128,
+    "polys": 66
+  },
+  {
+    "name": "Central neck small silver inset.002",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.0035000001080334187,
+        -0.0527009442448616,
+        0.015186045318841934
+      ],
+      [
+        0.0035000001080334187,
+        -0.05070094019174576,
+        0.022499999031424522
+      ]
+    ],
+    "materials": [
+      "Collar V6 fine silver edges"
+    ],
+    "collection": [
+      "04 Neck collar and circular ornaments"
+    ],
+    "vertices": 128,
+    "polys": 66
+  },
+  {
+    "name": "R V15 rounded layered ornamental collar pod | case",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.031450916081666946,
+        -0.06983111798763275,
+        -0.057400140911340714
+      ],
+      [
+        0.09448814392089844,
+        -0.000865280395373702,
+        0.020581861957907677
+      ]
+    ],
+    "materials": [
+      "V102 rounded collar pod sculpted warm satin alloy"
+    ],
+    "collection": [
+      "04 Neck collar and circular ornaments"
+    ],
+    "vertices": 1792,
+    "polys": 3580
+  },
+  {
+    "name": "R V15 rounded layered ornamental collar pod | outer_bezel",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.044309161603450775,
+        -0.07225801795721054,
+        -0.054624490439891815
+      ],
+      [
+        0.09716934710741043,
+        -0.013330340385437012,
+        0.019748637452721596
+      ]
+    ],
+    "materials": [
+      "bright titanium"
+    ],
+    "collection": [
+      "04 Neck collar and circular ornaments"
+    ],
+    "vertices": 1792,
+    "polys": 3072
+  },
+  {
+    "name": "R V15 rounded layered ornamental collar pod | gasket",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.05139850080013275,
+        -0.07043010741472244,
+        -0.04894799739122391
+      ],
+      [
+        0.09587197750806808,
+        -0.02070889063179493,
+        0.014796140603721142
+      ]
+    ],
+    "materials": [
+      "dark graphite"
+    ],
+    "collection": [
+      "04 Neck collar and circular ornaments"
+    ],
+    "vertices": 1024,
+    "polys": 1024
+  },
+  {
+    "name": "R V15 rounded layered ornamental collar pod | inset_carrier",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.052649736404418945,
+        -0.06734256446361542,
+        -0.045520149171352386
+      ],
+      [
+        0.09306680411100388,
+        -0.02230723388493061,
+        0.011174050159752369
+      ]
+    ],
+    "materials": [
+      "black etched metal"
+    ],
+    "collection": [
+      "04 Neck collar and circular ornaments"
+    ],
+    "vertices": 1280,
+    "polys": 2556
+  },
+  {
+    "name": "R V15 rounded layered ornamental collar pod | silver_inner",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.055424634367227554,
+        -0.0690653994679451,
+        -0.04558221995830536
+      ],
+      [
+        0.09481246769428253,
+        -0.024916604161262512,
+        0.011801187880337238
+      ]
+    ],
+    "materials": [
+      "silver dark satin"
+    ],
+    "collection": [
+      "04 Neck collar and circular ornaments"
+    ],
+    "vertices": 8192,
+    "polys": 16384
+  },
+  {
+    "name": "R V15 rounded layered ornamental collar pod | inner_red",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.057798802852630615,
+        -0.0669395700097084,
+        -0.04207242280244827
+      ],
+      [
+        0.09300336986780167,
+        -0.027583960443735123,
+        0.008362025953829288
+      ]
+    ],
+    "materials": [
+      "deep red enamel"
+    ],
+    "collection": [
+      "04 Neck collar and circular ornaments"
+    ],
+    "vertices": 8192,
+    "polys": 16384
+  },
+  {
+    "name": "R V15 rounded layered ornamental collar pod | inner_black",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.06027819961309433,
+        -0.06434239447116852,
+        -0.03884156793355942
+      ],
+      [
+        0.09066524356603622,
+        -0.030316514894366264,
+        0.005148829892277718
+      ]
+    ],
+    "materials": [
+      "black polished steel"
+    ],
+    "collection": [
+      "04 Neck collar and circular ornaments"
+    ],
+    "vertices": 8192,
+    "polys": 16384
+  },
+  {
+    "name": "R V15 rounded layered ornamental collar pod | core_dome",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.061195723712444305,
+        -0.0640970841050148,
+        -0.03615645691752434
+      ],
+      [
+        0.09073659032583237,
+        -0.03150949999690056,
+        0.0025873270351439714
+      ]
+    ],
+    "materials": [
+      "dark glass decorative"
+    ],
+    "collection": [
+      "04 Neck collar and circular ornaments"
+    ],
+    "vertices": 4514,
+    "polys": 9024
+  },
+  {
+    "name": "R V15 rounded layered ornamental collar pod | red_arc_a",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.0699797198176384,
+        -0.05595896765589714,
+        -0.017966408282518387
+      ],
+      [
+        0.08903282880783081,
+        -0.03618728369474411,
+        0.00018479092977941036
+      ]
+    ],
+    "materials": [
+      "crimson inlaid wire"
+    ],
+    "collection": [
+      "04 Neck collar and circular ornaments"
+    ],
+    "vertices": 804,
+    "polys": 1556
+  },
+  {
+    "name": "R V15 rounded layered ornamental collar pod | red_arc_b",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.06586610525846481,
+        -0.06226230412721634,
+        -0.033383093774318695
+      ],
+      [
+        0.08491922169923782,
+        -0.04249062016606331,
+        -0.015231894329190254
+      ]
+    ],
+    "materials": [
+      "crimson inlaid wire"
+    ],
+    "collection": [
+      "04 Neck collar and circular ornaments"
+    ],
+    "vertices": 804,
+    "polys": 1556
+  },
+  {
+    "name": "R V15 rounded layered ornamental collar pod | fine_inner_ring",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.0688595101237297,
+        -0.05957387015223503,
+        -0.029473457485437393
+      ],
+      [
+        0.08674576878547668,
+        -0.03955262899398804,
+        -0.0036365522537380457
+      ]
+    ],
+    "materials": [
+      "dark silver"
+    ],
+    "collection": [
+      "04 Neck collar and circular ornaments"
+    ],
+    "vertices": 4608,
+    "polys": 9216
+  },
+  {
+    "name": "R V15 rounded layered ornamental collar pod | core_red_pin",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.07564757764339447,
+        -0.05309654772281647,
+        -0.019978992640972137
+      ],
+      [
+        0.08108783513307571,
+        -0.047113001346588135,
+        -0.012989750131964684
+      ]
+    ],
+    "materials": [
+      "R V102 understated red center"
+    ],
+    "collection": [
+      "04 Neck collar and circular ornaments"
+    ],
+    "vertices": 384,
+    "polys": 764
+  },
+  {
+    "name": "R V15 rounded layered ornamental collar pod | rim_fasteners",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.0545988604426384,
+        -0.06519900262355804,
+        -0.04412715882062912
+      ],
+      [
+        0.09097640216350555,
+        -0.02431540936231613,
+        0.009763400070369244
+      ]
+    ],
+    "materials": [
+      "dark countersunk detail"
+    ],
+    "collection": [
+      "04 Neck collar and circular ornaments"
+    ],
+    "vertices": 768,
+    "polys": 752
+  },
+  {
+    "name": "R V15 rounded layered ornamental collar pod | perimeter_grips",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.03728955239057541,
+        -0.06672438979148865,
+        -0.05514489859342575
+      ],
+      [
+        0.09147486090660095,
+        -0.006679641082882881,
+        0.0186797883361578
+      ]
+    ],
+    "materials": [
+      "dark gunmetal"
+    ],
+    "collection": [
+      "04 Neck collar and circular ornaments"
+    ],
+    "vertices": 288,
+    "polys": 432
+  },
+  {
+    "name": "L V15 rounded layered ornamental collar pod | case",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.09448815882205963,
+        -0.06983111053705215,
+        -0.05740015208721161
+      ],
+      [
+        -0.03145090863108635,
+        -0.0008652901742607355,
+        0.020581865683197975
+      ]
+    ],
+    "materials": [
+      "V102 rounded collar pod sculpted warm satin alloy"
+    ],
+    "collection": [
+      "04 Neck collar and circular ornaments"
+    ],
+    "vertices": 1792,
+    "polys": 3580
+  },
+  {
+    "name": "L V15 rounded layered ornamental collar pod | outer_bezel",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.09716935455799103,
+        -0.07225801050662994,
+        -0.05462449789047241
+      ],
+      [
+        -0.04430915042757988,
+        -0.01333035808056593,
+        0.019748643040657043
+      ]
+    ],
+    "materials": [
+      "bright titanium.001"
+    ],
+    "collection": [
+      "04 Neck collar and circular ornaments"
+    ],
+    "vertices": 1792,
+    "polys": 3072
+  },
+  {
+    "name": "L V15 rounded layered ornamental collar pod | gasket",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.09587198495864868,
+        -0.07043009996414185,
+        -0.048948004841804504
+      ],
+      [
+        -0.051398489624261856,
+        -0.020708909258246422,
+        0.014796143397688866
+      ]
+    ],
+    "materials": [
+      "dark graphite.001"
+    ],
+    "collection": [
+      "04 Neck collar and circular ornaments"
+    ],
+    "vertices": 1024,
+    "polys": 1024
+  },
+  {
+    "name": "L V15 rounded layered ornamental collar pod | inset_carrier",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.09306681156158447,
+        -0.06734256446361542,
+        -0.04552015662193298
+      ],
+      [
+        -0.05264972522854805,
+        -0.022307250648736954,
+        0.011174052022397518
+      ]
+    ],
+    "materials": [
+      "black etched metal.001"
+    ],
+    "collection": [
+      "04 Neck collar and circular ornaments"
+    ],
+    "vertices": 1280,
+    "polys": 2556
+  },
+  {
+    "name": "L V15 rounded layered ornamental collar pod | silver_inner",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.09481247514486313,
+        -0.0690653994679451,
+        -0.045582227408885956
+      ],
+      [
+        -0.05542462319135666,
+        -0.024916622787714005,
+        0.011801191605627537
+      ]
+    ],
+    "materials": [
+      "silver dark satin.001"
+    ],
+    "collection": [
+      "04 Neck collar and circular ornaments"
+    ],
+    "vertices": 8192,
+    "polys": 16384
+  },
+  {
+    "name": "L V15 rounded layered ornamental collar pod | inner_red",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.09300337731838226,
+        -0.0669395700097084,
+        -0.04207243025302887
+      ],
+      [
+        -0.05779879167675972,
+        -0.027583979070186615,
+        0.008362028747797012
+      ]
+    ],
+    "materials": [
+      "deep red enamel.001"
+    ],
+    "collection": [
+      "04 Neck collar and circular ornaments"
+    ],
+    "vertices": 8192,
+    "polys": 16384
+  },
+  {
+    "name": "L V15 rounded layered ornamental collar pod | inner_black",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.09066524356603622,
+        -0.06434239447116852,
+        -0.038841571658849716
+      ],
+      [
+        -0.06027819216251373,
+        -0.030316531658172607,
+        0.0051488312892615795
+      ]
+    ],
+    "materials": [
+      "black polished steel.001"
+    ],
+    "collection": [
+      "04 Neck collar and circular ornaments"
+    ],
+    "vertices": 8192,
+    "polys": 16384
+  },
+  {
+    "name": "L V15 rounded layered ornamental collar pod | core_dome",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.09073659777641296,
+        -0.0640970841050148,
+        -0.036156460642814636
+      ],
+      [
+        -0.06119571626186371,
+        -0.03150951489806175,
+        0.0025873288977891207
+      ]
+    ],
+    "materials": [
+      "dark glass decorative.001"
+    ],
+    "collection": [
+      "04 Neck collar and circular ornaments"
+    ],
+    "vertices": 4514,
+    "polys": 9024
+  },
+  {
+    "name": "L V15 rounded layered ornamental collar pod | red_arc_a",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.0883510559797287,
+        -0.0566202774643898,
+        -0.017582200467586517
+      ],
+      [
+        -0.06929793208837509,
+        -0.036848604679107666,
+        0.0005690006073564291
+      ]
+    ],
+    "materials": [
+      "crimson inlaid wire.001"
+    ],
+    "collection": [
+      "04 Neck collar and circular ornaments"
+    ],
+    "vertices": 804,
+    "polys": 1556
+  },
+  {
+    "name": "L V15 rounded layered ornamental collar pod | red_arc_b",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.08560099452733994,
+        -0.061601001769304276,
+        -0.03376730531454086
+      ],
+      [
+        -0.06654787063598633,
+        -0.04182932898402214,
+        -0.015616105869412422
+      ]
+    ],
+    "materials": [
+      "crimson inlaid wire.001"
+    ],
+    "collection": [
+      "04 Neck collar and circular ornaments"
+    ],
+    "vertices": 804,
+    "polys": 1556
+  },
+  {
+    "name": "L V15 rounded layered ornamental collar pod | fine_inner_ring",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.08674576878547668,
+        -0.05957387387752533,
+        -0.02947346307337284
+      ],
+      [
+        -0.06885950267314911,
+        -0.03955264389514923,
+        -0.00363655062392354
+      ]
+    ],
+    "materials": [
+      "dark silver.001"
+    ],
+    "collection": [
+      "04 Neck collar and circular ornaments"
+    ],
+    "vertices": 4608,
+    "polys": 9216
+  },
+  {
+    "name": "L V15 rounded layered ornamental collar pod | core_red_pin",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.08108783513307571,
+        -0.05309655889868736,
+        -0.019978996366262436
+      ],
+      [
+        -0.07564757764339447,
+        -0.04711301252245903,
+        -0.012989750131964684
+      ]
+    ],
+    "materials": [
+      "L V102 understated red center"
+    ],
+    "collection": [
+      "04 Neck collar and circular ornaments"
+    ],
+    "vertices": 384,
+    "polys": 764
+  },
+  {
+    "name": "L V15 rounded layered ornamental collar pod | rim_fasteners",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.09097640961408615,
+        -0.06519900262355804,
+        -0.04412716254591942
+      ],
+      [
+        -0.0545988529920578,
+        -0.024315426126122475,
+        0.009763401933014393
+      ]
+    ],
+    "materials": [
+      "dark countersunk detail.001"
+    ],
+    "collection": [
+      "04 Neck collar and circular ornaments"
+    ],
+    "vertices": 768,
+    "polys": 752
+  },
+  {
+    "name": "L V15 rounded layered ornamental collar pod | perimeter_grips",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.09147487580776215,
+        -0.06672437489032745,
+        -0.05514490604400635
+      ],
+      [
+        -0.037289541214704514,
+        -0.006679654121398926,
+        0.018679790198802948
+      ]
+    ],
+    "materials": [
+      "dark gunmetal.001"
+    ],
+    "collection": [
+      "04 Neck collar and circular ornaments"
+    ],
+    "vertices": 288,
+    "polys": 432
+  },
+  {
+    "name": "V47 independently fitted narrow high collar",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.1545274257659912,
+        -0.05639346316456795,
+        -0.03138166293501854
+      ],
+      [
+        0.1545274555683136,
+        0.09320585429668427,
+        0.10006116330623627
+      ]
+    ],
+    "materials": [
+      "V47 fitted neck black flexible leather"
+    ],
+    "collection": [
+      "04 Neck collar and circular ornaments"
+    ],
+    "vertices": 3584,
+    "polys": 3456
+  },
+  {
+    "name": "V47 genuine narrow curved collar binding 0",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.15537336468696594,
+        -0.04326842352747917,
+        -0.0316866971552372
+      ],
+      [
+        0.15537337958812714,
+        0.09350154548883438,
+        -0.015553304925560951
+      ]
+    ],
+    "materials": [
+      "V47 graphite rubber collar rib"
+    ],
+    "collection": [
+      "04 Neck collar and circular ornaments"
+    ],
+    "splines": 1,
+    "bevel": 0.0010999999940395355
+  },
+  {
+    "name": "V47 genuine narrow curved collar binding 5",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.10702970623970032,
+        -0.03456113487482071,
+        -0.016845453530550003
+      ],
+      [
+        0.10702970623970032,
+        0.0821618065237999,
+        0.0020284452475607395
+      ]
+    ],
+    "materials": [
+      "V47 graphite rubber collar rib"
+    ],
+    "collection": [
+      "04 Neck collar and circular ornaments"
+    ],
+    "splines": 1,
+    "bevel": 0.0008999999845400453
+  },
+  {
+    "name": "V47 genuine narrow curved collar binding 15",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.05477229505777359,
+        -0.036318037658929825,
+        0.01281840167939663
+      ],
+      [
+        0.05477228760719299,
+        0.05987625941634178,
+        0.044633474200963974
+      ]
+    ],
+    "materials": [
+      "V47 graphite rubber collar rib"
+    ],
+    "collection": [
+      "04 Neck collar and circular ornaments"
+    ],
+    "splines": 1,
+    "bevel": 0.0008500000112690032
+  },
+  {
+    "name": "V47 genuine narrow curved collar binding 26",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.0559384822845459,
+        -0.051831960678100586,
+        0.045279599726200104
+      ],
+      [
+        0.05604051798582077,
+        0.05237691476941109,
+        0.09676879644393921
+      ]
+    ],
+    "materials": [
+      "V47 subtle satin collar narrow trim"
+    ],
+    "collection": [
+      "04 Neck collar and circular ornaments"
+    ],
+    "splines": 1,
+    "bevel": 0.0011500000255182385
+  },
+  {
+    "name": "V82 collar decorative graphite base 0",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.007199999876320362,
+        -0.06089993193745613,
+        0.025255000218749046
+      ],
+      [
+        0.007199999876320362,
+        -0.05909993126988411,
+        0.03965499997138977
+      ]
+    ],
+    "materials": [
+      "V82 black graphite collar ring surround"
+    ],
+    "collection": [
+      "04 Neck collar and circular ornaments"
+    ],
+    "vertices": 128,
+    "polys": 66
+  },
+  {
+    "name": "V82 collar decorative outside bright ring 0",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.0064500002190470695,
+        -0.06244993209838867,
+        0.02600499987602234
+      ],
+      [
+        0.0064500002190470695,
+        -0.06054992973804474,
+        0.03890500217676163
+      ]
+    ],
+    "materials": [
+      "V82 warm satin silver collar ornament"
+    ],
+    "collection": [
+      "04 Neck collar and circular ornaments"
+    ],
+    "vertices": 768,
+    "polys": 768
+  },
+  {
+    "name": "V82 collar decorative graphite base 1",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.009399999864399433,
+        -0.060899991542100906,
+        -0.008126695640385151
+      ],
+      [
+        0.009399999864399433,
+        -0.059099990874528885,
+        0.010673304088413715
+      ]
+    ],
+    "materials": [
+      "V82 black graphite collar ring surround"
+    ],
+    "collection": [
+      "04 Neck collar and circular ornaments"
+    ],
+    "vertices": 128,
+    "polys": 66
+  },
+  {
+    "name": "V82 collar decorative outside bright ring 1",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.00865000020712614,
+        -0.06244999170303345,
+        -0.007376695983111858
+      ],
+      [
+        0.00865000020712614,
+        -0.060549989342689514,
+        0.009923304431140423
+      ]
+    ],
+    "materials": [
+      "V82 warm satin silver collar ornament"
+    ],
+    "collection": [
+      "04 Neck collar and circular ornaments"
+    ],
+    "vertices": 768,
+    "polys": 768
+  },
+  {
+    "name": "V82 collar decorative graphite base 2",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.007699999958276749,
+        -0.06089993193745613,
+        -0.037601497024297714
+      ],
+      [
+        0.007699999958276749,
+        -0.05909993126988411,
+        -0.022201497107744217
+      ]
+    ],
+    "materials": [
+      "V82 black graphite collar ring surround"
+    ],
+    "collection": [
+      "04 Neck collar and circular ornaments"
+    ],
+    "vertices": 128,
+    "polys": 66
+  },
+  {
+    "name": "V82 collar decorative outside bright ring 2",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.006950000301003456,
+        -0.06244993209838867,
+        -0.03685149922966957
+      ],
+      [
+        0.006950000301003456,
+        -0.06054992973804474,
+        -0.02295149676501751
+      ]
+    ],
+    "materials": [
+      "V82 warm satin silver collar ornament"
+    ],
+    "collection": [
+      "04 Neck collar and circular ornaments"
+    ],
+    "vertices": 768,
+    "polys": 768
+  },
+  {
+    "name": "V129 independent fine collar decorative binding 9",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.07673761993646622,
+        -0.03394667059183121,
+        -0.005252600647509098
+      ],
+      [
+        0.07673761993646622,
+        0.07335483282804489,
+        0.016575651243329048
+      ]
+    ],
+    "materials": [
+      "V129 actual graphite flexible collar stitched binding"
+    ],
+    "collection": [
+      "04 Neck collar and circular ornaments"
+    ],
+    "splines": 1,
+    "bevel": 0.0007200000109151006
+  },
+  {
+    "name": "V129 independent fine collar decorative binding 20",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.05376879498362541,
+        -0.04274892061948776,
+        0.027420654892921448
+      ],
+      [
+        0.053775638341903687,
+        0.05433792248368263,
+        0.0674910843372345
+      ]
+    ],
+    "materials": [
+      "V129 actual graphite flexible collar stitched binding"
+    ],
+    "collection": [
+      "04 Neck collar and circular ornaments"
+    ],
+    "splines": 1,
+    "bevel": 0.0007200000109151006
+  },
+  {
+    "name": "V129 independent fine collar decorative binding 24",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.055381372570991516,
+        -0.047851864248514175,
+        0.03933647647500038
+      ],
+      [
+        0.055461984127759933,
+        0.05262981727719307,
+        0.08641529083251953
+      ]
+    ],
+    "materials": [
+      "V129 actual graphite flexible collar stitched binding"
+    ],
+    "collection": [
+      "04 Neck collar and circular ornaments"
+    ],
+    "splines": 1,
+    "bevel": 0.0007200000109151006
+  },
+  {
+    "name": "V189 separate Bob conformal neck decorative trim | left",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.014880000613629818,
+        -0.059960052371025085,
+        -0.02566000074148178
+      ],
+      [
+        -0.010230000130832195,
+        -0.058916158974170685,
+        0.02725999988615513
+      ]
+    ],
+    "materials": [
+      "dark satin ornamental edge rail"
+    ],
+    "collection": [
+      "04 Neck collar and circular ornaments"
+    ],
+    "vertices": 110,
+    "polys": 176
+  },
+  {
+    "name": "V189 separate Bob conformal neck decorative trim | right",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.010230000130832195,
+        -0.05987999215722084,
+        -0.02370000071823597
+      ],
+      [
+        0.014880000613629818,
+        -0.0589161291718483,
+        0.02824000082910061
+      ]
+    ],
+    "materials": [
+      "dark satin asymmetric ornamental edge rail"
+    ],
+    "collection": [
+      "04 Neck collar and circular ornaments"
+    ],
+    "vertices": 110,
+    "polys": 176
+  },
+  {
+    "name": "V189 separate Bob conformal neck decorative trim | l1",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.013903499580919743,
+        -0.06040002033114433,
+        0.020938999950885773
+      ],
+      [
+        -0.011206500232219696,
+        -0.059495821595191956,
+        0.023780999705195427
+      ]
+    ],
+    "materials": [
+      "muted silver cosmetic rivet"
+    ],
+    "collection": [
+      "04 Neck collar and circular ornaments"
+    ],
+    "vertices": 160,
+    "polys": 156
+  },
+  {
+    "name": "V189 separate Bob conformal neck decorative trim | l2",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.013903499580919743,
+        -0.06040005013346672,
+        -0.019240999594330788
+      ],
+      [
+        -0.011206500232219696,
+        -0.059495821595191956,
+        -0.016399001702666283
+      ]
+    ],
+    "materials": [
+      "muted silver cosmetic rivet"
+    ],
+    "collection": [
+      "04 Neck collar and circular ornaments"
+    ],
+    "vertices": 160,
+    "polys": 156
+  },
+  {
+    "name": "V189 separate Bob conformal neck decorative trim | r1",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.011206500232219696,
+        -0.06040002033114433,
+        0.01897899992763996
+      ],
+      [
+        0.013903499580919743,
+        -0.05949585139751434,
+        0.021820999681949615
+      ]
+    ],
+    "materials": [
+      "muted silver cosmetic rivet"
+    ],
+    "collection": [
+      "04 Neck collar and circular ornaments"
+    ],
+    "vertices": 160,
+    "polys": 156
+  },
+  {
+    "name": "V189 separate Bob conformal neck decorative trim | r2",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.011485500261187553,
+        -0.06040002033114433,
+        -0.019240999594330788
+      ],
+      [
+        0.014182500541210175,
+        -0.05947025120258331,
+        -0.016399001702666283
+      ]
+    ],
+    "materials": [
+      "muted silver cosmetic rivet"
+    ],
+    "collection": [
+      "04 Neck collar and circular ornaments"
+    ],
+    "vertices": 160,
+    "polys": 156
+  },
+  {
+    "name": "V189 separate Bob conformal neck decorative trim | accent",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.009532500058412552,
+        -0.06025999039411545,
+        0.006630999967455864
+      ],
+      [
+        0.013717500492930412,
+        -0.059659961611032486,
+        0.008689000271260738
+      ]
+    ],
+    "materials": [
+      "tiny low-luminance red ornamental dash"
+    ],
+    "collection": [
+      "04 Neck collar and circular ornaments"
+    ],
+    "vertices": 72,
+    "polys": 108
+  },
+  {
+    "name": "Asymmetric silver oblique decorative torso lead",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.12005343288183212,
+        -0.14719434082508087,
+        -0.3291960060596466
+      ],
+      [
+        0.02398771047592163,
+        -0.0955142080783844,
+        -0.2426520586013794
+      ]
+    ],
+    "materials": [
+      "V21 brushed silver layered hardware"
+    ],
+    "collection": [
+      "05 Torso \u2022 jacket, harness, belly casing, spine"
+    ],
+    "splines": 1,
+    "bevel": 0.003100000089034438
+  },
+  {
+    "name": "L medium silver rear shoulder cable",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.14928629994392395,
+        0.08143914490938187,
+        -0.31453555822372437
+      ],
+      [
+        -0.03825313597917557,
+        0.11755459010601044,
+        -0.04604276269674301
+      ]
+    ],
+    "materials": [
+      "V8 brushed satin silver rear details"
+    ],
+    "collection": [
+      "07 Left shoulder, sleeve & elbow ornament"
+    ],
+    "splines": 1,
+    "bevel": 0.002199999988079071
+  },
+  {
+    "name": "L fine rear shoulder red boundary",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.18008683621883392,
+        0.07594650983810425,
+        -0.09542178362607956
+      ],
+      [
+        -0.13210128247737885,
+        0.09679411351680756,
+        -0.046966079622507095
+      ]
+    ],
+    "materials": [
+      "V9 polished silver highlights"
+    ],
+    "collection": [
+      "07 Left shoulder, sleeve & elbow ornament"
+    ],
+    "splines": 1,
+    "bevel": 0.0017999999690800905
+  },
+  {
+    "name": "L V44 silver upper shoulder curved sweep",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.237720787525177,
+        -0.08272421360015869,
+        -0.23277974128723145
+      ],
+      [
+        -0.1823207139968872,
+        -0.014072831720113754,
+        -0.02985648810863495
+      ]
+    ],
+    "materials": [
+      "V44 satin flexible silver ornamental cable"
+    ],
+    "collection": [
+      "07 Left shoulder, sleeve & elbow ornament"
+    ],
+    "splines": 1,
+    "bevel": 0.0016499999910593033
+  },
+  {
+    "name": "L V46 arched asymmetric layered shoulder | upper_scarlet_sculpt",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.24190539121627808,
+        -0.07517032325267792,
+        -0.09084540605545044
+      ],
+      [
+        -0.13533830642700195,
+        0.08883766829967499,
+        0.01223713532090187
+      ]
+    ],
+    "materials": [
+      "deep scarlet lacquer.001"
+    ],
+    "collection": [
+      "07 Left shoulder, sleeve & elbow ornament"
+    ],
+    "vertices": 719,
+    "polys": 1040
+  },
+  {
+    "name": "L V46 arched asymmetric layered shoulder | outer_end_border",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.24154797196388245,
+        -0.02946965955197811,
+        -0.08963294327259064
+      ],
+      [
+        -0.23780566453933716,
+        0.04776886850595474,
+        -0.0686166062951088
+      ]
+    ],
+    "materials": [
+      "satin bright metal.001"
+    ],
+    "collection": [
+      "07 Left shoulder, sleeve & elbow ornament"
+    ],
+    "vertices": 564,
+    "polys": 1076
+  },
+  {
+    "name": "L V46 arched asymmetric layered shoulder | inner_end_border",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.15304654836654663,
+        -0.03705049306154251,
+        -0.030129803344607353
+      ],
+      [
+        -0.13584788143634796,
+        0.08880577236413956,
+        0.013418838381767273
+      ]
+    ],
+    "materials": [
+      "dark metal.005"
+    ],
+    "collection": [
+      "07 Left shoulder, sleeve & elbow ornament"
+    ],
+    "vertices": 564,
+    "polys": 1076
+  },
+  {
+    "name": "L V46 arched asymmetric layered shoulder | lower_dark_laminate",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.23692472279071808,
+        -0.06704206019639969,
+        -0.09796664118766785
+      ],
+      [
+        -0.14458823204040527,
+        0.07925204932689667,
+        -0.00034444406628608704
+      ]
+    ],
+    "materials": [
+      "dark composite.007"
+    ],
+    "collection": [
+      "07 Left shoulder, sleeve & elbow ornament"
+    ],
+    "vertices": 528,
+    "polys": 696
+  },
+  {
+    "name": "L V46 arched asymmetric layered shoulder | red_lower_front_lame",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.2359665483236313,
+        -0.06643601506948471,
+        -0.09587296843528748
+      ],
+      [
+        -0.1451539844274521,
+        -0.011980229988694191,
+        -0.03002970665693283
+      ]
+    ],
+    "materials": [
+      "dark red lacquer.001"
+    ],
+    "collection": [
+      "07 Left shoulder, sleeve & elbow ornament"
+    ],
+    "vertices": 168,
+    "polys": 192
+  },
+  {
+    "name": "L V46 arched asymmetric layered shoulder | red_lower_rear_lamel",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.23463457822799683,
+        0.03368942439556122,
+        -0.09305211156606674
+      ],
+      [
+        -0.15688133239746094,
+        0.07907676696777344,
+        -0.006373006850481033
+      ]
+    ],
+    "materials": [
+      "dark red lacquer.001"
+    ],
+    "collection": [
+      "07 Left shoulder, sleeve & elbow ornament"
+    ],
+    "vertices": 168,
+    "polys": 192
+  },
+  {
+    "name": "L V124 smooth continuous front-back shoulder silver trim front",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.23597635328769684,
+        -0.07199187576770782,
+        -0.08308854699134827
+      ],
+      [
+        -0.14252811670303345,
+        -0.031287312507629395,
+        -0.01260870136320591
+      ]
+    ],
+    "materials": [
+      "V124 continuous warm silver shoulder trim"
+    ],
+    "collection": [
+      "07 Left shoulder, sleeve & elbow ornament"
+    ],
+    "vertices": 803,
+    "polys": 720
+  },
+  {
+    "name": "L V124 dark lower shoulder welt front",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.2362261712551117,
+        -0.07358245551586151,
+        -0.08389613032341003
+      ],
+      [
+        -0.1422310173511505,
+        -0.04390765726566315,
+        -0.019739897921681404
+      ]
+    ],
+    "materials": [
+      "V124 narrow graphite welt"
+    ],
+    "collection": [
+      "07 Left shoulder, sleeve & elbow ornament"
+    ],
+    "splines": 1,
+    "bevel": 0.000699999975040555
+  },
+  {
+    "name": "L V124 smooth continuous front-back shoulder silver trim back",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.23388418555259705,
+        -0.012802813202142715,
+        -0.07562316209077835
+      ],
+      [
+        -0.14211641252040863,
+        0.1060505211353302,
+        -0.007390029262751341
+      ]
+    ],
+    "materials": [
+      "V124 continuous warm silver shoulder trim"
+    ],
+    "collection": [
+      "07 Left shoulder, sleeve & elbow ornament"
+    ],
+    "vertices": 803,
+    "polys": 720
+  },
+  {
+    "name": "L V124 dark lower shoulder welt back",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.23401176929473877,
+        -0.011849265545606613,
+        -0.07607540488243103
+      ],
+      [
+        -0.14203765988349915,
+        0.10767639428377151,
+        -0.011875637806952
+      ]
+    ],
+    "materials": [
+      "V124 narrow graphite welt"
+    ],
+    "collection": [
+      "07 Left shoulder, sleeve & elbow ornament"
+    ],
+    "splines": 1,
+    "bevel": 0.000699999975040555
+  },
+  {
+    "name": "L V156 true shoulder inner silver inlay anterior",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.23310378193855286,
+        -0.05028631538152695,
+        -0.07403683662414551
+      ],
+      [
+        -0.1563820242881775,
+        -0.041824135929346085,
+        -0.013601566664874554
+      ]
+    ],
+    "materials": [
+      "V156 satin silver fine shoulder inlaid accent"
+    ],
+    "collection": [
+      "07 Left shoulder, sleeve & elbow ornament"
+    ],
+    "splines": 1,
+    "bevel": 0.0007200000109151006
+  },
+  {
+    "name": "L V156 true shoulder inner silver inlay posterior",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.23110786080360413,
+        0.057536590844392776,
+        -0.06699716299772263
+      ],
+      [
+        -0.15632884204387665,
+        0.0816292092204094,
+        -0.008239267393946648
+      ]
+    ],
+    "materials": [
+      "V156 satin silver fine shoulder inlaid accent"
+    ],
+    "collection": [
+      "07 Left shoulder, sleeve & elbow ornament"
+    ],
+    "splines": 1,
+    "bevel": 0.0007200000109151006
+  },
+  {
+    "name": "L V170 real rounded top shoulder dark surround",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.18385694921016693,
+        -0.0007004173239693046,
+        -0.0003481687745079398
+      ],
+      [
+        -0.15055346488952637,
+        0.04038221016526222,
+        0.010269144549965858
+      ]
+    ],
+    "materials": [
+      "V170 fine graphite shoulder inset surround"
+    ],
+    "collection": [
+      "07 Left shoulder, sleeve & elbow ornament"
+    ],
+    "vertices": 1901,
+    "polys": 1900
+  },
+  {
+    "name": "L V170 real rounded top shoulder silver inset",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.18216273188591003,
+        0.001125441980548203,
+        0.0014958514366298914
+      ],
+      [
+        -0.15257687866687775,
+        0.038497623056173325,
+        0.010086799040436745
+      ]
+    ],
+    "materials": [
+      "V170 satin pale shoulder cosmetic cap"
+    ],
+    "collection": [
+      "07 Left shoulder, sleeve & elbow ornament"
+    ],
+    "vertices": 1901,
+    "polys": 1900
+  },
+  {
+    "name": "L V195 independent conformal Bob shoulder underside decorative ",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.2139430046081543,
+        -0.00198000087402761,
+        -0.11337000131607056
+      ],
+      [
+        -0.20702429115772247,
+        0.029980000108480453,
+        -0.09755999594926834
+      ]
+    ],
+    "materials": [
+      "soft dark graphite shoulder inset surround.001"
+    ],
+    "collection": [
+      "07 Left shoulder, sleeve & elbow ornament"
+    ],
+    "vertices": 126,
+    "polys": 188
+  },
+  {
+    "name": "L V195 independent conformal Bob shoulder underside decorat",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.2146817445755005,
+        0.000839999585878104,
+        -0.1111380010843277
+      ],
+      [
+        -0.2096717804670334,
+        0.027160000056028366,
+        -0.0997920036315918
+      ]
+    ],
+    "materials": [
+      "muted gray shoulder inset edge.001"
+    ],
+    "collection": [
+      "07 Left shoulder, sleeve & elbow ornament"
+    ],
+    "vertices": 98,
+    "polys": 156
+  },
+  {
+    "name": "L V195 independent conformal Bob shoulder underside decorat.001",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.21503210067749023,
+        0.0034720003604888916,
+        -0.10918500274419785
+      ],
+      [
+        -0.21136413514614105,
+        0.024434000253677368,
+        -0.10137300193309784
+      ]
+    ],
+    "materials": [
+      "deep charcoal recessed ornamental center.001"
+    ],
+    "collection": [
+      "07 Left shoulder, sleeve & elbow ornament"
+    ],
+    "vertices": 102,
+    "polys": 156
+  },
+  {
+    "name": "R medium silver rear shoulder cable",
+    "type": "CURVE",
+    "bbox": [
+      [
+        0.038253121078014374,
+        0.08143914490938187,
+        -0.31453555822372437
+      ],
+      [
+        0.14928631484508514,
+        0.11755452305078506,
+        -0.04604272171854973
+      ]
+    ],
+    "materials": [
+      "V8 brushed satin silver rear details"
+    ],
+    "collection": [
+      "07 Right shoulder, sleeve & elbow ornament"
+    ],
+    "splines": 1,
+    "bevel": 0.002199999988079071
+  },
+  {
+    "name": "R fine rear shoulder red boundary",
+    "type": "CURVE",
+    "bbox": [
+      [
+        0.1321014016866684,
+        0.07594650983810425,
+        -0.09542156755924225
+      ],
+      [
+        0.18008682131767273,
+        0.09679410606622696,
+        -0.0469660758972168
+      ]
+    ],
+    "materials": [
+      "V9 polished silver highlights"
+    ],
+    "collection": [
+      "07 Right shoulder, sleeve & elbow ornament"
+    ],
+    "splines": 1,
+    "bevel": 0.0017999999690800905
+  },
+  {
+    "name": "R V44 silver upper shoulder curved sweep",
+    "type": "CURVE",
+    "bbox": [
+      [
+        0.1815338283777237,
+        -0.08282747119665146,
+        -0.2327801138162613
+      ],
+      [
+        0.23772194981575012,
+        -0.01406210195273161,
+        -0.03165344521403313
+      ]
+    ],
+    "materials": [
+      "V44 satin flexible silver ornamental cable"
+    ],
+    "collection": [
+      "07 Right shoulder, sleeve & elbow ornament"
+    ],
+    "splines": 1,
+    "bevel": 0.0016499999910593033
+  },
+  {
+    "name": "R V46 arched asymmetric layered shoulder | upper_scarlet_sculpt",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.1353391408920288,
+        -0.07517032325267792,
+        -0.09084540605545044
+      ],
+      [
+        0.24190539121627808,
+        0.0887327641248703,
+        0.01223713532090187
+      ]
+    ],
+    "materials": [
+      "deep scarlet lacquer"
+    ],
+    "collection": [
+      "07 Right shoulder, sleeve & elbow ornament"
+    ],
+    "vertices": 719,
+    "polys": 1040
+  },
+  {
+    "name": "R V46 arched asymmetric layered shoulder | outer_end_border",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.23780566453933716,
+        -0.02946965955197811,
+        -0.08963294327259064
+      ],
+      [
+        0.24154797196388245,
+        0.04776886850595474,
+        -0.0686166062951088
+      ]
+    ],
+    "materials": [
+      "satin bright metal"
+    ],
+    "collection": [
+      "07 Right shoulder, sleeve & elbow ornament"
+    ],
+    "vertices": 564,
+    "polys": 1076
+  },
+  {
+    "name": "R V46 arched asymmetric layered shoulder | inner_end_border",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.13585081696510315,
+        -0.0370824858546257,
+        -0.030120093375444412
+      ],
+      [
+        0.15306085348129272,
+        0.0887172594666481,
+        0.013418842107057571
+      ]
+    ],
+    "materials": [
+      "dark metal.004"
+    ],
+    "collection": [
+      "07 Right shoulder, sleeve & elbow ornament"
+    ],
+    "vertices": 564,
+    "polys": 1076
+  },
+  {
+    "name": "R V46 arched asymmetric layered shoulder | lower_dark_laminate",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.14460071921348572,
+        -0.06704206019639969,
+        -0.09796664118766785
+      ],
+      [
+        0.23692472279071808,
+        0.07921528816223145,
+        -0.0003444366157054901
+      ]
+    ],
+    "materials": [
+      "dark composite.006"
+    ],
+    "collection": [
+      "07 Right shoulder, sleeve & elbow ornament"
+    ],
+    "vertices": 528,
+    "polys": 696
+  },
+  {
+    "name": "R V46 arched asymmetric layered shoulder | red_lower_front_lame",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.14516659080982208,
+        -0.06643601506948471,
+        -0.09587296843528748
+      ],
+      [
+        0.2359665483236313,
+        -0.011980229988694191,
+        -0.030022401362657547
+      ]
+    ],
+    "materials": [
+      "dark red lacquer"
+    ],
+    "collection": [
+      "07 Right shoulder, sleeve & elbow ornament"
+    ],
+    "vertices": 168,
+    "polys": 192
+  },
+  {
+    "name": "R V46 arched asymmetric layered shoulder | red_lower_rear_lamel",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.15688969194889069,
+        0.03368942439556122,
+        -0.09305211156606674
+      ],
+      [
+        0.23463457822799683,
+        0.07903764396905899,
+        -0.00637030228972435
+      ]
+    ],
+    "materials": [
+      "dark red lacquer"
+    ],
+    "collection": [
+      "07 Right shoulder, sleeve & elbow ornament"
+    ],
+    "vertices": 168,
+    "polys": 192
+  },
+  {
+    "name": "R V124 smooth continuous front-back shoulder silver trim front",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.14253008365631104,
+        -0.0719914585351944,
+        -0.08308850973844528
+      ],
+      [
+        0.2359764128923416,
+        -0.03129226714372635,
+        -0.012580640614032745
+      ]
+    ],
+    "materials": [
+      "V124 continuous warm silver shoulder trim"
+    ],
+    "collection": [
+      "07 Right shoulder, sleeve & elbow ornament"
+    ],
+    "vertices": 803,
+    "polys": 720
+  },
+  {
+    "name": "R V124 dark lower shoulder welt front",
+    "type": "CURVE",
+    "bbox": [
+      [
+        0.14223402738571167,
+        -0.07358190417289734,
+        -0.08389611542224884
+      ],
+      [
+        0.2362261861562729,
+        -0.04389975965023041,
+        -0.019712436944246292
+      ]
+    ],
+    "materials": [
+      "V124 narrow graphite welt"
+    ],
+    "collection": [
+      "07 Right shoulder, sleeve & elbow ornament"
+    ],
+    "splines": 1,
+    "bevel": 0.000699999975040555
+  },
+  {
+    "name": "R V124 smooth continuous front-back shoulder silver trim back",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.14211709797382355,
+        -0.012871728278696537,
+        -0.07562316954135895
+      ],
+      [
+        0.23388487100601196,
+        0.10601190477609634,
+        -0.007372450083494186
+      ]
+    ],
+    "materials": [
+      "V124 continuous warm silver shoulder trim"
+    ],
+    "collection": [
+      "07 Right shoulder, sleeve & elbow ornament"
+    ],
+    "vertices": 803,
+    "polys": 720
+  },
+  {
+    "name": "R V124 dark lower shoulder welt back",
+    "type": "CURVE",
+    "bbox": [
+      [
+        0.1420385241508484,
+        -0.011917120777070522,
+        -0.07607485353946686
+      ],
+      [
+        0.23401188850402832,
+        0.1076369360089302,
+        -0.01185514498502016
+      ]
+    ],
+    "materials": [
+      "V124 narrow graphite welt"
+    ],
+    "collection": [
+      "07 Right shoulder, sleeve & elbow ornament"
+    ],
+    "splines": 1,
+    "bevel": 0.000699999975040555
+  },
+  {
+    "name": "R V156 true shoulder inner silver inlay anterior",
+    "type": "CURVE",
+    "bbox": [
+      [
+        0.1563820242881775,
+        -0.050286490470170975,
+        -0.07403697818517685
+      ],
+      [
+        0.2331039309501648,
+        -0.041736241430044174,
+        -0.013601566664874554
+      ]
+    ],
+    "materials": [
+      "V156 satin silver fine shoulder inlaid accent"
+    ],
+    "collection": [
+      "07 Right shoulder, sleeve & elbow ornament"
+    ],
+    "splines": 1,
+    "bevel": 0.0007200000109151006
+  },
+  {
+    "name": "R V156 true shoulder inner silver inlay posterior",
+    "type": "CURVE",
+    "bbox": [
+      [
+        0.15632516145706177,
+        0.05734265595674515,
+        -0.06699717044830322
+      ],
+      [
+        0.2311079204082489,
+        0.08159848302602768,
+        -0.008236873894929886
+      ]
+    ],
+    "materials": [
+      "V156 satin silver fine shoulder inlaid accent"
+    ],
+    "collection": [
+      "07 Right shoulder, sleeve & elbow ornament"
+    ],
+    "splines": 1,
+    "bevel": 0.0007200000109151006
+  },
+  {
+    "name": "R V170 real rounded top shoulder dark surround",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.1505332738161087,
+        -0.0007845077780075371,
+        -0.00047838984755799174
+      ],
+      [
+        0.1839669793844223,
+        0.0403822585940361,
+        0.010371970012784004
+      ]
+    ],
+    "materials": [
+      "V170 fine graphite shoulder inset surround"
+    ],
+    "collection": [
+      "07 Right shoulder, sleeve & elbow ornament"
+    ],
+    "vertices": 1901,
+    "polys": 1900
+  },
+  {
+    "name": "R V170 real rounded top shoulder silver inset",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.15254569053649902,
+        0.0010530350264161825,
+        0.001385482493788004
+      ],
+      [
+        0.18227308988571167,
+        0.0384981669485569,
+        0.010184606537222862
+      ]
+    ],
+    "materials": [
+      "V170 satin pale shoulder cosmetic cap"
+    ],
+    "collection": [
+      "07 Right shoulder, sleeve & elbow ornament"
+    ],
+    "vertices": 1901,
+    "polys": 1900
+  },
+  {
+    "name": "R V195 independent conformal Bob shoulder underside decorative ",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.20713670551776886,
+        -0.00198000087402761,
+        -0.11337000131607056
+      ],
+      [
+        0.21420353651046753,
+        0.029980000108480453,
+        -0.09755999594926834
+      ]
+    ],
+    "materials": [
+      "soft dark graphite shoulder inset surround"
+    ],
+    "collection": [
+      "07 Right shoulder, sleeve & elbow ornament"
+    ],
+    "vertices": 126,
+    "polys": 188
+  },
+  {
+    "name": "R V195 independent conformal Bob shoulder underside decorat",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.20976005494594574,
+        0.000839999585878104,
+        -0.1111380010843277
+      ],
+      [
+        0.21473300457000732,
+        0.027160000056028366,
+        -0.0997920036315918
+      ]
+    ],
+    "materials": [
+      "muted gray shoulder inset edge"
+    ],
+    "collection": [
+      "07 Right shoulder, sleeve & elbow ornament"
+    ],
+    "vertices": 98,
+    "polys": 156
+  },
+  {
+    "name": "R V195 independent conformal Bob shoulder underside decorat.001",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.21143274009227753,
+        0.0035660001449286938,
+        -0.10918500274419785
+      ],
+      [
+        0.21502089500427246,
+        0.024528000503778458,
+        -0.10137300193309784
+      ]
+    ],
+    "materials": [
+      "deep charcoal recessed ornamental center"
+    ],
+    "collection": [
+      "07 Right shoulder, sleeve & elbow ornament"
+    ],
+    "vertices": 102,
+    "polys": 156
+  }
+]
