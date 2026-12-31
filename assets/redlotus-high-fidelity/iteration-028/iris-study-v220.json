@@ -1,0 +1,14 @@
+{
+  "parent": "V219",
+  "only_material_change": "base color source switched from historical layered channel mix to direct original CC0 eye radial atlas with saturation .8/value .96",
+  "previous_base_color_node": "Mix (Legacy).003",
+  "unchanged_geometry": true,
+  "preserved_packed_images": {
+    "brown_eye.png": "4659691c7295ad6206c78b003e5fd0e5f91dcd53032fa914a229bb48cabe424b",
+    "eyebrow001.png": "9940f7d0b1b223709a19b05156ba6f6e9e4dbdbced02d7574f4d51d72c58967b",
+    "eyelashes01.png": "4b69c0fff2648874460e9caf80c31413c444218a5c50afebc425aeaa65484a35",
+    "ponytail01_diffuse.png": "dcb364300cac06ce8bef91b2f7c0970baf310898bbdd06b0c6b884ee9306eb97",
+    "young_lightskinned_female_diffuse3.png": "1d82f782b7d2da732229633bd2d14754d873fff53cdb1d088977bcf67ae19dde"
+  },
+  "not_accepted": true
+}

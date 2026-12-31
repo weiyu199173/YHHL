@@ -1,0 +1,30 @@
+{
+  "parent": "V223",
+  "purpose": "soften actual mouth opening by vertical local closure; no texture change",
+  "actual_base_vertices_modified": 149,
+  "maximum_world_vertical_delta_m": 0.0006003935374055774,
+  "geometry_bounds_world_m": [
+    [
+      -0.021853292360901833,
+      0.02220449037849903
+    ],
+    [
+      -0.11073455959558487,
+      -0.10011941194534302
+    ],
+    [
+      0.08736935257911682,
+      0.09449046850204468
+    ]
+  ],
+  "preserved_previous_keys": 35,
+  "new_reversible_shape_key": "V224 \u2022 localized lip edge closure",
+  "packed_hashes": {
+    "brown_eye.png": "4659691c7295ad6206c78b003e5fd0e5f91dcd53032fa914a229bb48cabe424b",
+    "eyebrow001.png": "9940f7d0b1b223709a19b05156ba6f6e9e4dbdbced02d7574f4d51d72c58967b",
+    "eyelashes01.png": "4b69c0fff2648874460e9caf80c31413c444218a5c50afebc425aeaa65484a35",
+    "ponytail01_diffuse.png": "dcb364300cac06ce8bef91b2f7c0970baf310898bbdd06b0c6b884ee9306eb97",
+    "young_lightskinned_female_diffuse3.png": "1d82f782b7d2da732229633bd2d14754d873fff53cdb1d088977bcf67ae19dde"
+  },
+  "candidate_not_accepted": true
+}

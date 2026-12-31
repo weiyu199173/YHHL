@@ -1,0 +1,679 @@
+{
+  "same_165mm_camera": true,
+  "ray_samples": [
+    {
+      "x": 320,
+      "y": 622,
+      "hit": true,
+      "object": "Continuous organic body and flexible suit",
+      "location": [
+        -0.01876547560095787,
+        -0.10391294956207275,
+        0.0977490171790123
+      ],
+      "polygon": 19363
+    },
+    {
+      "x": 320,
+      "y": 634,
+      "hit": true,
+      "object": "Continuous organic body and flexible suit",
+      "location": [
+        -0.018777351826429367,
+        -0.10358929634094238,
+        0.09473612159490585
+      ],
+      "polygon": 1054
+    },
+    {
+      "x": 320,
+      "y": 641,
+      "hit": true,
+      "object": "Continuous organic body and flexible suit",
+      "location": [
+        -0.018793266266584396,
+        -0.10313260555267334,
+        0.09296273440122604
+      ],
+      "polygon": 1058
+    },
+    {
+      "x": 320,
+      "y": 646,
+      "hit": true,
+      "object": "Continuous organic body and flexible suit",
+      "location": [
+        -0.018826451152563095,
+        -0.10215628147125244,
+        0.09165813773870468
+      ],
+      "polygon": 1065
+    },
+    {
+      "x": 320,
+      "y": 650,
+      "hit": true,
+      "object": "Continuous organic body and flexible suit",
+      "location": [
+        -0.01879943534731865,
+        -0.10297167301177979,
+        0.09070494771003723
+      ],
+      "polygon": 1226
+    },
+    {
+      "x": 320,
+      "y": 654,
+      "hit": true,
+      "object": "Continuous organic body and flexible suit",
+      "location": [
+        -0.018783073872327805,
+        -0.10346972942352295,
+        0.08973460644483566
+      ],
+      "polygon": 1314
+    },
+    {
+      "x": 320,
+      "y": 660,
+      "hit": true,
+      "object": "Continuous organic body and flexible suit",
+      "location": [
+        -0.018777620047330856,
+        -0.10364747047424316,
+        0.08824659138917923
+      ],
+      "polygon": 1221
+    },
+    {
+      "x": 320,
+      "y": 671,
+      "hit": true,
+      "object": "Continuous organic body and flexible suit",
+      "location": [
+        -0.018789716064929962,
+        -0.10331487655639648,
+        0.08547846972942352
+      ],
+      "polygon": 904
+    },
+    {
+      "x": 345,
+      "y": 622,
+      "hit": true,
+      "object": "Continuous organic body and flexible suit",
+      "location": [
+        -0.012419218197464943,
+        -0.10783159732818604,
+        0.09795505553483963
+      ],
+      "polygon": 19443
+    },
+    {
+      "x": 345,
+      "y": 634,
+      "hit": true,
+      "object": "Continuous organic body and flexible suit",
+      "location": [
+        -0.012433197349309921,
+        -0.10735487937927246,
+        0.09494484961032867
+      ],
+      "polygon": 19432
+    },
+    {
+      "x": 345,
+      "y": 641,
+      "hit": true,
+      "object": "Continuous organic body and flexible suit",
+      "location": [
+        -0.012454286217689514,
+        -0.10661232471466064,
+        0.09316171705722809
+      ],
+      "polygon": 19424
+    },
+    {
+      "x": 345,
+      "y": 646,
+      "hit": true,
+      "object": "Continuous organic body and flexible suit",
+      "location": [
+        -0.012478062883019447,
+        -0.10576903820037842,
+        0.09186875820159912
+      ],
+      "polygon": 1180
+    },
+    {
+      "x": 345,
+      "y": 650,
+      "hit": true,
+      "object": "Continuous organic body and flexible suit",
+      "location": [
+        -0.015122905373573303,
+        -0.010822296142578125,
+        0.08539425581693649
+      ],
+      "polygon": 1902
+    },
+    {
+      "x": 345,
+      "y": 654,
+      "hit": true,
+      "object": "Continuous organic body and flexible suit",
+      "location": [
+        -0.012463686987757683,
+        -0.10630202293395996,
+        0.0899062380194664
+      ],
+      "polygon": 1255
+    },
+    {
+      "x": 345,
+      "y": 660,
+      "hit": true,
+      "object": "Continuous organic body and flexible suit",
+      "location": [
+        -0.012448878958821297,
+        -0.10684621334075928,
+        0.08844419568777084
+      ],
+      "polygon": 1249
+    },
+    {
+      "x": 345,
+      "y": 671,
+      "hit": true,
+      "object": "Continuous organic body and flexible suit",
+      "location": [
+        -0.012441104277968407,
+        -0.1071481704711914,
+        0.08572398871183395
+      ],
+      "polygon": 1243
+    },
+    {
+      "x": 375,
+      "y": 622,
+      "hit": true,
+      "object": "Continuous organic body and flexible suit",
+      "location": [
+        -0.004890015348792076,
+        -0.1112973690032959,
+        0.09813879430294037
+      ],
+      "polygon": 1170
+    },
+    {
+      "x": 375,
+      "y": 634,
+      "hit": true,
+      "object": "Continuous organic body and flexible suit",
+      "location": [
+        -0.00491182878613472,
+        -0.1102747917175293,
+        0.09510888159275055
+      ],
+      "polygon": 1165
+    },
+    {
+      "x": 375,
+      "y": 641,
+      "hit": true,
+      "object": "Continuous organic body and flexible suit",
+      "location": [
+        -0.00493023544549942,
+        -0.10940790176391602,
+        0.09332366287708282
+      ],
+      "polygon": 1166
+    },
+    {
+      "x": 375,
+      "y": 646,
+      "hit": true,
+      "object": "Continuous organic body and flexible suit",
+      "location": [
+        -0.004944976419210434,
+        -0.10871315002441406,
+        0.0920424535870552
+      ],
+      "polygon": 1193
+    },
+    {
+      "x": 375,
+      "y": 650,
+      "hit": true,
+      "object": "Continuous organic body and flexible suit",
+      "location": [
+        -0.004963703453540802,
+        -0.10782742500305176,
+        0.09099729359149933
+      ],
+      "polygon": 1352
+    },
+    {
+      "x": 375,
+      "y": 654,
+      "hit": true,
+      "object": "Continuous organic body and flexible suit",
+      "location": [
+        -0.004955276846885681,
+        -0.10823309421539307,
+        0.09002615511417389
+      ],
+      "polygon": 1741
+    },
+    {
+      "x": 375,
+      "y": 660,
+      "hit": true,
+      "object": "Continuous organic body and flexible suit",
+      "location": [
+        -0.0049414802342653275,
+        -0.10889685153961182,
+        0.08857407420873642
+      ],
+      "polygon": 1753
+    },
+    {
+      "x": 375,
+      "y": 671,
+      "hit": true,
+      "object": "Continuous organic body and flexible suit",
+      "location": [
+        -0.004929700866341591,
+        -0.10947060585021973,
+        0.08587626367807388
+      ],
+      "polygon": 1796
+    },
+    {
+      "x": 400,
+      "y": 622,
+      "hit": true,
+      "object": "Continuous organic body and flexible suit",
+      "location": [
+        0.001314667984843254,
+        -0.11207878589630127,
+        0.09818378835916519
+      ],
+      "polygon": 23351
+    },
+    {
+      "x": 400,
+      "y": 634,
+      "hit": true,
+      "object": "Continuous organic body and flexible suit",
+      "location": [
+        0.0013000499457120895,
+        -0.11112523078918457,
+        0.09516000747680664
+      ],
+      "polygon": 23481
+    },
+    {
+      "x": 400,
+      "y": 641,
+      "hit": true,
+      "object": "Continuous organic body and flexible suit",
+      "location": [
+        0.0012890119105577469,
+        -0.1104053258895874,
+        0.09338448941707611
+      ],
+      "polygon": 23344
+    },
+    {
+      "x": 400,
+      "y": 646,
+      "hit": true,
+      "object": "Continuous organic body and flexible suit",
+      "location": [
+        0.0012799669057130814,
+        -0.10981523990631104,
+        0.09211048483848572
+      ],
+      "polygon": 23368
+    },
+    {
+      "x": 400,
+      "y": 650,
+      "hit": true,
+      "object": "Continuous organic body and flexible suit",
+      "location": [
+        0.0012669861316680908,
+        -0.10896873474121094,
+        0.09106867015361786
+      ],
+      "polygon": 23369
+    },
+    {
+      "x": 400,
+      "y": 654,
+      "hit": true,
+      "object": "Continuous organic body and flexible suit",
+      "location": [
+        0.00125984288752079,
+        -0.10850298404693604,
+        0.09004758298397064
+      ],
+      "polygon": 23534
+    },
+    {
+      "x": 400,
+      "y": 660,
+      "hit": true,
+      "object": "Continuous organic body and flexible suit",
+      "location": [
+        0.0012715589255094528,
+        -0.10926663875579834,
+        0.08860199898481369
+      ],
+      "polygon": 44778
+    },
+    {
+      "x": 400,
+      "y": 671,
+      "hit": true,
+      "object": "Continuous organic body and flexible suit",
+      "location": [
+        0.001281658187508583,
+        -0.1099247932434082,
+        0.0859106183052063
+      ],
+      "polygon": 44781
+    },
+    {
+      "x": 425,
+      "y": 622,
+      "hit": true,
+      "object": "Continuous organic body and flexible suit",
+      "location": [
+        0.007486437447369099,
+        -0.11048305034637451,
+        0.09810683131217957
+      ],
+      "polygon": 23334
+    },
+    {
+      "x": 425,
+      "y": 634,
+      "hit": true,
+      "object": "Continuous organic body and flexible suit",
+      "location": [
+        0.0074766213074326515,
+        -0.10943222045898438,
+        0.09507369995117188
+      ],
+      "polygon": 23331
+    },
+    {
+      "x": 425,
+      "y": 641,
+      "hit": true,
+      "object": "Continuous organic body and flexible suit",
+      "location": [
+        0.007467841729521751,
+        -0.10850250720977783,
+        0.09328396618366241
+      ],
+      "polygon": 23363
+    },
+    {
+      "x": 425,
+      "y": 646,
+      "hit": true,
+      "object": "Continuous organic body and flexible suit",
+      "location": [
+        0.007461220026016235,
+        -0.10780215263366699,
+        0.09200164675712585
+      ],
+      "polygon": 23362
+    },
+    {
+      "x": 425,
+      "y": 650,
+      "hit": true,
+      "object": "Continuous organic body and flexible suit",
+      "location": [
+        0.007452951744198799,
+        -0.10693395137786865,
+        0.09095684438943863
+      ],
+      "polygon": 23507
+    },
+    {
+      "x": 425,
+      "y": 654,
+      "hit": true,
+      "object": "Continuous organic body and flexible suit",
+      "location": [
+        0.007462039589881897,
+        -0.10786473751068115,
+        0.09001582115888596
+      ],
+      "polygon": 23498
+    },
+    {
+      "x": 425,
+      "y": 660,
+      "hit": true,
+      "object": "Continuous organic body and flexible suit",
+      "location": [
+        0.00746828131377697,
+        -0.10849452018737793,
+        0.08856145292520523
+      ],
+      "polygon": 23445
+    },
+    {
+      "x": 425,
+      "y": 671,
+      "hit": true,
+      "object": "Continuous organic body and flexible suit",
+      "location": [
+        0.007473737001419067,
+        -0.10902905464172363,
+        0.08586066216230392
+      ],
+      "polygon": 23428
+    },
+    {
+      "x": 455,
+      "y": 622,
+      "hit": true,
+      "object": "Continuous organic body and flexible suit",
+      "location": [
+        0.01490844041109085,
+        -0.10622000694274902,
+        0.09789404273033142
+      ],
+      "polygon": 23375
+    },
+    {
+      "x": 455,
+      "y": 634,
+      "hit": true,
+      "object": "Continuous organic body and flexible suit",
+      "location": [
+        0.014908920973539352,
+        -0.10613834857940674,
+        0.09490194916725159
+      ],
+      "polygon": 23464
+    },
+    {
+      "x": 455,
+      "y": 641,
+      "hit": true,
+      "object": "Continuous organic body and flexible suit",
+      "location": [
+        0.014907707460224628,
+        -0.10556209087371826,
+        0.0931268185377121
+      ],
+      "polygon": 23309
+    },
+    {
+      "x": 455,
+      "y": 646,
+      "hit": true,
+      "object": "Continuous organic body and flexible suit",
+      "location": [
+        0.01490592397749424,
+        -0.10482561588287354,
+        0.09183923155069351
+      ],
+      "polygon": 42006
+    },
+    {
+      "x": 455,
+      "y": 650,
+      "hit": true,
+      "object": "Continuous organic body and flexible suit",
+      "location": [
+        0.014904618263244629,
+        -0.10427939891815186,
+        0.0908103957772255
+      ],
+      "polygon": 23489
+    },
+    {
+      "x": 455,
+      "y": 654,
+      "hit": true,
+      "object": "Continuous organic body and flexible suit",
+      "location": [
+        0.014907974749803543,
+        -0.10538375377655029,
+        0.08987722545862198
+      ],
+      "polygon": 23427
+    },
+    {
+      "x": 455,
+      "y": 660,
+      "hit": true,
+      "object": "Continuous organic body and flexible suit",
+      "location": [
+        0.014909745194017887,
+        -0.10588455200195312,
+        0.08841188997030258
+      ],
+      "polygon": 23421
+    },
+    {
+      "x": 455,
+      "y": 671,
+      "hit": true,
+      "object": "Continuous organic body and flexible suit",
+      "location": [
+        0.014911000616848469,
+        -0.10609793663024902,
+        0.08568479120731354
+      ],
+      "polygon": 23415
+    },
+    {
+      "x": 475,
+      "y": 622,
+      "hit": true,
+      "object": "Continuous organic body and flexible suit",
+      "location": [
+        0.019888252019882202,
+        -0.10316610336303711,
+        0.09774134308099747
+      ],
+      "polygon": 41850
+    },
+    {
+      "x": 475,
+      "y": 634,
+      "hit": true,
+      "object": "Continuous organic body and flexible suit",
+      "location": [
+        0.019889693707227707,
+        -0.10289227962493896,
+        0.09473074227571487
+      ],
+      "polygon": 23224
+    },
+    {
+      "x": 475,
+      "y": 641,
+      "hit": true,
+      "object": "Continuous organic body and flexible suit",
+      "location": [
+        0.019890975207090378,
+        -0.10247647762298584,
+        0.09295948594808578
+      ],
+      "polygon": 23228
+    },
+    {
+      "x": 475,
+      "y": 646,
+      "hit": true,
+      "object": "Continuous organic body and flexible suit",
+      "location": [
+        0.020045312121510506,
+        -0.013153791427612305,
+        0.08664079010486603
+      ],
+      "polygon": 24075
+    },
+    {
+      "x": 475,
+      "y": 650,
+      "hit": true,
+      "object": "Continuous organic body and flexible suit",
+      "location": [
+        0.019891854375600815,
+        -0.10238969326019287,
+        0.09070586413145065
+      ],
+      "polygon": 23460
+    },
+    {
+      "x": 475,
+      "y": 654,
+      "hit": true,
+      "object": "Continuous organic body and flexible suit",
+      "location": [
+        0.019891390576958656,
+        -0.10284590721130371,
+        0.0897330790758133
+      ],
+      "polygon": 23288
+    },
+    {
+      "x": 475,
+      "y": 660,
+      "hit": true,
+      "object": "Continuous organic body and flexible suit",
+      "location": [
+        0.01989157684147358,
+        -0.1030198335647583,
+        0.08824478834867477
+      ],
+      "polygon": 23257
+    },
+    {
+      "x": 475,
+      "y": 671,
+      "hit": true,
+      "object": "Continuous organic body and flexible suit",
+      "location": [
+        0.019893314689397812,
+        -0.10252821445465088,
+        0.08546667546033859
+      ],
+      "polygon": 23076
+    }
+  ],
+  "v221_reference_back_surface_hits": 5,
+  "v224_back_surface_hits": 2
+}

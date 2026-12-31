@@ -1,0 +1,11 @@
+# Red Lotus high-fidelity editable character · V224 / iteration 028
+
+Independent candidate from V219 (previous archive iteration-027), no main merge or user visual acceptance.
+
+V220 tests original licensed radial iris atlas; V221 softens overly red V220 using 42% direct atlas blended with original V219 color. V222 pale-lip isolation is diagnostic only, not the final material. Actual 56 ray samples show some dark lip seam pixels hit the rear surface instead of the front lip, proving a spatial opening exists. V223 adds a reversible localized forward correction to 116 base vertices (max 1.0498 mm). V224 adds a separate reversible vertical lip-edge closure on 149 vertices (max 0.6004 mm), preserves prior editable shape keys and existing five licensed textures; body and mechanical components unchanged.
+
+Actual same 165 mm macro camera with 800×960 and 24 samples: V223 → V224, fixed 180×26 mouth ROI, luminance <60 decreased from 564 to 227 pixels and <35 decreased from 450 to 102. A measured visualization change, not a perceptual or user acceptance test. V224 preserves narrower natural seam and still needs facial refinement. V222 is included for diagnosis only; original geometry and source history preserved.
+
+Master: 72,504,606 bytes, 1,126 mesh +381 curve visible components, 2,322,842 evaluated mesh triangles (excluding curve conversion), 22 character regions, 1190 hidden recovery studies, 5 cameras and 6 lights. Exactly 5 packed CC0 MakeHuman textures; no original private reference images, text or external Blender libraries. Reassembled master and separate 6,168,120 byte head-only GLB; actual head export/re-import retained 36 shape keys (34 original native +2 local corrections), 4231 vertices and 4206 polygons. The head GLB is an interoperability proof, not a complete runtime rig/LOD or completed character.
+
+Restore the editable master: run `python restore_master.py`; verify via SHA-256. Restore the test head GLB with `python restore_head_glb.py`. Actual source scripts and studies are included; private reference images are not embedded or shared. See ASSET-PROVENANCE.md; open V224 in Blender 4.3.2. Full-body views and close comparison renders are genuine Blender output.

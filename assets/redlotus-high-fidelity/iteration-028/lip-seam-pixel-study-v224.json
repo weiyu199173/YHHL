@@ -1,0 +1,33 @@
+{
+  "roi": [
+    307,
+    638,
+    487,
+    664
+  ],
+  "roi_pixel_count": 4680,
+  "luma": "0.2126 R + 0.7152 G + 0.0722 B, 8-bit image",
+  "method": "same 165mm 800x960 24spp camera and scene; pixel diagnostic, not a perceptual acceptance score",
+  "versions": {
+    "221": {
+      "below_60": 595,
+      "below_35": 444,
+      "median": 105.861
+    },
+    "222": {
+      "below_60": 420,
+      "below_35": 347,
+      "median": 161.7905
+    },
+    "223": {
+      "below_60": 564,
+      "below_35": 450,
+      "median": 112.4896
+    },
+    "224": {
+      "below_60": 227,
+      "below_35": 102,
+      "median": 121.43519999999998
+    }
+  }
+}

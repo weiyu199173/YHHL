@@ -1,0 +1,7 @@
+{
+  "parent": "V221",
+  "diagnostic_only": true,
+  "purpose": "isolate dark seam from actual geometry versus original skin atlas color",
+  "green_lip_mask": true,
+  "no_mesh_or_joint_edits": true
+}
