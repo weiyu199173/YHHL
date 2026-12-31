@@ -1,0 +1,20 @@
+{
+  "actual_collar_vertices": 3584,
+  "actual_support_misses": 0,
+  "max_displacement_mm": 27.13734663594248,
+  "top_anterior_raise_mm": 4,
+  "top_lateral_raise_mm": 18,
+  "top_posterior_raise_mm": 26,
+  "actual_independent_binding_curves": {
+    "V47 genuine narrow curved collar binding 0": 128,
+    "V47 genuine narrow curved collar binding 5": 128,
+    "V47 genuine narrow curved collar binding 15": 128,
+    "V47 genuine narrow curved collar binding 26": 128,
+    "V129 independent fine collar decorative binding 9": 128,
+    "V129 independent fine collar decorative binding 20": 128,
+    "V129 independent fine collar decorative binding 24": 128
+  },
+  "actual_binding_points_reposed": 896,
+  "organic_skin_and_round_neck_ornaments_unchanged": true,
+  "draft_not_accepted": true
+}

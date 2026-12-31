@@ -1,0 +1,24 @@
+{
+  "actual_independent_locks": [
+    {
+      "side": "L",
+      "actual_mesh_vertices": 1648,
+      "actual_fibers": 95,
+      "actual_centerline_points_corrected_for_face": 0
+    },
+    {
+      "side": "L",
+      "actual_mesh_vertices": 1648,
+      "actual_fibers": 95,
+      "actual_centerline_points_corrected_for_face": 0
+    },
+    {
+      "side": "R",
+      "actual_mesh_vertices": 1376,
+      "actual_fibers": 95,
+      "actual_centerline_points_corrected_for_face": 0
+    }
+  ],
+  "archived_earlier_long_wisps": 12,
+  "draft_not_accepted": true
+}

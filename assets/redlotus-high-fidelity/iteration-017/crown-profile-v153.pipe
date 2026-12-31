@@ -1,0 +1,14 @@
+# Digital cosmetic ornament only, shaped as a slanted, low-height silver/graphite hair clip.
+# Individual visible trim surfaces, no electronics, no real functional mechanism.
+support=extrude2d([(-.030,-.008),(-.020,-.012),(.016,-.010),(.026,-.004),(.025,.005),(.014,.009),(-.019,.010),(-.030,.004)],.0022)|fillet(rim,.0006,segs=4)|mat("black graphite ornamental backing",color="#28333D",metallic=.43,roughness=.36)
+silver_rail=extrude2d([(-.025,-.005),(-.018,-.008),(.019,-.006),(.025,-.002),(.019,.002),(-.021,.002),(-.025,0)],.0014)|move(0,0,.002)|fillet(rim,.0004,segs=4)|mat("silver edge with restrained sheen",color="#AAB9C1",metallic=.85,roughness=.26)
+dark_inset=extrude2d([(-.022,-.0025),(.017,-.004),(.020,-.001),(.014,.001),(-.023,.0005)],.0012)|move(0,0,.0034)|fillet(rim,.00035,segs=4)|mat("deep titanium face",color="#25313A",metallic=.56,roughness=.40)
+raised_wing=extrude2d([(-.004,.003),(.005,.000),(.022,.012),(.028,.016),(.023,.020),(.014,.015)],.0021)|move(0,0,.0022)|fillet(rim,.00048,segs=5)|mat("angled thin satin silver decorative wing",color="#B6C3CD",metallic=.82,roughness=.29)
+wing_dark=extrude2d([(.003,.004),(.007,.002),(.024,.015),(.023,.017),(.014,.011)],.0012)|move(0,0,.0042)|fillet(rim,.0003,segs=3)|mat("dark ornamental wing face",color="#25313B",metallic=.62,roughness=.30)
+red_slit=extrude2d([(-.017,-.001),(-.006,-.0013),(-.005,.0002),(-.016,.0007)],.0008)|move(0,0,.0049)|fillet(rim,.00025,segs=3)|mat("small scarlet cosmetic edge",color="#DC2D40",emissive="#C51E32",emission=.75,roughness=.27)
+red_dot=sphere(.0019,segs=48)|scale(1,1,.36)|move(-.021,.004,.0038)|mat("small red cosmetic jewel",color="#DA2538",emissive="#F12A42",emission=.75,roughness=.26)
+world(color="#242B36",strength=.3)
+light("area",at=(.07,-.09,.10),look=(0,0,.003),power=.4,size=.10)
+light("area",at=(-.06,.04,.08),look=(0,0,.003),power=.18,size=.06,color="#C7DEE9")
+camera((.06,-.08,.07),(0,0,0),fov=32)
+render(size=(720,720),spp=40,ground=true,tonemap="agx")
