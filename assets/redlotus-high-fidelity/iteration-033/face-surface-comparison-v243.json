@@ -1,0 +1,57 @@
+{
+  "baseline": "V240",
+  "candidate": "V243",
+  "measurements": "actual evaluated mesh BVH ray hits at fixed x/z millimeter grid, not landmarks or facial recognition",
+  "fixed_coordinate_test_probes": {
+    "upper_malar_x40_z135": {
+      "parent_front_surface_y_mm": -104.7,
+      "candidate_front_surface_y_mm": -106.17,
+      "difference_mm_positive_away_from_front": -1.47
+    },
+    "upper_malar_x50_z140": {
+      "parent_front_surface_y_mm": -102.95,
+      "candidate_front_surface_y_mm": -104.7,
+      "difference_mm_positive_away_from_front": -1.75
+    },
+    "submalar_x50_z110": {
+      "parent_front_surface_y_mm": -81.52,
+      "candidate_front_surface_y_mm": -75.76,
+      "difference_mm_positive_away_from_front": 5.76
+    },
+    "submalar_x40_z105": {
+      "parent_front_surface_y_mm": -89.06,
+      "candidate_front_surface_y_mm": -84.95,
+      "difference_mm_positive_away_from_front": 4.11
+    },
+    "nose_tip_x0_z125": {
+      "parent_front_surface_y_mm": -122.42,
+      "candidate_front_surface_y_mm": -121.15,
+      "difference_mm_positive_away_from_front": 1.27
+    },
+    "nose_bridge_x0_z150": {
+      "parent_front_surface_y_mm": -113.3,
+      "candidate_front_surface_y_mm": -114.9,
+      "difference_mm_positive_away_from_front": -1.6
+    },
+    "alar_x10_z125": {
+      "parent_front_surface_y_mm": -116.42,
+      "candidate_front_surface_y_mm": -112.91,
+      "difference_mm_positive_away_from_front": 3.51
+    },
+    "chin_center_x0_z65": {
+      "parent_front_surface_y_mm": -105.17,
+      "candidate_front_surface_y_mm": -103.27,
+      "difference_mm_positive_away_from_front": 1.9
+    },
+    "chin_center_x0_z70": {
+      "parent_front_surface_y_mm": -104.41,
+      "candidate_front_surface_y_mm": -102.91,
+      "difference_mm_positive_away_from_front": 1.5
+    },
+    "chin_side_x20_z65": {
+      "parent_front_surface_y_mm": -90.24,
+      "candidate_front_surface_y_mm": -83.66,
+      "difference_mm_positive_away_from_front": 6.58
+    }
+  }
+}

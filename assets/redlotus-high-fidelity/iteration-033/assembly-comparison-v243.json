@@ -1,0 +1,11 @@
+{
+  "baseline": "240",
+  "candidate": "243",
+  "actual_count_parent": 1503,
+  "actual_count_candidate": 1503,
+  "actual_independent_object_digest_differences": [],
+  "actual_matched_objects": 1503,
+  "body_face_keys_parent": 41,
+  "body_face_keys_candidate": 44,
+  "digest_scope": "object transform, assigned material names, original mesh vertex arrays/morph keys or spline controls/radii/resolution and curve morph keys; does not claim evaluated full rig animation or material graph equality"
+}

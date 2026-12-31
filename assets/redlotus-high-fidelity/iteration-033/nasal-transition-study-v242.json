@@ -1,0 +1,35 @@
+{
+  "parent": "V241",
+  "actual_changed_vertices": 365,
+  "actual_max_delta_mm": 2.3320436637316972,
+  "actual_max_inward_mm": 2.145664766430855,
+  "actual_max_anterior_mm": 1.6817135037854314,
+  "actual_max_posterior_mm": 1.2742753606289625,
+  "actual_max_tip_lift_mm": 0.8052262128330767,
+  "bounds_world_m": [
+    [
+      -0.018609924241900444,
+      0.01749366894364357
+    ],
+    [
+      -0.1227797120809555,
+      -0.09943979233503342
+    ],
+    [
+      0.11415263265371323,
+      0.17012029886245728
+    ]
+  ],
+  "actual_true_additional_key": "V242 \u2022 alar taper and nasal bridge transition",
+  "actual_total_face_keys": 43,
+  "all_previous_42_keys_kept": true,
+  "prior_eye_lip_hair_body_hardware_untouched": true,
+  "original_packed_texture_sha256": {
+    "brown_eye.png": "4659691c7295ad6206c78b003e5fd0e5f91dcd53032fa914a229bb48cabe424b",
+    "eyebrow001.png": "9940f7d0b1b223709a19b05156ba6f6e9e4dbdbced02d7574f4d51d72c58967b",
+    "eyelashes01.png": "4b69c0fff2648874460e9caf80c31413c444218a5c50afebc425aeaa65484a35",
+    "ponytail01_diffuse.png": "dcb364300cac06ce8bef91b2f7c0970baf310898bbdd06b0c6b884ee9306eb97",
+    "young_lightskinned_female_diffuse3.png": "1d82f782b7d2da732229633bd2d14754d873fff53cdb1d088977bcf67ae19dde"
+  },
+  "draft_not_accepted": true
+}

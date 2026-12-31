@@ -1,0 +1,34 @@
+{
+  "parent": "V240",
+  "actual_changed_vertices": 201,
+  "actual_max_delta_mm": 3.7759579414661593,
+  "actual_max_anterior_mm": 2.2797200363129377,
+  "actual_max_posterior_mm": 2.9278574511408806,
+  "actual_max_inward_mm": 2.3839205969125032,
+  "bounds_world_m": [
+    [
+      -0.07257790118455887,
+      0.07288427650928497
+    ],
+    [
+      -0.10640712827444077,
+      -0.04843638092279434
+    ],
+    [
+      0.09265207499265671,
+      0.15364480018615723
+    ]
+  ],
+  "actual_true_additional_key": "V241 \u2022 anatomic malar and submalar transition",
+  "actual_total_face_keys": 42,
+  "all_previous_41_keys_kept": true,
+  "body_and_distinct_hardware_untouched": true,
+  "original_packed_texture_sha256": {
+    "brown_eye.png": "4659691c7295ad6206c78b003e5fd0e5f91dcd53032fa914a229bb48cabe424b",
+    "eyebrow001.png": "9940f7d0b1b223709a19b05156ba6f6e9e4dbdbced02d7574f4d51d72c58967b",
+    "eyelashes01.png": "4b69c0fff2648874460e9caf80c31413c444218a5c50afebc425aeaa65484a35",
+    "ponytail01_diffuse.png": "dcb364300cac06ce8bef91b2f7c0970baf310898bbdd06b0c6b884ee9306eb97",
+    "young_lightskinned_female_diffuse3.png": "1d82f782b7d2da732229633bd2d14754d873fff53cdb1d088977bcf67ae19dde"
+  },
+  "draft_not_accepted": true
+}
