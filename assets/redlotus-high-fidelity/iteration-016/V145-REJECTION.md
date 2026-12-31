@@ -1,0 +1,3 @@
+# Rejected V145 actual inspection
+
+The old outer-side thigh ray tested the entire anatomical body/garment from outside the character, so at hand height it sometimes hit the hand rather than the thigh. Although support samples were counted without misses, the genuine rear render revealed an unacceptable long horizontal deformation entering the hand area. The complete malformed V145 private file is not the accepted continuation. The genuine labeled rejection image is included only as engineering evidence. Reverting to V144 before corrective inner-leg-origin ray fitting; no claim that this candidate or any later candidate is visually approved.

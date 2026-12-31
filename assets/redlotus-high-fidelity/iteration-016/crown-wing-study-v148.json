@@ -1,0 +1,28 @@
+{
+  "sides": {
+    "R": {
+      "new_independent_Bob_meshes": 7,
+      "archived_previous_boxy_upper_group": 9,
+      "actual_headband_nearest_mm": 1.4983991859480739,
+      "actual_mount_point": [
+        0.04532032832503319,
+        -0.004999999888241291,
+        0.288335382938385
+      ],
+      "actual_radial_offset_mm": 6.6
+    },
+    "L": {
+      "new_independent_Bob_meshes": 7,
+      "archived_previous_boxy_upper_group": 9,
+      "actual_headband_nearest_mm": 1.4983991859480739,
+      "actual_mount_point": [
+        -0.04532032832503319,
+        -0.004999999888241291,
+        0.288335382938385
+      ],
+      "actual_radial_offset_mm": 6.6
+    }
+  },
+  "purely_visual_cosmetic_wings": true,
+  "draft_not_accepted": true
+}

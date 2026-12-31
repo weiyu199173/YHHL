@@ -1,0 +1,14 @@
+# Purely cosmetic digital character crown plate, inspired by thin angled silver-edged plaques.
+# No real component or functional electronic mechanism.
+base=extrude2d([(-.025,-.007),(-.021,-.011),(.016,-.011),(.024,-.005),(.024,.007),(.018,.012),(-.019,.012),(-.025,.006)],.0038)|fillet(rim,.0010,segs=5)|mat("black titanium colored visual plaque",color="#242C34",metallic=.52,roughness=.39)
+silver_outline=extrude2d([(-.022,-.006),(-.018,-.009),(.015,-.009),(.021,-.004),(.021,.006),(.016,.0095),(-.017,.0095),(-.022,.0055)],.0015)|move(0,0,.0036)|fillet(rim,.00045,segs=4)|mat("satin silver decorative chamfer",color="#9DAEB9",metallic=.82,roughness=.30)
+top_dark=extrude2d([(-.018,-.0045),(-.015,-.007),(.013,-.007),(.017,-.003),(.017,.0045),(.013,.007),(-.014,.007),(-.018,.003)],.0018)|move(0,0,.0049)|fillet(rim,.0005,segs=4)|mat("dark gray blue inset",color="#2D3944",metallic=.51,roughness=.34)
+red_line=box(.024,.0021,.0009,at=(-.002,-.0028,.0070))|fillet(all,.0005,segs=4)|mat("scarlet decorative narrow line",color="#CE233B",emissive="#C71C2E",emission=.7,roughness=.27)
+short_silver=box(.011,.0016,.0008,at=(.006,.0042,.0070))|fillet(all,.00035,segs=3)|mat("light silver edge insert",color="#BECAD1",metallic=.85,roughness=.28)
+dark_tip=extrude2d([(.017,-.004),(.027,-.002),(.027,.003),(.017,.006)],.0024)|move(0,0,.0021)|fillet(rim,.00055,segs=4)|mat("graphite ornamental end tab",color="#2B3239",metallic=.42,roughness=.43)
+small_red_dot=sphere(.0016,segs=64)|scale(1,1,.30)|move(-.017,.003,.0071)|mat("small luminous red marker",color="#F13839",emissive="#EF2235",emission=.9,roughness=.26)
+world(color="#242B36",strength=.28)
+light("area",at=(.05,-.07,.075),look=(0,0,.003),power=.35,size=.08)
+light("area",at=(-.07,.045,.055),look=(0,0,.005),power=.18,size=.06,color="#C6E4F0")
+camera((.049,-.079,.060),(0,0,.004),fov=31)
+render(size=(700,700),spp=40,ground=true,tonemap="agx")

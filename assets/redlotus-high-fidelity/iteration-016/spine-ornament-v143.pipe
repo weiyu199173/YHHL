@@ -1,0 +1,13 @@
+# Purely ornamental digital costume back segment, not a functioning device or structural mechanism.
+# One small dark layered plaque with narrow discontinuous metallic cosmetic edges.
+base=extrude2d([(-.018,-.005),(-.015,-.008),(.015,-.008),(.018,-.005),(.018,.005),(.015,.008),(-.015,.008),(-.018,.005)],.0035)|fillet(rim,.0009,segs=5)|mat("deep graphite cosmetic back plaque",color="#252B32",metallic=.37,roughness=.49)
+center=extrude2d([(-.012,-.004),(-.010,-.0055),(.010,-.0055),(.012,-.004),(.012,.004),(-.012,.004)],.0015)|move(0,0,.0033)|fillet(rim,.00045,segs=4)|mat("dark satin inset ornament",color="#303941",metallic=.48,roughness=.42)
+left=box(.0035,.0095,.0011,at=(-.014,.000,.0040))|fillet(all,.0004,segs=4)|mat("muted satin dark silver edge",color="#596771",metallic=.61,roughness=.40)
+right=box(.0035,.0095,.0011,at=(.014,.000,.0040))|fillet(all,.0004,segs=4)|mat("muted satin dark silver edge",color="#596771",metallic=.61,roughness=.40)
+upper=box(.021,.0015,.001,at=(0,.0058,.0041))|fillet(all,.00025,segs=3)|mat("subtle dark metal upper highlight",color="#43505A",metallic=.60,roughness=.39)
+lower=box(.012,.0012,.0008,at=(0,-.0054,.0043))|fillet(all,.00024,segs=3)|mat("dark ornamental lower accent",color="#29343D",metallic=.42,roughness=.43)
+world(color="#222832",strength=.28)
+light("area",at=(.04,-.045,.065),look=(0,0,.003),power=.17,size=.055)
+light("area",at=(-.06,.035,.045),look=(0,0,.003),power=.10,size=.06,color="#C7E4F4")
+camera((.045,-.062,.05),(0,0,.003),fov=38)
+render(size=(640,640),spp=36,ground=true,tonemap="agx")

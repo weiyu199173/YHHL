@@ -1,0 +1,11 @@
+OK [16828.47ms] parts=7
+- base: F=90 WT=ok vol=0.000003977 bbox=[-0.025,-0.011,0]..[0.024,0.012,0.0038]
+- silver_outline: F=74 WT=ok vol=0.000001123 bbox=[-0.022,-0.009,0.0036]..[0.021,0.0095,0.0051]
+- top_dark: F=74 WT=ok vol=0.000000827 bbox=[-0.018,-0.007,0.0049]..[0.017,0.007,0.0067]
+- red_line: F=50 WT=ok vol=0.00000003988 bbox=[-0.014,-0.00385,0.00655]..[0.01,-0.00175,0.00745]
+- short_silver: F=42 WT=ok vol=0.00000001254 bbox=[0.0005,0.0034,0.0066]..[0.0115,0.005,0.0074]
+- dark_tip: F=38 WT=ok vol=0.0000001751 bbox=[0.017,-0.004,0.0021]..[0.027,0.006,0.0045]
+- small_red_dot: F=2048 WT=ok vol=0.000000005127 bbox=[-0.0186,0.0014,0.00662]..[-0.0154,0.0046,0.00758]
+render 700x700 spp=40 bounces=6 tris=4744 lights=2 threads=9 bvh=35.6ms trace=14872.5ms denoise=1327.1ms
+wrote modules/crown-wing-v148.glb
+wrote modules/crown-wing-v148.png

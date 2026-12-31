@@ -1,0 +1,11 @@
+warning: parts "base" and "upper" almost touch (gap 0.0001); join them with add() or move one
+OK [5684.99ms] parts=6
+- base: F=90 WT=ok vol=0.000001918 bbox=[-0.018,-0.008,0]..[0.018,0.008,0.0035]
+- center: F=56 WT=ok vol=0.0000003314 bbox=[-0.012,-0.0055,0.0033]..[0.012,0.004,0.0048]
+- left: F=54 WT=ok vol=0.00000003459 bbox=[-0.01575,-0.00475,0.00345]..[-0.01225,0.00475,0.00455]
+- right: F=54 WT=ok vol=0.00000003459 bbox=[0.01225,-0.00475,0.00345]..[0.01575,0.00475,0.00455]
+- upper: F=42 WT=ok vol=0.00000003007 bbox=[-0.0105,0.00505,0.0036]..[0.0105,0.00655,0.0046]
+- lower: F=42 WT=ok vol=0.00000001075 bbox=[-0.006,-0.006,0.0039]..[0.006,-0.0048,0.0047]
+render 640x640 spp=36 bounces=6 tris=736 lights=2 threads=9 bvh=4.0ms trace=5019.0ms denoise=418.3ms
+wrote modules/spine-ornament-v143.glb
+wrote modules/spine-ornament-v143.png

@@ -1,0 +1,23 @@
+{
+  "sides": {
+    "R": {
+      "previous_full_silver_plate_archived": true,
+      "actual_existing_dark_support_retained": "R V97R distinct black side support gasket",
+      "real_upper_vertices": 740,
+      "real_upper_faces": 684,
+      "real_lower_rail_vertices": 588,
+      "real_lower_rail_faces": 528,
+      "grid_geometry_reused_without_source_pixels": true
+    },
+    "L": {
+      "previous_full_silver_plate_archived": true,
+      "actual_existing_dark_support_retained": "L V97R distinct black side support gasket",
+      "real_upper_vertices": 740,
+      "real_upper_faces": 684,
+      "real_lower_rail_vertices": 588,
+      "real_lower_rail_faces": 528,
+      "grid_geometry_reused_without_source_pixels": true
+    }
+  },
+  "draft_not_accepted": true
+}

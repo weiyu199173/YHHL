@@ -1,0 +1,144 @@
+{
+  "actual_new_independent_Bob_meshes": 78,
+  "actual_rows": [
+    {
+      "actual_anchor": [
+        0.0,
+        0.09547215700149536,
+        -0.22300000488758087
+      ],
+      "part_count": 6,
+      "world_depth_slope": 0.28793513774871826,
+      "scale_x": 1.04
+    },
+    {
+      "actual_anchor": [
+        0.0,
+        0.09098517894744873,
+        -0.23858332633972168
+      ],
+      "part_count": 6,
+      "world_depth_slope": 0.28793513774871826,
+      "scale_x": 1.0461666666666667
+    },
+    {
+      "actual_anchor": [
+        0.0,
+        0.08703887462615967,
+        -0.2541666626930237
+      ],
+      "part_count": 6,
+      "world_depth_slope": 0.09308755397796631,
+      "scale_x": 1.0477781970620041
+    },
+    {
+      "actual_anchor": [
+        0.0,
+        0.08651846647262573,
+        -0.2697499990463257
+      ],
+      "part_count": 6,
+      "world_depth_slope": 0.033386051654815674,
+      "scale_x": 1.0415
+    },
+    {
+      "actual_anchor": [
+        0.0,
+        0.0859980583190918,
+        -0.2853333353996277
+      ],
+      "part_count": 6,
+      "world_depth_slope": 0.033386051654815674,
+      "scale_x": 1.0261115303953376
+    },
+    {
+      "actual_anchor": [
+        0.0,
+        0.08547765016555786,
+        -0.3009166717529297
+      ],
+      "part_count": 6,
+      "world_depth_slope": 0.03337860107421875,
+      "scale_x": 1.0028333333333332
+    },
+    {
+      "actual_anchor": [
+        0.0,
+        0.08495736122131348,
+        -0.3165000081062317
+      ],
+      "part_count": 6,
+      "world_depth_slope": 0.0333935022354126,
+      "scale_x": 0.9750000000000001
+    },
+    {
+      "actual_anchor": [
+        0.0,
+        0.08443683385848999,
+        -0.3320833444595337
+      ],
+      "part_count": 6,
+      "world_depth_slope": 0.033386051654815674,
+      "scale_x": 0.9471666666666667
+    },
+    {
+      "actual_anchor": [
+        0.0,
+        0.0839165449142456,
+        -0.3476666808128357
+      ],
+      "part_count": 6,
+      "world_depth_slope": 0.033386051654815674,
+      "scale_x": 0.9238884696046624
+    },
+    {
+      "actual_anchor": [
+        0.0,
+        0.08339613676071167,
+        -0.3632499873638153
+      ],
+      "part_count": 6,
+      "world_depth_slope": 0.0333935022354126,
+      "scale_x": 0.9085
+    },
+    {
+      "actual_anchor": [
+        0.0,
+        0.08287572860717773,
+        -0.3788333237171173
+      ],
+      "part_count": 6,
+      "world_depth_slope": 0.0333935022354126,
+      "scale_x": 0.9022218029379957
+    },
+    {
+      "actual_anchor": [
+        0.0,
+        0.08235543966293335,
+        -0.3944166600704193
+      ],
+      "part_count": 6,
+      "world_depth_slope": 0.0333935022354126,
+      "scale_x": 0.9038333333333334
+    },
+    {
+      "actual_anchor": [
+        0.0,
+        0.08219009637832642,
+        -0.4099999964237213
+      ],
+      "part_count": 6,
+      "world_depth_slope": -0.15753507614135742,
+      "scale_x": 0.91
+    }
+  ],
+  "archived_uniform_ridges": "Independent spine assembly | vertebra_ridges",
+  "real_support_meshes": [
+    "Independent spine assembly | vertebra_plates",
+    "Independent spine assembly | back_base",
+    "Independent spine assembly | back_rim",
+    "Rear central tapered backplate"
+  ],
+  "purely_visual_cosmetic_asset": true,
+  "draft_not_accepted": true
+}

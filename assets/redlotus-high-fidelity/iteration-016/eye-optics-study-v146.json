@@ -1,0 +1,26 @@
+{
+  "native_licensed_atlas_preserved": true,
+  "actual_iris_uv_center_mask": [
+    [
+      0.70703125,
+      0.7021484375
+    ],
+    [
+      0.2919921875,
+      0.2900390625
+    ]
+  ],
+  "iris_only_tint_multiplier": [
+    0.74,
+    0.84,
+    0.93
+  ],
+  "actual_roughness_iris_sclera": [
+    0.19,
+    0.31
+  ],
+  "physical_coat_weight": 0.27,
+  "actual_skin_pigment_vertices_adjusted": 808,
+  "original_eye_meshes_preserved": true,
+  "draft_not_accepted": true
+}

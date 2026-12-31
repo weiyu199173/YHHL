@@ -1,0 +1,23 @@
+{
+  "sides": {
+    "R": {
+      "actual_existing_carrier_parts": 13,
+      "old_height_mm": 109.00002717971802,
+      "new_height_mm": 136.25001907348633,
+      "actual_lateral_support_points": 4574,
+      "fallback_center_support_points": 0,
+      "new_actual_extension_vertices": 697,
+      "new_actual_extension_faces": 640
+    },
+    "L": {
+      "actual_existing_carrier_parts": 13,
+      "old_height_mm": 109.00002717971802,
+      "new_height_mm": 136.25001907348633,
+      "actual_lateral_support_points": 4574,
+      "fallback_center_support_points": 0,
+      "new_actual_extension_vertices": 697,
+      "new_actual_extension_faces": 640
+    }
+  },
+  "draft_not_accepted": true
+}
