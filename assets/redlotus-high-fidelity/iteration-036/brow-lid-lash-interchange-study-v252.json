@@ -1,0 +1,211 @@
+{
+  "actual_source": "V252",
+  "actual_native_curve_objects": 10,
+  "actual_exported_mesh_objects": 10,
+  "actual_reimported_mesh_objects": 10,
+  "objects": {
+    "V250_export_00": {
+      "native_curve_object": "V249 L actual lower mucosal edge",
+      "actual_native_splines": 1,
+      "evaluated_mesh_vertices": 824,
+      "evaluated_mesh_polygons": 816,
+      "evaluated_world_bbox": [
+        [
+          -0.0435335598886013,
+          -0.10088294744491577,
+          0.160771444439888
+        ],
+        [
+          -0.020571203902363777,
+          -0.09637490659952164,
+          0.16484969854354858
+        ]
+      ],
+      "actual_reimported_mesh_vertices": 927,
+      "actual_reimported_bbox_max_error_m": 0.0
+    },
+    "V250_export_01": {
+      "native_curve_object": "V249 L actual upper lid margin",
+      "actual_native_splines": 1,
+      "evaluated_mesh_vertices": 824,
+      "evaluated_mesh_polygons": 816,
+      "evaluated_world_bbox": [
+        [
+          -0.04353269934654236,
+          -0.10323017835617065,
+          0.16301710903644562
+        ],
+        [
+          -0.0205672699958086,
+          -0.0970071405172348,
+          0.1692088395357132
+        ]
+      ],
+      "actual_reimported_mesh_vertices": 927,
+      "actual_reimported_bbox_max_error_m": 0.0
+    },
+    "V250_export_02": {
+      "native_curve_object": "V249 L separate tear film meniscus",
+      "actual_native_splines": 1,
+      "evaluated_mesh_vertices": 824,
+      "evaluated_mesh_polygons": 816,
+      "evaluated_world_bbox": [
+        [
+          -0.04352833330631256,
+          -0.10109153389930725,
+          0.16068342328071594
+        ],
+        [
+          -0.02057371661067009,
+          -0.09673044830560684,
+          0.16470523178577423
+        ]
+      ],
+      "actual_reimported_mesh_vertices": 927,
+      "actual_reimported_bbox_max_error_m": 0.0
+    },
+    "V250_export_03": {
+      "native_curve_object": "V249 R actual lower mucosal edge",
+      "actual_native_splines": 1,
+      "evaluated_mesh_vertices": 872,
+      "evaluated_mesh_polygons": 864,
+      "evaluated_world_bbox": [
+        [
+          0.019894171506166458,
+          -0.10115639120340347,
+          0.16060827672481537
+        ],
+        [
+          0.04420929402112961,
+          -0.09615353494882584,
+          0.1655804067850113
+        ]
+      ],
+      "actual_reimported_mesh_vertices": 981,
+      "actual_reimported_bbox_max_error_m": 0.0
+    },
+    "V250_export_04": {
+      "native_curve_object": "V249 R actual upper lid margin",
+      "actual_native_splines": 1,
+      "evaluated_mesh_vertices": 872,
+      "evaluated_mesh_polygons": 864,
+      "evaluated_world_bbox": [
+        [
+          0.019892944023013115,
+          -0.10322778671979904,
+          0.16298384964466095
+        ],
+        [
+          0.04420774057507515,
+          -0.09689406305551529,
+          0.16983187198638916
+        ]
+      ],
+      "actual_reimported_mesh_vertices": 981,
+      "actual_reimported_bbox_max_error_m": 0.0
+    },
+    "V250_export_05": {
+      "native_curve_object": "V249 R separate tear film meniscus",
+      "actual_native_splines": 1,
+      "evaluated_mesh_vertices": 872,
+      "evaluated_mesh_polygons": 864,
+      "evaluated_world_bbox": [
+        [
+          0.019898179918527603,
+          -0.10135763138532639,
+          0.16052033007144928
+        ],
+        [
+          0.04420362785458565,
+          -0.09640678018331528,
+          0.16543711721897125
+        ]
+      ],
+      "actual_reimported_mesh_vertices": 981,
+      "actual_reimported_bbox_max_error_m": 0.0
+    },
+    "V250_export_06": {
+      "native_curve_object": "V250 L actual aperture-rooted upper lashes",
+      "actual_native_splines": 76,
+      "evaluated_mesh_vertices": 3648,
+      "evaluated_mesh_polygons": 3192,
+      "evaluated_world_bbox": [
+        [
+          -0.04379700496792793,
+          -0.10721319168806076,
+          0.16444961726665497
+        ],
+        [
+          -0.0212539192289114,
+          -0.09814219176769257,
+          0.17138095200061798
+        ]
+      ],
+      "actual_reimported_mesh_vertices": 4256,
+      "actual_reimported_bbox_max_error_m": 0.0
+    },
+    "V250_export_07": {
+      "native_curve_object": "V250 R actual aperture-rooted upper lashes",
+      "actual_native_splines": 76,
+      "evaluated_mesh_vertices": 3648,
+      "evaluated_mesh_polygons": 3192,
+      "evaluated_world_bbox": [
+        [
+          0.020650923252105713,
+          -0.10717986524105072,
+          0.16424810886383057
+        ],
+        [
+          0.04471387341618538,
+          -0.09777101129293442,
+          0.17203061282634735
+        ]
+      ],
+      "actual_reimported_mesh_vertices": 4256,
+      "actual_reimported_bbox_max_error_m": 0.0
+    },
+    "V250_export_08": {
+      "native_curve_object": "V250 balanced surface-rooted brow L",
+      "actual_native_splines": 1394,
+      "evaluated_mesh_vertices": 58548,
+      "evaluated_mesh_polygons": 50184,
+      "evaluated_world_bbox": [
+        [
+          -0.06511537730693817,
+          -0.11016687005758286,
+          0.17317406833171844
+        ],
+        [
+          -0.018117118626832962,
+          -0.08013560622930527,
+          0.182874858379364
+        ]
+      ],
+      "actual_reimported_mesh_vertices": 68306,
+      "actual_reimported_bbox_max_error_m": 0.0
+    },
+    "V250_export_09": {
+      "native_curve_object": "V250 balanced surface-rooted brow R",
+      "actual_native_splines": 1395,
+      "evaluated_mesh_vertices": 58590,
+      "evaluated_mesh_polygons": 50220,
+      "evaluated_world_bbox": [
+        [
+          0.01790940947830677,
+          -0.11001259833574295,
+          0.17420117557048798
+        ],
+        [
+          0.06544600427150726,
+          -0.08366372436285019,
+          0.18285106122493744
+        ]
+      ],
+      "actual_reimported_mesh_vertices": 68355,
+      "actual_reimported_bbox_max_error_m": 0.0
+    }
+  },
+  "actual_glb_byte_count": 6153128,
+  "actual_glb_sha256": "c04d7f2ef06535858ba6e9be84de23b477d4f4524d943e42cf561c44fd8287bd",
+  "scope": "temporary evaluated mesh export of native independent curves; not a welded character or finalized runtime LOD; original editable curve splines retained in master; no source images used"
+}

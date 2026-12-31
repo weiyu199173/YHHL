@@ -1,0 +1,110 @@
+{
+  "source": "V250",
+  "candidate": "V251",
+  "original_material_archived": "CC0 skin \u2013 native UV",
+  "candidate_material": "V251 skin \u2022 region-aware optical response",
+  "actual_native_vertices": 13380,
+  "native_skin_vertices": 4340,
+  "actual_positive_coverage_vertices": 2592,
+  "actual_attribute": "V251 native face optical zones",
+  "actual_shader_node_count": 92,
+  "regions": {
+    "forehead": {
+      "index": 10416,
+      "x": 0.019537102431058884,
+      "y": -0.10778209567070007,
+      "z": 0.2072151154279709,
+      "sss": 0.18043624620899565,
+      "pore": 0.39767654197761937,
+      "vessel": 0.0005744314296458884,
+      "coverage": 1
+    },
+    "nose": {
+      "index": 294,
+      "x": -0.0005038099479861557,
+      "y": -0.12154880166053772,
+      "z": 0.12507951259613037,
+      "sss": 0.5666342542660535,
+      "pore": 0.8261840742676967,
+      "vessel": 0.4387183796942839,
+      "coverage": 1
+    },
+    "cheek": {
+      "index": 11937,
+      "x": 0.04246842488646507,
+      "y": -0.0959683209657669,
+      "z": 0.11973287910223007,
+      "sss": 0.6675508179542311,
+      "pore": 0.5296047091917604,
+      "vessel": 0.6800466094488686,
+      "coverage": 1
+    },
+    "under_eye": {
+      "index": 11829,
+      "x": 0.032337602227926254,
+      "y": -0.10232903808355331,
+      "z": 0.14959341287612915,
+      "sss": 0.6270366121820259,
+      "pore": 0.425966549167283,
+      "vessel": 0.5660288908793889,
+      "coverage": 1
+    },
+    "chin": {
+      "index": 5211,
+      "x": -0.000632026931270957,
+      "y": -0.10359707474708557,
+      "z": 0.06448113918304443,
+      "sss": 0.30533710585656887,
+      "pore": 0.3268339375772607,
+      "vessel": 0.008185990808006782,
+      "coverage": 1
+    },
+    "lip": {
+      "index": 5337,
+      "x": 0.00011664216435747221,
+      "y": -0.10495080798864365,
+      "z": 0.0815945640206337,
+      "sss": 0.27986369126427546,
+      "pore": 0.3203103083099118,
+      "vessel": 0.056036740868803364,
+      "coverage": 0.32619237048107985
+    }
+  },
+  "actual_mask_distribution": {
+    "sss": [
+      0.1800001487749299,
+      0.3966935133719064,
+      0.6920310584281567
+    ],
+    "pore": [
+      0.19649960860371155,
+      0.3477186484732172,
+      0.9199326684787702
+    ],
+    "vessel": [
+      2.047183244282403e-07,
+      0.26098622969297003,
+      0.7124999689725099
+    ],
+    "coverage": [
+      0.050276568757380874,
+      1.0,
+      1
+    ]
+  },
+  "subsurface_local_weight_range": [
+    0.092,
+    0.152
+  ],
+  "subsurface_local_scale_m": [
+    0.00115,
+    0.00235
+  ],
+  "baseline_weight_scale": [
+    0.16,
+    0.0032
+  ],
+  "fine_bump_metric_distance_m": 2.5e-05,
+  "native_geometry_and_original_diffuse_unchanged": true,
+  "scope": "region artistry proxies not measured tissue or clinical data"
+}

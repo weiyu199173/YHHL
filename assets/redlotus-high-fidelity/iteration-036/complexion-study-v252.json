@@ -1,0 +1,47 @@
+{
+  "source": "V251",
+  "candidate": "V252",
+  "original_V251_material_archived": "V251 skin \u2022 region-aware optical response",
+  "attribute": "V252 face complexion distribution",
+  "actual_coverage_vertices": 2592,
+  "mask_distribution": {
+    "warm": [
+      0.30010161024845217,
+      0.38905971372697223,
+      0.5994604129320062
+    ],
+    "vessels": [
+      1.7606292592417269e-07,
+      0.23766413781187246,
+      0.702839285845416
+    ]
+  },
+  "candidate_material": "V252 skin \u2022 warm capillary and pigment strata",
+  "actual_shader_nodes": 110,
+  "old_blush_local_factor": 0.72,
+  "diffuse_local_multiplier": [
+    0.9,
+    0.82,
+    0.78
+  ],
+  "pigment_strength_range": [
+    0.55,
+    0.88
+  ],
+  "micro_vascular_spatial_scale_m": 0.003703703703703704,
+  "vascular_multiplier_min": [
+    0.95,
+    0.935,
+    0.95
+  ],
+  "max": [
+    1.03,
+    1.012,
+    1.006
+  ],
+  "all_old_UV_and_masks_preserved": true,
+  "geometry_unchanged": true,
+  "actual_fine_relief_consolidated_into_original_pore_height": true,
+  "fine_height_amplitude": 0.15,
+  "scope": "artistic physiological proxy; not calibrated skin spectroscopy"
+}

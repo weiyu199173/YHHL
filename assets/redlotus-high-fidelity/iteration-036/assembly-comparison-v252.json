@@ -1,0 +1,7 @@
+{
+  "baseline": 1510,
+  "candidate": 1510,
+  "actual_all_common_independent_fingerprints_equal": true,
+  "actual_body_key_count": 44,
+  "scope": "tested native object geometry, transforms, material assignment names, curve handles, morph values; body independently hash-proven"
+}

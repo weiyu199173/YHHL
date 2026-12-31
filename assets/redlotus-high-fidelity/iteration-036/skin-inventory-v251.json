@@ -1,0 +1,1902 @@
+{
+  "object": "Continuous organic body and flexible suit",
+  "matrix": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "vertices": 13380,
+  "polys": 13378,
+  "attrs": [
+    {
+      "name": "CostumeColor",
+      "domain": "POINT",
+      "type": "FLOAT_COLOR",
+      "count": 13380
+    },
+    {
+      "name": "MakeupMasksV3",
+      "domain": "POINT",
+      "type": "FLOAT_COLOR",
+      "count": 13380
+    },
+    {
+      "name": "MakeupMasksV11",
+      "domain": "POINT",
+      "type": "FLOAT_COLOR",
+      "count": 13380
+    },
+    {
+      "name": "V116SkinZones",
+      "domain": "POINT",
+      "type": "FLOAT_COLOR",
+      "count": 13380
+    },
+    {
+      "name": "V200ActualFaceToneZones",
+      "domain": "POINT",
+      "type": "FLOAT_COLOR",
+      "count": 13380
+    },
+    {
+      "name": "V240 original anatomical T-zone response",
+      "domain": "POINT",
+      "type": "FLOAT_COLOR",
+      "count": 13380
+    },
+    {
+      "name": "position",
+      "domain": "POINT",
+      "type": "FLOAT_VECTOR",
+      "count": 13380
+    },
+    {
+      "name": ".select_vert",
+      "domain": "POINT",
+      "type": "BOOLEAN",
+      "count": 13380
+    },
+    {
+      "name": ".edge_verts",
+      "domain": "EDGE",
+      "type": "INT32_2D",
+      "count": 26756
+    },
+    {
+      "name": ".select_edge",
+      "domain": "EDGE",
+      "type": "BOOLEAN",
+      "count": 26756
+    },
+    {
+      "name": "material_index",
+      "domain": "FACE",
+      "type": "INT",
+      "count": 13378
+    },
+    {
+      "name": ".select_poly",
+      "domain": "FACE",
+      "type": "BOOLEAN",
+      "count": 13378
+    },
+    {
+      "name": "sharp_face",
+      "domain": "FACE",
+      "type": "BOOLEAN",
+      "count": 13378
+    },
+    {
+      "name": ".corner_vert",
+      "domain": "CORNER",
+      "type": "INT",
+      "count": 53512
+    },
+    {
+      "name": ".corner_edge",
+      "domain": "CORNER",
+      "type": "INT",
+      "count": 53512
+    },
+    {
+      "name": "NativeUV",
+      "domain": "CORNER",
+      "type": "FLOAT2",
+      "count": 53512
+    }
+  ],
+  "mats": [
+    {
+      "index": 0,
+      "name": "Synthetic red and black flexible suit",
+      "poly_count": 9064,
+      "nodes": [
+        {
+          "name": "Principled BSDF",
+          "type": "ShaderNodeBsdfPrincipled",
+          "label": "",
+          "inputs": {
+            "Metallic": 0.11999999731779099,
+            "IOR": 1.5,
+            "Alpha": 1.0,
+            "Weight": 0.0,
+            "Diffuse Roughness": 0.0,
+            "Subsurface Weight": 0.0,
+            "Subsurface Radius": [
+              1.0,
+              0.20000000298023224,
+              0.10000000149011612
+            ],
+            "Subsurface Scale": 0.05000000074505806,
+            "Subsurface IOR": 1.399999976158142,
+            "Subsurface Anisotropy": 0.0,
+            "Specular IOR Level": 0.5,
+            "Specular Tint": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "Anisotropic": 0.0,
+            "Anisotropic Rotation": 0.0,
+            "Tangent": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "Transmission Weight": 0.0,
+            "Coat Roughness": 0.33000001311302185,
+            "Coat IOR": 1.5,
+            "Coat Tint": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "Coat Normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "Sheen Weight": 0.0,
+            "Sheen Roughness": 0.5,
+            "Sheen Tint": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "Emission Color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "Emission Strength": 0.0,
+            "Thin Film Thickness": 0.0,
+            "Thin Film IOR": 1.3300000429153442
+          }
+        },
+        {
+          "name": "Material Output",
+          "type": "ShaderNodeOutputMaterial",
+          "label": "",
+          "inputs": {
+            "Displacement": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "Thickness": 0.0
+          }
+        },
+        {
+          "name": "Color Attribute",
+          "type": "ShaderNodeVertexColor",
+          "label": "",
+          "inputs": {}
+        },
+        {
+          "name": "Noise Texture",
+          "type": "ShaderNodeTexNoise",
+          "label": "",
+          "inputs": {
+            "W": 0.0,
+            "Scale": 650.0,
+            "Detail": 2.0,
+            "Roughness": 0.5,
+            "Lacunarity": 2.0,
+            "Offset": 0.0,
+            "Gain": 1.0,
+            "Distortion": 0.0
+          },
+          "noise_dimensions": "3D"
+        },
+        {
+          "name": "Texture Coordinate",
+          "type": "ShaderNodeTexCoord",
+          "label": "",
+          "inputs": {}
+        },
+        {
+          "name": "Bump",
+          "type": "ShaderNodeBump",
+          "label": "",
+          "inputs": {
+            "Strength": 0.11999999731779099,
+            "Distance": 0.0002300000051036477,
+            "Normal": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "name": "Separate Color",
+          "type": "ShaderNodeSeparateColor",
+          "label": "",
+          "inputs": {}
+        },
+        {
+          "name": "Map Range",
+          "type": "ShaderNodeMapRange",
+          "label": "",
+          "inputs": {
+            "From Min": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "From Max": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "To Min": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "To Max": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "Steps": [
+              4.0,
+              4.0,
+              4.0
+            ],
+            "Vector": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "name": "Map Range.001",
+          "type": "ShaderNodeMapRange",
+          "label": "",
+          "inputs": {
+            "From Min": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "From Max": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "To Min": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "To Max": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "Steps": [
+              4.0,
+              4.0,
+              4.0
+            ],
+            "Vector": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "name": "Texture Coordinate.001",
+          "type": "ShaderNodeTexCoord",
+          "label": "",
+          "inputs": {}
+        },
+        {
+          "name": "Vector Math",
+          "type": "ShaderNodeVectorMath",
+          "label": "",
+          "inputs": {
+            "Vector": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "Scale": 1.0
+          },
+          "operation": "MULTIPLY"
+        },
+        {
+          "name": "Noise Texture.001",
+          "type": "ShaderNodeTexNoise",
+          "label": "",
+          "inputs": {
+            "W": 0.0,
+            "Scale": 1.0,
+            "Detail": 2.0,
+            "Roughness": 0.5,
+            "Lacunarity": 2.0,
+            "Offset": 0.0,
+            "Gain": 1.0,
+            "Distortion": 0.0
+          },
+          "noise_dimensions": "3D"
+        },
+        {
+          "name": "Bump.001",
+          "type": "ShaderNodeBump",
+          "label": "",
+          "inputs": {
+            "Strength": 0.12999999523162842,
+            "Distance": 0.00018000000272877514
+          }
+        }
+      ],
+      "links": [
+        [
+          "Principled BSDF",
+          "BSDF",
+          "Material Output",
+          "Surface"
+        ],
+        [
+          "Color Attribute",
+          "Color",
+          "Principled BSDF",
+          "Base Color"
+        ],
+        [
+          "Texture Coordinate",
+          "Object",
+          "Noise Texture",
+          "Vector"
+        ],
+        [
+          "Noise Texture",
+          "Fac",
+          "Bump",
+          "Height"
+        ],
+        [
+          "Color Attribute",
+          "Color",
+          "Separate Color",
+          "Color"
+        ],
+        [
+          "Separate Color",
+          "Red",
+          "Map Range",
+          "Value"
+        ],
+        [
+          "Map Range",
+          "Result",
+          "Principled BSDF",
+          "Roughness"
+        ],
+        [
+          "Separate Color",
+          "Red",
+          "Map Range.001",
+          "Value"
+        ],
+        [
+          "Map Range.001",
+          "Result",
+          "Principled BSDF",
+          "Coat Weight"
+        ],
+        [
+          "Texture Coordinate.001",
+          "Object",
+          "Vector Math",
+          "Vector"
+        ],
+        [
+          "Vector Math",
+          "Vector",
+          "Noise Texture.001",
+          "Vector"
+        ],
+        [
+          "Noise Texture.001",
+          "Fac",
+          "Bump.001",
+          "Height"
+        ],
+        [
+          "Bump",
+          "Normal",
+          "Bump.001",
+          "Normal"
+        ],
+        [
+          "Bump.001",
+          "Normal",
+          "Principled BSDF",
+          "Normal"
+        ]
+      ]
+    },
+    {
+      "index": 1,
+      "name": "CC0 skin \u2013 native UV",
+      "poly_count": 4314,
+      "nodes": [
+        {
+          "name": "Material Output",
+          "type": "ShaderNodeOutputMaterial",
+          "label": "",
+          "inputs": {
+            "Displacement": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "Thickness": 0.0
+          }
+        },
+        {
+          "name": "Principled BSDF",
+          "type": "ShaderNodeBsdfPrincipled",
+          "label": "",
+          "inputs": {
+            "Metallic": 0.0,
+            "IOR": 1.5,
+            "Alpha": 1.0,
+            "Weight": 0.0,
+            "Diffuse Roughness": 0.0,
+            "Subsurface Weight": 0.1599999964237213,
+            "Subsurface Radius": [
+              1.0,
+              0.4300000071525574,
+              0.25
+            ],
+            "Subsurface Scale": 0.0031999999191612005,
+            "Subsurface IOR": 1.399999976158142,
+            "Subsurface Anisotropy": 0.0,
+            "Specular Tint": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "Anisotropic": 0.0,
+            "Anisotropic Rotation": 0.0,
+            "Tangent": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "Transmission Weight": 0.0,
+            "Coat Weight": 0.012000000104308128,
+            "Coat Roughness": 0.4099999964237213,
+            "Coat IOR": 1.5,
+            "Coat Tint": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "Coat Normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "Sheen Weight": 0.0,
+            "Sheen Roughness": 0.5,
+            "Sheen Tint": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "Emission Color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "Emission Strength": 0.0,
+            "Thin Film Thickness": 0.0,
+            "Thin Film IOR": 1.3300000429153442
+          }
+        },
+        {
+          "name": "Image Texture",
+          "type": "ShaderNodeTexImage",
+          "label": "",
+          "inputs": {
+            "Vector": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "image": "young_lightskinned_female_diffuse3.png"
+        },
+        {
+          "name": "Mix (Legacy)",
+          "type": "ShaderNodeMixRGB",
+          "label": "",
+          "inputs": {
+            "Fac": 1.0,
+            "Color2": [
+              0.6650000214576721,
+              0.625,
+              0.5899999737739563,
+              1.0
+            ]
+          },
+          "blend_type": "MULTIPLY"
+        },
+        {
+          "name": "Color Attribute",
+          "type": "ShaderNodeVertexColor",
+          "label": "",
+          "inputs": {}
+        },
+        {
+          "name": "Separate Color",
+          "type": "ShaderNodeSeparateColor",
+          "label": "",
+          "inputs": {}
+        },
+        {
+          "name": "Mix (Legacy).001",
+          "type": "ShaderNodeMixRGB",
+          "label": "",
+          "inputs": {
+            "Color2": [
+              0.16500000655651093,
+              0.054999999701976776,
+              0.05999999865889549,
+              1.0
+            ]
+          },
+          "blend_type": "MIX"
+        },
+        {
+          "name": "Mix (Legacy).002",
+          "type": "ShaderNodeMixRGB",
+          "label": "",
+          "inputs": {
+            "Color2": [
+              0.1509999930858612,
+              0.039000000804662704,
+              0.04500000178813934,
+              1.0
+            ]
+          },
+          "blend_type": "MIX"
+        },
+        {
+          "name": "Mix (Legacy).003",
+          "type": "ShaderNodeMixRGB",
+          "label": "",
+          "inputs": {
+            "Color2": [
+              0.061000000685453415,
+              0.019999999552965164,
+              0.035999998450279236,
+              1.0
+            ]
+          },
+          "blend_type": "MIX"
+        },
+        {
+          "name": "Texture Coordinate",
+          "type": "ShaderNodeTexCoord",
+          "label": "",
+          "inputs": {}
+        },
+        {
+          "name": "Noise Texture",
+          "type": "ShaderNodeTexNoise",
+          "label": "",
+          "inputs": {
+            "W": 0.0,
+            "Scale": 1800.0,
+            "Detail": 2.200000047683716,
+            "Roughness": 0.5,
+            "Lacunarity": 2.0,
+            "Offset": 0.0,
+            "Gain": 1.0,
+            "Distortion": 0.0
+          },
+          "noise_dimensions": "3D"
+        },
+        {
+          "name": "Map Range",
+          "type": "ShaderNodeMapRange",
+          "label": "",
+          "inputs": {
+            "From Min": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "From Max": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "To Min": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "To Max": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "Steps": [
+              4.0,
+              4.0,
+              4.0
+            ],
+            "Vector": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "name": "Mix (Legacy).004",
+          "type": "ShaderNodeMixRGB",
+          "label": "",
+          "inputs": {
+            "Fac": 0.3499999940395355
+          },
+          "blend_type": "MULTIPLY"
+        },
+        {
+          "name": "Bump",
+          "type": "ShaderNodeBump",
+          "label": "",
+          "inputs": {
+            "Strength": 0.14000000059604645,
+            "Distance": 0.00013000000035390258,
+            "Normal": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "name": "Map Range.001",
+          "type": "ShaderNodeMapRange",
+          "label": "",
+          "inputs": {
+            "From Min": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "From Max": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "To Min": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "To Max": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "Steps": [
+              4.0,
+              4.0,
+              4.0
+            ],
+            "Vector": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "name": "Mix",
+          "type": "ShaderNodeMix",
+          "label": "",
+          "inputs": {
+            "Factor": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "B": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "A": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "blend_type": "MIX"
+        },
+        {
+          "name": "Texture Coordinate.001",
+          "type": "ShaderNodeTexCoord",
+          "label": "",
+          "inputs": {}
+        },
+        {
+          "name": "Noise Texture.001",
+          "type": "ShaderNodeTexNoise",
+          "label": "",
+          "inputs": {
+            "W": 0.0,
+            "Scale": 90.0,
+            "Detail": 2.0,
+            "Roughness": 0.5799999833106995,
+            "Lacunarity": 2.0,
+            "Offset": 0.0,
+            "Gain": 1.0,
+            "Distortion": 0.0
+          },
+          "noise_dimensions": "3D"
+        },
+        {
+          "name": "Map Range.002",
+          "type": "ShaderNodeMapRange",
+          "label": "",
+          "inputs": {
+            "From Min": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "From Max": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "To Min": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "To Max": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "Steps": [
+              4.0,
+              4.0,
+              4.0
+            ],
+            "Vector": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "name": "Mix (Legacy).005",
+          "type": "ShaderNodeMixRGB",
+          "label": "",
+          "inputs": {
+            "Fac": 0.23999999463558197
+          },
+          "blend_type": "MULTIPLY"
+        },
+        {
+          "name": "Separate Color.001",
+          "type": "ShaderNodeSeparateColor",
+          "label": "",
+          "inputs": {}
+        },
+        {
+          "name": "Texture Coordinate.002",
+          "type": "ShaderNodeTexCoord",
+          "label": "",
+          "inputs": {}
+        },
+        {
+          "name": "Vector Math",
+          "type": "ShaderNodeVectorMath",
+          "label": "",
+          "inputs": {
+            "Vector": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "Scale": 1.0
+          },
+          "operation": "MULTIPLY"
+        },
+        {
+          "name": "Noise Texture.002",
+          "type": "ShaderNodeTexNoise",
+          "label": "",
+          "inputs": {
+            "W": 0.0,
+            "Scale": 1.0,
+            "Detail": 2.0,
+            "Roughness": 0.5,
+            "Lacunarity": 2.0,
+            "Offset": 0.0,
+            "Gain": 1.0,
+            "Distortion": 0.0
+          },
+          "noise_dimensions": "3D"
+        },
+        {
+          "name": "Math",
+          "type": "ShaderNodeMath",
+          "label": "",
+          "inputs": {
+            "Value": 0.5
+          },
+          "operation": "MULTIPLY"
+        },
+        {
+          "name": "Bump.001",
+          "type": "ShaderNodeBump",
+          "label": "",
+          "inputs": {
+            "Distance": 9.999999747378752e-05
+          }
+        },
+        {
+          "name": "Texture Coordinate.003",
+          "type": "ShaderNodeTexCoord",
+          "label": "",
+          "inputs": {}
+        },
+        {
+          "name": "Noise Texture.003",
+          "type": "ShaderNodeTexNoise",
+          "label": "",
+          "inputs": {
+            "W": 0.0,
+            "Scale": 270.0,
+            "Detail": 2.0999999046325684,
+            "Roughness": 0.5,
+            "Lacunarity": 2.0,
+            "Offset": 0.0,
+            "Gain": 1.0,
+            "Distortion": 0.0
+          },
+          "noise_dimensions": "3D"
+        },
+        {
+          "name": "Map Range.003",
+          "type": "ShaderNodeMapRange",
+          "label": "",
+          "inputs": {
+            "From Min": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "From Max": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "To Min": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "To Max": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "Steps": [
+              4.0,
+              4.0,
+              4.0
+            ],
+            "Vector": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "name": "Mix (Legacy).006",
+          "type": "ShaderNodeMixRGB",
+          "label": "",
+          "inputs": {
+            "Fac": 0.550000011920929
+          },
+          "blend_type": "MULTIPLY"
+        },
+        {
+          "name": "Color Attribute.001",
+          "type": "ShaderNodeVertexColor",
+          "label": "V116 actual local skin response",
+          "inputs": {}
+        },
+        {
+          "name": "Separate Color.002",
+          "type": "ShaderNodeSeparateColor",
+          "label": "",
+          "inputs": {}
+        },
+        {
+          "name": "Math.001",
+          "type": "ShaderNodeMath",
+          "label": "",
+          "inputs": {
+            "Value": 0.5
+          },
+          "operation": "MULTIPLY"
+        },
+        {
+          "name": "Math.002",
+          "type": "ShaderNodeMath",
+          "label": "",
+          "inputs": {
+            "Value": 0.5
+          },
+          "operation": "SUBTRACT"
+        },
+        {
+          "name": "Clamp",
+          "type": "ShaderNodeClamp",
+          "label": "",
+          "inputs": {
+            "Min": 0.2800000011920929,
+            "Max": 0.6200000047683716
+          }
+        },
+        {
+          "name": "Math.003",
+          "type": "ShaderNodeMath",
+          "label": "",
+          "inputs": {
+            "Value": 0.5
+          },
+          "operation": "MULTIPLY"
+        },
+        {
+          "name": "Mix (Legacy).007",
+          "type": "ShaderNodeMixRGB",
+          "label": "",
+          "inputs": {
+            "Color2": [
+              0.32499998807907104,
+              0.11500000208616257,
+              0.11599999666213989,
+              1.0
+            ]
+          },
+          "blend_type": "MIX"
+        },
+        {
+          "name": "Math.004",
+          "type": "ShaderNodeMath",
+          "label": "",
+          "inputs": {
+            "Value": 0.5
+          },
+          "operation": "MULTIPLY"
+        },
+        {
+          "name": "Color Attribute.002",
+          "type": "ShaderNodeVertexColor",
+          "label": "V200 actual sculpted face zone masks",
+          "inputs": {}
+        },
+        {
+          "name": "Separate Color.003",
+          "type": "ShaderNodeSeparateColor",
+          "label": "",
+          "inputs": {}
+        },
+        {
+          "name": "Math.005",
+          "type": "ShaderNodeMath",
+          "label": "",
+          "inputs": {
+            "Value": 0.5
+          },
+          "operation": "MULTIPLY"
+        },
+        {
+          "name": "Mix (Legacy).008",
+          "type": "ShaderNodeMixRGB",
+          "label": "V200 cooler neutral face only",
+          "inputs": {
+            "Color2": [
+              0.9750000238418579,
+              0.9850000143051147,
+              1.159999966621399,
+              1.0
+            ]
+          },
+          "blend_type": "MULTIPLY"
+        },
+        {
+          "name": "Math.006",
+          "type": "ShaderNodeMath",
+          "label": "",
+          "inputs": {
+            "Value": 0.5
+          },
+          "operation": "MULTIPLY"
+        },
+        {
+          "name": "Mix (Legacy).009",
+          "type": "ShaderNodeMixRGB",
+          "label": "V200 smoky rose cheek tone",
+          "inputs": {
+            "Color2": [
+              1.024999976158142,
+              0.8399999737739563,
+              0.949999988079071,
+              1.0
+            ]
+          },
+          "blend_type": "MULTIPLY"
+        },
+        {
+          "name": "Math.007",
+          "type": "ShaderNodeMath",
+          "label": "",
+          "inputs": {
+            "Value": 0.5
+          },
+          "operation": "MULTIPLY"
+        },
+        {
+          "name": "Mix (Legacy).010",
+          "type": "ShaderNodeMixRGB",
+          "label": "V200 restrained orbital mauve pigment",
+          "inputs": {
+            "Color2": [
+              0.7900000214576721,
+              0.7099999785423279,
+              0.7900000214576721,
+              1.0
+            ]
+          },
+          "blend_type": "MULTIPLY"
+        },
+        {
+          "name": "Math.008",
+          "type": "ShaderNodeMath",
+          "label": "",
+          "inputs": {
+            "Value": 0.5
+          },
+          "operation": "MULTIPLY"
+        },
+        {
+          "name": "Mix (Legacy).011",
+          "type": "ShaderNodeMixRGB",
+          "label": "V200 restrained rose lip tone",
+          "inputs": {
+            "Color2": [
+              0.9200000166893005,
+              0.75,
+              0.800000011920929,
+              1.0
+            ]
+          },
+          "blend_type": "MULTIPLY"
+        },
+        {
+          "name": "Math.009",
+          "type": "ShaderNodeMath",
+          "label": "",
+          "inputs": {
+            "Value": 0.5
+          },
+          "operation": "MULTIPLY"
+        },
+        {
+          "name": "V213 local metric skin coordinates",
+          "type": "ShaderNodeTexCoord",
+          "label": "V213 local metric skin coordinates",
+          "inputs": {}
+        },
+        {
+          "name": "V213 discrete pore centers (~0.37mm)",
+          "type": "ShaderNodeTexVoronoi",
+          "label": "V213 discrete pore centers (~0.37mm)",
+          "inputs": {
+            "W": 0.0,
+            "Scale": 2700.0,
+            "Detail": 0.0,
+            "Roughness": 0.5,
+            "Lacunarity": 2.0,
+            "Smoothness": 1.0,
+            "Exponent": 0.5,
+            "Randomness": 0.9200000166893005
+          }
+        },
+        {
+          "name": "V213 soft pore depression profile",
+          "type": "ShaderNodeMapRange",
+          "label": "V213 soft pore depression profile",
+          "inputs": {
+            "From Min": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "From Max": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "To Min": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "To Max": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "Steps": [
+              4.0,
+              4.0,
+              4.0
+            ],
+            "Vector": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "name": "V213 shallow metric pores on existing native normals",
+          "type": "ShaderNodeBump",
+          "label": "V213 shallow metric pores on existing native normals",
+          "inputs": {
+            "Strength": 0.20000000298023224,
+            "Distance": 7.500000356230885e-05
+          }
+        },
+        {
+          "name": "V213 local sebum roughness variation (~1.9mm)",
+          "type": "ShaderNodeTexNoise",
+          "label": "V213 local sebum roughness variation (~1.9mm)",
+          "inputs": {
+            "W": 0.0,
+            "Scale": 520.0,
+            "Detail": 2.0,
+            "Roughness": 0.550000011920929,
+            "Lacunarity": 2.0,
+            "Offset": 0.0,
+            "Gain": 1.0,
+            "Distortion": 0.0
+          },
+          "noise_dimensions": "3D"
+        },
+        {
+          "name": "V213 subtle roughness variation only",
+          "type": "ShaderNodeMapRange",
+          "label": "V213 subtle roughness variation only",
+          "inputs": {
+            "From Min": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "From Max": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "To Min": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "To Max": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "Steps": [
+              4.0,
+              4.0,
+              4.0
+            ],
+            "Vector": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "name": "V213 preserve existing skin roughness masks",
+          "type": "ShaderNodeMath",
+          "label": "V213 preserve existing skin roughness masks",
+          "inputs": {
+            "Value": 0.5
+          },
+          "operation": "ADD"
+        },
+        {
+          "name": "V213 physically bounded skin roughness",
+          "type": "ShaderNodeClamp",
+          "label": "V213 physically bounded skin roughness",
+          "inputs": {
+            "Min": 0.3100000023841858,
+            "Max": 0.7200000286102295
+          }
+        },
+        {
+          "name": "V216 irregular lip striation metric scale",
+          "type": "ShaderNodeVectorMath",
+          "label": "V216 irregular lip striation metric scale",
+          "inputs": {
+            "Vector": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "Scale": 1.0
+          },
+          "operation": "MULTIPLY"
+        },
+        {
+          "name": "V216 subtle vertical lip folds",
+          "type": "ShaderNodeTexNoise",
+          "label": "V216 subtle vertical lip folds",
+          "inputs": {
+            "W": 0.0,
+            "Scale": 1.0,
+            "Detail": 2.0,
+            "Roughness": 0.5,
+            "Lacunarity": 2.0,
+            "Offset": 0.0,
+            "Gain": 1.0,
+            "Distortion": 0.15000000596046448
+          },
+          "noise_dimensions": "3D"
+        },
+        {
+          "name": "V216 lip-only mask strength",
+          "type": "ShaderNodeMath",
+          "label": "V216 lip-only mask strength",
+          "inputs": {
+            "Value": 0.5
+          },
+          "operation": "MULTIPLY"
+        },
+        {
+          "name": "V216 lip microgeometry on original normals",
+          "type": "ShaderNodeBump",
+          "label": "V216 lip microgeometry on original normals",
+          "inputs": {
+            "Distance": 0.00015999999595806003
+          }
+        },
+        {
+          "name": "V240 actual anatomical T-zone",
+          "type": "ShaderNodeVertexColor",
+          "label": "",
+          "inputs": {}
+        },
+        {
+          "name": "V240 continuous sebum region",
+          "type": "ShaderNodeSeparateColor",
+          "label": "",
+          "inputs": {}
+        },
+        {
+          "name": "V240 T-zone roughness reduction",
+          "type": "ShaderNodeMath",
+          "label": "",
+          "inputs": {
+            "Value": 0.5
+          },
+          "operation": "MULTIPLY"
+        },
+        {
+          "name": "V240 local roughness after sebum",
+          "type": "ShaderNodeMath",
+          "label": "",
+          "inputs": {
+            "Value": 0.5
+          },
+          "operation": "SUBTRACT"
+        },
+        {
+          "name": "V240 bounded complexion roughness",
+          "type": "ShaderNodeClamp",
+          "label": "",
+          "inputs": {
+            "Min": 0.27000001072883606,
+            "Max": 0.7200000286102295
+          }
+        },
+        {
+          "name": "V240 local skin dielectric specularity",
+          "type": "ShaderNodeMapRange",
+          "label": "",
+          "inputs": {
+            "From Min": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "From Max": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "To Min": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "To Max": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "Steps": [
+              4.0,
+              4.0,
+              4.0
+            ],
+            "Vector": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      ],
+      "links": [
+        [
+          "Principled BSDF",
+          "BSDF",
+          "Material Output",
+          "Surface"
+        ],
+        [
+          "Image Texture",
+          "Color",
+          "Mix (Legacy)",
+          "Color1"
+        ],
+        [
+          "Color Attribute",
+          "Color",
+          "Separate Color",
+          "Color"
+        ],
+        [
+          "Separate Color",
+          "Red",
+          "Mix (Legacy).001",
+          "Fac"
+        ],
+        [
+          "Mix (Legacy)",
+          "Color",
+          "Mix (Legacy).001",
+          "Color1"
+        ],
+        [
+          "Separate Color",
+          "Green",
+          "Mix (Legacy).002",
+          "Fac"
+        ],
+        [
+          "Mix (Legacy).001",
+          "Color",
+          "Mix (Legacy).002",
+          "Color1"
+        ],
+        [
+          "Separate Color",
+          "Blue",
+          "Mix (Legacy).003",
+          "Fac"
+        ],
+        [
+          "Mix (Legacy).002",
+          "Color",
+          "Mix (Legacy).003",
+          "Color1"
+        ],
+        [
+          "Texture Coordinate",
+          "Object",
+          "Noise Texture",
+          "Vector"
+        ],
+        [
+          "Noise Texture",
+          "Fac",
+          "Map Range",
+          "Value"
+        ],
+        [
+          "Mix (Legacy).003",
+          "Color",
+          "Mix (Legacy).004",
+          "Color1"
+        ],
+        [
+          "Map Range",
+          "Result",
+          "Mix (Legacy).004",
+          "Color2"
+        ],
+        [
+          "Noise Texture",
+          "Fac",
+          "Bump",
+          "Height"
+        ],
+        [
+          "Noise Texture",
+          "Fac",
+          "Map Range.001",
+          "Value"
+        ],
+        [
+          "Separate Color",
+          "Green",
+          "Mix",
+          "Factor"
+        ],
+        [
+          "Map Range.001",
+          "Result",
+          "Mix",
+          "A"
+        ],
+        [
+          "Texture Coordinate.001",
+          "Object",
+          "Noise Texture.001",
+          "Vector"
+        ],
+        [
+          "Noise Texture.001",
+          "Fac",
+          "Map Range.002",
+          "Value"
+        ],
+        [
+          "Mix (Legacy).004",
+          "Color",
+          "Mix (Legacy).005",
+          "Color1"
+        ],
+        [
+          "Map Range.002",
+          "Result",
+          "Mix (Legacy).005",
+          "Color2"
+        ],
+        [
+          "Color Attribute",
+          "Color",
+          "Separate Color.001",
+          "Color"
+        ],
+        [
+          "Texture Coordinate.002",
+          "Object",
+          "Vector Math",
+          "Vector"
+        ],
+        [
+          "Vector Math",
+          "Vector",
+          "Noise Texture.002",
+          "Vector"
+        ],
+        [
+          "Separate Color.001",
+          "Green",
+          "Math",
+          "Value"
+        ],
+        [
+          "Math",
+          "Value",
+          "Bump.001",
+          "Strength"
+        ],
+        [
+          "Noise Texture.002",
+          "Fac",
+          "Bump.001",
+          "Height"
+        ],
+        [
+          "Bump",
+          "Normal",
+          "Bump.001",
+          "Normal"
+        ],
+        [
+          "Texture Coordinate.003",
+          "Object",
+          "Noise Texture.003",
+          "Vector"
+        ],
+        [
+          "Noise Texture.003",
+          "Fac",
+          "Map Range.003",
+          "Value"
+        ],
+        [
+          "Mix (Legacy).005",
+          "Color",
+          "Mix (Legacy).006",
+          "Color1"
+        ],
+        [
+          "Map Range.003",
+          "Result",
+          "Mix (Legacy).006",
+          "Color2"
+        ],
+        [
+          "Color Attribute.001",
+          "Color",
+          "Separate Color.002",
+          "Color"
+        ],
+        [
+          "Separate Color.002",
+          "Red",
+          "Math.001",
+          "Value"
+        ],
+        [
+          "Mix",
+          "Result",
+          "Math.002",
+          "Value"
+        ],
+        [
+          "Math.001",
+          "Value",
+          "Math.002",
+          "Value"
+        ],
+        [
+          "Math.002",
+          "Value",
+          "Clamp",
+          "Value"
+        ],
+        [
+          "Separate Color.002",
+          "Green",
+          "Math.003",
+          "Value"
+        ],
+        [
+          "Math.003",
+          "Value",
+          "Mix (Legacy).007",
+          "Fac"
+        ],
+        [
+          "Mix (Legacy).006",
+          "Color",
+          "Mix (Legacy).007",
+          "Color1"
+        ],
+        [
+          "Clamp",
+          "Result",
+          "Math.004",
+          "Value"
+        ],
+        [
+          "Color Attribute.002",
+          "Color",
+          "Separate Color.003",
+          "Color"
+        ],
+        [
+          "Separate Color.003",
+          "Green",
+          "Math.005",
+          "Value"
+        ],
+        [
+          "Math.005",
+          "Value",
+          "Mix (Legacy).008",
+          "Fac"
+        ],
+        [
+          "Mix (Legacy).007",
+          "Color",
+          "Mix (Legacy).008",
+          "Color1"
+        ],
+        [
+          "Separate Color.003",
+          "Red",
+          "Math.006",
+          "Value"
+        ],
+        [
+          "Math.006",
+          "Value",
+          "Mix (Legacy).009",
+          "Fac"
+        ],
+        [
+          "Mix (Legacy).008",
+          "Color",
+          "Mix (Legacy).009",
+          "Color1"
+        ],
+        [
+          "Separate Color.003",
+          "Blue",
+          "Math.007",
+          "Value"
+        ],
+        [
+          "Math.007",
+          "Value",
+          "Mix (Legacy).010",
+          "Fac"
+        ],
+        [
+          "Mix (Legacy).009",
+          "Color",
+          "Mix (Legacy).010",
+          "Color1"
+        ],
+        [
+          "Color Attribute.002",
+          "Alpha",
+          "Math.008",
+          "Value"
+        ],
+        [
+          "Math.008",
+          "Value",
+          "Mix (Legacy).011",
+          "Fac"
+        ],
+        [
+          "Mix (Legacy).010",
+          "Color",
+          "Mix (Legacy).011",
+          "Color1"
+        ],
+        [
+          "Mix (Legacy).011",
+          "Color",
+          "Principled BSDF",
+          "Base Color"
+        ],
+        [
+          "Math.004",
+          "Value",
+          "Math.009",
+          "Value"
+        ],
+        [
+          "V213 local metric skin coordinates",
+          "Object",
+          "V213 discrete pore centers (~0.37mm)",
+          "Vector"
+        ],
+        [
+          "V213 discrete pore centers (~0.37mm)",
+          "Distance",
+          "V213 soft pore depression profile",
+          "Value"
+        ],
+        [
+          "Bump.001",
+          "Normal",
+          "V213 shallow metric pores on existing native normals",
+          "Normal"
+        ],
+        [
+          "V213 soft pore depression profile",
+          "Result",
+          "V213 shallow metric pores on existing native normals",
+          "Height"
+        ],
+        [
+          "V213 local metric skin coordinates",
+          "Object",
+          "V213 local sebum roughness variation (~1.9mm)",
+          "Vector"
+        ],
+        [
+          "V213 local sebum roughness variation (~1.9mm)",
+          "Fac",
+          "V213 subtle roughness variation only",
+          "Value"
+        ],
+        [
+          "Math.009",
+          "Value",
+          "V213 preserve existing skin roughness masks",
+          "Value"
+        ],
+        [
+          "V213 subtle roughness variation only",
+          "Result",
+          "V213 preserve existing skin roughness masks",
+          "Value"
+        ],
+        [
+          "V213 preserve existing skin roughness masks",
+          "Value",
+          "V213 physically bounded skin roughness",
+          "Value"
+        ],
+        [
+          "V213 local metric skin coordinates",
+          "Object",
+          "V216 irregular lip striation metric scale",
+          "Vector"
+        ],
+        [
+          "V216 irregular lip striation metric scale",
+          "Vector",
+          "V216 subtle vertical lip folds",
+          "Vector"
+        ],
+        [
+          "Separate Color",
+          "Green",
+          "V216 lip-only mask strength",
+          "Value"
+        ],
+        [
+          "V216 lip-only mask strength",
+          "Value",
+          "V216 lip microgeometry on original normals",
+          "Strength"
+        ],
+        [
+          "V216 subtle vertical lip folds",
+          "Fac",
+          "V216 lip microgeometry on original normals",
+          "Height"
+        ],
+        [
+          "V213 shallow metric pores on existing native normals",
+          "Normal",
+          "V216 lip microgeometry on original normals",
+          "Normal"
+        ],
+        [
+          "V216 lip microgeometry on original normals",
+          "Normal",
+          "Principled BSDF",
+          "Normal"
+        ],
+        [
+          "V240 actual anatomical T-zone",
+          "Color",
+          "V240 continuous sebum region",
+          "Color"
+        ],
+        [
+          "V240 continuous sebum region",
+          "Red",
+          "V240 T-zone roughness reduction",
+          "Value"
+        ],
+        [
+          "V213 physically bounded skin roughness",
+          "Result",
+          "V240 local roughness after sebum",
+          "Value"
+        ],
+        [
+          "V240 T-zone roughness reduction",
+          "Value",
+          "V240 local roughness after sebum",
+          "Value"
+        ],
+        [
+          "V240 local roughness after sebum",
+          "Value",
+          "V240 bounded complexion roughness",
+          "Value"
+        ],
+        [
+          "V240 bounded complexion roughness",
+          "Result",
+          "Principled BSDF",
+          "Roughness"
+        ],
+        [
+          "V240 continuous sebum region",
+          "Red",
+          "V240 local skin dielectric specularity",
+          "Value"
+        ],
+        [
+          "V240 local skin dielectric specularity",
+          "Result",
+          "Principled BSDF",
+          "Specular IOR Level"
+        ]
+      ]
+    }
+  ]
+}
