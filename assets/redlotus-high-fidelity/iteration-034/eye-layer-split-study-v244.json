@@ -1,0 +1,71 @@
+{
+  "parent": "V243",
+  "actual_native_component_count": 4,
+  "actual_split_vertices": 1064,
+  "actual_split_polygons": 1020,
+  "original_merged_eye_archived": "Separate organic eyes",
+  "actual_independent_eye_pivot_pairs": 2,
+  "optics_materials_unchanged": true,
+  "actual_parts": [
+    {
+      "object": "V244 native isolated L outer cornea",
+      "native_component_vertices": 256,
+      "native_polygons": 245,
+      "native_material": "V215 thin optical cornea \u2022 bounded Fresnel reflection",
+      "actual_world_geometry_max_error_m": 9.313225746154785e-10,
+      "actual_uv_max_error": 0.0,
+      "common_provisional_gaze_pivot_world_m": [
+        -0.03259315341711044,
+        -0.08914408087730408,
+        0.1654069572687149
+      ]
+    },
+    {
+      "object": "V244 native isolated L inner globe",
+      "native_component_vertices": 276,
+      "native_polygons": 265,
+      "native_material": "Separate organic eyes",
+      "actual_world_geometry_max_error_m": 0.0,
+      "actual_uv_max_error": 0.0,
+      "common_provisional_gaze_pivot_world_m": [
+        -0.03259315341711044,
+        -0.08914408087730408,
+        0.1654069572687149
+      ]
+    },
+    {
+      "object": "V244 native isolated R outer cornea",
+      "native_component_vertices": 256,
+      "native_polygons": 245,
+      "native_material": "V215 thin optical cornea \u2022 bounded Fresnel reflection",
+      "actual_world_geometry_max_error_m": 9.313225746154785e-10,
+      "actual_uv_max_error": 0.0,
+      "common_provisional_gaze_pivot_world_m": [
+        0.03304173797369003,
+        -0.08914753049612045,
+        0.16676530241966248
+      ]
+    },
+    {
+      "object": "V244 native isolated R inner globe",
+      "native_component_vertices": 276,
+      "native_polygons": 265,
+      "native_material": "Separate organic eyes",
+      "actual_world_geometry_max_error_m": 9.313225746154785e-10,
+      "actual_uv_max_error": 0.0,
+      "common_provisional_gaze_pivot_world_m": [
+        0.03304173797369003,
+        -0.08914753049612045,
+        0.16676530241966248
+      ]
+    }
+  ],
+  "original_packed_texture_sha256": {
+    "brown_eye.png": "4659691c7295ad6206c78b003e5fd0e5f91dcd53032fa914a229bb48cabe424b",
+    "eyebrow001.png": "9940f7d0b1b223709a19b05156ba6f6e9e4dbdbced02d7574f4d51d72c58967b",
+    "eyelashes01.png": "4b69c0fff2648874460e9caf80c31413c444218a5c50afebc425aeaa65484a35",
+    "ponytail01_diffuse.png": "dcb364300cac06ce8bef91b2f7c0970baf310898bbdd06b0c6b884ee9306eb97",
+    "young_lightskinned_female_diffuse3.png": "1d82f782b7d2da732229633bd2d14754d873fff53cdb1d088977bcf67ae19dde"
+  },
+  "draft_not_accepted": true
+}

@@ -1,0 +1,141 @@
+{
+  "actual_same_camera_165mm_24spp": true,
+  "posthoc_fixed_rois_xyxy": {
+    "viewer_left_eye": [
+      210,
+      328,
+      321,
+      378
+    ],
+    "viewer_right_eye": [
+      474,
+      328,
+      583,
+      378
+    ],
+    "face_main": [
+      150,
+      250,
+      654,
+      760
+    ]
+  },
+  "note": "Image proxies and pixel-identity comparison, not optical accuracy or aesthetic score",
+  "results": {
+    "V243": {
+      "viewer_left_eye": {
+        "mean_abs_rgb_difference_from_v243": 0.0,
+        "max_abs_rgb_difference": 0.0,
+        "mean_luminance": 94.69549646846845,
+        "bright_luma_gt_190_pixels": 26,
+        "dark_luma_lt_40_pixels": 1159
+      },
+      "viewer_right_eye": {
+        "mean_abs_rgb_difference_from_v243": 0.0,
+        "max_abs_rgb_difference": 0.0,
+        "mean_luminance": 91.49948128440367,
+        "bright_luma_gt_190_pixels": 36,
+        "dark_luma_lt_40_pixels": 1233
+      },
+      "face_main": {
+        "mean_abs_rgb_difference_from_v243": 0.0,
+        "max_abs_rgb_difference": 0.0,
+        "mean_luminance": 144.97655009881728,
+        "bright_luma_gt_190_pixels": 37375,
+        "dark_luma_lt_40_pixels": 19168
+      }
+    },
+    "V244": {
+      "viewer_left_eye": {
+        "mean_abs_rgb_difference_from_v243": 0.0017417417417417418,
+        "max_abs_rgb_difference": 6.0,
+        "mean_luminance": 94.69610227027027,
+        "bright_luma_gt_190_pixels": 26,
+        "dark_luma_lt_40_pixels": 1159
+      },
+      "viewer_right_eye": {
+        "mean_abs_rgb_difference_from_v243": 0.000672782874617737,
+        "max_abs_rgb_difference": 4.0,
+        "mean_luminance": 91.49897078899082,
+        "bright_luma_gt_190_pixels": 36,
+        "dark_luma_lt_40_pixels": 1233
+      },
+      "face_main": {
+        "mean_abs_rgb_difference_from_v243": 5.187260089220873e-05,
+        "max_abs_rgb_difference": 6.0,
+        "mean_luminance": 144.97655235527543,
+        "bright_luma_gt_190_pixels": 37375,
+        "dark_luma_lt_40_pixels": 19168
+      }
+    },
+    "V245": {
+      "viewer_left_eye": {
+        "mean_abs_rgb_difference_from_v243": 8.699159159159159,
+        "max_abs_rgb_difference": 169.0,
+        "mean_luminance": 91.09225776576575,
+        "bright_luma_gt_190_pixels": 47,
+        "dark_luma_lt_40_pixels": 1351
+      },
+      "viewer_right_eye": {
+        "mean_abs_rgb_difference_from_v243": 10.046299694189603,
+        "max_abs_rgb_difference": 167.0,
+        "mean_luminance": 86.97016730275229,
+        "bright_luma_gt_190_pixels": 50,
+        "dark_luma_lt_40_pixels": 1441
+      },
+      "face_main": {
+        "mean_abs_rgb_difference_from_v243": 0.4053428778918975,
+        "max_abs_rgb_difference": 169.0,
+        "mean_luminance": 144.8015227987862,
+        "bright_luma_gt_190_pixels": 37410,
+        "dark_luma_lt_40_pixels": 19571
+      }
+    },
+    "V246": {
+      "viewer_left_eye": {
+        "mean_abs_rgb_difference_from_v243": 8.729429429429429,
+        "max_abs_rgb_difference": 169.0,
+        "mean_luminance": 90.99893581981982,
+        "bright_luma_gt_190_pixels": 47,
+        "dark_luma_lt_40_pixels": 1362
+      },
+      "viewer_right_eye": {
+        "mean_abs_rgb_difference_from_v243": 10.093272171253822,
+        "max_abs_rgb_difference": 167.0,
+        "mean_luminance": 86.92340961467889,
+        "bright_luma_gt_190_pixels": 50,
+        "dark_luma_lt_40_pixels": 1446
+      },
+      "face_main": {
+        "mean_abs_rgb_difference_from_v243": 0.40699502023031436,
+        "max_abs_rgb_difference": 169.0,
+        "mean_luminance": 144.7984947370059,
+        "bright_luma_gt_190_pixels": 37410,
+        "dark_luma_lt_40_pixels": 19587
+      }
+    },
+    "V247": {
+      "viewer_left_eye": {
+        "mean_abs_rgb_difference_from_v243": 6.115555555555556,
+        "max_abs_rgb_difference": 158.0,
+        "mean_luminance": 93.01454839639638,
+        "bright_luma_gt_190_pixels": 30,
+        "dark_luma_lt_40_pixels": 1280
+      },
+      "viewer_right_eye": {
+        "mean_abs_rgb_difference_from_v243": 6.988746177370031,
+        "max_abs_rgb_difference": 168.0,
+        "mean_luminance": 89.43831977981651,
+        "bright_luma_gt_190_pixels": 43,
+        "dark_luma_lt_40_pixels": 1339
+      },
+      "face_main": {
+        "mean_abs_rgb_difference_from_v243": 0.2829585537918871,
+        "max_abs_rgb_difference": 168.0,
+        "mean_luminance": 144.8960715795207,
+        "bright_luma_gt_190_pixels": 37384,
+        "dark_luma_lt_40_pixels": 19397
+      }
+    }
+  }
+}

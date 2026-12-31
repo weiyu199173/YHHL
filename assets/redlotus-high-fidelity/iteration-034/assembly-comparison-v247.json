@@ -1,0 +1,16 @@
+{
+  "baseline": 1503,
+  "candidate": 1506,
+  "common_equal": 1502,
+  "common_changed": [],
+  "removed": [
+    "Separate organic eyes"
+  ],
+  "added": [
+    "V244 native isolated L inner globe",
+    "V244 native isolated L outer cornea",
+    "V244 native isolated R inner globe",
+    "V244 native isolated R outer cornea"
+  ],
+  "body_keys_match": true
+}
