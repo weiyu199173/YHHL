@@ -1,0 +1,32 @@
+{
+  "existingRepoMotion": "动作资产/待机站立.vrma",
+  "loader": "@pixiv/three-vrm-animation@3.5.1",
+  "duration": 7.516817092895508,
+  "tracks": 53,
+  "rawBoneChangesRadians": [
+    [
+      "hips",
+      0.42654843530637687
+    ],
+    [
+      "head",
+      0.2441105644112812
+    ],
+    [
+      "leftUpperArm",
+      1.6508513246898855
+    ],
+    [
+      "rightUpperArm",
+      1.0272408104844983
+    ],
+    [
+      "leftUpperLeg",
+      0.1871152626149215
+    ],
+    [
+      "rightUpperLeg",
+      0.13949083157519754
+    ]
+  ]
+}

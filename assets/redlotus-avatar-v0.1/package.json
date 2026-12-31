@@ -1,0 +1,10 @@
+{
+  "name": "redlotus-avatar-asset-verification",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "three": "0.164.1",
+    "@pixiv/three-vrm": "2.1.3",
+    "@pixiv/three-vrm-animation": "3.5.1"
+  }
+}

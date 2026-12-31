@@ -1,0 +1,77 @@
+{
+  "engine": {
+    "three": "164",
+    "threeVRM": "2.1.3"
+  },
+  "files": {
+    "redlotus-avatar.glb": {
+      "triangles": 55818,
+      "skinnedPrimitives": 13,
+      "bones": 57,
+      "clips": [
+        {
+          "name": "Acknowledge_Nod",
+          "duration": 1.7083333730697632
+        },
+        {
+          "name": "Greeting_Wave",
+          "duration": 2.7083332538604736
+        },
+        {
+          "name": "Idle_Breathe",
+          "duration": 4.041666507720947
+        },
+        {
+          "name": "Listening",
+          "duration": 4.041666507720947
+        },
+        {
+          "name": "Walk_Cycle",
+          "duration": 2.0416667461395264
+        }
+      ],
+      "skinnedBonePoseChanges": true,
+      "sampledVertices": 558,
+      "movedVertices": 377
+    },
+    "redlotus-avatar.vrm": {
+      "triangles": 55818,
+      "skinnedPrimitives": 13,
+      "bones": 57,
+      "clips": [
+        {
+          "name": "Acknowledge_Nod",
+          "duration": 1.7083333730697632
+        },
+        {
+          "name": "Greeting_Wave",
+          "duration": 2.7083332538604736
+        },
+        {
+          "name": "Idle_Breathe",
+          "duration": 4.041666507720947
+        },
+        {
+          "name": "Listening",
+          "duration": 4.041666507720947
+        },
+        {
+          "name": "Walk_Cycle",
+          "duration": 2.0416667461395264
+        }
+      ],
+      "vrmMeta": "Red Lotus • digital companion • concept 01",
+      "expressions": [
+        "happy",
+        "blinkLeft",
+        "blinkRight",
+        "blink",
+        "aa",
+        "ih",
+        "ou",
+        "ee",
+        "oh"
+      ]
+    }
+  }
+}

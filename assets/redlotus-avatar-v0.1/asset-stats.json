@@ -1,0 +1,39 @@
+{
+  "sourceVertices": 28691,
+  "sourceFaces": 26789,
+  "sourceTriangles": 55818,
+  "materialCount": 13,
+  "boneCount": 57,
+  "shapeKeys": [
+    "happy",
+    "aa",
+    "ih",
+    "ou",
+    "ee",
+    "oh",
+    "blinkLeft",
+    "blinkRight"
+  ],
+  "clips": [
+    "Idle_Breathe",
+    "Greeting_Wave",
+    "Listening",
+    "Acknowledge_Nod",
+    "Walk_Cycle"
+  ],
+  "rig": "T pose, +Z glTF forward; Blender -Y forward",
+  "units": "meter",
+  "textureCount": 0,
+  "vrmHumanBoneCount": 54,
+  "vrmExpressionBindings": {
+    "happy": 1,
+    "blinkLeft": 1,
+    "blinkRight": 1,
+    "blink": 2,
+    "aa": 1,
+    "ih": 1,
+    "ou": 1,
+    "ee": 1,
+    "oh": 1
+  }
+}
