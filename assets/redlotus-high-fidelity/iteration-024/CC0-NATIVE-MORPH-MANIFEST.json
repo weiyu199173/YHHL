@@ -1,0 +1,235 @@
+{
+  "pinned_official_source": "a8bc2d54ff0ac92e78ff71431b1023eda42bf482",
+  "source_asset_license": "CC0",
+  "exact_archive_members": {
+    "base.obj": {
+      "sha256": "8e761e6624b8f54536409135d1636da63b32486a90d4897f84e121d144f6fb4c",
+      "bytes": 1749303
+    },
+    "selected-target-paths.txt": {
+      "sha256": "39953cca073d01e8ece1ea3e93b3436931c2c501307969a4b9eb2143bd281fef",
+      "bytes": 2293
+    },
+    "additional-target-paths.txt": {
+      "sha256": "229d5480c6a313bdf4140d70c9a05aff8ce31dd8bcd8b984f17a5befa70ac07b",
+      "bytes": 701
+    },
+    "macrodetails/caucasian-female-young.target": {
+      "sha256": "118379f6e8ba9266247fdb8788a20e1df40a239f97ced0b9905bcbcc74f6e820",
+      "bytes": 420559
+    },
+    "macrodetails/universal-female-young-averagemuscle-averageweight.target": {
+      "sha256": "4ba5396ddabda448ece15650a566fbebfbb10239256ccb201e8f883429e12249",
+      "bytes": 604
+    },
+    "macrodetails/asian-female-young.target": {
+      "sha256": "095fe79694fa19e1fe98d93009ec116199bd524e081c640351a10eccf2cca1eb",
+      "bytes": 435553
+    },
+    "chin/chin-prominent-decr.target": {
+      "sha256": "071afc623e6feb38afa5dde7abca83710c062bf1281e30a51fa42a6fbacfc00e",
+      "bytes": 3522
+    },
+    "chin/chin-height-decr.target": {
+      "sha256": "acf83b5b7f2d6665f19d0d91205472878c23ab78b3f43d48420f75afe8e82818",
+      "bytes": 4603
+    },
+    "chin/chin-triangle.target": {
+      "sha256": "bd4f02068b8ea3a35cbbdd38554246d686e3f0fbb3ba395f5432dbac76ed3df5",
+      "bytes": 7024
+    },
+    "chin/chin-width-decr.target": {
+      "sha256": "ac081bd1652c203fc8973f20988a868a423a49f1fe6449cb974727fd46c26af1",
+      "bytes": 2853
+    },
+    "cheek/r-cheek-trans-up.target": {
+      "sha256": "c776254ff7fc00dc8cae1fb957605291042cbe1b30c519c2079a75a1ca409231",
+      "bytes": 2122
+    },
+    "cheek/l-cheek-trans-down.target": {
+      "sha256": "66210ebfcb05056429dcce2c34ee366be25e316ea5c26bf4813b87e6d3b9f974",
+      "bytes": 3599
+    },
+    "cheek/l-cheek-inner-incr.target": {
+      "sha256": "ab5aa2087e0e384f8ca7cc5abe9c03755ed1db1679a59651f8c65aa2788e622f",
+      "bytes": 2373
+    },
+    "cheek/r-cheek-volume-incr.target": {
+      "sha256": "dfdde51eb34b3e2c70a4c0c9fe876339dd80ee6ec0fbb3f798e630af556f9695",
+      "bytes": 4690
+    },
+    "cheek/l-cheek-trans-up.target": {
+      "sha256": "a538a79637616b18f0ba6b0ec749d7b8548791fcb0f9352b37fa82ef4840df39",
+      "bytes": 2277
+    },
+    "cheek/l-cheek-volume-decr.target": {
+      "sha256": "527d19395f33c02caf3b32254e78702156cdf63c17e4c0e3dd79cca004fa27be",
+      "bytes": 3619
+    },
+    "cheek/r-cheek-inner-decr.target": {
+      "sha256": "931435368577ebb410f2179e7e1ed121f741e6ad18fd7eb92ec96c679db1608f",
+      "bytes": 1275
+    },
+    "cheek/l-cheek-bones-incr.target": {
+      "sha256": "244ffa39d2d2db94ff15130719346b4cae2236bf2a309c5682eac352da06be50",
+      "bytes": 1519
+    },
+    "cheek/l-cheek-inner-decr.target": {
+      "sha256": "db665941e27c700ca6ccb514efcdf108d4100efcae6e68b0abf3f95333924dd1",
+      "bytes": 1480
+    },
+    "cheek/r-cheek-bones-decr.target": {
+      "sha256": "a336b46fe613d85763fb01ca79758039b15daef1930600e36dc420e799b683d4",
+      "bytes": 2123
+    },
+    "cheek/r-cheek-bones-incr.target": {
+      "sha256": "a393f67acce21568ab832091daadab267685d464492647cb0c4e8cb5af58c4c9",
+      "bytes": 1514
+    },
+    "cheek/r-cheek-inner-incr.target": {
+      "sha256": "83fd5033cca2fcedc470050d87ac75c037ffc2403bb7ea85ae31eb81de62f0c5",
+      "bytes": 2974
+    },
+    "cheek/r-cheek-volume-decr.target": {
+      "sha256": "3a356f2f6434ccefa633981dff1b7866ce1feb8427918f35f81b6adffa4599b5",
+      "bytes": 3274
+    },
+    "cheek/l-cheek-bones-decr.target": {
+      "sha256": "0da776725aabc2cbc602d805e50d0dfbc98b0519a0d65f21b7e6f133562e56f9",
+      "bytes": 2290
+    },
+    "cheek/r-cheek-trans-down.target": {
+      "sha256": "27921a4e0920e419f6848a4f08b29a29adc76ce3bae76a44fa5dc5fd1302cddc",
+      "bytes": 3382
+    },
+    "cheek/l-cheek-volume-incr.target": {
+      "sha256": "edb0bf9389aa7fd00f9d735603729b687b3899e9a6df0934ca14aa4d44574e27",
+      "bytes": 4754
+    },
+    "eyes/r-eye-height2-decr.target": {
+      "sha256": "8fbe66bf11786f68697b5ba720f6f76e1a99f0db066249d369e4476e016f3f64",
+      "bytes": 8469
+    },
+    "eyes/r-eye-eyefold-convex.target": {
+      "sha256": "883bc22d1d4699ffda290bc7fdd18e956c784b2fc504f3a4c49b08278d6382d9",
+      "bytes": 1069
+    },
+    "eyes/r-eye-bag-decr.target": {
+      "sha256": "0834b70b669c5287822b4e8bcc626b7d997b944751f95665a6a510a020c415a1",
+      "bytes": 1637
+    },
+    "eyes/l-eye-bag-decr.target": {
+      "sha256": "68a0cd34a6849c6614cbdd2fbb8aa6065ab3fbe7c01078277510e206fb8a6259",
+      "bytes": 1721
+    },
+    "eyes/l-eye-eyefold-convex.target": {
+      "sha256": "2acf824b3b00c728b44eeb94df93538732e159e529e81ef61135c9f19d677bd6",
+      "bytes": 1108
+    },
+    "eyes/l-eye-eyefold-up.target": {
+      "sha256": "489f12ab9ea1b528c0707dc656c863002a21bff2017880ed78407819ce6a12f3",
+      "bytes": 1060
+    },
+    "eyes/r-eye-corner2-up.target": {
+      "sha256": "121342afb92d0916ca1fba59df1c45a61dcf08713fd81f6ff67871cfc6a4f14c",
+      "bytes": 3523
+    },
+    "eyes/r-eye-eyefold-up.target": {
+      "sha256": "bc5fac33b9ab5ee66c34c5a8d9449b9d561f2015155c34b5425c02ca9326ddca",
+      "bytes": 1015
+    },
+    "eyes/l-eye-corner2-up.target": {
+      "sha256": "e31bbedfb1d451459a6ebf510a055e4af94eb8f146079fe9a5e7722b0e4aa661",
+      "bytes": 3884
+    },
+    "eyes/r-eye-height1-decr.target": {
+      "sha256": "0e561d96be0453c209ff7cbffdd86cdd73e790a11fc7c0cc8e2e36a1143c46ef",
+      "bytes": 2818
+    },
+    "eyes/l-eye-epicanthus-in.target": {
+      "sha256": "2f4be6e52cae5e48453d5b3d596972f305fbda07fccd652ba7c1459376231abf",
+      "bytes": 1919
+    },
+    "eyes/l-eye-height1-decr.target": {
+      "sha256": "d1d9f77ff6efc9ccdfcc88beafc8a3be8170b3ea386b7a44b414df1f41e84daf",
+      "bytes": 3153
+    },
+    "eyes/r-eye-epicanthus-in.target": {
+      "sha256": "bc96fd55c5686ddceee24d3a5b6f7a8c9c3edbb66b198070ae2d6c3f5bdbebda",
+      "bytes": 1793
+    },
+    "eyes/l-eye-height2-decr.target": {
+      "sha256": "11f97a658461ab341b75165acc280dd5541a0ebf57d84dab24819a3af8ee5d25",
+      "bytes": 8855
+    },
+    "eyebrows/eyebrows-trans-up.target": {
+      "sha256": "b685788eecc7629bda0b68a414b2277afbd8636fd7605b3acbd0dabc5d46abda",
+      "bytes": 7877
+    },
+    "eyebrows/eyebrows-angle-up.target": {
+      "sha256": "a4b1ff8c5cd7df8d08bba55ccc5de773c120719c7f6c4791e78ade3651f1c2aa",
+      "bytes": 5809
+    },
+    "head/head-age-decr.target": {
+      "sha256": "dce4ba0fcd18e7a4e5bc86d98785452ac5ca6d33b993d7c37ffdb339e50ff568",
+      "bytes": 75981
+    },
+    "head/head-oval.target": {
+      "sha256": "a17cd3a600588a344babe520fbd4d4edcb096db3328051fe692dfb997a1a678d",
+      "bytes": 36452
+    },
+    "mouth/mouth-upperlip-volume-decr.target": {
+      "sha256": "20b285d94ecb62cf605907d65659ab11ff760dbb938ba9ae7fc13429b1e3ba16",
+      "bytes": 2649
+    },
+    "mouth/mouth-lowerlip-volume-decr.target": {
+      "sha256": "45f1fe355546cdaa86581512810ee1cd2c6971ac67ffb46d3391ac438e539d15",
+      "bytes": 1828
+    },
+    "mouth/mouth-scale-horiz-decr.target": {
+      "sha256": "07a9ef160755467a470bd0a1df035143d83ebddbc12e4612e69e93a64644405c",
+      "bytes": 12644
+    },
+    "mouth/mouth-cupidsbow-incr.target": {
+      "sha256": "341055fc0d804cec57f0d2aaccc7a090e7d649a5f1b60dbb7d44e4ff2ce40869",
+      "bytes": 2045
+    },
+    "mouth/mouth-angles-up.target": {
+      "sha256": "8ddc2f53f4264742f4e10ddafd128e059e09c6a4268a2722e9495bad0f274898",
+      "bytes": 6450
+    },
+    "mouth/mouth-philtrum-volume-decr.target": {
+      "sha256": "e7400e4042f6f2a7fc3ec330ebc8f7f8269173eae52e29785ff00b0f831b0a6b",
+      "bytes": 1073
+    },
+    "nose/nose-point-width-decr.target": {
+      "sha256": "b9abb0a0fa7acf3208acee76ab9e329c89b4e7b6c83fcf8429ffd004aae1a4cc",
+      "bytes": 1796
+    },
+    "nose/nose-point-up.target": {
+      "sha256": "c8d556af4cc6fe5fbf340b1950156fffad3835524a191b47074466f244a92047",
+      "bytes": 1672
+    },
+    "nose/nose-width2-decr.target": {
+      "sha256": "d3301686c7dfd94b0a39fd0693ff26ea66d24b08037488f814e7a8bb340109d9",
+      "bytes": 1272
+    },
+    "nose/nose-scale-horiz-decr.target": {
+      "sha256": "1227e6f513d202585e40045fe4234778597bb591ac492e7f9313347cd9a9f2ec",
+      "bytes": 5074
+    },
+    "nose/nose-volume-decr.target": {
+      "sha256": "97251aecca039f94ab6ea6f996eaf0b232aa4c44b39671a13ba0bc6c8f4bf6bb",
+      "bytes": 1274
+    },
+    "nose/nose-scale-vert-decr.target": {
+      "sha256": "a154747135740f63f60df812024fcde24df2a6713effa3c6f27797aeee7d3311",
+      "bytes": 5431
+    },
+    "nose/nose-greek-decr.target": {
+      "sha256": "6dedab05ceb00cbf4965d8ec0b4c4c9c3408fac6781bd73ffd7a0c36a84fbcf7",
+      "bytes": 1041
+    }
+  },
+  "private_source_images": false
+}

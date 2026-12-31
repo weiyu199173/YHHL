@@ -1,0 +1,299 @@
+{
+  "actual_exact_body_vertex_count": 13380,
+  "actual_matching_polygon_count": 13378,
+  "actual_native_uv_loops_checked": 53512,
+  "actual_max_uv_difference": 0,
+  "actual_original_unit_scale_m": 0.11112672695836343,
+  "native_CC0_source_commit": "a8bc2d54ff0ac92e78ff71431b1023eda42bf482",
+  "actual_editable_native_morph_keys": [
+    {
+      "native_target": "variant/soft-jaw-shape",
+      "sha256": null,
+      "actual_body_key_vertices": 1740,
+      "actual_max_displacement_at_requested_weight_mm": 3.1882086702303143,
+      "requested_weight": 0.45,
+      "actual_independent_mesh_curve_follow_points": 514,
+      "actual_selected_weight": 0.27362522097715236,
+      "actual_max_displacement_at_selected_weight_mm": 1.9386095598067616
+    },
+    {
+      "native_target": "variant/native-asian-phenotype-face-only",
+      "sha256": null,
+      "actual_body_key_vertices": 3932,
+      "actual_max_displacement_at_requested_weight_mm": 17.375824510838136,
+      "requested_weight": 0.14,
+      "actual_independent_mesh_curve_follow_points": 3378,
+      "actual_selected_weight": 0.08512784652622518,
+      "actual_max_displacement_at_selected_weight_mm": 10.56547515875179
+    },
+    {
+      "native_target": "chin/chin-height-decr",
+      "sha256": "acf83b5b7f2d6665f19d0d91205472878c23ab78b3f43d48420f75afe8e82818",
+      "actual_body_key_vertices": 246,
+      "actual_max_displacement_at_requested_weight_mm": 3.7405256093859287,
+      "requested_weight": 0.34,
+      "actual_independent_mesh_curve_follow_points": 0,
+      "actual_selected_weight": 0.206739055849404,
+      "actual_max_displacement_at_selected_weight_mm": 2.274449214308716
+    },
+    {
+      "native_target": "head/head-oval",
+      "sha256": "a17cd3a600588a344babe520fbd4d4edcb096db3328051fe692dfb997a1a678d",
+      "actual_body_key_vertices": 1666,
+      "actual_max_displacement_at_requested_weight_mm": 1.421589152099415,
+      "requested_weight": 0.1,
+      "actual_independent_mesh_curve_follow_points": 2285,
+      "actual_selected_weight": 0.06080560466158941,
+      "actual_max_displacement_at_selected_weight_mm": 0.8644058797376113
+    },
+    {
+      "native_target": "cheek/l-cheek-volume-incr",
+      "sha256": "edb0bf9389aa7fd00f9d735603729b687b3899e9a6df0934ca14aa4d44574e27",
+      "actual_body_key_vertices": 210,
+      "actual_max_displacement_at_requested_weight_mm": 2.1023814222239086,
+      "requested_weight": 0.2,
+      "actual_independent_mesh_curve_follow_points": 405,
+      "actual_selected_weight": 0.12161120932317881,
+      "actual_max_displacement_at_selected_weight_mm": 1.2783657360761707
+    },
+    {
+      "native_target": "cheek/r-cheek-volume-incr",
+      "sha256": "dfdde51eb34b3e2c70a4c0c9fe876339dd80ee6ec0fbb3f798e630af556f9695",
+      "actual_body_key_vertices": 210,
+      "actual_max_displacement_at_requested_weight_mm": 2.1023814222239086,
+      "requested_weight": 0.2,
+      "actual_independent_mesh_curve_follow_points": 8,
+      "actual_selected_weight": 0.12161120932317881,
+      "actual_max_displacement_at_selected_weight_mm": 1.2783657360761707
+    },
+    {
+      "native_target": "cheek/l-cheek-trans-up",
+      "sha256": "a538a79637616b18f0ba6b0ec749d7b8548791fcb0f9352b37fa82ef4840df39",
+      "actual_body_key_vertices": 80,
+      "actual_max_displacement_at_requested_weight_mm": 1.8754887200172963,
+      "requested_weight": 0.22,
+      "actual_independent_mesh_curve_follow_points": 778,
+      "actual_selected_weight": 0.1337723302554967,
+      "actual_max_displacement_at_selected_weight_mm": 1.1404022565664207
+    },
+    {
+      "native_target": "cheek/r-cheek-trans-up",
+      "sha256": "c776254ff7fc00dc8cae1fb957605291042cbe1b30c519c2079a75a1ca409231",
+      "actual_body_key_vertices": 80,
+      "actual_max_displacement_at_requested_weight_mm": 1.8754887200172963,
+      "requested_weight": 0.22,
+      "actual_independent_mesh_curve_follow_points": 7,
+      "actual_selected_weight": 0.1337723302554967,
+      "actual_max_displacement_at_selected_weight_mm": 1.1404022565664207
+    },
+    {
+      "native_target": "mouth/mouth-scale-horiz-decr",
+      "sha256": "07a9ef160755467a470bd0a1df035143d83ebddbc12e4612e69e93a64644405c",
+      "actual_body_key_vertices": 710,
+      "actual_max_displacement_at_requested_weight_mm": 1.5891122137422684,
+      "requested_weight": 0.26,
+      "actual_independent_mesh_curve_follow_points": 0,
+      "actual_selected_weight": 0.15809457212013248,
+      "actual_max_displacement_at_selected_weight_mm": 0.9662692903171554
+    },
+    {
+      "native_target": "mouth/mouth-lowerlip-volume-decr",
+      "sha256": "45f1fe355546cdaa86581512810ee1cd2c6971ac67ffb46d3391ac438e539d15",
+      "actual_body_key_vertices": 59,
+      "actual_max_displacement_at_requested_weight_mm": 0.5922887679475214,
+      "requested_weight": 0.23,
+      "actual_independent_mesh_curve_follow_points": 0,
+      "actual_selected_weight": 0.13985289072165563,
+      "actual_max_displacement_at_selected_weight_mm": 0.3601447666931685
+    },
+    {
+      "native_target": "mouth/mouth-upperlip-volume-decr",
+      "sha256": "20b285d94ecb62cf605907d65659ab11ff760dbb938ba9ae7fc13429b1e3ba16",
+      "actual_body_key_vertices": 95,
+      "actual_max_displacement_at_requested_weight_mm": 0.3595151382803222,
+      "requested_weight": 0.14,
+      "actual_independent_mesh_curve_follow_points": 0,
+      "actual_selected_weight": 0.08512784652622518,
+      "actual_max_displacement_at_selected_weight_mm": 0.2186053536812992
+    },
+    {
+      "native_target": "mouth/mouth-cupidsbow-incr",
+      "sha256": "341055fc0d804cec57f0d2aaccc7a090e7d649a5f1b60dbb7d44e4ff2ce40869",
+      "actual_body_key_vertices": 83,
+      "actual_max_displacement_at_requested_weight_mm": 1.5217262979164363,
+      "requested_weight": 0.45,
+      "actual_independent_mesh_curve_follow_points": 0,
+      "actual_selected_weight": 0.27362522097715236,
+      "actual_max_displacement_at_selected_weight_mm": 0.9252948767425084
+    },
+    {
+      "native_target": "mouth/mouth-angles-up",
+      "sha256": "8ddc2f53f4264742f4e10ddafd128e059e09c6a4268a2722e9495bad0f274898",
+      "actual_body_key_vertices": 414,
+      "actual_max_displacement_at_requested_weight_mm": 2.7092696088835444,
+      "requested_weight": 0.46,
+      "actual_independent_mesh_curve_follow_points": 0,
+      "actual_selected_weight": 0.27970578144331126,
+      "actual_max_displacement_at_selected_weight_mm": 1.6473877675943176
+    },
+    {
+      "native_target": "nose/nose-point-width-decr",
+      "sha256": "b9abb0a0fa7acf3208acee76ab9e329c89b4e7b6c83fcf8429ffd004aae1a4cc",
+      "actual_body_key_vertices": 64,
+      "actual_max_displacement_at_requested_weight_mm": 0.9634629705818187,
+      "requested_weight": 0.36,
+      "actual_independent_mesh_curve_follow_points": 0,
+      "actual_selected_weight": 0.21890017678172186,
+      "actual_max_displacement_at_selected_weight_mm": 0.5858394849527861
+    },
+    {
+      "native_target": "nose/nose-width2-decr",
+      "sha256": "d3301686c7dfd94b0a39fd0693ff26ea66d24b08037488f814e7a8bb340109d9",
+      "actual_body_key_vertices": 40,
+      "actual_max_displacement_at_requested_weight_mm": 0.5644231108545011,
+      "requested_weight": 0.22,
+      "actual_independent_mesh_curve_follow_points": 0,
+      "actual_selected_weight": 0.1337723302554967,
+      "actual_max_displacement_at_selected_weight_mm": 0.3432008854048325
+    },
+    {
+      "native_target": "nose/nose-scale-horiz-decr",
+      "sha256": "1227e6f513d202585e40045fe4234778597bb591ac492e7f9313347cd9a9f2ec",
+      "actual_body_key_vertices": 312,
+      "actual_max_displacement_at_requested_weight_mm": 1.2779573446767698,
+      "requested_weight": 0.25,
+      "actual_independent_mesh_curve_follow_points": 0,
+      "actual_selected_weight": 0.15201401165397352,
+      "actual_max_displacement_at_selected_weight_mm": 0.7770696907479022
+    },
+    {
+      "native_target": "nose/nose-scale-vert-decr",
+      "sha256": "a154747135740f63f60df812024fcde24df2a6713effa3c6f27797aeee7d3311",
+      "actual_body_key_vertices": 335,
+      "actual_max_displacement_at_requested_weight_mm": 3.08043286990516,
+      "requested_weight": 0.36,
+      "actual_independent_mesh_curve_follow_points": 0,
+      "actual_selected_weight": 0.21890017678172186,
+      "actual_max_displacement_at_selected_weight_mm": 1.8730758327401842
+    },
+    {
+      "native_target": "nose/nose-point-up",
+      "sha256": "c8d556af4cc6fe5fbf340b1950156fffad3835524a191b47074466f244a92047",
+      "actual_body_key_vertices": 77,
+      "actual_max_displacement_at_requested_weight_mm": 1.2782592838082467,
+      "requested_weight": 0.25,
+      "actual_independent_mesh_curve_follow_points": 0,
+      "actual_selected_weight": 0.15201401165397352,
+      "actual_max_displacement_at_selected_weight_mm": 0.7772532866625067
+    },
+    {
+      "native_target": "nose/nose-greek-decr",
+      "sha256": "6dedab05ceb00cbf4965d8ec0b4c4c9c3408fac6781bd73ffd7a0c36a84fbcf7",
+      "actual_body_key_vertices": 27,
+      "actual_max_displacement_at_requested_weight_mm": 0.6403368607406842,
+      "requested_weight": 0.16,
+      "actual_independent_mesh_curve_follow_points": 0,
+      "actual_selected_weight": 0.09728896745854305,
+      "actual_max_displacement_at_selected_weight_mm": 0.38936070004441276
+    },
+    {
+      "native_target": "eyes/l-eye-height2-decr",
+      "sha256": "11f97a658461ab341b75165acc280dd5541a0ebf57d84dab24819a3af8ee5d25",
+      "actual_body_key_vertices": 365,
+      "actual_max_displacement_at_requested_weight_mm": 0.3733858109159176,
+      "requested_weight": 0.16,
+      "actual_independent_mesh_curve_follow_points": 1271,
+      "actual_selected_weight": 0.09728896745854305,
+      "actual_max_displacement_at_selected_weight_mm": 0.2270395000480026
+    },
+    {
+      "native_target": "eyes/r-eye-height2-decr",
+      "sha256": "8fbe66bf11786f68697b5ba720f6f76e1a99f0db066249d369e4476e016f3f64",
+      "actual_body_key_vertices": 365,
+      "actual_max_displacement_at_requested_weight_mm": 0.3733858109159176,
+      "requested_weight": 0.16,
+      "actual_independent_mesh_curve_follow_points": 1253,
+      "actual_selected_weight": 0.09728896745854305,
+      "actual_max_displacement_at_selected_weight_mm": 0.2270395000480026
+    },
+    {
+      "native_target": "eyes/l-eye-corner2-up",
+      "sha256": "e31bbedfb1d451459a6ebf510a055e4af94eb8f146079fe9a5e7722b0e4aa661",
+      "actual_body_key_vertices": 156,
+      "actual_max_displacement_at_requested_weight_mm": 1.1668305725924764,
+      "requested_weight": 0.42,
+      "actual_independent_mesh_curve_follow_points": 117,
+      "actual_selected_weight": 0.2553835395786755,
+      "actual_max_displacement_at_selected_weight_mm": 0.7094983850411412
+    },
+    {
+      "native_target": "eyes/r-eye-corner2-up",
+      "sha256": "121342afb92d0916ca1fba59df1c45a61dcf08713fd81f6ff67871cfc6a4f14c",
+      "actual_body_key_vertices": 144,
+      "actual_max_displacement_at_requested_weight_mm": 1.1668305725924764,
+      "requested_weight": 0.42,
+      "actual_independent_mesh_curve_follow_points": 99,
+      "actual_selected_weight": 0.2553835395786755,
+      "actual_max_displacement_at_selected_weight_mm": 0.7094983850411412
+    },
+    {
+      "native_target": "eyes/l-eye-eyefold-convex",
+      "sha256": "2acf824b3b00c728b44eeb94df93538732e159e529e81ef61135c9f19d677bd6",
+      "actual_body_key_vertices": 30,
+      "actual_max_displacement_at_requested_weight_mm": 0.37853620086299206,
+      "requested_weight": 0.28,
+      "actual_independent_mesh_curve_follow_points": 836,
+      "actual_selected_weight": 0.17025569305245036,
+      "actual_max_displacement_at_selected_weight_mm": 0.23017122579775093
+    },
+    {
+      "native_target": "eyes/r-eye-eyefold-convex",
+      "sha256": "883bc22d1d4699ffda290bc7fdd18e956c784b2fc504f3a4c49b08278d6382d9",
+      "actual_body_key_vertices": 30,
+      "actual_max_displacement_at_requested_weight_mm": 0.37853620086299206,
+      "requested_weight": 0.28,
+      "actual_independent_mesh_curve_follow_points": 916,
+      "actual_selected_weight": 0.17025569305245036,
+      "actual_max_displacement_at_selected_weight_mm": 0.23017122579775093
+    },
+    {
+      "native_target": "eyes/l-eye-bag-decr",
+      "sha256": "68a0cd34a6849c6614cbdd2fbb8aa6065ab3fbe7c01078277510e206fb8a6259",
+      "actual_body_key_vertices": 40,
+      "actual_max_displacement_at_requested_weight_mm": 0.9675149992010742,
+      "requested_weight": 0.48,
+      "actual_independent_mesh_curve_follow_points": 47,
+      "actual_selected_weight": 0.2918669023756291,
+      "actual_max_displacement_at_selected_weight_mm": 0.5883033454557851
+    },
+    {
+      "native_target": "eyes/r-eye-bag-decr",
+      "sha256": "0834b70b669c5287822b4e8bcc626b7d997b944751f95665a6a510a020c415a1",
+      "actual_body_key_vertices": 40,
+      "actual_max_displacement_at_requested_weight_mm": 0.9675149992010742,
+      "requested_weight": 0.48,
+      "actual_independent_mesh_curve_follow_points": 49,
+      "actual_selected_weight": 0.2918669023756291,
+      "actual_max_displacement_at_selected_weight_mm": 0.5883033454557851
+    },
+    {
+      "native_target": "eyebrows/eyebrows-trans-up",
+      "sha256": "b685788eecc7629bda0b68a414b2277afbd8636fd7605b3acbd0dabc5d46abda",
+      "actual_body_key_vertices": 440,
+      "actual_max_displacement_at_requested_weight_mm": 2.537040265065622,
+      "requested_weight": 0.32,
+      "actual_independent_mesh_curve_follow_points": 2346,
+      "actual_selected_weight": 0.1945779349170861,
+      "actual_max_displacement_at_selected_weight_mm": 1.5426626736811424
+    }
+  ],
+  "actual_combined_max_displacement_mm": 10.5,
+  "actual_evaluated_shape_key_base_error_mm": 2.9802322387695312e-05,
+  "actual_attachment_objects": 8,
+  "actual_skipped_nonpoly_curve_names": [],
+  "weight_normalization_factor": 0.6080560466158941,
+  "original_base_geometry_preserved_as_basis": true,
+  "separate_original_eye_globes_preserved": true,
+  "manual_art_direction_not_source_texture_or_biometric": true,
+  "draft_not_accepted": true
+}

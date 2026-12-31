@@ -1,0 +1,118 @@
+{
+  "actual_exact_body_vertex_count": 13380,
+  "actual_matching_polygon_count": 13378,
+  "actual_native_uv_loops_checked": 53512,
+  "actual_max_uv_difference": 0,
+  "actual_original_unit_scale_m": 0.11112672695836343,
+  "native_CC0_source_commit": "a8bc2d54ff0ac92e78ff71431b1023eda42bf482",
+  "actual_editable_native_morph_keys": [
+    {
+      "native_target": "chin/chin-triangle",
+      "sha256": "bd4f02068b8ea3a35cbbdd38554246d686e3f0fbb3ba395f5432dbac76ed3df5",
+      "actual_body_key_vertices": 424,
+      "actual_max_displacement_at_selected_weight_mm": 2.67593170399115,
+      "selected_weight": 0.28,
+      "actual_independent_mesh_follow_points": 0
+    },
+    {
+      "native_target": "mouth/mouth-scale-horiz-decr",
+      "sha256": "07a9ef160755467a470bd0a1df035143d83ebddbc12e4612e69e93a64644405c",
+      "actual_body_key_vertices": 710,
+      "actual_max_displacement_at_selected_weight_mm": 2.3225486200848535,
+      "selected_weight": 0.38,
+      "actual_independent_mesh_follow_points": 0
+    },
+    {
+      "native_target": "mouth/mouth-lowerlip-volume-decr",
+      "sha256": "45f1fe355546cdaa86581512810ee1cd2c6971ac67ffb46d3391ac438e539d15",
+      "actual_body_key_vertices": 72,
+      "actual_max_displacement_at_selected_weight_mm": 1.4935977626502712,
+      "selected_weight": 0.58,
+      "actual_independent_mesh_follow_points": 0
+    },
+    {
+      "native_target": "mouth/mouth-upperlip-volume-decr",
+      "sha256": "20b285d94ecb62cf605907d65659ab11ff760dbb938ba9ae7fc13429b1e3ba16",
+      "actual_body_key_vertices": 108,
+      "actual_max_displacement_at_selected_weight_mm": 0.7703895820292618,
+      "selected_weight": 0.3,
+      "actual_independent_mesh_follow_points": 0
+    },
+    {
+      "native_target": "mouth/mouth-cupidsbow-incr",
+      "sha256": "341055fc0d804cec57f0d2aaccc7a090e7d649a5f1b60dbb7d44e4ff2ce40869",
+      "actual_body_key_vertices": 89,
+      "actual_max_displacement_at_selected_weight_mm": 1.4202778780553404,
+      "selected_weight": 0.42,
+      "actual_independent_mesh_follow_points": 0
+    },
+    {
+      "native_target": "mouth/mouth-angles-up",
+      "sha256": "8ddc2f53f4264742f4e10ddafd128e059e09c6a4268a2722e9495bad0f274898",
+      "actual_body_key_vertices": 428,
+      "actual_max_displacement_at_selected_weight_mm": 1.1779433082102366,
+      "selected_weight": 0.2,
+      "actual_independent_mesh_follow_points": 0
+    },
+    {
+      "native_target": "nose/nose-point-width-decr",
+      "sha256": "b9abb0a0fa7acf3208acee76ab9e329c89b4e7b6c83fcf8429ffd004aae1a4cc",
+      "actual_body_key_vertices": 73,
+      "actual_max_displacement_at_selected_weight_mm": 1.1240401323454552,
+      "selected_weight": 0.42,
+      "actual_independent_mesh_follow_points": 0
+    },
+    {
+      "native_target": "nose/nose-width2-decr",
+      "sha256": "d3301686c7dfd94b0a39fd0693ff26ea66d24b08037488f814e7a8bb340109d9",
+      "actual_body_key_vertices": 40,
+      "actual_max_displacement_at_selected_weight_mm": 0.7183566865420924,
+      "selected_weight": 0.28,
+      "actual_independent_mesh_follow_points": 0
+    },
+    {
+      "native_target": "nose/nose-scale-horiz-decr",
+      "sha256": "1227e6f513d202585e40045fe4234778597bb591ac492e7f9313347cd9a9f2ec",
+      "actual_body_key_vertices": 312,
+      "actual_max_displacement_at_selected_weight_mm": 1.3290756384638407,
+      "selected_weight": 0.26,
+      "actual_independent_mesh_follow_points": 0
+    },
+    {
+      "native_target": "eyes/l-eye-height2-decr",
+      "sha256": "11f97a658461ab341b75165acc280dd5541a0ebf57d84dab24819a3af8ee5d25",
+      "actual_body_key_vertices": 456,
+      "actual_max_displacement_at_selected_weight_mm": 0.793444848196325,
+      "selected_weight": 0.34,
+      "actual_independent_mesh_follow_points": 161
+    },
+    {
+      "native_target": "eyes/r-eye-height2-decr",
+      "sha256": "8fbe66bf11786f68697b5ba720f6f76e1a99f0db066249d369e4476e016f3f64",
+      "actual_body_key_vertices": 456,
+      "actual_max_displacement_at_selected_weight_mm": 0.793444848196325,
+      "selected_weight": 0.34,
+      "actual_independent_mesh_follow_points": 157
+    },
+    {
+      "native_target": "eyes/l-eye-eyefold-up",
+      "sha256": "489f12ab9ea1b528c0707dc656c863002a21bff2017880ed78407819ce6a12f3",
+      "actual_body_key_vertices": 28,
+      "actual_max_displacement_at_selected_weight_mm": 0.4205350249823737,
+      "selected_weight": 0.18,
+      "actual_independent_mesh_follow_points": 39
+    },
+    {
+      "native_target": "eyes/r-eye-eyefold-up",
+      "sha256": "bc5fac33b9ab5ee66c34c5a8d9449b9d561f2015155c34b5425c02ca9326ddca",
+      "actual_body_key_vertices": 28,
+      "actual_max_displacement_at_selected_weight_mm": 0.4205350249823737,
+      "selected_weight": 0.18,
+      "actual_independent_mesh_follow_points": 40
+    }
+  ],
+  "original_base_geometry_preserved_as_basis": true,
+  "separate_original_eye_globes_preserved": true,
+  "manual_art_direction_not_source_texture_or_biometric": true,
+  "draft_not_accepted": true
+}

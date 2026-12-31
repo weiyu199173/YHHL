@@ -1,0 +1,9 @@
+# Iteration 024 — native face candidate and interoperability proof
+Parent V203 iteration-023, 43dd748a5a042d8ea19fdc780042458e05ae47f6.
+User gave broader art direction: exact original facial features no longer required; prioritize a refined natural adult East Asian face. Original hair, costume and existing independent hard parts retained.
+- V204 reduced skin specular/coat and adjusted scattering/roughness, retaining the existing native UV/texture/pigment and geometry.
+- Initial V205 failed because new shape keys inherited the existing shape mix; the failed face is not a deliverable. V205R corrected from_mix=False, verified unmodified key points equal Basis and preview showed no gross deformation; 13 independent native CC0 anatomical controls.
+- V206 alternate 28 independent native controls (including softer jaw, native macro variant, eye corner, brows, cheeks, nose and mouth); exact topology/UV verified and actual evaluated-key position checked against the weighted base. The broad macro changed eye sockets without moving independent original globes; the visual result had incorrect blank eyes. Therefore V206 is rejected as an appearance candidate, not published as a packed master.
+- V208 removed the broad macro from body and all 8 associated independent face mesh/curve objects, retained 27 independently named native shape keys and rebalanced weights for a softer adult face with moderate local orbital edits. Actual combined displacement constrained; exact evaluation and outside-head unchanged checks. Geometry remains a real editable candidate, not an accepted final face.
+- Actual separate native head interchange proof is for checking morph transfer; this is not the final rigged, baked, UV/LOD runtime character.
+- V209 optional genuine perspective/soft studio close portrait is produced from the exact same V208 geometry/materials, rendering-only physical camera and lighting, not a face image replacement.
