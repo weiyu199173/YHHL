@@ -1,0 +1,15 @@
+{
+  "actual_face_vertices_changed": 1462,
+  "max_displacement_mm": 2.113774885604944,
+  "actual_associated_geometry_points": {
+    "Independent brows": 60,
+    "Independent lashes": 108,
+    "V53 fitted cheek inlay outer": 335,
+    "V53 fitted cheek inlay inner": 333,
+    "L V71 individual fine actual brow shafts": 587,
+    "R V71 individual fine actual brow shafts": 539
+  },
+  "adjusted_native_pigment_nodes": 2,
+  "eye_globes_unchanged": true,
+  "draft_not_accepted": true
+}

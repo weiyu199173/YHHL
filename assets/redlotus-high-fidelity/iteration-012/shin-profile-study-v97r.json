@@ -1,0 +1,31 @@
+{
+  "sides": {
+    "R": {
+      "old_side_ornaments_hidden": [
+        "R V79 distinct black side support gasket",
+        "R V79 source angled upper and narrow anterior silver calf shape",
+        "R V79 actual upper silver hem",
+        "R V79 low lateral dark rim",
+        "R V79 low lateral small red detail"
+      ],
+      "surface_rows": 65,
+      "actual_supported_samples": 2405,
+      "mesh_faces": 2304,
+      "min_sampled_outward_clearance_mm": 5.732
+    },
+    "L": {
+      "old_side_ornaments_hidden": [
+        "L V79 distinct black side support gasket",
+        "L V79 source angled upper and narrow anterior silver calf shape",
+        "L V79 actual upper silver hem",
+        "L V79 low lateral dark rim",
+        "L V79 low lateral small red detail"
+      ],
+      "surface_rows": 65,
+      "actual_supported_samples": 2405,
+      "mesh_faces": 2304,
+      "min_sampled_outward_clearance_mm": 5.726
+    }
+  },
+  "draft_not_accepted": true
+}

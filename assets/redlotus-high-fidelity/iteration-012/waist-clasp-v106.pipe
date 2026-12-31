@@ -1,0 +1,12 @@
+# Asymmetric curved digital costume waist clasp, purely visual ornamental prop.
+# Simple separate sculpted decorative metal face and dark backing.
+carrier=box(.069,.031,.008,at=(0,0,0))|fillet(all,.005,segs=8)|mat("dark graphite costume backing",color="#25292F",metallic=.44,roughness=.44)
+silver_curved_face=box(.059,.020,.008,at=(0,0,.007))|fillet(all,.004,segs=9)|mat("warm brushed satin silver",color="#89949B",metallic=.76,roughness=.35)
+bright_edge=box(.055,.0034,.002,at=(0,.009,.011))|fillet(all,.0009,segs=4)|mat("subtle polished silver rim",color="#B3BFC5",metallic=.84,roughness=.31)
+dark_inset=box(.031,.0026,.0018,at=(.005,-.009,.011))|fillet(all,.0006,segs=4)|mat("dark decorative edge",color="#333C43",metallic=.65,roughness=.4)
+red_dot=sphere(.0027,segs=48)|scale(1,1,.4)|move(-.026,-.011,.006)|mat("deep crimson cosmetic inset",color="#8E1423",metallic=.31,roughness=.31)
+world(color="#24282F",strength=.34)
+light("area",at=(.09,-.13,.15),look=(0,0,.006),power=1.0,size=.12)
+light("area",at=(-.09,.07,.12),look=(0,0,.006),power=.8,size=.09,color="#C9DDE8")
+camera((.10,-.13,.10),(0,0,.006),fov=26)
+render(size=(760,760),spp=48,ground=true,tonemap="agx")

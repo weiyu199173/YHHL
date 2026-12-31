@@ -1,0 +1,41 @@
+{
+  "replaced_previous_waist_mesh_parts": 8,
+  "new_independent_Bob_meshes": 5,
+  "new_surface_fit": [
+    0.037629593163728714,
+    -0.12444514036178589,
+    -0.4315250813961029
+  ],
+  "lower_insignia_related_pieces": [
+    "Lower central belt medallion",
+    "Lower spiral bezel"
+  ],
+  "actual_insignia_offset_mm": [
+    -37.66718879342079,
+    1.9348859786987305,
+    0.0
+  ],
+  "previous_materials": [
+    [
+      "Lower central belt medallion",
+      "Dark anodized outlines",
+      [
+        0.04399999976158142,
+        0.05299999937415123,
+        0.06499999761581421,
+        1.0
+      ]
+    ],
+    [
+      "Lower spiral bezel",
+      "Brushed bright silver fittings",
+      [
+        0.550000011920929,
+        0.6000000238418579,
+        0.6499999761581421,
+        1.0
+      ]
+    ]
+  ],
+  "draft_not_accepted": true
+}

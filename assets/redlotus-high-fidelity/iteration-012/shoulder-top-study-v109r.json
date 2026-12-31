@@ -1,0 +1,16 @@
+{
+  "stats": {
+    "R": {
+      "actual_supported_rows": 42,
+      "actual_vertices": 1302,
+      "actual_quad_faces": 1230
+    },
+    "L": {
+      "actual_supported_rows": 42,
+      "actual_vertices": 1302,
+      "actual_quad_faces": 1230
+    }
+  },
+  "actual_topmost_surface_support": "all visible overlapping upper shoulder decoration meshes",
+  "draft_not_accepted": true
+}

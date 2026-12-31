@@ -1,0 +1,17 @@
+# Purely ornamental cyber-costume chest clasp: asymmetric satin silver decorative charm with dark rounded trims.
+# Digital art only, not a working device.
+dark_mount=box(.046,.023,.008,at=(0,0,0))|fillet(all,.003,segs=6)|mat("dark flexible cosmetic backing",color="#252A31",metallic=.14,roughness=.51)
+silver_long_oval=cyl(.0093,.035,axis=x,segs=128,at=(0,0,.008))|fillet(rim,.0021,segs=6)|mat("satin silver decorative casing",color="#B8C2C8",metallic=.84,roughness=.28)
+mid_dark_trim=pipe(.0099,.0086,.008,axis=x,segs=96,at=(-.002,0,.008))|fillet(rim,.0007,segs=4)|mat("dark graphite decorative band",color="#293139",metallic=.50,roughness=.38)
+left_silver_rounded=torus(.0090,.0013,segs=96)|rot(0,90,0)|move(-.014,0,.008)|mat("silver polished edge",color="#CAD1D5",metallic=.88,roughness=.25)
+right_silver_rounded=torus(.0090,.0013,segs=96)|rot(0,90,0)|move(.014,0,.008)|mat("silver polished edge",color="#CAD1D5",metallic=.88,roughness=.25)
+dark_small_trim_a=box(.011,.004,.003,at=(-.004,-.009,.015))|fillet(all,.0007,segs=3)|mat("dark etched ornament",color="#293039",metallic=.54,roughness=.35)
+dark_small_trim_b=box(.011,.004,.003,at=(-.004,.009,.015))|fillet(all,.0007,segs=3)|mat("dark etched ornament",color="#293039",metallic=.54,roughness=.35)
+ornamental_side_capsule=cyl(.0067,.017,axis=y,segs=96,at=(.011,-.013,.006))|fillet(rim,.0015,segs=5)|mat("silver side decoration",color="#A8B5BE",metallic=.78,roughness=.34)
+side_dark_end=pipe(.0066,.0058,.003,axis=y,segs=72,at=(.011,-.021,.006))|fillet(rim,.00035,segs=3)|mat("graphite end trim",color="#242B32",metallic=.42,roughness=.38)
+tiny_red_inlay=box(.005,.003,.0013,at=(.014,.006,.0165))|fillet(all,.0003,segs=3)|mat("subtle red cosmetic enamel",color="#8F1728",metallic=.45,roughness=.32)
+world(color="#272D35",strength=.28)
+light("area",at=(.075,-.085,.12),look=(0,0,.007),power=.55,size=.080)
+light("area",at=(-.080,.072,.10),look=(0,0,.006),power=.47,size=.075,color="#D9E9F8")
+camera((.075,-.10,.08),(0,0,.007),fov=28)
+render(size=(800,800),spp=48,ground=true,tonemap="agx")

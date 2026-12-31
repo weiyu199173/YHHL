@@ -1,0 +1,31 @@
+{
+  "sides": {
+    "R": {
+      "before_y_range": [
+        -0.1614786684513092,
+        -0.08884645253419876
+      ],
+      "after_y_range": [
+        -0.1612049639225006,
+        -0.10938292741775513
+      ],
+      "actual_patch_faces": 818,
+      "seam_points": 97,
+      "unchanged_underlying_boot_upper": true
+    },
+    "L": {
+      "before_y_range": [
+        -0.1614786684513092,
+        -0.08884645253419876
+      ],
+      "after_y_range": [
+        -0.1612049639225006,
+        -0.10938292741775513
+      ],
+      "actual_patch_faces": 818,
+      "seam_points": 97,
+      "unchanged_underlying_boot_upper": true
+    }
+  },
+  "draft_not_accepted": true
+}

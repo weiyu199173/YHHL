@@ -1,0 +1,68 @@
+{
+  "sides": {
+    "R": {
+      "actual_main_graphite_inset_vertices": 513,
+      "faces": 468,
+      "individual_red_digit_inlays": [
+        {
+          "digit": 1,
+          "actual_vertices": 117,
+          "faces": 96
+        },
+        {
+          "digit": 2,
+          "actual_vertices": 117,
+          "faces": 96
+        },
+        {
+          "digit": 3,
+          "actual_vertices": 117,
+          "faces": 96
+        },
+        {
+          "digit": 4,
+          "actual_vertices": 117,
+          "faces": 96
+        },
+        {
+          "digit": 5,
+          "actual_vertices": 117,
+          "faces": 96
+        }
+      ]
+    },
+    "L": {
+      "actual_main_graphite_inset_vertices": 513,
+      "faces": 468,
+      "individual_red_digit_inlays": [
+        {
+          "digit": 1,
+          "actual_vertices": 117,
+          "faces": 96
+        },
+        {
+          "digit": 2,
+          "actual_vertices": 117,
+          "faces": 96
+        },
+        {
+          "digit": 3,
+          "actual_vertices": 117,
+          "faces": 96
+        },
+        {
+          "digit": 4,
+          "actual_vertices": 117,
+          "faces": 96
+        },
+        {
+          "digit": 5,
+          "actual_vertices": 117,
+          "faces": 96
+        }
+      ]
+    }
+  },
+  "all_independent_glove_geometry_retained": true,
+  "draft_not_accepted": true
+}

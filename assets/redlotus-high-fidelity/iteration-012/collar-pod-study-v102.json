@@ -1,0 +1,40 @@
+{
+  "pod_stats": {
+    "R": {
+      "actual_separately_editable_pod_parts": 14,
+      "old_axis": [
+        0.5012542605400085,
+        -0.8521332740783691,
+        0.15037661790847778
+      ],
+      "new_axis": [
+        0.7190658450126648,
+        -0.6891047358512878,
+        0.0898832306265831
+      ],
+      "axis_angle_change_degrees": 16.021088085120546,
+      "silver_outer_case_actual_mesh_vertices": 1792
+    },
+    "L": {
+      "actual_separately_editable_pod_parts": 14,
+      "old_axis": [
+        -0.5012547969818115,
+        -0.8521329760551453,
+        0.15037639439105988
+      ],
+      "new_axis": [
+        -0.7190658450126648,
+        -0.6891047358512878,
+        0.0898832306265831
+      ],
+      "axis_angle_change_degrees": 16.021050519080113,
+      "silver_outer_case_actual_mesh_vertices": 1792
+    }
+  },
+  "local_upper_garment_color_points": {
+    "Continuous organic body and flexible suit": 82,
+    "V38 dense anatomical sculpted flexible suit shell": 329
+  },
+  "native_round_geometry_preserved": true,
+  "draft_not_accepted": true
+}

@@ -1,0 +1,9 @@
+OK [8838.52ms] parts=5
+- carrier: F=98 WT=ok vol=0.00001537 bbox=[-0.0345,-0.0155,-0.004]..[0.0345,0.0155,0.004]
+- silver_curved_face: F=110 WT=ok vol=0.000008344 bbox=[-0.0295,-0.01,0.003]..[0.0295,0.01,0.011]
+- bright_edge: F=54 WT=ok vol=0.0000003296 bbox=[-0.0275,0.0073,0.01]..[0.0275,0.0107,0.012]
+- dark_inset: F=54 WT=ok vol=0.0000001336 bbox=[-0.0105,-0.0103,0.0101]..[0.0205,-0.0077,0.0119]
+- red_dot: F=1152 WT=ok vol=0.00000003274 bbox=[-0.0287,-0.0137,0.00492]..[-0.0233,-0.0083,0.00708]
+render 760x760 spp=48 bounces=6 tris=2848 lights=2 threads=9 bvh=8.7ms trace=8195.1ms denoise=409.5ms
+wrote modules/waist-clasp-v106.glb
+wrote modules/waist-clasp-v106.png

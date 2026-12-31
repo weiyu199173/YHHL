@@ -1,0 +1,18 @@
+warning: line 4: fillet changed nothing: no such edges (rims face z), or no width
+warning: line 5: fillet changed nothing: no such edges (rims face z), or no width
+warning: line 10: fillet changed nothing: no such edges (rims face z), or no width
+warning: line 11: fillet changed nothing: no such edges (rims face z), or no width
+OK [11345.71ms] parts=10
+- dark_mount: F=78 WT=ok vol=0.000007897 bbox=[-0.023,-0.0115,-0.004]..[0.023,0.0115,0.004]
+- silver_long_oval: F=130 WT=ok vol=0.000009506 bbox=[-0.0175,-0.0093,-0.0013]..[0.0175,0.0093,0.0173]
+- mid_dark_trim: F=384 WT=ok g=1 vol=0.000000604 bbox=[-0.006,-0.0099,-0.0019]..[0.002,0.0099,0.0179]
+- left_silver_rounded: F=4608 WT=ok g=1 vol=0.0000002992 bbox=[-0.0153,-0.0103,-0.0023]..[-0.0127,0.0103,0.0183]
+- right_silver_rounded: F=4608 WT=ok g=1 vol=0.0000002992 bbox=[0.0127,-0.0103,-0.0023]..[0.0153,0.0103,0.0183]
+- dark_small_trim_a: F=42 WT=ok vol=0.000000124 bbox=[-0.0095,-0.011,0.0135]..[0.0015,-0.007,0.0165]
+- dark_small_trim_b: F=42 WT=ok vol=0.000000124 bbox=[-0.0095,0.007,0.0135]..[0.0015,0.011,0.0165]
+- ornamental_side_capsule: F=98 WT=ok vol=0.000002396 bbox=[0.0043,-0.0215,-0.0007]..[0.0177,-0.0045,0.0127]
+- side_dark_end: F=288 WT=ok g=1 vol=0.00000009338 bbox=[0.0044,-0.0225,-0.0006]..[0.0176,-0.0195,0.0126]
+- tiny_red_inlay: F=42 WT=ok vol=0.00000001873 bbox=[0.0115,0.0045,0.01585]..[0.0165,0.0075,0.01715]
+render 800x800 spp=48 bounces=6 tris=21144 lights=2 threads=9 bvh=91.4ms trace=10745.9ms denoise=225.5ms
+wrote modules/chest-ornament-v103.glb
+wrote modules/chest-ornament-v103.png

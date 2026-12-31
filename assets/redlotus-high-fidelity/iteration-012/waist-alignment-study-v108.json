@@ -1,0 +1,32 @@
+{
+  "actual_spiral_movement_mm": [
+    -36.48912534117699,
+    0.22865219216328114,
+    -1.0768473148345947
+  ],
+  "actual_red_curve_center_after": [
+    -0.037999995052814484,
+    -0.14186041057109833,
+    -0.48542675375938416
+  ],
+  "actual_dark_bezel_center": [
+    -0.03799999877810478,
+    -0.1360604166984558,
+    -0.4854266941547394
+  ],
+  "obsolete_center_buckle_archived": "Central belt steel clasp",
+  "surface_fitted_short_belt_edge_points": 45,
+  "selective_original_trim_objects_recolored": [
+    "R silver chest clasp.002",
+    "R silver chest clasp.003",
+    "L silver chest clasp.002",
+    "L silver chest clasp.003",
+    "R bright coupler clasp.001",
+    "R bright coupler clasp.002",
+    "R bright coupler clasp.003",
+    "L bright coupler clasp.001",
+    "L bright coupler clasp.002",
+    "L bright coupler clasp.003"
+  ],
+  "draft_not_accepted": true
+}

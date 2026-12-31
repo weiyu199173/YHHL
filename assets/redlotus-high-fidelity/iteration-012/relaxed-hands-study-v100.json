@@ -1,0 +1,47 @@
+{
+  "actual_anatomical_vertices_changed": 3226,
+  "maximum_displacement_mm": 55.20447855002371,
+  "additional_wrist_roll_degrees": 32,
+  "digit_curl_max_mm": 17.5,
+  "actual_distinct_glove_panel_changes": {
+    "R": {
+      "R V32 exact-anatomy dorsal scarlet glove plate": 69,
+      "R V32 exact-anatomy fitted wrist cuff": 36,
+      "R V32 independent finger 2 phalanx 1 dorsal panel": 52,
+      "R V32 independent finger 2 phalanx 2 dorsal panel": 32,
+      "R V32 independent finger 2 phalanx 3 dorsal panel": 63,
+      "R V32 independent finger 3 phalanx 1 dorsal panel": 35,
+      "R V32 independent finger 3 phalanx 2 dorsal panel": 35,
+      "R V32 independent finger 3 phalanx 3 dorsal panel": 82,
+      "R V32 independent finger 4 phalanx 1 dorsal panel": 48,
+      "R V32 independent finger 4 phalanx 2 dorsal panel": 28,
+      "R V32 independent finger 4 phalanx 3 dorsal panel": 64,
+      "R V32 independent finger 5 phalanx 1 dorsal panel": 44,
+      "R V32 independent finger 5 phalanx 2 dorsal panel": 37,
+      "R V32 independent finger 5 phalanx 3 dorsal panel": 67,
+      "R V32 independent finger 1 phalanx 3 dorsal panel": 62,
+      "R V32 independent finger 1 phalanx 2 dorsal panel": 29,
+      "R V32 independent finger 1 phalanx 1 dorsal panel": 10
+    },
+    "L": {
+      "L V32 exact-anatomy dorsal scarlet glove plate": 69,
+      "L V32 exact-anatomy fitted wrist cuff": 36,
+      "L V32 independent finger 2 phalanx 1 dorsal panel": 52,
+      "L V32 independent finger 2 phalanx 2 dorsal panel": 32,
+      "L V32 independent finger 2 phalanx 3 dorsal panel": 63,
+      "L V32 independent finger 3 phalanx 1 dorsal panel": 35,
+      "L V32 independent finger 3 phalanx 2 dorsal panel": 35,
+      "L V32 independent finger 3 phalanx 3 dorsal panel": 82,
+      "L V32 independent finger 4 phalanx 1 dorsal panel": 48,
+      "L V32 independent finger 4 phalanx 2 dorsal panel": 28,
+      "L V32 independent finger 4 phalanx 3 dorsal panel": 64,
+      "L V32 independent finger 5 phalanx 1 dorsal panel": 44,
+      "L V32 independent finger 5 phalanx 2 dorsal panel": 37,
+      "L V32 independent finger 5 phalanx 3 dorsal panel": 67,
+      "L V32 independent finger 1 phalanx 3 dorsal panel": 62,
+      "L V32 independent finger 1 phalanx 2 dorsal panel": 29,
+      "L V32 independent finger 1 phalanx 1 dorsal panel": 10
+    }
+  },
+  "draft_not_accepted": true
+}

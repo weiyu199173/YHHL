@@ -1,0 +1,41 @@
+{
+  "stats": {
+    "R": {
+      "previous_7_part_small_clasp_hidden": [
+        "R V76 fitted curved upper harness ornament | base",
+        "R V76 fitted curved upper harness ornament | silver_short_round",
+        "R V76 fitted curved upper harness ornament | dark_middle_inset",
+        "R V76 fitted curved upper harness ornament | silver_left_ring",
+        "R V76 fitted curved upper harness ornament | silver_right_ring",
+        "R V76 fitted curved upper harness ornament | small_dark_trim",
+        "R V76 fitted curved upper harness ornament | small_red_decorati"
+      ],
+      "new_independent_Bob_parts": 10,
+      "actual_garment_point": [
+        0.0768020749092102,
+        -0.08776719123125076,
+        -0.09864909201860428
+      ],
+      "asymmetric_scale": 0.91
+    },
+    "L": {
+      "previous_7_part_small_clasp_hidden": [
+        "L V76 fitted curved upper harness ornament | base",
+        "L V76 fitted curved upper harness ornament | silver_short_round",
+        "L V76 fitted curved upper harness ornament | dark_middle_inset",
+        "L V76 fitted curved upper harness ornament | silver_left_ring",
+        "L V76 fitted curved upper harness ornament | silver_right_ring",
+        "L V76 fitted curved upper harness ornament | small_dark_trim",
+        "L V76 fitted curved upper harness ornament | small_red_decorati"
+      ],
+      "new_independent_Bob_parts": 10,
+      "actual_garment_point": [
+        -0.07980208098888397,
+        -0.08250642567873001,
+        -0.09264909476041794
+      ],
+      "asymmetric_scale": 1.06
+    }
+  },
+  "draft_not_accepted": true
+}
