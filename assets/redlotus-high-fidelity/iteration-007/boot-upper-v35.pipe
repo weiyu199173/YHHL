@@ -1,0 +1,24 @@
+# Red Lotus V35 study: separable rounded footwear upper, cross-section loft runs heel to toe,
+# unlike the prior stacked horizontal upper. Visual costume only; no mechanical function.
+# coordinates: local Z height above sole; front toe -Y, anatomical X width.
+_stations=[(-.067,.003,.016),(-.062,.018,.037),(-.055,.028,.070),(-.044,.031,.083),(-.027,.038,.095),(-.004,.040,.101),(.015,.039,.102),(.033,.040,.093),(.055,.044,.082),(.078,.049,.073),(.100,.052,.057),(.124,.050,.049),(.145,.043,.040),(.156,.031,.032),(.164,.012,.019),(.167,.0015,.009)]
+# Profile local Y is actual height; local Z is longitudinal -Y. Expand upper smoothly, flatter underside.
+upper = loft([(t,[(w*cos(radians(a)),.022+h*(sin(radians(a))+abs(sin(radians(a))))/2+.003*(sin(radians(a))-abs(sin(radians(a))))/2) for a in range(0,360,5)]) for t,w,h in _stations],segs=96) | rot(90,0,0) | smooth() | mat("dark smooth leather",color="#222A32",roughness=.43,metallic=.13,clearcoat=.14)
+_foot = spline([(-.018,.065),(.018,.065),(.032,.050),(.038,.025),(.039,-.015),(.045,-.055),(.052,-.11),(.043,-.144),(.026,-.162),(0,-.168),(-.026,-.162),(-.043,-.144),(-.052,-.11),(-.045,-.055),(-.039,-.015),(-.038,.025),(-.032,.05)],n=5,closed=true)
+sole = loft([(0,[(x*.98,y*.986) for x,y in _foot]),(.009,[(x*1.04,y*1.006) for x,y in _foot]),(.020,[(x*1.00,y) for x,y in _foot])],segs=108) | smooth() | mat("dark sole rubber",color="#1B2025",roughness=.67)
+sole_seal = tube([(x*1.012,y,.019) for x,y in _foot]+[(_foot[0][0]*1.012,_foot[0][1],.019)],r=.00115) | mat("charcoal trim",color="#404751",roughness=.54)
+# Authored curvature follows the exact loft's toe section, with genuine separate bright shell wall.
+_toes=[(.100,.052,.057),(.112,.051,.052),(.124,.050,.049),(.135,.047,.045),(.145,.043,.040),(.156,.031,.032),(.164,.012,.019),(.167,.0015,.009)]
+_toe_rows=[[(w*1.015*cos(radians(a)),-t-.001,.024+h*sin(radians(a))) for a in range(0,181,5)] for t,w,h in _toes]
+toe_shell = sheet(rows=_toe_rows,t=.0018) | smooth() | mat("brushed silver toe",color="#9EAEB6",metallic=.86,roughness=.30,aniso=.27)
+toe_upper_seam = tube(_toe_rows[0],r=.0010) | mat("deep charcoal trim",color="#283039",metallic=.3,roughness=.48)
+# Independent rounded ankle sleeve with wide real cuff opening, rather than the previous conical upper.
+ankle_collar = loft([(.089,[(.038*cos(radians(a)),.008+.034*sin(radians(a))) for a in range(0,360,5)]),(.113,[(.036*cos(radians(a)),.008+.031*sin(radians(a))) for a in range(0,360,5)]),(.153,[(.034*cos(radians(a)),.008+.029*sin(radians(a))) for a in range(0,360,5)])],segs=72,t=.0025) | smooth() | mat("dark ankle composite",color="#303943",metallic=.36,roughness=.38)
+ankle_trim = torus(.033,.0015,segs=96) | scale(1,.87,1) | move(0,.008,.151) | mat("dark satin steel",color="#58646E",metallic=.74,roughness=.34)
+# Extra separate front edge around the thin sole and smooth curved toe cap.
+heel_side_label = box(.033,.003,.009,at=(0,.065,.040)) | fillet(all,.001,segs=4) | mat("dark satin metal",color="#343C44",metallic=.63,roughness=.33)
+world(color="#26313C",strength=.30)
+light("area",at=(.25,-.35,.35),look=(0,0,.055),power=20,size=.25)
+light("area",at=(-.25,.11,.25),look=(0,0,.04),power=12,size=.25,color="#DCE9FF")
+camera((.30,-.38,.23),(0,-.035,.065),fov=31)
+render(size=(900,900),spp=48,ground=true,tonemap="agx")

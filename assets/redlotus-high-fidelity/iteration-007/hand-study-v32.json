@@ -1,0 +1,37 @@
+{
+  "source_body_vertices_exact_correspondence": 13380,
+  "source_geometry_commit": "a8bc2d54ff0ac92e78ff71431b1023eda42bf482",
+  "stats": {
+    "R": {
+      "source_wrist_surface_sample_count": 46,
+      "vertices_reposed": 1649,
+      "thumb_vertices_softly_bent": 235,
+      "max_displacement_mm": 98.757,
+      "mean_displacement_mm": 25.816,
+      "new_wrist_anchor": [
+        0.27396310282790143,
+        -0.0383236573037246,
+        -0.5472935671391694
+      ],
+      "actual_dorsal_glove_faces": 51,
+      "actual_cuff_faces": 29,
+      "independent_digit_surface_panels": 15
+    },
+    "L": {
+      "source_wrist_surface_sample_count": 46,
+      "vertices_reposed": 1649,
+      "thumb_vertices_softly_bent": 235,
+      "max_displacement_mm": 98.757,
+      "mean_displacement_mm": 25.816,
+      "new_wrist_anchor": [
+        -0.27396310282790143,
+        -0.0383236573037246,
+        -0.5472935671391694
+      ],
+      "actual_dorsal_glove_faces": 51,
+      "actual_cuff_faces": 29,
+      "independent_digit_surface_panels": 15
+    }
+  },
+  "experimental_not_yet_accepted": true
+}

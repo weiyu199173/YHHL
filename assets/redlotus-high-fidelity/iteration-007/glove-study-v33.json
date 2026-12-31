@@ -1,0 +1,144 @@
+{
+  "reposed_hand_vertices": 3258,
+  "independent_panel_count": 34,
+  "source_anatomical_basis_preserved": true,
+  "panel_details": {
+    "L V32 exact-anatomy dorsal scarlet glove plate": {
+      "mesh_faces": 51,
+      "removed_tiny_island_faces": 0
+    },
+    "L V32 exact-anatomy fitted wrist cuff": {
+      "mesh_faces": 29,
+      "removed_tiny_island_faces": 0
+    },
+    "L V32 independent finger 2 phalanx 1 dorsal panel": {
+      "mesh_faces": 38,
+      "removed_tiny_island_faces": 0
+    },
+    "L V32 independent finger 2 phalanx 2 dorsal panel": {
+      "mesh_faces": 21,
+      "removed_tiny_island_faces": 0
+    },
+    "L V32 independent finger 2 phalanx 3 dorsal panel": {
+      "mesh_faces": 49,
+      "removed_tiny_island_faces": 0
+    },
+    "L V32 independent finger 3 phalanx 1 dorsal panel": {
+      "mesh_faces": 23,
+      "removed_tiny_island_faces": 1
+    },
+    "L V32 independent finger 3 phalanx 2 dorsal panel": {
+      "mesh_faces": 24,
+      "removed_tiny_island_faces": 0
+    },
+    "L V32 independent finger 3 phalanx 3 dorsal panel": {
+      "mesh_faces": 68,
+      "removed_tiny_island_faces": 0
+    },
+    "L V32 independent finger 4 phalanx 1 dorsal panel": {
+      "mesh_faces": 34,
+      "removed_tiny_island_faces": 0
+    },
+    "L V32 independent finger 4 phalanx 2 dorsal panel": {
+      "mesh_faces": 18,
+      "removed_tiny_island_faces": 0
+    },
+    "L V32 independent finger 4 phalanx 3 dorsal panel": {
+      "mesh_faces": 49,
+      "removed_tiny_island_faces": 0
+    },
+    "L V32 independent finger 5 phalanx 1 dorsal panel": {
+      "mesh_faces": 31,
+      "removed_tiny_island_faces": 0
+    },
+    "L V32 independent finger 5 phalanx 2 dorsal panel": {
+      "mesh_faces": 25,
+      "removed_tiny_island_faces": 0
+    },
+    "L V32 independent finger 5 phalanx 3 dorsal panel": {
+      "mesh_faces": 53,
+      "removed_tiny_island_faces": 0
+    },
+    "L V32 independent finger 1 phalanx 3 dorsal panel": {
+      "mesh_faces": 43,
+      "removed_tiny_island_faces": 0
+    },
+    "L V32 independent finger 1 phalanx 2 dorsal panel": {
+      "mesh_faces": 18,
+      "removed_tiny_island_faces": 0
+    },
+    "L V32 independent finger 1 phalanx 1 dorsal panel": {
+      "mesh_faces": 4,
+      "removed_tiny_island_faces": 0
+    },
+    "R V32 exact-anatomy dorsal scarlet glove plate": {
+      "mesh_faces": 51,
+      "removed_tiny_island_faces": 0
+    },
+    "R V32 exact-anatomy fitted wrist cuff": {
+      "mesh_faces": 29,
+      "removed_tiny_island_faces": 0
+    },
+    "R V32 independent finger 2 phalanx 1 dorsal panel": {
+      "mesh_faces": 38,
+      "removed_tiny_island_faces": 0
+    },
+    "R V32 independent finger 2 phalanx 2 dorsal panel": {
+      "mesh_faces": 21,
+      "removed_tiny_island_faces": 0
+    },
+    "R V32 independent finger 2 phalanx 3 dorsal panel": {
+      "mesh_faces": 49,
+      "removed_tiny_island_faces": 0
+    },
+    "R V32 independent finger 3 phalanx 1 dorsal panel": {
+      "mesh_faces": 23,
+      "removed_tiny_island_faces": 1
+    },
+    "R V32 independent finger 3 phalanx 2 dorsal panel": {
+      "mesh_faces": 24,
+      "removed_tiny_island_faces": 0
+    },
+    "R V32 independent finger 3 phalanx 3 dorsal panel": {
+      "mesh_faces": 68,
+      "removed_tiny_island_faces": 0
+    },
+    "R V32 independent finger 4 phalanx 1 dorsal panel": {
+      "mesh_faces": 34,
+      "removed_tiny_island_faces": 0
+    },
+    "R V32 independent finger 4 phalanx 2 dorsal panel": {
+      "mesh_faces": 18,
+      "removed_tiny_island_faces": 0
+    },
+    "R V32 independent finger 4 phalanx 3 dorsal panel": {
+      "mesh_faces": 49,
+      "removed_tiny_island_faces": 0
+    },
+    "R V32 independent finger 5 phalanx 1 dorsal panel": {
+      "mesh_faces": 31,
+      "removed_tiny_island_faces": 0
+    },
+    "R V32 independent finger 5 phalanx 2 dorsal panel": {
+      "mesh_faces": 25,
+      "removed_tiny_island_faces": 0
+    },
+    "R V32 independent finger 5 phalanx 3 dorsal panel": {
+      "mesh_faces": 53,
+      "removed_tiny_island_faces": 0
+    },
+    "R V32 independent finger 1 phalanx 3 dorsal panel": {
+      "mesh_faces": 43,
+      "removed_tiny_island_faces": 0
+    },
+    "R V32 independent finger 1 phalanx 2 dorsal panel": {
+      "mesh_faces": 18,
+      "removed_tiny_island_faces": 0
+    },
+    "R V32 independent finger 1 phalanx 1 dorsal panel": {
+      "mesh_faces": 4,
+      "removed_tiny_island_faces": 0
+    }
+  },
+  "draft_not_accepted": true
+}

@@ -1,0 +1,20 @@
+{
+  "sides": {
+    "R": {
+      "superseded_duplicate_or_floating_objects_hidden": 13,
+      "continuous_mesh_faces": 2304,
+      "support_sample_rows": 65,
+      "min_outward_clearance_mm": 4.5
+    },
+    "L": {
+      "superseded_duplicate_or_floating_objects_hidden": 13,
+      "continuous_mesh_faces": 2304,
+      "support_sample_rows": 65,
+      "min_outward_clearance_mm": 4.5
+    }
+  },
+  "temple_clasp_measured_surface_sample_count": 78354,
+  "visible_temple_clasp_adjustment_mm": 47.49637768190246,
+  "reason": "Actual V39 footwear preview showed V37 side plate folded through discontinuous ray hit geometry; continuous envelope instead",
+  "draft_not_accepted": true
+}

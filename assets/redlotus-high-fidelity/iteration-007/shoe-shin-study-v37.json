@@ -1,0 +1,19 @@
+{
+  "sides": {
+    "R": {
+      "superseded_objects_hidden": 79,
+      "tongue_actual_fitted_rows": 39,
+      "black_laces_on_actual_tongue": 6,
+      "new_shin_plate_rows": 11,
+      "new_shin_plate_faces": 400
+    },
+    "L": {
+      "superseded_objects_hidden": 79,
+      "tongue_actual_fitted_rows": 39,
+      "black_laces_on_actual_tongue": 6,
+      "new_shin_plate_rows": 11,
+      "new_shin_plate_faces": 400
+    }
+  },
+  "draft_not_accepted": true
+}

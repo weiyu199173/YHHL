@@ -1,0 +1,15 @@
+# Red Lotus left temple small decorative silver clasp on swept hair. A purely visual digital costume component.
+base_dark = box(.017,.016,.004,at=(0,0,0)) | fillet(all,.0023,segs=5) | mat("dark composite",color="#272D35",metallic=.50,roughness=.39)
+silver_frame = box(.0155,.0145,.0019,at=(0,0,.003)) | fillet(all,.0018,segs=5) | mat("bright silver satin",color="#B6C0C7",metallic=.92,roughness=.27)
+# Three distinct dark ornamental recessed-looking accents across the visible silver face, not an actual sensor.
+dark_inlay_a = cyl(.0033,.0010,segs=64,at=(-.0041,.0032,.0042)) | fillet(rim,.00025,segs=3) | mat("graphite",color="#222B32",metallic=.55,roughness=.32)
+dark_inlay_b = cyl(.0030,.0010,segs=64,at=(.0035,-.0029,.0042)) | fillet(rim,.00025,segs=3) | mat("dark graphite",color="#262D35",metallic=.60,roughness=.31)
+small_loop_a = torus(.0021,.00046,segs=64) | move(-.0041,.0032,.0049) | mat("polished silver",color="#C2CDD2",metallic=.9,roughness=.23)
+small_loop_b = torus(.0018,.00042,segs=64) | move(.0035,-.0029,.0049) | mat("polished silver",color="#C2CDD2",metallic=.9,roughness=.23)
+fine_dark_center = box(.0038,.0038,.0008,at=(.0028,.0035,.0043)) | fillet(all,.00065,segs=4) | mat("dark graphite",color="#253039",metallic=.62,roughness=.31)
+crimson_side_edge = box(.0018,.009,.0012,at=(-.0074,-.001,.0038)) | fillet(all,.0004,segs=3) | mat("red enamel",color="#A2172D",metallic=.56,roughness=.27)
+world(color="#243140",strength=.30)
+light("area",at=(.025,-.030,.040),look=(0,0,.003),power=.10,size=.026)
+light("area",at=(-.024,.023,.030),look=(0,0,.003),power=.07,size=.023,color="#D5E8FF")
+camera((.023,-.025,.050),(0,0,.003),fov=25)
+render(size=(750,750),spp=56,ground=true,tonemap="agx")

@@ -1,0 +1,15 @@
+{
+  "real_shell_vertices": 48042,
+  "real_shell_faces": 47758,
+  "actual_surface_displacement_mm_min": 0.48000000000000004,
+  "actual_surface_displacement_mm_max": 2.9230842748458126,
+  "real_crease_sample_counts": {
+    "chest": 2266,
+    "waist": 1606,
+    "sleeves": 4891,
+    "hips_thighs": 757
+  },
+  "native_uv_and_costume_vertex_color_retained": true,
+  "underlying_body_retained": true,
+  "draft_not_accepted": true
+}

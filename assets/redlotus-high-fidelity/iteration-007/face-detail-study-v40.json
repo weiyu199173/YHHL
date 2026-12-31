@@ -1,0 +1,49 @@
+{
+  "measured_lip_gap_ray_rows_before": [
+    [
+      -0.004,
+      0.0911,
+      0.0918,
+      8
+    ],
+    [
+      0,
+      0.091,
+      0.0916,
+      7
+    ],
+    [
+      0.004,
+      0.0911,
+      0.0918,
+      8
+    ]
+  ],
+  "measured_lip_gap_ray_rows_after": [
+    [
+      -0.004,
+      0.0913,
+      0.0916,
+      4
+    ],
+    [
+      0,
+      0.0911,
+      0.0915,
+      5
+    ],
+    [
+      0.004,
+      0.0912,
+      0.0917,
+      6
+    ]
+  ],
+  "small_lip_edge_vertex_changes": 321,
+  "change_retained": true,
+  "eye_materials_adjusted": 1,
+  "face_mask_points": 2804,
+  "temple_bob_meshes": 8,
+  "old_chest_heavy_seams_removed": 2,
+  "draft_not_accepted": true
+}

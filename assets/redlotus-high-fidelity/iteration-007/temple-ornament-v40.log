@@ -1,0 +1,13 @@
+warning: parts "base_dark" and "silver_frame" almost touch (gap 0.0001); join them with add() or move one
+OK [6241.31ms] parts=8
+- base_dark: F=62 WT=ok vol=0.000000952 bbox=[-0.0085,-0.008,-0.002]..[0.0085,0.008,0.002]
+- silver_frame: F=62 WT=ok vol=0.000000381 bbox=[-0.00775,-0.00725,0.00205]..[0.00775,0.00725,0.00395]
+- dark_inlay_a: F=450 WT=ok vol=0.00000003352 bbox=[-0.0074,-0.0001,0.0037]..[-0.0008,0.0065,0.0047]
+- dark_inlay_b: F=450 WT=ok vol=0.00000002765 bbox=[0.0005,-0.0059,0.0037]..[0.0065,0.0001,0.0047]
+- small_loop_a: F=2048 WT=ok g=1 vol=0.000000008701 bbox=[-0.00666,0.00064,0.00444]..[-0.00154,0.00576,0.00536]
+- small_loop_b: F=2048 WT=ok g=1 vol=0.000000006217 bbox=[0.00128,-0.00512,0.00448]..[0.00572,-0.00068,0.00532]
+- fine_dark_center: F=50 WT=ok vol=0.00000000974 bbox=[0.0009,0.0016,0.0039]..[0.0047,0.0054,0.0047]
+- crimson_side_edge: F=42 WT=ok vol=0.00000001767 bbox=[-0.0083,-0.0055,0.0032]..[-0.0065,0.0035,0.0044]
+render 750x750 spp=56 bounces=6 tris=10712 lights=2 threads=9 bvh=32.5ms trace=5594.3ms denoise=336.5ms
+wrote temple-ornament-v40.glb
+wrote temple-ornament-v40.png

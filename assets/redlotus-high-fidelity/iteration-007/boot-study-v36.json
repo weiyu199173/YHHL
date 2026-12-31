@@ -1,0 +1,17 @@
+{
+  "sides": {
+    "R": {
+      "reimported_actual_bob_mesh_parts": 4,
+      "toe_cap_actual_cropped_faces": 1453,
+      "vamp_rows": 7,
+      "new_fitted_black_laces": 6
+    },
+    "L": {
+      "reimported_actual_bob_mesh_parts": 4,
+      "toe_cap_actual_cropped_faces": 1453,
+      "vamp_rows": 7,
+      "new_fitted_black_laces": 6
+    }
+  },
+  "draft_not_accepted": true
+}
