@@ -1,0 +1,181 @@
+{
+  "baseline": "V257",
+  "candidate": "V258",
+  "actual_ray_results": {
+    "prior_mesh_hit_counts": {
+      "V17 true fitted continuous hair base cap": 44,
+      "V52 contoured crest ridge 00": 17,
+      "V169 separate actual swept front contour lock 3": 14,
+      "V67 actual outer crest glossy flowing ridge 0": 12,
+      "V22 independently swept asymmetric wave 02 coherent curved volu": 12,
+      "V22 independently swept asymmetric wave 00 coherent curved volu": 10
+    },
+    "actual_new_microbundle_hits": 54,
+    "new_visible_curve_families": 6,
+    "actual_new_hits_per_family": {
+      "V258 independent surface microbundles V22 independently swe": 6,
+      "V258 independent surface microbundles V67 actual outer crest gl": 8,
+      "V258 independent surface microbundles V17 true fitted continuou": 17,
+      "V258 independent surface microbundles V169 separate actual swep": 8,
+      "V258 independent surface microbundles V22 independently swept a": 9,
+      "V258 independent surface microbundles V52 contoured crest ridge": 6
+    },
+    "previous_hit_objects_at_same_pixels": {
+      "V22 independently swept asymmetric wave 00 coherent curved volu": 6,
+      "V67 actual outer crest glossy flowing ridge 0": 6,
+      "V67 actual outer crest glossy flowing ridge 2": 1,
+      "V67 actual outer crest glossy flowing ridge 3": 1,
+      "V17 true fitted continuous hair base cap": 17,
+      "V169 separate actual swept front contour lock 3": 7,
+      "V22 independently swept asymmetric wave 02 coherent curved volu": 8,
+      "V52 contoured crest ridge 00": 5,
+      "V169 separate actual swept front contour lock 3 true fine fiber": 1,
+      "V52 contoured crest ridge 01": 1,
+      "V22 flowing finer asymmetric individual hairs 02": 1
+    },
+    "same_ray_camera_grid": true
+  },
+  "actual_render_pixel_difference": {
+    "portrait": {
+      "full_rgb_mae": 0.07844506766381766,
+      "rois": {
+        "crest_sweep": {
+          "roi_xyxy": [
+            220,
+            0,
+            500,
+            145
+          ],
+          "mae_rgb": 1.2848193760262725,
+          "pixels_max_channel_diff_gt16": 1442
+        },
+        "left_temple": {
+          "roi_xyxy": [
+            220,
+            110,
+            310,
+            265
+          ],
+          "mae_rgb": 0.4295340501792115,
+          "pixels_max_channel_diff_gt16": 159
+        },
+        "right_temple": {
+          "roi_xyxy": [
+            490,
+            100,
+            570,
+            255
+          ],
+          "mae_rgb": 0.27368279569892473,
+          "pixels_max_channel_diff_gt16": 39
+        },
+        "forehead_control": {
+          "roi_xyxy": [
+            350,
+            170,
+            460,
+            235
+          ],
+          "mae_rgb": 4.662004662004662e-05,
+          "pixels_max_channel_diff_gt16": 0
+        },
+        "mouth_control": {
+          "roi_xyxy": [
+            330,
+            397,
+            443,
+            480
+          ],
+          "mae_rgb": 0.0,
+          "pixels_max_channel_diff_gt16": 0
+        },
+        "collar_control": {
+          "roi_xyxy": [
+            268,
+            540,
+            512,
+            745
+          ],
+          "mae_rgb": 0.0,
+          "pixels_max_channel_diff_gt16": 0
+        }
+      }
+    },
+    "front": {
+      "full_rgb_mae": 0.0035808613062711424,
+      "rois": {
+        "head": {
+          "roi_xyxy": [
+            360,
+            90,
+            480,
+            256
+          ],
+          "mae_rgb": 0.1842202141900937,
+          "pixels_max_channel_diff_gt16": 77
+        },
+        "torso": {
+          "roi_xyxy": [
+            320,
+            290,
+            530,
+            530
+          ],
+          "mae_rgb": 0.0,
+          "pixels_max_channel_diff_gt16": 0
+        }
+      }
+    },
+    "side": {
+      "full_rgb_mae": 0.0004348816029143898,
+      "rois": {
+        "head": {
+          "roi_xyxy": [
+            320,
+            85,
+            550,
+            270
+          ],
+          "mae_rgb": 0.010473952213082649,
+          "pixels_max_channel_diff_gt16": 6
+        },
+        "torso": {
+          "roi_xyxy": [
+            335,
+            291,
+            480,
+            526
+          ],
+          "mae_rgb": 0.0,
+          "pixels_max_channel_diff_gt16": 0
+        }
+      }
+    },
+    "back": {
+      "full_rgb_mae": 6.505334374186833e-07,
+      "rois": {
+        "head": {
+          "roi_xyxy": [
+            325,
+            90,
+            514,
+            270
+          ],
+          "mae_rgb": 1.959631589261219e-05,
+          "pixels_max_channel_diff_gt16": 0
+        },
+        "torso": {
+          "roi_xyxy": [
+            294,
+            288,
+            545,
+            552
+          ],
+          "mae_rgb": 0.0,
+          "pixels_max_channel_diff_gt16": 0
+        }
+      }
+    }
+  },
+  "not_aesthetic_score": true
+}

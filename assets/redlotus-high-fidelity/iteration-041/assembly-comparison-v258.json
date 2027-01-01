@@ -1,0 +1,15 @@
+{
+  "baseline": "V257",
+  "candidate": "V258",
+  "actual_independent_identical_fingerprints": 1516,
+  "face_shape_keys": 46,
+  "new_independent_bundles": [
+    "V258 independent surface microbundles V169 separate actual swep",
+    "V258 independent surface microbundles V17 true fitted continuou",
+    "V258 independent surface microbundles V22 independently swe",
+    "V258 independent surface microbundles V22 independently swept a",
+    "V258 independent surface microbundles V52 contoured crest ridge",
+    "V258 independent surface microbundles V67 actual outer crest gl"
+  ],
+  "changed_independent_objects": []
+}

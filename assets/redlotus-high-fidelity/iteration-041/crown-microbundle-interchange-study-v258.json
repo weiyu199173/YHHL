@@ -1,0 +1,169 @@
+{
+  "actual_master": "V258",
+  "actual_exported_meshes": 6,
+  "actual_reimported_meshes": 6,
+  "actual_curve_splines": 610,
+  "actual_original_meshes": [
+    {
+      "name": "V258 independent surface microbundles V17 true fitted conti",
+      "vertices": 30726,
+      "polygons": 29208,
+      "bbox": [
+        [
+          -0.04921291023492813,
+          -0.10909385234117508,
+          0.21922756731510162
+        ],
+        [
+          0.052041493356227875,
+          0.00955286342650652,
+          0.28206098079681396
+        ]
+      ]
+    },
+    {
+      "name": "V258 independent surface microbundles V52 contoured crest r",
+      "vertices": 10506,
+      "polygons": 9930,
+      "bbox": [
+        [
+          -0.06148573011159897,
+          -0.1240447536110878,
+          0.21908792853355408
+        ],
+        [
+          0.010099251754581928,
+          -0.06763020157814026,
+          0.2877306342124939
+        ]
+      ]
+    },
+    {
+      "name": "V258 independent surface microbundles V169 separate actual ",
+      "vertices": 11208,
+      "polygons": 10704,
+      "bbox": [
+        [
+          -0.04106570780277252,
+          -0.10844049602746964,
+          0.22388505935668945
+        ],
+        [
+          0.021691733971238136,
+          -0.08804426342248917,
+          0.2720405161380768
+        ]
+      ]
+    },
+    {
+      "name": "V258 independent surface microbundles V67 actual outer cres",
+      "vertices": 6996,
+      "polygons": 6594,
+      "bbox": [
+        [
+          -0.06163638457655907,
+          -0.12618675827980042,
+          0.2313758283853531
+        ],
+        [
+          -0.01410768460482359,
+          -0.11726638674736023,
+          0.29008713364601135
+        ]
+      ]
+    },
+    {
+      "name": "V258 independent surface microbundles V22 independently swe.001",
+      "vertices": 8592,
+      "polygons": 8232,
+      "bbox": [
+        [
+          0.043949589133262634,
+          -0.09286090731620789,
+          0.1675703376531601
+        ],
+        [
+          0.07359310984611511,
+          -0.04876602441072464,
+          0.2759382724761963
+        ]
+      ]
+    },
+    {
+      "name": "V258 independent surface microbundles V22 independently swe \u2022",
+      "vertices": 7128,
+      "polygons": 6828,
+      "bbox": [
+        [
+          -0.07920088618993759,
+          -0.11936499923467636,
+          0.1599370241165161
+        ],
+        [
+          0.017637908458709717,
+          -0.08584528416395187,
+          0.2886239290237427
+        ]
+      ]
+    }
+  ],
+  "pairs": [
+    {
+      "source": "V258 independent surface microbundles V17 true fitted conti",
+      "imported": "V258 independent surface microbundles V17 true fitted conti.001",
+      "source_vertices": 30726,
+      "source_polygons": 29208,
+      "imported_vertices": 35847,
+      "imported_polygons": 58416,
+      "bbox_max_error_m": 0.0
+    },
+    {
+      "source": "V258 independent surface microbundles V52 contoured crest r",
+      "imported": "V258 independent surface microbundles V52 contoured crest r.001",
+      "source_vertices": 10506,
+      "source_polygons": 9930,
+      "imported_vertices": 12257,
+      "imported_polygons": 19860,
+      "bbox_max_error_m": 0.0
+    },
+    {
+      "source": "V258 independent surface microbundles V169 separate actual ",
+      "imported": "V258 independent surface microbundles V169 separate actual .001",
+      "source_vertices": 11208,
+      "source_polygons": 10704,
+      "imported_vertices": 13076,
+      "imported_polygons": 21408,
+      "bbox_max_error_m": 0.0
+    },
+    {
+      "source": "V258 independent surface microbundles V67 actual outer cres",
+      "imported": "V258 independent surface microbundles V67 actual outer cres.001",
+      "source_vertices": 6996,
+      "source_polygons": 6594,
+      "imported_vertices": 8162,
+      "imported_polygons": 13188,
+      "bbox_max_error_m": 0.0
+    },
+    {
+      "source": "V258 independent surface microbundles V22 independently swe.001",
+      "imported": "V258 independent surface microbundles V22 independently swe.002",
+      "source_vertices": 8592,
+      "source_polygons": 8232,
+      "imported_vertices": 10024,
+      "imported_polygons": 16464,
+      "bbox_max_error_m": 0.0
+    },
+    {
+      "source": "V258 independent surface microbundles V22 independently swe \u2022",
+      "imported": "V258 independent surface microbundles V22 independently swe.003",
+      "source_vertices": 7128,
+      "source_polygons": 6828,
+      "imported_vertices": 8316,
+      "imported_polygons": 13656,
+      "bbox_max_error_m": 0.0
+    }
+  ],
+  "actual_glb_byte_count": 3684836,
+  "actual_glb_sha256": "e69084981e3bec199cb740ca06849d78e4e23d5db2b12445660c29fe05092c7b",
+  "scope": "evaluated microbundle mesh proxy; original Blender curves remain editable; not final hair runtime LOD"
+}
