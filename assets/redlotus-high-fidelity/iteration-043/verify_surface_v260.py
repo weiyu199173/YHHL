@@ -1,0 +1,13 @@
+"""Independent source roundtrip validates an extra shape key only."""
+import bpy,numpy as np,hashlib,json
+from pathlib import Path
+R=Path.cwd()
+def sha(data,attr,w,dtype=np.float32):
+ v=np.empty(len(data)*w,dtype=dtype);data.foreach_get(attr,v);return hashlib.sha256(v.tobytes()).hexdigest()
+def snap(ver):
+ bpy.ops.wm.open_mainfile(filepath=str(R/f'recovered-master-v{ver}.blend'))
+ o=bpy.data.objects['Continuous organic body and flexible suit'];m=o.data
+ d=dict(verts=sha(m.vertices,'co',3),edges=sha(m.edges,'vertices',2,np.int32),loop=sha(m.loops,'vertex_index',1,np.int32),uv=sha(m.uv_layers['NativeUV'].data,'uv',2),materials=sha(m.polygons,'material_index',1,np.int32),material_names=[x.name for x in m.materials],attrs={a.name:sha(a.data,'color',4) for a in m.color_attributes},keys={k.name:(sha(k.data,'co',3),k.value,k.relative_key.name) for k in m.shape_keys.key_blocks},matrix=[list(x)for x in o.matrix_world])
+ return d
+x=snap('259');y=snap('260');assert x==y
+(R/'surface-invariant-v260.json').write_text(json.dumps({'actual_original_body_surface_and_all_shape_keys_equal':True,'actual_old_shape_keys_equal':len(x['keys'])-1,'native_surface_hashes':x},indent=2))

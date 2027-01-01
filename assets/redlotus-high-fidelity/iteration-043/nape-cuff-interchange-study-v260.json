@@ -1,0 +1,79 @@
+{
+  "actual_master": "V260",
+  "actual_exported_independent_meshes": 2,
+  "actual_reimported_independent_meshes": 2,
+  "actual_original_evaluated_parts": [
+    {
+      "source": "V260 independent anatomical rear and side high collar cuff",
+      "evaluated_vertices": 5366,
+      "evaluated_polygons": 5364,
+      "unsigned_nearest_skin_gap_mm": [
+        0.44073339086025953,
+        1.7048877198249102,
+        5.2500455640256405
+      ],
+      "signed_nearest_surface_mm": [
+        0.4403519742481876,
+        1.7039624108292628,
+        5.249806006759172
+      ],
+      "negative_signed_vertices": 0,
+      "bbox": [
+        [
+          -0.055806275457143784,
+          -0.025387730449438095,
+          0.058927666395902634
+        ],
+        [
+          0.05591201409697533,
+          0.05372815951704979,
+          0.1138278990983963
+        ]
+      ]
+    },
+    {
+      "source": "V260 separate compliant collar upper bound seam",
+      "evaluated_vertices": 872,
+      "evaluated_polygons": 864,
+      "unsigned_nearest_skin_gap_mm": [
+        0.4968615248799324,
+        1.2280963128432631,
+        4.763930570334196
+      ],
+      "signed_nearest_surface_mm": [
+        0.49554620692533313,
+        1.2280555311008357,
+        4.763692297274247
+      ],
+      "negative_signed_vertices": 0,
+      "bbox": [
+        [
+          -0.05306968837976456,
+          -0.025431599467992783,
+          0.06168428435921669
+        ],
+        [
+          0.05318581685423851,
+          0.05427785590291023,
+          0.11418525874614716
+        ]
+      ]
+    }
+  ],
+  "pairs": [
+    {
+      "original": "V260 independent anatomical rear and side high collar cuff",
+      "imported": "V260 independent anatomical rear and side high collar cuff ",
+      "bbox_max_error_m": 0.0
+    },
+    {
+      "original": "V260 separate compliant collar upper bound seam",
+      "imported": "V260 separate compliant collar upper bound seam \u2022 interch",
+      "bbox_max_error_m": 0.0
+    }
+  ],
+  "actual_glb_byte_count": 329268,
+  "actual_glb_sha256": "c355df5c58d08379b5d00cbd0f045abd332f0e3a770da2e80bf04bd5402d6bfe",
+  "clearance_note": "nearest evaluated skin surface signed-normal diagnostic in this neutral pose; not a full rig collision test",
+  "scope": "two independently editable new pieces, full native geometry in master"
+}

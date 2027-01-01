@@ -1,0 +1,11 @@
+{
+  "baseline": "V259",
+  "candidate": "V260",
+  "actual_independent_identical_fingerprints": 1522,
+  "actual_new_independent_objects": [
+    "V260 independent anatomical rear and side high collar cuff",
+    "V260 separate compliant collar upper bound seam"
+  ],
+  "actual_changed_old_independent_objects": [],
+  "actual_face_shape_keys": 46
+}

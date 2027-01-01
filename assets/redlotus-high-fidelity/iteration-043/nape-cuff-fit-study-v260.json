@@ -1,0 +1,682 @@
+{
+  "baseline": "V259",
+  "candidate": "V260",
+  "actual_source_body": "Continuous organic body and flexible suit",
+  "actual_source_collar": "V47 independently fitted narrow high collar",
+  "actual_panel_object": "V260 independent anatomical rear and side high collar cuff",
+  "actual_hem_object": "V260 separate compliant collar upper bound seam",
+  "ring_samples": 109,
+  "row_samples": 15,
+  "actual_panel_vertices": 1635,
+  "actual_panel_quads": 1512,
+  "actual_hem_control_points": 109,
+  "native_body_surface_radial_gap_mm": [
+    1.1499999999999981,
+    1.252019420458196,
+    5.66143970777877
+  ],
+  "min_inner_wall_radial_clearance_approx_mm": 0.5999999999999981,
+  "actual_max_cuff_top_z_mm": 113.64128440618515,
+  "actual_max_rise_mm": 15.0,
+  "sampled_angular_top_profile": [
+    {
+      "angle_deg": 52.0,
+      "old_native_top_z_mm": 61.72828018232467,
+      "new_cuff_top_z_mm": 61.72828018232467,
+      "rise_mm": 0.0
+    },
+    {
+      "angle_deg": 54.370370370370374,
+      "old_native_top_z_mm": 63.5478630406352,
+      "new_cuff_top_z_mm": 63.635189793443885,
+      "rise_mm": 0.08732675280868907
+    },
+    {
+      "angle_deg": 56.74074074074074,
+      "old_native_top_z_mm": 65.49965163295465,
+      "new_cuff_top_z_mm": 65.83822363880213,
+      "rise_mm": 0.3385720058474845
+    },
+    {
+      "angle_deg": 59.111111111111114,
+      "old_native_top_z_mm": 67.58898539056702,
+      "new_cuff_top_z_mm": 68.32661864160245,
+      "rise_mm": 0.7376332510354439
+    },
+    {
+      "angle_deg": 61.48148148148149,
+      "old_native_top_z_mm": 69.81585457861291,
+      "new_cuff_top_z_mm": 71.08426255890456,
+      "rise_mm": 1.2684079802916388
+    },
+    {
+      "angle_deg": 63.851851851851855,
+      "old_native_top_z_mm": 72.17166187034132,
+      "new_cuff_top_z_mm": 74.08645555587647,
+      "rise_mm": 1.9147936855351406
+    },
+    {
+      "angle_deg": 66.22222222222223,
+      "old_native_top_z_mm": 74.64434236198545,
+      "new_cuff_top_z_mm": 77.30503022067047,
+      "rise_mm": 2.6606878586850207
+    },
+    {
+      "angle_deg": 68.5925925925926,
+      "old_native_top_z_mm": 77.23099746556566,
+      "new_cuff_top_z_mm": 80.720985457226,
+      "rise_mm": 3.489987991660337
+    },
+    {
+      "angle_deg": 70.96296296296296,
+      "old_native_top_z_mm": 79.93828377493506,
+      "new_cuff_top_z_mm": 84.32487535131523,
+      "rise_mm": 4.386591576380175
+    },
+    {
+      "angle_deg": 73.33333333333333,
+      "old_native_top_z_mm": 82.77047792195937,
+      "new_cuff_top_z_mm": 88.10487402672295,
+      "rise_mm": 5.3343961047635915
+    },
+    {
+      "angle_deg": 75.7037037037037,
+      "old_native_top_z_mm": 85.7460228779278,
+      "new_cuff_top_z_mm": 92.06332194665747,
+      "rise_mm": 6.3172990687296595
+    },
+    {
+      "angle_deg": 78.07407407407406,
+      "old_native_top_z_mm": 86.57523928318494,
+      "new_cuff_top_z_mm": 93.8944372433824,
+      "rise_mm": 7.319197960197449
+    },
+    {
+      "angle_deg": 80.44444444444446,
+      "old_native_top_z_mm": 87.19558578351267,
+      "new_cuff_top_z_mm": 95.51957605459872,
+      "rise_mm": 8.323990271086046
+    },
+    {
+      "angle_deg": 82.81481481481482,
+      "old_native_top_z_mm": 87.80467149938441,
+      "new_cuff_top_z_mm": 97.12024499269891,
+      "rise_mm": 9.315573493314508
+    },
+    {
+      "angle_deg": 85.18518518518519,
+      "old_native_top_z_mm": 88.40672606379432,
+      "new_cuff_top_z_mm": 98.6845711825962,
+      "rise_mm": 10.27784511880188
+    },
+    {
+      "angle_deg": 87.55555555555556,
+      "old_native_top_z_mm": 88.99679560538283,
+      "new_cuff_top_z_mm": 100.1914982448501,
+      "rise_mm": 11.194702639467257
+    },
+    {
+      "angle_deg": 89.92592592592592,
+      "old_native_top_z_mm": 89.57183531376488,
+      "new_cuff_top_z_mm": 101.62187886099458,
+      "rise_mm": 12.050043547229702
+    },
+    {
+      "angle_deg": 92.29629629629629,
+      "old_native_top_z_mm": 90.13561404785553,
+      "new_cuff_top_z_mm": 102.96337938186383,
+      "rise_mm": 12.827765334008298
+    },
+    {
+      "angle_deg": 94.66666666666667,
+      "old_native_top_z_mm": 90.68045982989162,
+      "new_cuff_top_z_mm": 104.19222532161372,
+      "rise_mm": 13.511765491722102
+    },
+    {
+      "angle_deg": 97.03703703703704,
+      "old_native_top_z_mm": 91.21235094655687,
+      "new_cuff_top_z_mm": 105.29829245884704,
+      "rise_mm": 14.085941512290173
+    },
+    {
+      "angle_deg": 99.4074074074074,
+      "old_native_top_z_mm": 91.72729239262291,
+      "new_cuff_top_z_mm": 106.26148328025451,
+      "rise_mm": 14.534190887631596
+    },
+    {
+      "angle_deg": 101.77777777777777,
+      "old_native_top_z_mm": 92.22564373578723,
+      "new_cuff_top_z_mm": 107.06605484545267,
+      "rise_mm": 14.84041110966544
+    },
+    {
+      "angle_deg": 104.14814814814814,
+      "old_native_top_z_mm": 92.70859279808984,
+      "new_cuff_top_z_mm": 107.69709246840061,
+      "rise_mm": 14.988499670310782
+    },
+    {
+      "angle_deg": 106.5185185185185,
+      "old_native_top_z_mm": 93.17669633459435,
+      "new_cuff_top_z_mm": 108.17669633459435,
+      "rise_mm": 15.0
+    },
+    {
+      "angle_deg": 108.88888888888887,
+      "old_native_top_z_mm": 93.62085798894896,
+      "new_cuff_top_z_mm": 108.62085798894896,
+      "rise_mm": 15.0
+    },
+    {
+      "angle_deg": 111.25925925925925,
+      "old_native_top_z_mm": 94.05194902085432,
+      "new_cuff_top_z_mm": 109.05194902085432,
+      "rise_mm": 15.0
+    },
+    {
+      "angle_deg": 113.62962962962962,
+      "old_native_top_z_mm": 94.46860433987882,
+      "new_cuff_top_z_mm": 109.46860433987882,
+      "rise_mm": 15.0
+    },
+    {
+      "angle_deg": 115.99999999999999,
+      "old_native_top_z_mm": 94.86870048168892,
+      "new_cuff_top_z_mm": 109.86870048168892,
+      "rise_mm": 15.0
+    },
+    {
+      "angle_deg": 118.37037037037035,
+      "old_native_top_z_mm": 95.24943889041688,
+      "new_cuff_top_z_mm": 110.24943889041688,
+      "rise_mm": 15.0
+    },
+    {
+      "angle_deg": 120.74074074074072,
+      "old_native_top_z_mm": 95.61532184484719,
+      "new_cuff_top_z_mm": 110.61532184484719,
+      "rise_mm": 15.0
+    },
+    {
+      "angle_deg": 123.11111111111109,
+      "old_native_top_z_mm": 95.96758332627422,
+      "new_cuff_top_z_mm": 110.96758332627422,
+      "rise_mm": 15.0
+    },
+    {
+      "angle_deg": 125.48148148148147,
+      "old_native_top_z_mm": 96.30367381675573,
+      "new_cuff_top_z_mm": 111.30367381675573,
+      "rise_mm": 15.0
+    },
+    {
+      "angle_deg": 127.85185185185183,
+      "old_native_top_z_mm": 96.62064983911833,
+      "new_cuff_top_z_mm": 111.62064983911833,
+      "rise_mm": 15.0
+    },
+    {
+      "angle_deg": 130.22222222222223,
+      "old_native_top_z_mm": 96.925620700969,
+      "new_cuff_top_z_mm": 111.925620700969,
+      "rise_mm": 15.0
+    },
+    {
+      "angle_deg": 132.59259259259258,
+      "old_native_top_z_mm": 97.21780719631367,
+      "new_cuff_top_z_mm": 112.21780719631367,
+      "rise_mm": 15.0
+    },
+    {
+      "angle_deg": 134.96296296296293,
+      "old_native_top_z_mm": 97.49120276225149,
+      "new_cuff_top_z_mm": 112.49120276225148,
+      "rise_mm": 15.0
+    },
+    {
+      "angle_deg": 137.33333333333334,
+      "old_native_top_z_mm": 97.7529636556697,
+      "new_cuff_top_z_mm": 112.74128311916611,
+      "rise_mm": 14.988319463496422
+    },
+    {
+      "angle_deg": 139.7037037037037,
+      "old_native_top_z_mm": 98.00284197774745,
+      "new_cuff_top_z_mm": 112.95710182011733,
+      "rise_mm": 14.95425984236988
+    },
+    {
+      "angle_deg": 142.07407407407405,
+      "old_native_top_z_mm": 98.23302353729869,
+      "new_cuff_top_z_mm": 113.13347239824678,
+      "rise_mm": 14.900448860948087
+    },
+    {
+      "angle_deg": 144.44444444444443,
+      "old_native_top_z_mm": 98.45116138505534,
+      "new_cuff_top_z_mm": 113.28067867860251,
+      "rise_mm": 14.829517293547173
+    },
+    {
+      "angle_deg": 146.8148148148148,
+      "old_native_top_z_mm": 98.65766816181171,
+      "new_cuff_top_z_mm": 113.40176407629494,
+      "rise_mm": 14.744095914483237
+    },
+    {
+      "angle_deg": 149.1851851851852,
+      "old_native_top_z_mm": 98.84209917184806,
+      "new_cuff_top_z_mm": 113.4889146699205,
+      "rise_mm": 14.646815498072439
+    },
+    {
+      "angle_deg": 151.55555555555554,
+      "old_native_top_z_mm": 99.01550150557905,
+      "new_cuff_top_z_mm": 113.55580832420992,
+      "rise_mm": 14.54030681863086
+    },
+    {
+      "angle_deg": 153.92592592592592,
+      "old_native_top_z_mm": 99.17787505102578,
+      "new_cuff_top_z_mm": 113.60507570150041,
+      "rise_mm": 14.427200650474633
+    },
+    {
+      "angle_deg": 156.29629629629628,
+      "old_native_top_z_mm": 99.31835424792891,
+      "new_cuff_top_z_mm": 113.6284820158488,
+      "rise_mm": 14.310127767919885
+    },
+    {
+      "angle_deg": 158.66666666666666,
+      "old_native_top_z_mm": 99.44870816203915,
+      "new_cuff_top_z_mm": 113.64042710732188,
+      "rise_mm": 14.191718945282734
+    },
+    {
+      "angle_deg": 161.037037037037,
+      "old_native_top_z_mm": 99.56667727539873,
+      "new_cuff_top_z_mm": 113.64128223227803,
+      "rise_mm": 14.074604956879288
+    },
+    {
+      "angle_deg": 163.4074074074074,
+      "old_native_top_z_mm": 99.66537317103294,
+      "new_cuff_top_z_mm": 113.62678974805864,
+      "rise_mm": 13.961416577025695
+    },
+    {
+      "angle_deg": 165.77777777777777,
+      "old_native_top_z_mm": 99.75467877208813,
+      "new_cuff_top_z_mm": 113.60946335212618,
+      "rise_mm": 13.854784580038054
+    },
+    {
+      "angle_deg": 168.14814814814812,
+      "old_native_top_z_mm": 99.82927312973095,
+      "new_cuff_top_z_mm": 113.58661286996342,
+      "rise_mm": 13.75733974023248
+    },
+    {
+      "angle_deg": 170.5185185185185,
+      "old_native_top_z_mm": 99.88804151826895,
+      "new_cuff_top_z_mm": 113.55975435019405,
+      "rise_mm": 13.6717128319251
+    },
+    {
+      "angle_deg": 172.88888888888886,
+      "old_native_top_z_mm": 99.9378292375355,
+      "new_cuff_top_z_mm": 113.53836386696756,
+      "rise_mm": 13.60053462943206
+    },
+    {
+      "angle_deg": 175.25925925925924,
+      "old_native_top_z_mm": 99.96979150146088,
+      "new_cuff_top_z_mm": 113.51622740853031,
+      "rise_mm": 13.546435907069442
+    },
+    {
+      "angle_deg": 177.6296296296296,
+      "old_native_top_z_mm": 99.98934597206875,
+      "new_cuff_top_z_mm": 113.50139341122212,
+      "rise_mm": 13.51204743915338
+    },
+    {
+      "angle_deg": 179.99999999999997,
+      "old_native_top_z_mm": 100.00000149011612,
+      "new_cuff_top_z_mm": 113.50000149011612,
+      "rise_mm": 13.499999999999998
+    },
+    {
+      "angle_deg": 182.37037037037035,
+      "old_native_top_z_mm": 99.98934597202467,
+      "new_cuff_top_z_mm": 113.50139341117804,
+      "rise_mm": 13.51204743915338
+    },
+    {
+      "angle_deg": 184.7407407407407,
+      "old_native_top_z_mm": 99.96979150130689,
+      "new_cuff_top_z_mm": 113.51622740837632,
+      "rise_mm": 13.546435907069442
+    },
+    {
+      "angle_deg": 187.1111111111111,
+      "old_native_top_z_mm": 99.93782923751381,
+      "new_cuff_top_z_mm": 113.53836386694586,
+      "rise_mm": 13.600534629432046
+    },
+    {
+      "angle_deg": 189.48148148148144,
+      "old_native_top_z_mm": 99.88804151826895,
+      "new_cuff_top_z_mm": 113.55975435019405,
+      "rise_mm": 13.6717128319251
+    },
+    {
+      "angle_deg": 191.85185185185185,
+      "old_native_top_z_mm": 99.82927313061276,
+      "new_cuff_top_z_mm": 113.58661287084524,
+      "rise_mm": 13.75733974023248
+    },
+    {
+      "angle_deg": 194.2222222222222,
+      "old_native_top_z_mm": 99.75467877639623,
+      "new_cuff_top_z_mm": 113.60946335643428,
+      "rise_mm": 13.854784580038041
+    },
+    {
+      "angle_deg": 196.59259259259255,
+      "old_native_top_z_mm": 99.6653731824303,
+      "new_cuff_top_z_mm": 113.62678975945599,
+      "rise_mm": 13.961416577025695
+    },
+    {
+      "angle_deg": 198.96296296296293,
+      "old_native_top_z_mm": 99.56667728924364,
+      "new_cuff_top_z_mm": 113.64128224612294,
+      "rise_mm": 14.074604956879288
+    },
+    {
+      "angle_deg": 201.3333333333333,
+      "old_native_top_z_mm": 99.44870811421586,
+      "new_cuff_top_z_mm": 113.64042705949859,
+      "rise_mm": 14.191718945282734
+    },
+    {
+      "angle_deg": 203.70370370370367,
+      "old_native_top_z_mm": 99.31835423892744,
+      "new_cuff_top_z_mm": 113.62848200684734,
+      "rise_mm": 14.310127767919885
+    },
+    {
+      "angle_deg": 206.07407407407405,
+      "old_native_top_z_mm": 99.1778751959027,
+      "new_cuff_top_z_mm": 113.60507584637733,
+      "rise_mm": 14.427200650474633
+    },
+    {
+      "angle_deg": 208.44444444444443,
+      "old_native_top_z_mm": 99.01550142873464,
+      "new_cuff_top_z_mm": 113.55580824736549,
+      "rise_mm": 14.54030681863086
+    },
+    {
+      "angle_deg": 210.8148148148148,
+      "old_native_top_z_mm": 98.842099012923,
+      "new_cuff_top_z_mm": 113.48891451099544,
+      "rise_mm": 14.646815498072439
+    },
+    {
+      "angle_deg": 213.18518518518516,
+      "old_native_top_z_mm": 98.65766811144124,
+      "new_cuff_top_z_mm": 113.40176402592448,
+      "rise_mm": 14.744095914483237
+    },
+    {
+      "angle_deg": 215.55555555555551,
+      "old_native_top_z_mm": 98.45116153411092,
+      "new_cuff_top_z_mm": 113.28067882765808,
+      "rise_mm": 14.829517293547159
+    },
+    {
+      "angle_deg": 217.92592592592587,
+      "old_native_top_z_mm": 98.23302374235989,
+      "new_cuff_top_z_mm": 113.13347260330798,
+      "rise_mm": 14.900448860948087
+    },
+    {
+      "angle_deg": 220.29629629629625,
+      "old_native_top_z_mm": 98.0028420361541,
+      "new_cuff_top_z_mm": 112.95710187852399,
+      "rise_mm": 14.95425984236988
+    },
+    {
+      "angle_deg": 222.66666666666663,
+      "old_native_top_z_mm": 97.75296367378972,
+      "new_cuff_top_z_mm": 112.74128313728613,
+      "rise_mm": 14.988319463496422
+    },
+    {
+      "angle_deg": 225.037037037037,
+      "old_native_top_z_mm": 97.49120276225149,
+      "new_cuff_top_z_mm": 112.49120276225148,
+      "rise_mm": 15.0
+    },
+    {
+      "angle_deg": 227.4074074074074,
+      "old_native_top_z_mm": 97.21780716769506,
+      "new_cuff_top_z_mm": 112.21780716769506,
+      "rise_mm": 15.0
+    },
+    {
+      "angle_deg": 229.77777777777777,
+      "old_native_top_z_mm": 96.92562036383248,
+      "new_cuff_top_z_mm": 111.92562036383248,
+      "rise_mm": 15.0
+    },
+    {
+      "angle_deg": 232.14814814814812,
+      "old_native_top_z_mm": 96.62064992135558,
+      "new_cuff_top_z_mm": 111.62064992135558,
+      "rise_mm": 15.0
+    },
+    {
+      "angle_deg": 234.51851851851845,
+      "old_native_top_z_mm": 96.30367461019735,
+      "new_cuff_top_z_mm": 111.30367461019735,
+      "rise_mm": 15.0
+    },
+    {
+      "angle_deg": 236.88888888888886,
+      "old_native_top_z_mm": 95.96758395482372,
+      "new_cuff_top_z_mm": 110.96758395482372,
+      "rise_mm": 15.0
+    },
+    {
+      "angle_deg": 239.25925925925924,
+      "old_native_top_z_mm": 95.61532226590461,
+      "new_cuff_top_z_mm": 110.61532226590461,
+      "rise_mm": 15.0
+    },
+    {
+      "angle_deg": 241.6296296296296,
+      "old_native_top_z_mm": 95.24943908899164,
+      "new_cuff_top_z_mm": 110.24943908899164,
+      "rise_mm": 15.0
+    },
+    {
+      "angle_deg": 244.0,
+      "old_native_top_z_mm": 94.86870047342832,
+      "new_cuff_top_z_mm": 109.86870047342832,
+      "rise_mm": 15.0
+    },
+    {
+      "angle_deg": 246.37037037037032,
+      "old_native_top_z_mm": 94.46860407349898,
+      "new_cuff_top_z_mm": 109.46860407349898,
+      "rise_mm": 15.0
+    },
+    {
+      "angle_deg": 248.74074074074073,
+      "old_native_top_z_mm": 94.05194976611465,
+      "new_cuff_top_z_mm": 109.05194976611465,
+      "rise_mm": 15.0
+    },
+    {
+      "angle_deg": 251.11111111111111,
+      "old_native_top_z_mm": 93.62086398836804,
+      "new_cuff_top_z_mm": 108.62086398836804,
+      "rise_mm": 15.0
+    },
+    {
+      "angle_deg": 253.48148148148147,
+      "old_native_top_z_mm": 93.17671504887134,
+      "new_cuff_top_z_mm": 108.17671504887134,
+      "rise_mm": 15.0
+    },
+    {
+      "angle_deg": 255.85185185185182,
+      "old_native_top_z_mm": 92.70862652835902,
+      "new_cuff_top_z_mm": 107.6971261986698,
+      "rise_mm": 14.988499670310782
+    },
+    {
+      "angle_deg": 258.22222222222223,
+      "old_native_top_z_mm": 92.2257326662192,
+      "new_cuff_top_z_mm": 107.06614377588464,
+      "rise_mm": 14.84041110966544
+    },
+    {
+      "angle_deg": 260.59259259259255,
+      "old_native_top_z_mm": 91.7274786082639,
+      "new_cuff_top_z_mm": 106.2616694958955,
+      "rise_mm": 14.53419088763161
+    },
+    {
+      "angle_deg": 262.96296296296293,
+      "old_native_top_z_mm": 91.21267795524918,
+      "new_cuff_top_z_mm": 105.29861946753935,
+      "rise_mm": 14.085941512290173
+    },
+    {
+      "angle_deg": 265.3333333333333,
+      "old_native_top_z_mm": 90.68096958071119,
+      "new_cuff_top_z_mm": 104.1927350724333,
+      "rise_mm": 13.511765491722102
+    },
+    {
+      "angle_deg": 267.7037037037037,
+      "old_native_top_z_mm": 90.13645489466296,
+      "new_cuff_top_z_mm": 102.96422022867127,
+      "rise_mm": 12.827765334008312
+    },
+    {
+      "angle_deg": 270.074074074074,
+      "old_native_top_z_mm": 89.57307299925019,
+      "new_cuff_top_z_mm": 101.62311654647992,
+      "rise_mm": 12.05004354722973
+    },
+    {
+      "angle_deg": 272.4444444444444,
+      "old_native_top_z_mm": 88.99878350487437,
+      "new_cuff_top_z_mm": 100.19348614434163,
+      "rise_mm": 11.194702639467272
+    },
+    {
+      "angle_deg": 274.8148148148148,
+      "old_native_top_z_mm": 88.40959116748195,
+      "new_cuff_top_z_mm": 98.68743628628384,
+      "rise_mm": 10.277845118801892
+    },
+    {
+      "angle_deg": 277.18518518518516,
+      "old_native_top_z_mm": 87.80839367001943,
+      "new_cuff_top_z_mm": 97.12396716333393,
+      "rise_mm": 9.315573493314508
+    },
+    {
+      "angle_deg": 279.55555555555554,
+      "old_native_top_z_mm": 87.2003436227078,
+      "new_cuff_top_z_mm": 95.52433389379385,
+      "rise_mm": 8.323990271086046
+    },
+    {
+      "angle_deg": 281.92592592592587,
+      "old_native_top_z_mm": 86.5809988965011,
+      "new_cuff_top_z_mm": 93.90019685669859,
+      "rise_mm": 7.319197960197476
+    },
+    {
+      "angle_deg": 284.2962962962963,
+      "old_native_top_z_mm": 85.77968130326104,
+      "new_cuff_top_z_mm": 92.0969803719907,
+      "rise_mm": 6.3172990687296595
+    },
+    {
+      "angle_deg": 286.6666666666667,
+      "old_native_top_z_mm": 82.80814611303542,
+      "new_cuff_top_z_mm": 88.14254221779899,
+      "rise_mm": 5.334396104763578
+    },
+    {
+      "angle_deg": 289.037037037037,
+      "old_native_top_z_mm": 79.97920973079334,
+      "new_cuff_top_z_mm": 84.36580130717351,
+      "rise_mm": 4.386591576380175
+    },
+    {
+      "angle_deg": 291.4074074074074,
+      "old_native_top_z_mm": 77.27261038831746,
+      "new_cuff_top_z_mm": 80.76259837997782,
+      "rise_mm": 3.489987991660351
+    },
+    {
+      "angle_deg": 293.77777777777777,
+      "old_native_top_z_mm": 74.68237968039928,
+      "new_cuff_top_z_mm": 77.3430675390843,
+      "rise_mm": 2.6606878586850207
+    },
+    {
+      "angle_deg": 296.1481481481481,
+      "old_native_top_z_mm": 72.2044051154231,
+      "new_cuff_top_z_mm": 74.11919880095824,
+      "rise_mm": 1.9147936855351406
+    },
+    {
+      "angle_deg": 298.5185185185185,
+      "old_native_top_z_mm": 69.84282571683717,
+      "new_cuff_top_z_mm": 71.11123369712881,
+      "rise_mm": 1.2684079802916388
+    },
+    {
+      "angle_deg": 300.8888888888889,
+      "old_native_top_z_mm": 67.60910597201145,
+      "new_cuff_top_z_mm": 68.3467392230469,
+      "rise_mm": 0.7376332510354439
+    },
+    {
+      "angle_deg": 303.25925925925924,
+      "old_native_top_z_mm": 65.51213442610042,
+      "new_cuff_top_z_mm": 65.8507064319479,
+      "rise_mm": 0.3385720058474845
+    },
+    {
+      "angle_deg": 305.6296296296296,
+      "old_native_top_z_mm": 63.552843801975165,
+      "new_cuff_top_z_mm": 63.64017055478385,
+      "rise_mm": 0.08732675280868907
+    },
+    {
+      "angle_deg": 308.0,
+      "old_native_top_z_mm": 61.72717347047908,
+      "new_cuff_top_z_mm": 61.72717347047908,
+      "rise_mm": 0.0
+    }
+  ],
+  "original_collar_and_hardware_unchanged": true,
+  "front_collar_cutout_degrees": 104,
+  "actual_flexible_wall_mm": 0.55,
+  "original_material": "V47 fitted neck black flexible leather",
+  "original_body_reference_images_not_used": true
+}

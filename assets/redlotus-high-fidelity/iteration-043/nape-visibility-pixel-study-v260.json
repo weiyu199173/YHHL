@@ -1,0 +1,149 @@
+{
+  "baseline": "V259",
+  "candidate": "V260",
+  "actual_ray_result": {
+    "actual_new_cuff_or_hem_hits": 43,
+    "actual_new_hits_per_object": {
+      "V260 independent anatomical rear and side high collar cuff": 40,
+      "V260 separate compliant collar upper bound seam": 3
+    },
+    "actual_prior_hit_objects": {
+      "Continuous organic body and flexible suit": 42,
+      "no hit": 1
+    },
+    "same_grid_and_camera": true
+  },
+  "actual_render_pixel_difference": {
+    "profile": {
+      "full_rgb_mae": 0.22437767094017094,
+      "rois": {
+        "nape_patch": {
+          "roi_xyxy": [
+            275,
+            407,
+            445,
+            500
+          ],
+          "mae_rgb": 10.277735610373181,
+          "pixels_max_channel_diff_gt16": 2258
+        },
+        "side_jaw": {
+          "roi_xyxy": [
+            415,
+            410,
+            540,
+            520
+          ],
+          "mae_rgb": 0.0014545454545454545,
+          "pixels_max_channel_diff_gt16": 0
+        },
+        "earcup_control": {
+          "roi_xyxy": [
+            275,
+            245,
+            489,
+            409
+          ],
+          "mae_rgb": 0.006762404072638857,
+          "pixels_max_channel_diff_gt16": 6
+        },
+        "shoulder_control": {
+          "roi_xyxy": [
+            170,
+            624,
+            480,
+            820
+          ],
+          "mae_rgb": 0.005080096554750933,
+          "pixels_max_channel_diff_gt16": 0
+        },
+        "front_face": {
+          "roi_xyxy": [
+            518,
+            340,
+            579,
+            516
+          ],
+          "mae_rgb": 3.1048186785891704e-05,
+          "pixels_max_channel_diff_gt16": 0
+        }
+      }
+    },
+    "front": {
+      "full_rgb_mae": 0.0015544496487119438,
+      "rois": {
+        "head": {
+          "roi_xyxy": [
+            360,
+            82,
+            480,
+            256
+          ],
+          "mae_rgb": 0.07244572158365262,
+          "pixels_max_channel_diff_gt16": 37
+        },
+        "torso": {
+          "roi_xyxy": [
+            320,
+            290,
+            530,
+            530
+          ],
+          "mae_rgb": 0.0007341269841269841,
+          "pixels_max_channel_diff_gt16": 0
+        }
+      }
+    },
+    "side": {
+      "full_rgb_mae": 0.017425513921415562,
+      "rois": {
+        "neck": {
+          "roi_xyxy": [
+            350,
+            228,
+            450,
+            283
+          ],
+          "mae_rgb": 0.5784242424242424,
+          "pixels_max_channel_diff_gt16": 68
+        },
+        "torso": {
+          "roi_xyxy": [
+            335,
+            291,
+            480,
+            526
+          ],
+          "mae_rgb": 0.00031303497187576423,
+          "pixels_max_channel_diff_gt16": 1
+        }
+      }
+    },
+    "back": {
+      "full_rgb_mae": 0.0005155477491543065,
+      "rois": {
+        "head": {
+          "roi_xyxy": [
+            325,
+            90,
+            514,
+            270
+          ],
+          "mae_rgb": 0.01440329218106996,
+          "pixels_max_channel_diff_gt16": 9
+        },
+        "torso": {
+          "roi_xyxy": [
+            294,
+            288,
+            545,
+            552
+          ],
+          "mae_rgb": 3.5212684615075054e-05,
+          "pixels_max_channel_diff_gt16": 0
+        }
+      }
+    }
+  },
+  "not_aesthetic_score": true
+}
