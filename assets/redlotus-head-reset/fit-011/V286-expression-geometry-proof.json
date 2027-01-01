@@ -1,0 +1,55 @@
+{
+  "model": "GNM Head v4 / same raw identity 08",
+  "method": "actual official semantic expression sampler, seed 286, dialed intensity",
+  "states": [
+    {
+      "expression": "NEUTRAL",
+      "weight": 0.0,
+      "delta_max_mm": 0.0,
+      "delta_mean_mm": 0.0,
+      "coords_sha256": "51e48ede602034c0b5b7cfa8ac6551a6e38f7c7370b7f135abd3bfd3a3de3e42"
+    },
+    {
+      "expression": "SOFT_SMILE",
+      "weight": 0.38,
+      "delta_max_mm": 4.317551612854004,
+      "delta_mean_mm": 0.4345989227294922,
+      "coords_sha256": "32aaf223c233dc1512bef406107c8bb77ddd6f4183ef5e73e099f562624db413"
+    },
+    {
+      "expression": "HAPPY",
+      "weight": 0.72,
+      "delta_max_mm": 10.997475624084473,
+      "delta_mean_mm": 1.1132211685180664,
+      "coords_sha256": "b76d787dd8cd73a890a28c6152ab958b1fa5a72dae0a5510a2b302c1af7dddba"
+    },
+    {
+      "expression": "SMILE_WIDE",
+      "weight": 0.72,
+      "delta_max_mm": 9.22795581817627,
+      "delta_mean_mm": 0.8849784135818481,
+      "coords_sha256": "aae9d4c5f399127fc4b9c79e4f2a7e24698716a0df2ac523937fad64786e4995"
+    },
+    {
+      "expression": "SURPRISE",
+      "weight": 0.65,
+      "delta_max_mm": 2.0745537281036377,
+      "delta_mean_mm": 0.218656525015831,
+      "coords_sha256": "11ceed11450e23db5f9034bcc2809d5b11f242654c18336b79f4803110c4607b"
+    },
+    {
+      "expression": "SQUINT",
+      "weight": 0.55,
+      "delta_max_mm": 3.0652878284454346,
+      "delta_mean_mm": 0.3849194347858429,
+      "coords_sha256": "906e7431297b400a99315d74265d4db3a86d1795a243fc39d07dc9b3aa0db1c8"
+    },
+    {
+      "expression": "PUCKER",
+      "weight": 0.58,
+      "delta_max_mm": 8.815983772277832,
+      "delta_mean_mm": 1.2051351070404053,
+      "coords_sha256": "48333f7cfa1b91f1645966df2c63389b6deba7e77b20bfdc974b48b78a120bbf"
+    }
+  ]
+}

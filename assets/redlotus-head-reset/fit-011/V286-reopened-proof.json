@@ -1,0 +1,48 @@
+{
+  "basis_exact": true,
+  "keys": 7,
+  "registry": [
+    {
+      "state": "NEUTRAL",
+      "review_mesh_exact": true,
+      "shape_key_exact": true,
+      "vertices": 17821
+    },
+    {
+      "state": "SOFT_SMILE",
+      "review_mesh_exact": true,
+      "shape_key_exact": true,
+      "vertices": 17821
+    },
+    {
+      "state": "HAPPY",
+      "review_mesh_exact": true,
+      "shape_key_exact": true,
+      "vertices": 17821
+    },
+    {
+      "state": "SMILE_WIDE",
+      "review_mesh_exact": true,
+      "shape_key_exact": true,
+      "vertices": 17821
+    },
+    {
+      "state": "SURPRISE",
+      "review_mesh_exact": true,
+      "shape_key_exact": true,
+      "vertices": 17821
+    },
+    {
+      "state": "SQUINT",
+      "review_mesh_exact": true,
+      "shape_key_exact": true,
+      "vertices": 17821
+    },
+    {
+      "state": "PUCKER",
+      "review_mesh_exact": true,
+      "shape_key_exact": true,
+      "vertices": 17821
+    }
+  ]
+}

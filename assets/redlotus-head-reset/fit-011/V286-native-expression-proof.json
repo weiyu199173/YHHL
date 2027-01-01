@@ -1,0 +1,16 @@
+{
+  "identity": "08, original basis exact",
+  "states": [
+    "NEUTRAL",
+    "SOFT_SMILE",
+    "HAPPY",
+    "SMILE_WIDE",
+    "SURPRISE",
+    "SQUINT",
+    "PUCKER"
+  ],
+  "editable_keys": 7,
+  "vertices": 17821,
+  "bytes": 8341743,
+  "sha256": "d112e44dca11e737e49be68f326b7d862f974187817107556853c75c5e0941e3"
+}
