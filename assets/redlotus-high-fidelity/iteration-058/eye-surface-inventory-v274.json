@@ -1,0 +1,1780 @@
+{
+  "actual_eye_objects": [
+    {
+      "name": "V244 native isolated L outer cornea",
+      "vertices": 256,
+      "polygons": 245,
+      "material_names": [
+        "V268 unified restrained corneal reflection"
+      ],
+      "material_polygons": {
+        "0": 245
+      },
+      "uv_layers": [
+        "NativeUV"
+      ]
+    },
+    {
+      "name": "V244 native isolated L inner globe",
+      "vertices": 276,
+      "polygons": 265,
+      "material_names": [
+        "V268 neutral iris \u2022 preserved native radial pigment"
+      ],
+      "material_polygons": {
+        "0": 265
+      },
+      "uv_layers": [
+        "NativeUV"
+      ]
+    },
+    {
+      "name": "V244 native isolated R outer cornea",
+      "vertices": 256,
+      "polygons": 245,
+      "material_names": [
+        "V268 unified restrained corneal reflection"
+      ],
+      "material_polygons": {
+        "0": 245
+      },
+      "uv_layers": [
+        "NativeUV"
+      ]
+    },
+    {
+      "name": "V244 native isolated R inner globe",
+      "vertices": 276,
+      "polygons": 265,
+      "material_names": [
+        "V268 neutral iris \u2022 preserved native radial pigment"
+      ],
+      "material_polygons": {
+        "0": 265
+      },
+      "uv_layers": [
+        "NativeUV"
+      ]
+    }
+  ],
+  "actual_materials": {
+    "V268 unified restrained corneal reflection": {
+      "nodes": [
+        {
+          "name": "Transparent BSDF",
+          "label": "",
+          "type": "BSDF_TRANSPARENT",
+          "inputs": {
+            "Color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "Weight": 0.0
+          }
+        },
+        {
+          "name": "Glossy BSDF",
+          "label": "",
+          "type": "BSDF_GLOSSY",
+          "inputs": {
+            "Color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "Roughness": 0.12999999523162842,
+            "Anisotropy": 0.0,
+            "Rotation": 0.0,
+            "Normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "Tangent": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "Weight": 0.0
+          }
+        },
+        {
+          "name": "Fresnel",
+          "label": "",
+          "type": "FRESNEL",
+          "inputs": {
+            "IOR": 1.3760000467300415,
+            "Normal": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "name": "Math",
+          "label": "",
+          "type": "MATH",
+          "inputs": {
+            "Value": 0.5
+          },
+          "operation": "MINIMUM"
+        },
+        {
+          "name": "Mix Shader",
+          "label": "",
+          "type": "MIX_SHADER",
+          "inputs": {
+            "Fac": 0.5
+          }
+        },
+        {
+          "name": "Material Output",
+          "label": "",
+          "type": "OUTPUT_MATERIAL",
+          "inputs": {
+            "Displacement": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "Thickness": 0.0
+          }
+        },
+        {
+          "name": "V245 actual dielectric corneal refraction",
+          "label": "",
+          "type": "BSDF_GLASS",
+          "inputs": {
+            "Color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "Roughness": 0.05999999865889549,
+            "IOR": 1.3359999656677246,
+            "Normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "Weight": 0.0
+          }
+        },
+        {
+          "name": "V247 subdued thin corneal refraction",
+          "label": "",
+          "type": "MIX_SHADER",
+          "inputs": {
+            "Fac": 0.017999999225139618
+          }
+        },
+        {
+          "name": "V268 moderated outer Fresnel lobe",
+          "label": "",
+          "type": "MATH",
+          "inputs": {
+            "Value": 0.5
+          },
+          "operation": "MULTIPLY"
+        }
+      ],
+      "links": [
+        [
+          "Fresnel",
+          "Fac",
+          "Math",
+          "Value"
+        ],
+        [
+          "Transparent BSDF",
+          "BSDF",
+          "Mix Shader",
+          "Shader"
+        ],
+        [
+          "Glossy BSDF",
+          "BSDF",
+          "Mix Shader",
+          "Shader"
+        ],
+        [
+          "Mix Shader",
+          "Shader",
+          "V247 subdued thin corneal refraction",
+          "Shader"
+        ],
+        [
+          "V245 actual dielectric corneal refraction",
+          "BSDF",
+          "V247 subdued thin corneal refraction",
+          "Shader"
+        ],
+        [
+          "V247 subdued thin corneal refraction",
+          "Shader",
+          "Material Output",
+          "Surface"
+        ],
+        [
+          "Math",
+          "Value",
+          "V268 moderated outer Fresnel lobe",
+          "Value"
+        ],
+        [
+          "V268 moderated outer Fresnel lobe",
+          "Value",
+          "Mix Shader",
+          "Fac"
+        ]
+      ]
+    },
+    "V268 neutral iris \u2022 preserved native radial pigment": {
+      "nodes": [
+        {
+          "name": "Principled BSDF",
+          "label": "",
+          "type": "BSDF_PRINCIPLED",
+          "inputs": {
+            "Base Color": [
+              0.8999999761581421,
+              0.9300000071525574,
+              1.0,
+              1.0
+            ],
+            "Metallic": 0.0,
+            "Roughness": 0.24500000476837158,
+            "IOR": 1.3899999856948853,
+            "Alpha": 1.0,
+            "Normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "Weight": 0.0,
+            "Diffuse Roughness": 0.0,
+            "Subsurface Weight": 0.0,
+            "Subsurface Radius": [
+              1.0,
+              0.20000000298023224,
+              0.10000000149011612
+            ],
+            "Subsurface Scale": 0.05000000074505806,
+            "Subsurface IOR": 1.399999976158142,
+            "Subsurface Anisotropy": 0.0,
+            "Specular IOR Level": 0.012000000104308128,
+            "Specular Tint": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "Anisotropic": 0.0,
+            "Anisotropic Rotation": 0.0,
+            "Tangent": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "Transmission Weight": 0.0,
+            "Coat Weight": 0.0,
+            "Coat Roughness": 0.10499999672174454,
+            "Coat IOR": 1.3760000467300415,
+            "Coat Tint": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "Coat Normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "Sheen Weight": 0.0,
+            "Sheen Roughness": 0.5,
+            "Sheen Tint": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "Emission Color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "Emission Strength": 0.0,
+            "Thin Film Thickness": 0.0,
+            "Thin Film IOR": 1.3300000429153442
+          }
+        },
+        {
+          "name": "Material Output",
+          "label": "",
+          "type": "OUTPUT_MATERIAL",
+          "inputs": {
+            "Displacement": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "Thickness": 0.0
+          }
+        },
+        {
+          "name": "Image Texture",
+          "label": "",
+          "type": "TEX_IMAGE",
+          "inputs": {
+            "Vector": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "image": "brown_eye.png"
+        },
+        {
+          "name": "Mix (Legacy)",
+          "label": "",
+          "type": "MIX_RGB",
+          "inputs": {
+            "Fac": 1.0,
+            "Color1": [
+              0.5,
+              0.5,
+              0.5,
+              1.0
+            ],
+            "Color2": [
+              0.7400000095367432,
+              0.7400000095367432,
+              0.7200000286102295,
+              1.0
+            ]
+          },
+          "blend_type": "MULTIPLY"
+        },
+        {
+          "name": "RGB to BW",
+          "label": "",
+          "type": "RGBTOBW",
+          "inputs": {
+            "Color": [
+              0.5,
+              0.5,
+              0.5,
+              1.0
+            ]
+          }
+        },
+        {
+          "name": "Map Range",
+          "label": "",
+          "type": "MAP_RANGE",
+          "inputs": {
+            "Value": 1.0,
+            "From Min": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "From Max": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "To Min": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "To Max": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "Steps": [
+              4.0,
+              4.0,
+              4.0
+            ],
+            "Vector": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "name": "Mix (Legacy).001",
+          "label": "",
+          "type": "MIX_RGB",
+          "inputs": {
+            "Fac": 0.5,
+            "Color1": [
+              0.5,
+              0.5,
+              0.5,
+              1.0
+            ],
+            "Color2": [
+              0.6100000143051147,
+              0.5099999904632568,
+              0.5199999809265137,
+              1.0
+            ]
+          },
+          "blend_type": "MULTIPLY"
+        },
+        {
+          "name": "Texture Coordinate",
+          "label": "",
+          "type": "TEX_COORD",
+          "inputs": {}
+        },
+        {
+          "name": "Vector Math",
+          "label": "",
+          "type": "VECT_MATH",
+          "inputs": {
+            "Vector": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "Scale": 1.0
+          },
+          "operation": "DISTANCE"
+        },
+        {
+          "name": "Vector Math.001",
+          "label": "",
+          "type": "VECT_MATH",
+          "inputs": {
+            "Vector": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "Scale": 1.0
+          },
+          "operation": "DISTANCE"
+        },
+        {
+          "name": "Math",
+          "label": "",
+          "type": "MATH",
+          "inputs": {
+            "Value": 0.5
+          },
+          "operation": "MINIMUM"
+        },
+        {
+          "name": "Map Range.001",
+          "label": "V146 local iris response, licensed atlas",
+          "type": "MAP_RANGE",
+          "inputs": {
+            "Value": 1.0,
+            "From Min": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "From Max": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "To Min": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "To Max": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "Steps": [
+              4.0,
+              4.0,
+              4.0
+            ],
+            "Vector": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "name": "Mix (Legacy).002",
+          "label": "",
+          "type": "MIX_RGB",
+          "inputs": {
+            "Fac": 0.5,
+            "Color1": [
+              0.5,
+              0.5,
+              0.5,
+              1.0
+            ],
+            "Color2": [
+              0.7400000095367432,
+              0.8399999737739563,
+              0.9300000071525574,
+              1.0
+            ]
+          },
+          "blend_type": "MULTIPLY"
+        },
+        {
+          "name": "Map Range.002",
+          "label": "",
+          "type": "MAP_RANGE",
+          "inputs": {
+            "Value": 1.0,
+            "From Min": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "From Max": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "To Min": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "To Max": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "Steps": [
+              4.0,
+              4.0,
+              4.0
+            ],
+            "Vector": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "name": "UV Map",
+          "label": "V198 existing eye atlas UV coordinates",
+          "type": "UVMAP",
+          "inputs": {}
+        },
+        {
+          "name": "Vector Math.002",
+          "label": "",
+          "type": "VECT_MATH",
+          "inputs": {
+            "Vector": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "Scale": 1.0
+          },
+          "operation": "DISTANCE"
+        },
+        {
+          "name": "Vector Math.003",
+          "label": "",
+          "type": "VECT_MATH",
+          "inputs": {
+            "Vector": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "Scale": 1.0
+          },
+          "operation": "DISTANCE"
+        },
+        {
+          "name": "Math.001",
+          "label": "",
+          "type": "MATH",
+          "inputs": {
+            "Value": 0.5
+          },
+          "operation": "MINIMUM"
+        },
+        {
+          "name": "Map Range.003",
+          "label": "",
+          "type": "MAP_RANGE",
+          "inputs": {
+            "Value": 1.0,
+            "From Min": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "From Max": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "To Min": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "To Max": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "Steps": [
+              4.0,
+              4.0,
+              4.0
+            ],
+            "Vector": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "name": "Map Range.004",
+          "label": "",
+          "type": "MAP_RANGE",
+          "inputs": {
+            "Value": 1.0,
+            "From Min": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "From Max": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "To Min": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "To Max": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "Steps": [
+              4.0,
+              4.0,
+              4.0
+            ],
+            "Vector": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "name": "Math.002",
+          "label": "",
+          "type": "MATH",
+          "inputs": {
+            "Value": 0.5
+          },
+          "operation": "MULTIPLY"
+        },
+        {
+          "name": "Math.003",
+          "label": "",
+          "type": "MATH",
+          "inputs": {
+            "Value": 0.5
+          },
+          "operation": "MULTIPLY"
+        },
+        {
+          "name": "RGB to BW.001",
+          "label": "",
+          "type": "RGBTOBW",
+          "inputs": {
+            "Color": [
+              0.5,
+              0.5,
+              0.5,
+              1.0
+            ]
+          }
+        },
+        {
+          "name": "Combine Color",
+          "label": "",
+          "type": "COMBINE_COLOR",
+          "inputs": {
+            "Red": 0.0,
+            "Green": 0.0,
+            "Blue": 0.0
+          }
+        },
+        {
+          "name": "Math.004",
+          "label": "",
+          "type": "MATH",
+          "inputs": {
+            "Value": 0.5
+          },
+          "operation": "MULTIPLY"
+        },
+        {
+          "name": "Math.005",
+          "label": "",
+          "type": "MATH",
+          "inputs": {
+            "Value": 0.5
+          },
+          "operation": "ADD"
+        },
+        {
+          "name": "Math.006",
+          "label": "",
+          "type": "MATH",
+          "inputs": {
+            "Value": 0.5
+          },
+          "operation": "MULTIPLY"
+        },
+        {
+          "name": "Math.007",
+          "label": "",
+          "type": "MATH",
+          "inputs": {
+            "Value": 0.5
+          },
+          "operation": "ADD"
+        },
+        {
+          "name": "Math.008",
+          "label": "",
+          "type": "MATH",
+          "inputs": {
+            "Value": 0.5
+          },
+          "operation": "MULTIPLY"
+        },
+        {
+          "name": "Math.009",
+          "label": "",
+          "type": "MATH",
+          "inputs": {
+            "Value": 0.5
+          },
+          "operation": "ADD"
+        },
+        {
+          "name": "Mix (Legacy).003",
+          "label": "V211 natural warm umber iris \u2022 original radial CC0 atlas reta",
+          "type": "MIX_RGB",
+          "inputs": {
+            "Fac": 0.5,
+            "Color1": [
+              0.5,
+              0.5,
+              0.5,
+              1.0
+            ],
+            "Color2": [
+              0.5,
+              0.5,
+              0.5,
+              1.0
+            ]
+          },
+          "blend_type": "MIX"
+        },
+        {
+          "name": "V220 preserve original native radial iris and sclera color",
+          "label": "V220 preserve original native radial iris and sclera color",
+          "type": "HUE_SAT",
+          "inputs": {
+            "Hue": 0.5,
+            "Saturation": 0.800000011920929,
+            "Value": 0.9599999785423279,
+            "Fac": 1.0,
+            "Color": [
+              0.800000011920929,
+              0.800000011920929,
+              0.800000011920929,
+              1.0
+            ]
+          }
+        },
+        {
+          "name": "V221 preserve subtle native radial variation while moderating r",
+          "label": "V221 preserve subtle native radial variation while moderating r",
+          "type": "MIX_RGB",
+          "inputs": {
+            "Fac": 0.41999998688697815,
+            "Color1": [
+              0.5,
+              0.5,
+              0.5,
+              1.0
+            ],
+            "Color2": [
+              0.5,
+              0.5,
+              0.5,
+              1.0
+            ]
+          },
+          "blend_type": "MIX"
+        },
+        {
+          "name": "V238 actual native UV sclera mask",
+          "label": "",
+          "type": "MAP_RANGE",
+          "inputs": {
+            "Value": 1.0,
+            "From Min": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "From Max": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "To Min": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "To Max": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "Steps": [
+              4.0,
+              4.0,
+              4.0
+            ],
+            "Vector": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "name": "V238 neutral warm sclera translucency color",
+          "label": "",
+          "type": "MIX_RGB",
+          "inputs": {
+            "Fac": 1.0,
+            "Color1": [
+              0.5,
+              0.5,
+              0.5,
+              1.0
+            ],
+            "Color2": [
+              0.7200000286102295,
+              0.699999988079071,
+              0.6800000071525574,
+              1.0
+            ]
+          },
+          "blend_type": "MULTIPLY"
+        },
+        {
+          "name": "V238 preserve native iris and pupil physically",
+          "label": "",
+          "type": "MIX_RGB",
+          "inputs": {
+            "Fac": 0.5,
+            "Color1": [
+              0.5,
+              0.5,
+              0.5,
+              1.0
+            ],
+            "Color2": [
+              0.5,
+              0.5,
+              0.5,
+              1.0
+            ]
+          },
+          "blend_type": "MIX"
+        },
+        {
+          "name": "V246 original licensed atlas UV",
+          "label": "",
+          "type": "UVMAP",
+          "inputs": {}
+        },
+        {
+          "name": "Separate XYZ",
+          "label": "",
+          "type": "SEPXYZ",
+          "inputs": {
+            "Vector": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "name": "Math.010",
+          "label": "",
+          "type": "MATH",
+          "inputs": {
+            "Value": 0.5
+          },
+          "operation": "GREATER_THAN"
+        },
+        {
+          "name": "Mix (Legacy).004",
+          "label": "",
+          "type": "MIX_RGB",
+          "inputs": {
+            "Fac": 0.5,
+            "Color1": [
+              0.2890625,
+              0.2890625,
+              0.0,
+              1.0
+            ],
+            "Color2": [
+              0.70703125,
+              0.7021484375,
+              0.0,
+              1.0
+            ]
+          },
+          "blend_type": "MIX"
+        },
+        {
+          "name": "V246 native iris centered UV direction",
+          "label": "",
+          "type": "VECT_MATH",
+          "inputs": {
+            "Vector": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "Scale": 1.0
+          },
+          "operation": "SUBTRACT"
+        },
+        {
+          "name": "Vector Math.004",
+          "label": "",
+          "type": "VECT_MATH",
+          "inputs": {
+            "Vector": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "Scale": 1.0
+          },
+          "operation": "NORMALIZE"
+        },
+        {
+          "name": "Vector Math.005",
+          "label": "",
+          "type": "VECT_MATH",
+          "inputs": {
+            "Vector": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "Scale": 1.0
+          },
+          "operation": "LENGTH"
+        },
+        {
+          "name": "Separate XYZ.001",
+          "label": "",
+          "type": "SEPXYZ",
+          "inputs": {
+            "Vector": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "name": "Math.011",
+          "label": "",
+          "type": "MATH",
+          "inputs": {
+            "Value": 0.5
+          },
+          "operation": "MULTIPLY"
+        },
+        {
+          "name": "Combine XYZ",
+          "label": "",
+          "type": "COMBXYZ",
+          "inputs": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        },
+        {
+          "name": "V246 procedural radial iris striation",
+          "label": "",
+          "type": "TEX_NOISE",
+          "inputs": {
+            "Vector": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "W": 0.0,
+            "Scale": 34.0,
+            "Detail": 2.0,
+            "Roughness": 0.5799999833106995,
+            "Lacunarity": 2.0,
+            "Offset": 0.0,
+            "Gain": 1.0,
+            "Distortion": 0.0
+          }
+        },
+        {
+          "name": "Map Range.005",
+          "label": "",
+          "type": "MAP_RANGE",
+          "inputs": {
+            "Value": 1.0,
+            "From Min": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "From Max": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "To Min": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "To Max": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "Steps": [
+              4.0,
+              4.0,
+              4.0
+            ],
+            "Vector": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "name": "Map Range.006",
+          "label": "",
+          "type": "MAP_RANGE",
+          "inputs": {
+            "Value": 1.0,
+            "From Min": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "From Max": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "To Min": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "To Max": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "Steps": [
+              4.0,
+              4.0,
+              4.0
+            ],
+            "Vector": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "name": "V246 protector pupil and sclera",
+          "label": "",
+          "type": "MATH",
+          "inputs": {
+            "Value": 0.5
+          },
+          "operation": "MULTIPLY"
+        },
+        {
+          "name": "Math.012",
+          "label": "",
+          "type": "MATH",
+          "inputs": {
+            "Value": 0.5
+          },
+          "operation": "MULTIPLY"
+        },
+        {
+          "name": "Map Range.007",
+          "label": "",
+          "type": "MAP_RANGE",
+          "inputs": {
+            "Value": 1.0,
+            "From Min": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "From Max": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "To Min": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "To Max": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "Steps": [
+              4.0,
+              4.0,
+              4.0
+            ],
+            "Vector": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "name": "V246 original licensed iris pigmentation retained",
+          "label": "",
+          "type": "MIX_RGB",
+          "inputs": {
+            "Fac": 0.5,
+            "Color1": [
+              0.5,
+              0.5,
+              0.5,
+              1.0
+            ],
+            "Color2": [
+              0.5,
+              0.5,
+              0.5,
+              1.0
+            ]
+          },
+          "blend_type": "MULTIPLY"
+        },
+        {
+          "name": "V246 subtle physical iris radial relief",
+          "label": "",
+          "type": "BUMP",
+          "inputs": {
+            "Strength": 1.0,
+            "Distance": 3.9999998989515007e-05,
+            "Height": 1.0,
+            "Normal": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "name": "Math.013",
+          "label": "",
+          "type": "MATH",
+          "inputs": {
+            "Value": 0.5
+          },
+          "operation": "MULTIPLY"
+        },
+        {
+          "name": "V268 subdued iris saturation",
+          "label": "",
+          "type": "HUE_SAT",
+          "inputs": {
+            "Hue": 0.5,
+            "Saturation": 0.46000000834465027,
+            "Value": 0.7599999904632568,
+            "Fac": 1.0,
+            "Color": [
+              0.800000011920929,
+              0.800000011920929,
+              0.800000011920929,
+              1.0
+            ]
+          }
+        },
+        {
+          "name": "V268 cool neutral iris tone",
+          "label": "",
+          "type": "MIX_RGB",
+          "inputs": {
+            "Fac": 1.0,
+            "Color1": [
+              0.5,
+              0.5,
+              0.5,
+              1.0
+            ],
+            "Color2": [
+              0.8799999952316284,
+              1.0,
+              1.0800000429153442,
+              1.0
+            ]
+          },
+          "blend_type": "MULTIPLY"
+        },
+        {
+          "name": "V268 preserve pupil and sclera outside native annulus",
+          "label": "",
+          "type": "MIX_RGB",
+          "inputs": {
+            "Fac": 0.5,
+            "Color1": [
+              0.5,
+              0.5,
+              0.5,
+              1.0
+            ],
+            "Color2": [
+              0.5,
+              0.5,
+              0.5,
+              1.0
+            ]
+          },
+          "blend_type": "MIX"
+        }
+      ],
+      "links": [
+        [
+          "Principled BSDF",
+          "BSDF",
+          "Material Output",
+          "Surface"
+        ],
+        [
+          "Image Texture",
+          "Color",
+          "Mix (Legacy)",
+          "Color1"
+        ],
+        [
+          "Image Texture",
+          "Alpha",
+          "Principled BSDF",
+          "Alpha"
+        ],
+        [
+          "Mix (Legacy)",
+          "Color",
+          "RGB to BW",
+          "Color"
+        ],
+        [
+          "RGB to BW",
+          "Val",
+          "Map Range",
+          "Value"
+        ],
+        [
+          "Mix (Legacy)",
+          "Color",
+          "Mix (Legacy).001",
+          "Color1"
+        ],
+        [
+          "Map Range",
+          "Result",
+          "Mix (Legacy).001",
+          "Fac"
+        ],
+        [
+          "Texture Coordinate",
+          "UV",
+          "Vector Math",
+          "Vector"
+        ],
+        [
+          "Texture Coordinate",
+          "UV",
+          "Vector Math.001",
+          "Vector"
+        ],
+        [
+          "Vector Math",
+          "Value",
+          "Math",
+          "Value"
+        ],
+        [
+          "Vector Math.001",
+          "Value",
+          "Math",
+          "Value"
+        ],
+        [
+          "Math",
+          "Value",
+          "Map Range.001",
+          "Value"
+        ],
+        [
+          "Map Range.001",
+          "Result",
+          "Mix (Legacy).002",
+          "Fac"
+        ],
+        [
+          "Mix (Legacy).001",
+          "Color",
+          "Mix (Legacy).002",
+          "Color1"
+        ],
+        [
+          "Map Range.001",
+          "Result",
+          "Map Range.002",
+          "Value"
+        ],
+        [
+          "Map Range.002",
+          "Result",
+          "Principled BSDF",
+          "Roughness"
+        ],
+        [
+          "UV Map",
+          "UV",
+          "Vector Math.002",
+          "Vector"
+        ],
+        [
+          "UV Map",
+          "UV",
+          "Vector Math.003",
+          "Vector"
+        ],
+        [
+          "Vector Math.002",
+          "Value",
+          "Math.001",
+          "Value"
+        ],
+        [
+          "Vector Math.003",
+          "Value",
+          "Math.001",
+          "Value"
+        ],
+        [
+          "Math.001",
+          "Value",
+          "Map Range.003",
+          "Value"
+        ],
+        [
+          "Math.001",
+          "Value",
+          "Map Range.004",
+          "Value"
+        ],
+        [
+          "Map Range.003",
+          "Result",
+          "Math.002",
+          "Value"
+        ],
+        [
+          "Map Range.004",
+          "Result",
+          "Math.002",
+          "Value"
+        ],
+        [
+          "Math.002",
+          "Value",
+          "Math.003",
+          "Value"
+        ],
+        [
+          "Mix (Legacy).002",
+          "Color",
+          "RGB to BW.001",
+          "Color"
+        ],
+        [
+          "RGB to BW.001",
+          "Val",
+          "Math.004",
+          "Value"
+        ],
+        [
+          "Math.004",
+          "Value",
+          "Math.005",
+          "Value"
+        ],
+        [
+          "Math.005",
+          "Value",
+          "Combine Color",
+          "Red"
+        ],
+        [
+          "RGB to BW.001",
+          "Val",
+          "Math.006",
+          "Value"
+        ],
+        [
+          "Math.006",
+          "Value",
+          "Math.007",
+          "Value"
+        ],
+        [
+          "Math.007",
+          "Value",
+          "Combine Color",
+          "Green"
+        ],
+        [
+          "RGB to BW.001",
+          "Val",
+          "Math.008",
+          "Value"
+        ],
+        [
+          "Math.008",
+          "Value",
+          "Math.009",
+          "Value"
+        ],
+        [
+          "Math.009",
+          "Value",
+          "Combine Color",
+          "Blue"
+        ],
+        [
+          "Math.003",
+          "Value",
+          "Mix (Legacy).003",
+          "Fac"
+        ],
+        [
+          "Mix (Legacy).002",
+          "Color",
+          "Mix (Legacy).003",
+          "Color1"
+        ],
+        [
+          "Combine Color",
+          "Color",
+          "Mix (Legacy).003",
+          "Color2"
+        ],
+        [
+          "Image Texture",
+          "Color",
+          "V220 preserve original native radial iris and sclera color",
+          "Color"
+        ],
+        [
+          "Mix (Legacy).003",
+          "Color",
+          "V221 preserve subtle native radial variation while moderating r",
+          "Color1"
+        ],
+        [
+          "V220 preserve original native radial iris and sclera color",
+          "Color",
+          "V221 preserve subtle native radial variation while moderating r",
+          "Color2"
+        ],
+        [
+          "Math.001",
+          "Value",
+          "V238 actual native UV sclera mask",
+          "Value"
+        ],
+        [
+          "V221 preserve subtle native radial variation while moderating r",
+          "Color",
+          "V238 neutral warm sclera translucency color",
+          "Color1"
+        ],
+        [
+          "V238 actual native UV sclera mask",
+          "Result",
+          "V238 preserve native iris and pupil physically",
+          "Fac"
+        ],
+        [
+          "V221 preserve subtle native radial variation while moderating r",
+          "Color",
+          "V238 preserve native iris and pupil physically",
+          "Color1"
+        ],
+        [
+          "V238 neutral warm sclera translucency color",
+          "Color",
+          "V238 preserve native iris and pupil physically",
+          "Color2"
+        ],
+        [
+          "V246 original licensed atlas UV",
+          "UV",
+          "Separate XYZ",
+          "Vector"
+        ],
+        [
+          "Separate XYZ",
+          "X",
+          "Math.010",
+          "Value"
+        ],
+        [
+          "Math.010",
+          "Value",
+          "Mix (Legacy).004",
+          "Fac"
+        ],
+        [
+          "V246 original licensed atlas UV",
+          "UV",
+          "V246 native iris centered UV direction",
+          "Vector"
+        ],
+        [
+          "Mix (Legacy).004",
+          "Color",
+          "V246 native iris centered UV direction",
+          "Vector"
+        ],
+        [
+          "V246 native iris centered UV direction",
+          "Vector",
+          "Vector Math.004",
+          "Vector"
+        ],
+        [
+          "V246 native iris centered UV direction",
+          "Vector",
+          "Vector Math.005",
+          "Vector"
+        ],
+        [
+          "Vector Math.004",
+          "Vector",
+          "Separate XYZ.001",
+          "Vector"
+        ],
+        [
+          "Vector Math.005",
+          "Value",
+          "Math.011",
+          "Value"
+        ],
+        [
+          "Separate XYZ.001",
+          "X",
+          "Combine XYZ",
+          "X"
+        ],
+        [
+          "Separate XYZ.001",
+          "Y",
+          "Combine XYZ",
+          "Y"
+        ],
+        [
+          "Math.011",
+          "Value",
+          "Combine XYZ",
+          "Z"
+        ],
+        [
+          "Combine XYZ",
+          "Vector",
+          "V246 procedural radial iris striation",
+          "Vector"
+        ],
+        [
+          "Vector Math.005",
+          "Value",
+          "Map Range.005",
+          "Value"
+        ],
+        [
+          "Vector Math.005",
+          "Value",
+          "Map Range.006",
+          "Value"
+        ],
+        [
+          "Map Range.005",
+          "Result",
+          "V246 protector pupil and sclera",
+          "Value"
+        ],
+        [
+          "Map Range.006",
+          "Result",
+          "V246 protector pupil and sclera",
+          "Value"
+        ],
+        [
+          "V246 protector pupil and sclera",
+          "Value",
+          "Math.012",
+          "Value"
+        ],
+        [
+          "V246 procedural radial iris striation",
+          "Fac",
+          "Map Range.007",
+          "Value"
+        ],
+        [
+          "Math.012",
+          "Value",
+          "V246 original licensed iris pigmentation retained",
+          "Fac"
+        ],
+        [
+          "V238 preserve native iris and pupil physically",
+          "Color",
+          "V246 original licensed iris pigmentation retained",
+          "Color1"
+        ],
+        [
+          "Map Range.007",
+          "Result",
+          "V246 original licensed iris pigmentation retained",
+          "Color2"
+        ],
+        [
+          "V246 protector pupil and sclera",
+          "Value",
+          "Math.013",
+          "Value"
+        ],
+        [
+          "Math.013",
+          "Value",
+          "V246 subtle physical iris radial relief",
+          "Strength"
+        ],
+        [
+          "V246 procedural radial iris striation",
+          "Fac",
+          "V246 subtle physical iris radial relief",
+          "Height"
+        ],
+        [
+          "V246 subtle physical iris radial relief",
+          "Normal",
+          "Principled BSDF",
+          "Normal"
+        ],
+        [
+          "V246 original licensed iris pigmentation retained",
+          "Color",
+          "V268 subdued iris saturation",
+          "Color"
+        ],
+        [
+          "V268 subdued iris saturation",
+          "Color",
+          "V268 cool neutral iris tone",
+          "Color1"
+        ],
+        [
+          "V246 protector pupil and sclera",
+          "Value",
+          "V268 preserve pupil and sclera outside native annulus",
+          "Fac"
+        ],
+        [
+          "V246 original licensed iris pigmentation retained",
+          "Color",
+          "V268 preserve pupil and sclera outside native annulus",
+          "Color1"
+        ],
+        [
+          "V268 cool neutral iris tone",
+          "Color",
+          "V268 preserve pupil and sclera outside native annulus",
+          "Color2"
+        ],
+        [
+          "V268 preserve pupil and sclera outside native annulus",
+          "Color",
+          "Principled BSDF",
+          "Base Color"
+        ]
+      ]
+    }
+  }
+}

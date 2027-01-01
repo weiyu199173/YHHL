@@ -1,0 +1,33 @@
+{
+  "neutral_pose_actual_evaluated_surface_samples": [
+    {
+      "object": "V275 L actual aperture-rooted lower fibers",
+      "evaluated_vertices": 1936,
+      "evaluated_polygons": 1672,
+      "actual_root_zone_vertices": 352,
+      "nonroot_body_min_signed_mm": 0.004910435822957915,
+      "all_cornea_min_signed_mm": 0.01816702553014693,
+      "all_globe_min_signed_mm": 0.39964027382666245,
+      "root_body_min_signed_mm": -0.01202819943912914,
+      "nonroot_body_below_minus_0p01_mm_count": 0,
+      "cornea_below_minus_0p01mm_count": 0,
+      "globe_below_minus_0p01mm_count": 0
+    },
+    {
+      "object": "V275 R actual aperture-rooted lower fibers",
+      "evaluated_vertices": 2024,
+      "evaluated_polygons": 1748,
+      "actual_root_zone_vertices": 368,
+      "nonroot_body_min_signed_mm": 0.006088262097136976,
+      "all_cornea_min_signed_mm": 0.0738326764917474,
+      "all_globe_min_signed_mm": 0.31837368123888155,
+      "root_body_min_signed_mm": -0.01212032758601822,
+      "nonroot_body_below_minus_0p01_mm_count": 0,
+      "cornea_below_minus_0p01mm_count": 0,
+      "globe_below_minus_0p01mm_count": 0
+    }
+  ],
+  "root_zone_definition_mm": 0.09,
+  "penetration_tolerance_mm": 0.01,
+  "not_dynamic_collision_guarantee": true
+}

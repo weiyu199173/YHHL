@@ -1,0 +1,471 @@
+{
+  "body_native_surface_and_all_hashes_equal": true,
+  "body_shape_keys": 49,
+  "body_color_attributes": 10,
+  "original_lash_card_native_geometry_and_keys_equal": true,
+  "original_card_shape_keys": 21,
+  "mask_only_88_real_lower_card_faces": true,
+  "evaluated_enabled": [
+    130,
+    96
+  ],
+  "evaluated_disabled": [
+    250,
+    184
+  ],
+  "original_materials_equal": true,
+  "body_hashes": {
+    "verts": "87a6e11a0dd052640a52326cb6e86b3b99ffeed9529c9a4b9ff4edaac84b388e",
+    "edges": "4868a68df9fd81f55219cbbfbcf224be6a1ab96bf699d5677a3bc4aedeaba24b",
+    "loops": "2ed8e59ff91b3382f114a8a2a380b66a9ced585d606f7b13e3f1e69b792bdc1b",
+    "material_ids": "0576b7a56a83e4b8fc50bead618cde294882e1fe6f36f7760afff1d514fe7217",
+    "uv": {
+      "NativeUV": "16cc1fc069f18710c12e3d0e8b75b98acf800332bbc4ca67675ba47dc0d5e835"
+    },
+    "attrs": {
+      "CostumeColor": "0ec2e608837557a68a77c6c1dbc0f9e64fd7b1702caab44abfd573b94257d58b",
+      "MakeupMasksV3": "c11c4e45b8442856fc967f42b8462ae1b98adb479938b32db54ac135eb6d9c61",
+      "MakeupMasksV11": "57569ab2a11e19521daee77168570712a819fed12939501399c6ebbd21c942f9",
+      "V116SkinZones": "857160803a6a800c20fb4ac66874a34c7521994cf2056bc8201e74d3da9dd0bc",
+      "V200ActualFaceToneZones": "ceb61cc38e9ce7ec0ec18eea2fc3b3f346c8e9687e540f1130e15fb071bf6d30",
+      "V240 original anatomical T-zone response": "fe5115aa1cb35e21113c340315426fc88e14eb1d2574a24c71ecc63ebddf0334",
+      "V251 native face optical zones": "55455206d468573bbfb46056e1389022b1a0f0a38f3e1bea42ba892b8e64c6bd",
+      "V252 face complexion distribution": "b1e629f245b4a201f93cbd4fb611c58cf95abbd9be9eb846f5162f5ff4c9740c",
+      "V266 native local complexion": "f2a75686be11e158a4aaa9d48bc6c55dc66dfa12355b45432758b21b1ef788cc",
+      "V274 native upper lower vermilion optical weights": "0bcf8130392bcda34e23d6716a04365206f1194f2bff5cac12e8975c48eec5ba"
+    },
+    "keys": {
+      "Basis \u2022 existing V204 organic master": [
+        "87a6e11a0dd052640a52326cb6e86b3b99ffeed9529c9a4b9ff4edaac84b388e",
+        0.0,
+        "Basis \u2022 existing V204 organic master"
+      ],
+      "Native face \u2022 soft-jaw-shape": [
+        "907f3591531eed52bdcc1a0aaa594946780d90e9855f1b8b8de90817448e596b",
+        0.6299999952316284,
+        "Basis \u2022 existing V204 organic master"
+      ],
+      "Native face \u2022 chin-height-decr": [
+        "d1039cfcb4c62e4497c792a67aa405dca24155489e4fa7bffc2c9dc6cd142e43",
+        0.30000001192092896,
+        "Basis \u2022 existing V204 organic master"
+      ],
+      "Native face \u2022 head-oval": [
+        "30b6f8afc1cfe0e0439e51f6127eddef369f12ddd3be228e4a5a99e85aabdda7",
+        0.1899999976158142,
+        "Basis \u2022 existing V204 organic master"
+      ],
+      "Native face \u2022 l-cheek-volume-incr": [
+        "d10b77213c5b6eed16dcf1fe1b19401beb2deddf22a8f0548422acfe156e2bc7",
+        0.10000000149011612,
+        "Basis \u2022 existing V204 organic master"
+      ],
+      "Native face \u2022 r-cheek-volume-incr": [
+        "2bf97c5a8e19a5991e5efbf0cfa523065a74b5ab0e4a79e582244805e39486fa",
+        0.10000000149011612,
+        "Basis \u2022 existing V204 organic master"
+      ],
+      "Native face \u2022 l-cheek-trans-up": [
+        "a32483b1cc1b47d0c12c32097035ce0ea4db4e84799cb9318298b1cf88062033",
+        0.27000001072883606,
+        "Basis \u2022 existing V204 organic master"
+      ],
+      "Native face \u2022 r-cheek-trans-up": [
+        "76b7d2e3f7a9edbd358f19e775562855c6d00fc35b9f331eddfdd188ffa8e6f2",
+        0.27000001072883606,
+        "Basis \u2022 existing V204 organic master"
+      ],
+      "Native face \u2022 mouth-scale-horiz-decr": [
+        "8e7125566c80108f2c873b7a4e195390bc403c46d6b2e36f5d2e4b4922f0b2a5",
+        0.5400000214576721,
+        "Basis \u2022 existing V204 organic master"
+      ],
+      "Native face \u2022 mouth-lowerlip-volume-decr": [
+        "b258161abcc4dffff7c9529a6b2761ce8e4ab3c12a5bf6999ec4c511e49436cd",
+        0.5799999833106995,
+        "Basis \u2022 existing V204 organic master"
+      ],
+      "Native face \u2022 mouth-upperlip-volume-decr": [
+        "bad5f1bb6c1bc94c51ed4487b9d0f6fc2d0e103cdef8d02c218e306ed1ffee0a",
+        0.5199999809265137,
+        "Basis \u2022 existing V204 organic master"
+      ],
+      "Native face \u2022 mouth-cupidsbow-incr": [
+        "805e31c06a9b3e5504f635df7e15f847fd875fd5efe2bae311b1cbbd03782a2b",
+        0.2199999988079071,
+        "Basis \u2022 existing V204 organic master"
+      ],
+      "Native face \u2022 mouth-angles-up": [
+        "2782816b2d3740bc100ad359a6e725317a012c6718b82d60c9308c658b680071",
+        0.11999999731779099,
+        "Basis \u2022 existing V204 organic master"
+      ],
+      "Native face \u2022 nose-point-width-decr": [
+        "960ccad38652290e30839003f26f088d77a0a164eefd1a6b4b6869fcc068cd66",
+        0.41999998688697815,
+        "Basis \u2022 existing V204 organic master"
+      ],
+      "Native face \u2022 nose-width2-decr": [
+        "87804af40940609dd39519ef3a256ad06a0f8393afe1e03e9dbb591c57cf529a",
+        0.2800000011920929,
+        "Basis \u2022 existing V204 organic master"
+      ],
+      "Native face \u2022 nose-scale-horiz-decr": [
+        "ce9ae4a031087841f32ff3a5458e7269cc36aa79030280cbd722fe26843165a4",
+        0.2800000011920929,
+        "Basis \u2022 existing V204 organic master"
+      ],
+      "Native face \u2022 nose-scale-vert-decr": [
+        "e9203518889255a71c8a228a07d5584e6ad5869a3747425ce5aa13e85b174011",
+        0.20000000298023224,
+        "Basis \u2022 existing V204 organic master"
+      ],
+      "Native face \u2022 nose-point-up": [
+        "4ed68dd0acad37650636932bbbc299cc1104e5dd9941491d3670bfc07249e225",
+        0.10000000149011612,
+        "Basis \u2022 existing V204 organic master"
+      ],
+      "Native face \u2022 nose-greek-decr": [
+        "31b4728e35e0878522f91510a451873e2b6ad52f9a5512e3f34eafb1fb41d0a2",
+        0.054999999701976776,
+        "Basis \u2022 existing V204 organic master"
+      ],
+      "Native face \u2022 l-eye-height2-decr": [
+        "40ad7018328f65c504fee5f28e155920d4d048b12c39549d66eeb6b491218699",
+        0.8299999833106995,
+        "Basis \u2022 existing V204 organic master"
+      ],
+      "Native face \u2022 r-eye-height2-decr": [
+        "dd88190a436d79e88a53318f4503763814501c50471c0a9f57790eaee0e12696",
+        0.8299999833106995,
+        "Basis \u2022 existing V204 organic master"
+      ],
+      "Native face \u2022 l-eye-corner2-up": [
+        "fe9210af5dd4f4b50b2282541386527b3c17e336d35d5fd98581b4c8ecdc9da9",
+        0.20000000298023224,
+        "Basis \u2022 existing V204 organic master"
+      ],
+      "Native face \u2022 r-eye-corner2-up": [
+        "5f8d00fbf1809cc7644eb00fcd47437864a6d3df1e2e5f8d2e072979ee510198",
+        0.20000000298023224,
+        "Basis \u2022 existing V204 organic master"
+      ],
+      "Native face \u2022 l-eye-eyefold-convex": [
+        "d9ee97be26b77ca4ea3844bdc4b5c07f79dd57f0cddc4c309dde724dbc65d827",
+        0.18000000715255737,
+        "Basis \u2022 existing V204 organic master"
+      ],
+      "Native face \u2022 r-eye-eyefold-convex": [
+        "b87178c907e3edc1339dc3e290c1961a1e544e31835d2608b74f2d35bb1b6b39",
+        0.18000000715255737,
+        "Basis \u2022 existing V204 organic master"
+      ],
+      "Native face \u2022 l-eye-bag-decr": [
+        "be8c1c34ae2b8f5cff15619809b77812499a53ba37b2df8d0dce8c2e2d8aa14f",
+        0.3799999952316284,
+        "Basis \u2022 existing V204 organic master"
+      ],
+      "Native face \u2022 r-eye-bag-decr": [
+        "a37fbf76c07d49689bee66e0007c32177ee903a0373b437fbca992e4ae269fc1",
+        0.3799999952316284,
+        "Basis \u2022 existing V204 organic master"
+      ],
+      "Native face \u2022 eyebrows-trans-up": [
+        "d6f6c6d347d1a2c55befac3dbcd34ca8441469df74e802ea9cf752b6465e4b24",
+        0.04500000178813934,
+        "Basis \u2022 existing V204 organic master"
+      ],
+      "Native face \u2022 aligned local phenotype residual": [
+        "d697649d04fb73fac2e92e2c3f1f3ac6c8a9beb678a5d70bb6e55f9cc2b7ae17",
+        0.7200000286102295,
+        "Basis \u2022 existing V204 organic master"
+      ],
+      "Native face \u2022 chin-width-decr": [
+        "b38cff983514ef406755893cd1e496e25383270480d28c618a7d63c2b59e4d53",
+        0.3100000023841858,
+        "Basis \u2022 existing V204 organic master"
+      ],
+      "Native face \u2022 chin-triangle": [
+        "6a5a82cbc4bd3f9028bd9d827f048436b6cf96c010119907e20016933768476a",
+        0.17000000178813934,
+        "Basis \u2022 existing V204 organic master"
+      ],
+      "Native face \u2022 l-eye-eyefold-up": [
+        "12876e8707275b4885cf3526c724a06760086e977998fad3023b1a7486863cd7",
+        0.1599999964237213,
+        "Basis \u2022 existing V204 organic master"
+      ],
+      "Native face \u2022 r-eye-eyefold-up": [
+        "059d3fde8156e62b9285a91deab065b6e9de9a3d88f7996895bfb4665a298a33",
+        0.1599999964237213,
+        "Basis \u2022 existing V204 organic master"
+      ],
+      "Native face \u2022 l-eye-epicanthus-in": [
+        "1585cb5a9455efacab0b7d14ca87009414068ebc95065a7ad80355c485120cef",
+        0.25,
+        "Basis \u2022 existing V204 organic master"
+      ],
+      "Native face \u2022 r-eye-epicanthus-in": [
+        "878c6f5e9bad2be47279f7a9887c6859828e7ce757eedb88cc24c8825f69d995",
+        0.25,
+        "Basis \u2022 existing V204 organic master"
+      ],
+      "V223 \u2022 localized lip seam concavity": [
+        "2b208228a4bc7a88e2b1803d2077bed8795e8838dd69a38ad0c319b6e2cb5af1",
+        1.0,
+        "Basis \u2022 existing V204 organic master"
+      ],
+      "V224 \u2022 localized lip edge closure": [
+        "85cfafab6d60f597bf9adf71f00efafdd484bfdb5af39975cf2257cc6e04a038",
+        1.0,
+        "Basis \u2022 existing V204 organic master"
+      ],
+      "Native face \u2022 l-eye-height1-decr": [
+        "e3e424c091763c1113fcaf40e015d369784c4cd2f72f83ed2b54854ced9a1d6c",
+        0.7200000286102295,
+        "Basis \u2022 existing V204 organic master"
+      ],
+      "Native face \u2022 r-eye-height1-decr": [
+        "a363b7efc017ec9dc046552d2cf3c8d4212cebaff6ef995421191fa4bab2141f",
+        0.7200000286102295,
+        "Basis \u2022 existing V204 organic master"
+      ],
+      "V227 \u2022 organic nasal bridge and tip profile": [
+        "6a2749fb6bb05e6f5978121c4ed5e83fc245d83f19294f0313756b1dcb52799c",
+        1.0,
+        "Basis \u2022 existing V204 organic master"
+      ],
+      "V229 \u2022 localized tapered mandibular transition": [
+        "b0867dd8ddad13889b9867ec2ffcdba7a44694dd1cec8bc5c76d411c6ea7b12f",
+        1.0,
+        "Basis \u2022 existing V204 organic master"
+      ],
+      "V239 \u2022 localized vertical vermilion refinement": [
+        "c742f803d05c10c72edad10ea1dd734fc741554fac4b622a79cf0f2df59981b2",
+        1.0,
+        "Basis \u2022 existing V204 organic master"
+      ],
+      "V241 \u2022 anatomic malar and submalar transition": [
+        "a846aa3ce81d70eaf7112f2d68f0704440c419b2134bfaeda72ccf77baea40d6",
+        1.0,
+        "Basis \u2022 existing V204 organic master"
+      ],
+      "V242 \u2022 alar taper and nasal bridge transition": [
+        "7d8fc16573e172b9d1f13a59c758ba4d12b1a83fa941095715b3ff40c88c32d0",
+        1.0,
+        "Basis \u2022 existing V204 organic master"
+      ],
+      "V243 \u2022 rounded mental contour and chin taper": [
+        "6773d925a1b49dedcc2e6c43d476c42319f5d4800d03bae47ec295c091bca421",
+        1.0,
+        "Basis \u2022 existing V204 organic master"
+      ],
+      "V256 \u2022 independent oral anatomy and philtrum relief": [
+        "a3ef187cb5da6e7f7b8680525db60719d7218fca18e75485f0212345ba3f9bf1",
+        1.0,
+        "Basis \u2022 existing V204 organic master"
+      ],
+      "V257 \u2022 reversible malar and mandibular contour": [
+        "a21a881496d82643cef729cbcbb48367ab0c3ee659c2f565c49cd48081671f26",
+        1.0,
+        "Basis \u2022 existing V204 organic master"
+      ],
+      "V265 \u2022 reversible natural midface fullness": [
+        "7c13c741be3837c49e0ac8900a65bac474386a3d2132275a3206cc81404c450f",
+        1.0,
+        "Basis \u2022 existing V204 organic master"
+      ],
+      "V272 \u2022 reversible soft submental and mandibular contour": [
+        "eb8868d81c0fb8a46712ccc1e4c71a38fe5646142682853ad8981e6e98f70ea2",
+        1.0,
+        "Basis \u2022 existing V204 organic master"
+      ],
+      "V273 \u2022 reversible natural nasal tip alar and bridge": [
+        "d19a94bd28322a09d4fdac764f10e94e6d7ac5f21e4b48d2fee218de9defadc0",
+        1.0,
+        "Basis \u2022 existing V204 organic master"
+      ]
+    },
+    "mat_names": [
+      "V253 deep cherry technical polymer and matte textile",
+      "V274 skin \u2022 restrained native vermilion optical detail"
+    ],
+    "world": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  "card_hashes": {
+    "verts": "cfc96490412b5ce4c0456aeffc276a4116331c0754d5d8237af51f2876962dd4",
+    "edges": "2e8e875b1165c7421b2a8363d9e8f13c9e9a86eb3c1770f3952c0551c138aedf",
+    "loops": "4d6c707ece1ceba804e899131770eab599a1fd51149425755b216f0ff413e86e",
+    "material_ids": "c6c9b8650bdf333e657353246bc6f5b02f61950d8990935e2f0e38a63197c80c",
+    "uv": {
+      "NativeUV": "8d7469ba245281b3fad56e5c7403401fa5d10180dd8299b43566c67dcf2438d7"
+    },
+    "attrs": {},
+    "keys": {
+      "Basis \u2022 original independent face detail": [
+        "cfc96490412b5ce4c0456aeffc276a4116331c0754d5d8237af51f2876962dd4",
+        0.0,
+        "Basis \u2022 original independent face detail"
+      ],
+      "Native face \u2022 soft-jaw-shape": [
+        "14e438d65571251ac0b5a0de7975a84c17d685479167c9b0664d359920581f2c",
+        0.6299999952316284,
+        "Basis \u2022 original independent face detail"
+      ],
+      "Native face \u2022 head-oval": [
+        "80569ba274ec8bf15e0ad3e192a794741ec0210c21b147e2ca3e8cbd5903dec9",
+        0.1899999976158142,
+        "Basis \u2022 original independent face detail"
+      ],
+      "Native face \u2022 l-cheek-volume-incr": [
+        "8bc2e5f0a1fa56d8b7cbb4e945b8d294c51b9f51a04c5cb6adf3b94e937e917a",
+        0.10000000149011612,
+        "Basis \u2022 original independent face detail"
+      ],
+      "Native face \u2022 r-cheek-volume-incr": [
+        "fbcc95cd90ab6eb8f0491308b869579bf7f437ec2c7cea51e0981b097cfaef22",
+        0.10000000149011612,
+        "Basis \u2022 original independent face detail"
+      ],
+      "Native face \u2022 l-cheek-trans-up": [
+        "c104051185389f28013dea2358fee26fd8d448578231cec588db6b538b81b1d6",
+        0.27000001072883606,
+        "Basis \u2022 original independent face detail"
+      ],
+      "Native face \u2022 r-cheek-trans-up": [
+        "b9fbedc15caf0953af1514301f11a7bb3a686c4e16ffb727d7a7b0e3be569917",
+        0.27000001072883606,
+        "Basis \u2022 original independent face detail"
+      ],
+      "Native face \u2022 l-eye-height2-decr": [
+        "36abceab6a8ede8b9cbddafcb0063c0892418f152920f351d9762cc93449322e",
+        0.8299999833106995,
+        "Basis \u2022 original independent face detail"
+      ],
+      "Native face \u2022 r-eye-height2-decr": [
+        "72906a97acadae8d1a53e94d14ee73c8bb5dd845fb06a1a50760a31192d69987",
+        0.8299999833106995,
+        "Basis \u2022 original independent face detail"
+      ],
+      "Native face \u2022 l-eye-corner2-up": [
+        "8c30a8add9bd8929821e430c48cd1626c7c6ca357ecfe0eea3bafa61df21b1fe",
+        0.20000000298023224,
+        "Basis \u2022 original independent face detail"
+      ],
+      "Native face \u2022 r-eye-corner2-up": [
+        "8ab0545c39d1498b7e1232b70c652f8b72693303dc78bd12e27396da72088b6d",
+        0.20000000298023224,
+        "Basis \u2022 original independent face detail"
+      ],
+      "Native face \u2022 l-eye-eyefold-convex": [
+        "beb4b4c63878d5be226e071b5b4a67ff1572a1455b84cfe34a06d003c77b46ae",
+        0.18000000715255737,
+        "Basis \u2022 original independent face detail"
+      ],
+      "Native face \u2022 r-eye-eyefold-convex": [
+        "15cbcf40ecdee0f204c3b1520f1ef70f9a5d5ee9ba7128ca84e927909065e0e5",
+        0.18000000715255737,
+        "Basis \u2022 original independent face detail"
+      ],
+      "Native face \u2022 l-eye-bag-decr": [
+        "cc36a15f34cca04f21afa830d69deb43a1acc53035633dc1eb344b8597290fac",
+        0.3799999952316284,
+        "Basis \u2022 original independent face detail"
+      ],
+      "Native face \u2022 r-eye-bag-decr": [
+        "3e956b1f7d58d805be4f707f2c7003b7972f917ed742f8305388a63d6c332a25",
+        0.3799999952316284,
+        "Basis \u2022 original independent face detail"
+      ],
+      "Native face \u2022 eyebrows-trans-up": [
+        "969b5dc4252dedceafbb080c0dcb002beb0c760f5d2d81e2d4fb5613e8348887",
+        0.04500000178813934,
+        "Basis \u2022 original independent face detail"
+      ],
+      "Native face \u2022 l-eye-eyefold-up": [
+        "52fa155db891d96455e787e166fcf63b7b3a5042c31902586739614e159bfa4c",
+        0.1599999964237213,
+        "Basis \u2022 original independent face detail"
+      ],
+      "Native face \u2022 r-eye-eyefold-up": [
+        "59ed70107d7833491a67dd1d79375cfac2c6704c144dd673862dc1ba19ec27d6",
+        0.1599999964237213,
+        "Basis \u2022 original independent face detail"
+      ],
+      "Native face \u2022 l-eye-epicanthus-in": [
+        "ffbe1873b10032a754a53e13bbc860c6514c0c2a35e82d77bc2e198ad296933a",
+        0.25,
+        "Basis \u2022 original independent face detail"
+      ],
+      "Native face \u2022 r-eye-epicanthus-in": [
+        "c240fbe95e845735fa0f4aae2d1c4062029122bdfdd16550b0e1c3375f79e77d",
+        0.25,
+        "Basis \u2022 original independent face detail"
+      ],
+      "Native face \u2022 l-eye-height1-decr": [
+        "002865352fab48f3671eaa38db392d7e54a645b1a353937d5a3befa271c4d70f",
+        0.7200000286102295,
+        "Basis \u2022 original independent face detail"
+      ],
+      "Native face \u2022 r-eye-height1-decr": [
+        "a3eb2f85e46d3d788e97de8dea1ea841aa4e5bb1601d356a7e0d0961983e9a99",
+        0.7200000286102295,
+        "Basis \u2022 original independent face detail"
+      ]
+    },
+    "mat_names": [
+      "Independent lashes"
+    ],
+    "world": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  }
+}

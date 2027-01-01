@@ -1,0 +1,1181 @@
+{
+  "variant": "C",
+  "baseline": "V274",
+  "native_card_mesh": {
+    "verts": "cfc96490412b5ce4c0456aeffc276a4116331c0754d5d8237af51f2876962dd4",
+    "edges": "2e8e875b1165c7421b2a8363d9e8f13c9e9a86eb3c1770f3952c0551c138aedf",
+    "loops": "4d6c707ece1ceba804e899131770eab599a1fd51149425755b216f0ff413e86e",
+    "uvs": {
+      "NativeUV": "8d7469ba245281b3fad56e5c7403401fa5d10180dd8299b43566c67dcf2438d7"
+    },
+    "keys": {
+      "Basis \u2022 original independent face detail": [
+        "cfc96490412b5ce4c0456aeffc276a4116331c0754d5d8237af51f2876962dd4",
+        0.0,
+        "Basis \u2022 original independent face detail"
+      ],
+      "Native face \u2022 soft-jaw-shape": [
+        "14e438d65571251ac0b5a0de7975a84c17d685479167c9b0664d359920581f2c",
+        0.6299999952316284,
+        "Basis \u2022 original independent face detail"
+      ],
+      "Native face \u2022 head-oval": [
+        "80569ba274ec8bf15e0ad3e192a794741ec0210c21b147e2ca3e8cbd5903dec9",
+        0.1899999976158142,
+        "Basis \u2022 original independent face detail"
+      ],
+      "Native face \u2022 l-cheek-volume-incr": [
+        "8bc2e5f0a1fa56d8b7cbb4e945b8d294c51b9f51a04c5cb6adf3b94e937e917a",
+        0.10000000149011612,
+        "Basis \u2022 original independent face detail"
+      ],
+      "Native face \u2022 r-cheek-volume-incr": [
+        "fbcc95cd90ab6eb8f0491308b869579bf7f437ec2c7cea51e0981b097cfaef22",
+        0.10000000149011612,
+        "Basis \u2022 original independent face detail"
+      ],
+      "Native face \u2022 l-cheek-trans-up": [
+        "c104051185389f28013dea2358fee26fd8d448578231cec588db6b538b81b1d6",
+        0.27000001072883606,
+        "Basis \u2022 original independent face detail"
+      ],
+      "Native face \u2022 r-cheek-trans-up": [
+        "b9fbedc15caf0953af1514301f11a7bb3a686c4e16ffb727d7a7b0e3be569917",
+        0.27000001072883606,
+        "Basis \u2022 original independent face detail"
+      ],
+      "Native face \u2022 l-eye-height2-decr": [
+        "36abceab6a8ede8b9cbddafcb0063c0892418f152920f351d9762cc93449322e",
+        0.8299999833106995,
+        "Basis \u2022 original independent face detail"
+      ],
+      "Native face \u2022 r-eye-height2-decr": [
+        "72906a97acadae8d1a53e94d14ee73c8bb5dd845fb06a1a50760a31192d69987",
+        0.8299999833106995,
+        "Basis \u2022 original independent face detail"
+      ],
+      "Native face \u2022 l-eye-corner2-up": [
+        "8c30a8add9bd8929821e430c48cd1626c7c6ca357ecfe0eea3bafa61df21b1fe",
+        0.20000000298023224,
+        "Basis \u2022 original independent face detail"
+      ],
+      "Native face \u2022 r-eye-corner2-up": [
+        "8ab0545c39d1498b7e1232b70c652f8b72693303dc78bd12e27396da72088b6d",
+        0.20000000298023224,
+        "Basis \u2022 original independent face detail"
+      ],
+      "Native face \u2022 l-eye-eyefold-convex": [
+        "beb4b4c63878d5be226e071b5b4a67ff1572a1455b84cfe34a06d003c77b46ae",
+        0.18000000715255737,
+        "Basis \u2022 original independent face detail"
+      ],
+      "Native face \u2022 r-eye-eyefold-convex": [
+        "15cbcf40ecdee0f204c3b1520f1ef70f9a5d5ee9ba7128ca84e927909065e0e5",
+        0.18000000715255737,
+        "Basis \u2022 original independent face detail"
+      ],
+      "Native face \u2022 l-eye-bag-decr": [
+        "cc36a15f34cca04f21afa830d69deb43a1acc53035633dc1eb344b8597290fac",
+        0.3799999952316284,
+        "Basis \u2022 original independent face detail"
+      ],
+      "Native face \u2022 r-eye-bag-decr": [
+        "3e956b1f7d58d805be4f707f2c7003b7972f917ed742f8305388a63d6c332a25",
+        0.3799999952316284,
+        "Basis \u2022 original independent face detail"
+      ],
+      "Native face \u2022 eyebrows-trans-up": [
+        "969b5dc4252dedceafbb080c0dcb002beb0c760f5d2d81e2d4fb5613e8348887",
+        0.04500000178813934,
+        "Basis \u2022 original independent face detail"
+      ],
+      "Native face \u2022 l-eye-eyefold-up": [
+        "52fa155db891d96455e787e166fcf63b7b3a5042c31902586739614e159bfa4c",
+        0.1599999964237213,
+        "Basis \u2022 original independent face detail"
+      ],
+      "Native face \u2022 r-eye-eyefold-up": [
+        "59ed70107d7833491a67dd1d79375cfac2c6704c144dd673862dc1ba19ec27d6",
+        0.1599999964237213,
+        "Basis \u2022 original independent face detail"
+      ],
+      "Native face \u2022 l-eye-epicanthus-in": [
+        "ffbe1873b10032a754a53e13bbc860c6514c0c2a35e82d77bc2e198ad296933a",
+        0.25,
+        "Basis \u2022 original independent face detail"
+      ],
+      "Native face \u2022 r-eye-epicanthus-in": [
+        "c240fbe95e845735fa0f4aae2d1c4062029122bdfdd16550b0e1c3375f79e77d",
+        0.25,
+        "Basis \u2022 original independent face detail"
+      ],
+      "Native face \u2022 l-eye-height1-decr": [
+        "002865352fab48f3671eaa38db392d7e54a645b1a353937d5a3befa271c4d70f",
+        0.7200000286102295,
+        "Basis \u2022 original independent face detail"
+      ],
+      "Native face \u2022 r-eye-height1-decr": [
+        "a3eb2f85e46d3d788e97de8dea1ea841aa4e5bb1601d356a7e0d0961983e9a99",
+        0.7200000286102295,
+        "Basis \u2022 original independent face detail"
+      ]
+    },
+    "mat_names": [
+      "Independent lashes"
+    ]
+  },
+  "masked_lower_face_ids": [
+    2,
+    4,
+    5,
+    8,
+    9,
+    13,
+    14,
+    19,
+    22,
+    24,
+    25,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    94,
+    96,
+    97,
+    100,
+    101,
+    105,
+    106,
+    111,
+    114,
+    116,
+    117,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179,
+    180,
+    181,
+    182,
+    183
+  ],
+  "bool_face_mask_sha256": "5bedf61e85b646ee2aef8a3a371a06584a40de010e033593f858a7add8be2dd7",
+  "native_card_vertices_faces": [
+    250,
+    184
+  ],
+  "evaluated_enabled_vertices_faces": [
+    130,
+    96
+  ],
+  "evaluated_disabled_vertices_faces": [
+    250,
+    184
+  ],
+  "no_native_card_loss": true,
+  "curve_groups": [
+    {
+      "object": "V275 L actual aperture-rooted lower fibers",
+      "root_line": "V249 L actual lower mucosal edge",
+      "actual_root_line_length_mm": 25.513328894917656,
+      "actual_fibers": 28,
+      "skipped": [
+        {
+          "index": 12,
+          "arc_fraction": 0.4041701926466228,
+          "reason": "no collision-free shaft candidate"
+        },
+        {
+          "index": 22,
+          "arc_fraction": 0.6746485643392005,
+          "reason": "no collision-free shaft candidate"
+        },
+        {
+          "index": 24,
+          "arc_fraction": 0.736580750325352,
+          "reason": "no collision-free shaft candidate"
+        },
+        {
+          "index": 25,
+          "arc_fraction": 0.7612726741527467,
+          "reason": "no collision-free shaft candidate"
+        },
+        {
+          "index": 28,
+          "arc_fraction": 0.8419871398574976,
+          "reason": "no collision-free shaft candidate"
+        }
+      ],
+      "control_points": 252,
+      "records": [
+        {
+          "root_world_mm": [
+            -22.429183959960938,
+            -98.9201431274414,
+            161.35760498046875
+          ],
+          "root_offset_mm": 0.059999525084431,
+          "root_body_signed_mm": 0.04172104024746659,
+          "actual_length_mm": 1.943446296924112,
+          "point_count": 9,
+          "root_radius_um": 39.189674355503676,
+          "tip_radius_um": 1.7635353459976653,
+          "min_nonroot_body_envelope_mm": 0.005368174939509723,
+          "min_cornea_envelope_mm": 0.8741179802722115,
+          "min_globe_envelope_mm": 1.0470023783976727
+        },
+        {
+          "root_world_mm": [
+            -23.454626083374023,
+            -99.34639739990234,
+            161.3302764892578
+          ],
+          "root_offset_mm": 0.059999525084431,
+          "root_body_signed_mm": 0.040537718007271906,
+          "actual_length_mm": 1.7696142614036372,
+          "point_count": 9,
+          "root_radius_um": 40.39615285766408,
+          "tip_radius_um": 1.8178268785948835,
+          "min_nonroot_body_envelope_mm": 0.0165218947155579,
+          "min_cornea_envelope_mm": 0.8935691295988196,
+          "min_globe_envelope_mm": 1.123784430288271
+        },
+        {
+          "root_world_mm": [
+            -23.951414108276367,
+            -99.5137939453125,
+            161.3116912841797
+          ],
+          "root_offset_mm": 0.059999525084431,
+          "root_body_signed_mm": 0.041670964890272444,
+          "actual_length_mm": 2.7995786068518775,
+          "point_count": 9,
+          "root_radius_um": 43.01260938512178,
+          "tip_radius_um": 1.93556742233048,
+          "min_nonroot_body_envelope_mm": 0.046766505137991056,
+          "min_cornea_envelope_mm": 0.8754864973889848,
+          "min_globe_envelope_mm": 1.132292891125027
+        },
+        {
+          "root_world_mm": [
+            -24.59442901611328,
+            -99.7245101928711,
+            161.26666259765625
+          ],
+          "root_offset_mm": 0.059999525084431,
+          "root_body_signed_mm": 0.04182146483344695,
+          "actual_length_mm": 1.8528569843537768,
+          "point_count": 9,
+          "root_radius_um": 45.19576740822417,
+          "tip_radius_um": 2.033809533370088,
+          "min_nonroot_body_envelope_mm": 0.031033570636185757,
+          "min_cornea_envelope_mm": 0.854064208586713,
+          "min_globe_envelope_mm": 1.1443531404514924
+        },
+        {
+          "root_world_mm": [
+            -25.10953140258789,
+            -99.86006164550781,
+            161.2199249267578
+          ],
+          "root_offset_mm": 0.059999525084431,
+          "root_body_signed_mm": 0.04463314582281441,
+          "actual_length_mm": 2.163025240284453,
+          "point_count": 9,
+          "root_radius_um": 43.8668942831061,
+          "tip_radius_um": 1.9740102427397745,
+          "min_nonroot_body_envelope_mm": 0.04964261498264572,
+          "min_cornea_envelope_mm": 0.8090128682500147,
+          "min_globe_envelope_mm": 1.129702155286672
+        },
+        {
+          "root_world_mm": [
+            -25.918764114379883,
+            -100.07562255859375,
+            161.12448120117188
+          ],
+          "root_offset_mm": 0.059999525084431,
+          "root_body_signed_mm": 0.048235129746387884,
+          "actual_length_mm": 2.3042881798278287,
+          "point_count": 9,
+          "root_radius_um": 45.643574749782495,
+          "tip_radius_um": 2.0539608637402127,
+          "min_nonroot_body_envelope_mm": 0.05513604075948938,
+          "min_cornea_envelope_mm": 0.5020079177751096,
+          "min_globe_envelope_mm": 1.3436179190951019
+        },
+        {
+          "root_world_mm": [
+            -26.60475730895996,
+            -100.23164367675781,
+            161.0461883544922
+          ],
+          "root_offset_mm": 0.059999525084431,
+          "root_body_signed_mm": 0.04889765659221723,
+          "actual_length_mm": 1.9254892146188543,
+          "point_count": 9,
+          "root_radius_um": 40.81685100047465,
+          "tip_radius_um": 1.836758295021359,
+          "min_nonroot_body_envelope_mm": 0.05361323926793467,
+          "min_cornea_envelope_mm": 0.3971835010049996,
+          "min_globe_envelope_mm": 1.4912275598506108
+        },
+        {
+          "root_world_mm": [
+            -27.40923309326172,
+            -100.39165496826172,
+            160.97219848632812
+          ],
+          "root_offset_mm": 0.059999525084431,
+          "root_body_signed_mm": 0.05317301357621318,
+          "actual_length_mm": 2.022269047783862,
+          "point_count": 9,
+          "root_radius_um": 46.326467026869295,
+          "tip_radius_um": 2.0846910162091183,
+          "min_nonroot_body_envelope_mm": 0.04344796166639317,
+          "min_cornea_envelope_mm": 0.23895845773056476,
+          "min_globe_envelope_mm": 1.622367523696244
+        },
+        {
+          "root_world_mm": [
+            -27.698205947875977,
+            -100.44343566894531,
+            160.95245361328125
+          ],
+          "root_offset_mm": 0.059999525084431,
+          "root_body_signed_mm": 0.053067619738556004,
+          "actual_length_mm": 2.1147645688533228,
+          "point_count": 9,
+          "root_radius_um": 39.51286328519174,
+          "tip_radius_um": 1.7780788478336287,
+          "min_nonroot_body_envelope_mm": 0.0529640167578107,
+          "min_cornea_envelope_mm": 0.18311339533393792,
+          "min_globe_envelope_mm": 1.745380744406437
+        },
+        {
+          "root_world_mm": [
+            -28.587295532226562,
+            -100.59314727783203,
+            160.90142822265625
+          ],
+          "root_offset_mm": 0.059999525084431,
+          "root_body_signed_mm": 0.054462326914972436,
+          "actual_length_mm": 3.0840005963373613,
+          "point_count": 9,
+          "root_radius_um": 44.748493984511285,
+          "tip_radius_um": 2.013682229303008,
+          "min_nonroot_body_envelope_mm": 0.07393787169007876,
+          "min_cornea_envelope_mm": 0.06847510716267194,
+          "min_globe_envelope_mm": 1.9721428311991673
+        },
+        {
+          "root_world_mm": [
+            -29.506101608276367,
+            -100.71979522705078,
+            160.8698272705078
+          ],
+          "root_offset_mm": 0.059999525084431,
+          "root_body_signed_mm": 0.05443660433002151,
+          "actual_length_mm": 2.5709545395263644,
+          "point_count": 9,
+          "root_radius_um": 45.78019685615579,
+          "tip_radius_um": 2.0601088585270104,
+          "min_nonroot_body_envelope_mm": 0.041450573358538786,
+          "min_cornea_envelope_mm": 0.0013623259040127119,
+          "min_globe_envelope_mm": 2.1610500245405158
+        },
+        {
+          "root_world_mm": [
+            -29.795698165893555,
+            -100.7491455078125,
+            160.86642456054688
+          ],
+          "root_offset_mm": 0.059999525084431,
+          "root_body_signed_mm": 0.054230024261414655,
+          "actual_length_mm": 2.1557746725724596,
+          "point_count": 9,
+          "root_radius_um": 45.426447373366045,
+          "tip_radius_um": 2.044190131801472,
+          "min_nonroot_body_envelope_mm": 0.03083213391804632,
+          "min_cornea_envelope_mm": -0.00016592648132291034,
+          "min_globe_envelope_mm": 2.1922139261346767
+        },
+        {
+          "root_world_mm": [
+            -31.330175399780273,
+            -100.85765838623047,
+            160.8689422607422
+          ],
+          "root_offset_mm": 0.059999525084431,
+          "root_body_signed_mm": 0.052891815037980905,
+          "actual_length_mm": 3.099557312483362,
+          "point_count": 9,
+          "root_radius_um": 47.48092205248777,
+          "tip_radius_um": 2.1366414923619494,
+          "min_nonroot_body_envelope_mm": 0.02673575910283078,
+          "min_cornea_envelope_mm": 0.028645475932888805,
+          "min_globe_envelope_mm": 2.2022335252638765
+        },
+        {
+          "root_world_mm": [
+            -31.85850715637207,
+            -100.85591125488281,
+            160.88580322265625
+          ],
+          "root_offset_mm": 0.059999525084431,
+          "root_body_signed_mm": 0.04968710525687925,
+          "actual_length_mm": 2.1155501328724116,
+          "point_count": 9,
+          "root_radius_um": 45.68008652836363,
+          "tip_radius_um": 2.055603893776363,
+          "min_nonroot_body_envelope_mm": 0.022441762737169354,
+          "min_cornea_envelope_mm": 0.05766543286358717,
+          "min_globe_envelope_mm": 2.1446708830847006
+        },
+        {
+          "root_world_mm": [
+            -32.90971374511719,
+            -100.84864044189453,
+            160.92013549804688
+          ],
+          "root_offset_mm": 0.059999525084431,
+          "root_body_signed_mm": 0.04972022450644431,
+          "actual_length_mm": 2.806089603320427,
+          "point_count": 9,
+          "root_radius_um": 43.751685892684,
+          "tip_radius_um": 1.96882586517078,
+          "min_nonroot_body_envelope_mm": 0.02206075187546669,
+          "min_cornea_envelope_mm": 0.19552798778585453,
+          "min_globe_envelope_mm": 1.9486102979737467
+        },
+        {
+          "root_world_mm": [
+            -33.6242561340332,
+            -100.79236602783203,
+            160.95950317382812
+          ],
+          "root_offset_mm": 0.059999525084431,
+          "root_body_signed_mm": 0.043853973351604125,
+          "actual_length_mm": 3.5014891512684945,
+          "point_count": 9,
+          "root_radius_um": 49.82469937209683,
+          "tip_radius_um": 2.2421114717443573,
+          "min_nonroot_body_envelope_mm": 0.012112531094907522,
+          "min_cornea_envelope_mm": 0.28059269578983365,
+          "min_globe_envelope_mm": 1.7461152708073642
+        },
+        {
+          "root_world_mm": [
+            -33.92868423461914,
+            -100.7635269165039,
+            160.9766845703125
+          ],
+          "root_offset_mm": 0.059999525084431,
+          "root_body_signed_mm": 0.04385759268421552,
+          "actual_length_mm": 2.9515683903767793,
+          "point_count": 9,
+          "root_radius_um": 48.173055463123085,
+          "tip_radius_um": 2.1677874958405385,
+          "min_nonroot_body_envelope_mm": 0.005690362109725256,
+          "min_cornea_envelope_mm": 0.3585938915173738,
+          "min_globe_envelope_mm": 1.6471836728422184
+        },
+        {
+          "root_world_mm": [
+            -34.97874450683594,
+            -100.60135650634766,
+            161.0362091064453
+          ],
+          "root_offset_mm": 0.059999525084431,
+          "root_body_signed_mm": 0.015147905099266445,
+          "actual_length_mm": 3.415808228452185,
+          "point_count": 9,
+          "root_radius_um": 39.80569641717481,
+          "tip_radius_um": 1.791256338772866,
+          "min_nonroot_body_envelope_mm": 0.003365982245037184,
+          "min_cornea_envelope_mm": 0.5509270321796019,
+          "min_globe_envelope_mm": 1.4791873149420962
+        },
+        {
+          "root_world_mm": [
+            -35.55935287475586,
+            -100.49417877197266,
+            161.08157348632812
+          ],
+          "root_offset_mm": 0.059999525084431,
+          "root_body_signed_mm": 0.01243712297788191,
+          "actual_length_mm": 3.4314777225941975,
+          "point_count": 9,
+          "root_radius_um": 41.37752311282277,
+          "tip_radius_um": 1.8619885400770246,
+          "min_nonroot_body_envelope_mm": 0.005929723949176828,
+          "min_cornea_envelope_mm": 0.6780094592694523,
+          "min_globe_envelope_mm": 1.3330039002336262
+        },
+        {
+          "root_world_mm": [
+            -35.96174240112305,
+            -100.42406463623047,
+            161.1129913330078
+          ],
+          "root_offset_mm": 0.059999525084431,
+          "root_body_signed_mm": 0.013172036605557658,
+          "actual_length_mm": 3.4326836755441152,
+          "point_count": 9,
+          "root_radius_um": 43.68627737573055,
+          "tip_radius_um": 1.9658824819078744,
+          "min_nonroot_body_envelope_mm": 0.011067859421418288,
+          "min_cornea_envelope_mm": 0.8332910056661936,
+          "min_globe_envelope_mm": 1.2194771443784127
+        },
+        {
+          "root_world_mm": [
+            -36.86307907104492,
+            -100.22924041748047,
+            161.19375610351562
+          ],
+          "root_offset_mm": 0.059999525084431,
+          "root_body_signed_mm": 0.013862081829074668,
+          "actual_length_mm": 2.9891658734561832,
+          "point_count": 9,
+          "root_radius_um": 39.00356568874509,
+          "tip_radius_um": 1.7551604559935294,
+          "min_nonroot_body_envelope_mm": 0.011702670607719262,
+          "min_cornea_envelope_mm": 0.8999849651449947,
+          "min_globe_envelope_mm": 1.2015396587235043
+        },
+        {
+          "root_world_mm": [
+            -38.38738250732422,
+            -99.8588638305664,
+            161.4720458984375
+          ],
+          "root_offset_mm": 0.059999525084431,
+          "root_body_signed_mm": 0.028100382451157202,
+          "actual_length_mm": 3.176424569200724,
+          "point_count": 9,
+          "root_radius_um": 39.56519458724423,
+          "tip_radius_um": 1.7804337564259902,
+          "min_nonroot_body_envelope_mm": 0.009647349076056903,
+          "min_cornea_envelope_mm": 0.8948351137370127,
+          "min_globe_envelope_mm": 1.1219727862190711
+        },
+        {
+          "root_world_mm": [
+            -40.019832611083984,
+            -99.24092864990234,
+            162.13870239257812
+          ],
+          "root_offset_mm": 0.059999525084431,
+          "root_body_signed_mm": 0.023847259626563755,
+          "actual_length_mm": 3.631625517590333,
+          "point_count": 9,
+          "root_radius_um": 46.21779534160094,
+          "tip_radius_um": 2.0798007903720426,
+          "min_nonroot_body_envelope_mm": 0.010754768097060856,
+          "min_cornea_envelope_mm": 0.6886535537539551,
+          "min_globe_envelope_mm": 0.838500816131944
+        },
+        {
+          "root_world_mm": [
+            -40.711917877197266,
+            -98.85884857177734,
+            162.52450561523438
+          ],
+          "root_offset_mm": 0.059999525084431,
+          "root_body_signed_mm": 0.023603558588547457,
+          "actual_length_mm": 2.8346043874503444,
+          "point_count": 9,
+          "root_radius_um": 39.69038182649729,
+          "tip_radius_um": 1.7860671821923777,
+          "min_nonroot_body_envelope_mm": 0.004206555337889931,
+          "min_cornea_envelope_mm": 0.5756626375577043,
+          "min_globe_envelope_mm": 0.782686945668408
+        },
+        {
+          "root_world_mm": [
+            -41.37964630126953,
+            -98.36349487304688,
+            162.95030212402344
+          ],
+          "root_offset_mm": 0.059999525084431,
+          "root_body_signed_mm": 0.025043575874406088,
+          "actual_length_mm": 3.2490034292536083,
+          "point_count": 9,
+          "root_radius_um": 48.07174433208114,
+          "tip_radius_um": 2.163228494943651,
+          "min_nonroot_body_envelope_mm": 0.020304017449268633,
+          "min_cornea_envelope_mm": 0.5121641444378854,
+          "min_globe_envelope_mm": 0.7365949528679282
+        },
+        {
+          "root_world_mm": [
+            -41.84938049316406,
+            -97.94056701660156,
+            163.28005981445312
+          ],
+          "root_offset_mm": 0.059999525084431,
+          "root_body_signed_mm": 0.02649178588853829,
+          "actual_length_mm": 2.675201772677116,
+          "point_count": 9,
+          "root_radius_um": 45.243415833190745,
+          "tip_radius_um": 2.0359537124935834,
+          "min_nonroot_body_envelope_mm": 0.005376362861112174,
+          "min_cornea_envelope_mm": 0.41307824854911995,
+          "min_globe_envelope_mm": 0.6491720202676352
+        },
+        {
+          "root_world_mm": [
+            -42.51704025268555,
+            -97.32819366455078,
+            163.799072265625
+          ],
+          "root_offset_mm": 0.059999525084431,
+          "root_body_signed_mm": 0.029284660286066355,
+          "actual_length_mm": 3.0484941043552416,
+          "point_count": 9,
+          "root_radius_um": 48.80780773082814,
+          "tip_radius_um": 2.196351347887266,
+          "min_nonroot_body_envelope_mm": 0.02145046278317492,
+          "min_cornea_envelope_mm": 0.22359737806591432,
+          "min_globe_envelope_mm": 0.486048910146291
+        },
+        {
+          "root_world_mm": [
+            -42.99662780761719,
+            -96.90545654296875,
+            164.24688720703125
+          ],
+          "root_offset_mm": 0.059999525084431,
+          "root_body_signed_mm": 0.03367586100466724,
+          "actual_length_mm": 2.677480712695318,
+          "point_count": 9,
+          "root_radius_um": 43.817707808677184,
+          "tip_radius_um": 1.971796851390473,
+          "min_nonroot_body_envelope_mm": 0.01472758256730332,
+          "min_cornea_envelope_mm": 0.10024667143340431,
+          "min_globe_envelope_mm": 0.38303219026772073
+        }
+      ],
+      "native_curves_independently_editable": true
+    },
+    {
+      "object": "V275 R actual aperture-rooted lower fibers",
+      "root_line": "V249 R actual lower mucosal edge",
+      "actual_root_line_length_mm": 27.68248979444918,
+      "actual_fibers": 26,
+      "skipped": [
+        {
+          "index": 21,
+          "arc_fraction": 0.6566670076448108,
+          "reason": "no collision-free shaft candidate"
+        },
+        {
+          "index": 22,
+          "arc_fraction": 0.6865685092291559,
+          "reason": "no collision-free shaft candidate"
+        },
+        {
+          "index": 23,
+          "arc_fraction": 0.706312618629659,
+          "reason": "no collision-free shaft candidate"
+        },
+        {
+          "index": 24,
+          "arc_fraction": 0.7414493878885965,
+          "reason": "no collision-free shaft candidate"
+        },
+        {
+          "index": 25,
+          "arc_fraction": 0.7673740295652329,
+          "reason": "no collision-free shaft candidate"
+        },
+        {
+          "index": 27,
+          "arc_fraction": 0.8197360671582253,
+          "reason": "no collision-free shaft candidate"
+        },
+        {
+          "index": 32,
+          "arc_fraction": 0.9485371466063173,
+          "reason": "no collision-free shaft candidate"
+        }
+      ],
+      "control_points": 234,
+      "records": [
+        {
+          "root_world_mm": [
+            22.226707458496094,
+            -98.94074249267578,
+            161.37525939941406
+          ],
+          "root_offset_mm": 0.059999525084431,
+          "root_body_signed_mm": 0.044661193726369675,
+          "actual_length_mm": 2.8293423112994267,
+          "point_count": 9,
+          "root_radius_um": 48.534745092731725,
+          "tip_radius_um": 2.1840635291729273,
+          "min_nonroot_body_envelope_mm": 0.0311561608798306,
+          "min_cornea_envelope_mm": 0.9732914017326014,
+          "min_globe_envelope_mm": 1.106887276745872
+        },
+        {
+          "root_world_mm": [
+            22.57825469970703,
+            -99.0666275024414,
+            161.3528289794922
+          ],
+          "root_offset_mm": 0.059999525084431,
+          "root_body_signed_mm": 0.04532806929091748,
+          "actual_length_mm": 1.5956278013507406,
+          "point_count": 9,
+          "root_radius_um": 44.4562495572808,
+          "tip_radius_um": 2.0005312300776357,
+          "min_nonroot_body_envelope_mm": 0.0054230685710905365,
+          "min_cornea_envelope_mm": 0.9991837211459442,
+          "min_globe_envelope_mm": 1.148232437739769
+        },
+        {
+          "root_world_mm": [
+            23.7921085357666,
+            -99.44096374511719,
+            161.28073120117188
+          ],
+          "root_offset_mm": 0.059999525084431,
+          "root_body_signed_mm": 0.04373522610023883,
+          "actual_length_mm": 2.4923349907835335,
+          "point_count": 9,
+          "root_radius_um": 44.058999725549455,
+          "tip_radius_um": 1.9826549876497255,
+          "min_nonroot_body_envelope_mm": 0.031862547706590756,
+          "min_cornea_envelope_mm": 1.0514267973972697,
+          "min_globe_envelope_mm": 1.2546489647262011
+        },
+        {
+          "root_world_mm": [
+            24.378183364868164,
+            -99.59051513671875,
+            161.24656677246094
+          ],
+          "root_offset_mm": 0.059999525084431,
+          "root_body_signed_mm": 0.04419296071489498,
+          "actual_length_mm": 2.5133213286771494,
+          "point_count": 9,
+          "root_radius_um": 40.26923832822869,
+          "tip_radius_um": 1.8121157247702908,
+          "min_nonroot_body_envelope_mm": 0.043669812237971034,
+          "min_cornea_envelope_mm": 1.0583691439173248,
+          "min_globe_envelope_mm": 1.287439489002672
+        },
+        {
+          "root_world_mm": [
+            25.065696716308594,
+            -99.76325225830078,
+            161.20648193359375
+          ],
+          "root_offset_mm": 0.059999525084431,
+          "root_body_signed_mm": 0.04348195153625056,
+          "actual_length_mm": 2.936933230652856,
+          "point_count": 9,
+          "root_radius_um": 42.23689879604196,
+          "tip_radius_um": 1.9006604458218883,
+          "min_nonroot_body_envelope_mm": 0.05911623266765719,
+          "min_cornea_envelope_mm": 1.057543459548973,
+          "min_globe_envelope_mm": 1.3168904248710112
+        },
+        {
+          "root_world_mm": [
+            25.775314331054688,
+            -99.91694641113281,
+            161.1623077392578
+          ],
+          "root_offset_mm": 0.059999525084431,
+          "root_body_signed_mm": 0.045114301734372475,
+          "actual_length_mm": 2.6557227675124513,
+          "point_count": 9,
+          "root_radius_um": 49.27211291486901,
+          "tip_radius_um": 2.2172450811691053,
+          "min_nonroot_body_envelope_mm": 0.05352344893663842,
+          "min_cornea_envelope_mm": 1.0291337702483447,
+          "min_globe_envelope_mm": 1.3194531483577607
+        },
+        {
+          "root_world_mm": [
+            26.700729370117188,
+            -100.1126480102539,
+            161.09934997558594
+          ],
+          "root_offset_mm": 0.059999525084431,
+          "root_body_signed_mm": 0.04665876334541963,
+          "actual_length_mm": 3.0755101375650393,
+          "point_count": 9,
+          "root_radius_um": 45.8886602060025,
+          "tip_radius_um": 2.064989709270112,
+          "min_nonroot_body_envelope_mm": 0.07029901673760117,
+          "min_cornea_envelope_mm": 1.0013603901101655,
+          "min_globe_envelope_mm": 1.3074474473073119
+        },
+        {
+          "root_world_mm": [
+            27.461488723754883,
+            -100.2741928100586,
+            161.04600524902344
+          ],
+          "root_offset_mm": 0.059999525084431,
+          "root_body_signed_mm": 0.04987052766125544,
+          "actual_length_mm": 3.1065635632059028,
+          "point_count": 9,
+          "root_radius_um": 48.825657143996146,
+          "tip_radius_um": 2.1971545714798264,
+          "min_nonroot_body_envelope_mm": 0.08075665223458563,
+          "min_cornea_envelope_mm": 0.7790915972112742,
+          "min_globe_envelope_mm": 1.4580312210786106
+        },
+        {
+          "root_world_mm": [
+            27.751615524291992,
+            -100.3295669555664,
+            161.0235595703125
+          ],
+          "root_offset_mm": 0.059999525084431,
+          "root_body_signed_mm": 0.04987459855954057,
+          "actual_length_mm": 3.068983269109088,
+          "point_count": 9,
+          "root_radius_um": 44.46400557396562,
+          "tip_radius_um": 2.0008802508284527,
+          "min_nonroot_body_envelope_mm": 0.08417769215401881,
+          "min_cornea_envelope_mm": 0.6737538322831169,
+          "min_globe_envelope_mm": 1.5135369634244196
+        },
+        {
+          "root_world_mm": [
+            28.655725479125977,
+            -100.50691986083984,
+            160.95350646972656
+          ],
+          "root_offset_mm": 0.059999525084431,
+          "root_body_signed_mm": 0.05229427592468028,
+          "actual_length_mm": 3.079466671453995,
+          "point_count": 9,
+          "root_radius_um": 47.05962256191922,
+          "tip_radius_um": 2.117683015286365,
+          "min_nonroot_body_envelope_mm": 0.0804622949788198,
+          "min_cornea_envelope_mm": 0.5097246301324231,
+          "min_globe_envelope_mm": 1.6581775455910428
+        },
+        {
+          "root_world_mm": [
+            29.55113410949707,
+            -100.67626953125,
+            160.8882598876953
+          ],
+          "root_offset_mm": 0.059999525084431,
+          "root_body_signed_mm": 0.05438275445612817,
+          "actual_length_mm": 3.0995539392138403,
+          "point_count": 9,
+          "root_radius_um": 42.4214488546913,
+          "tip_radius_um": 1.9089651984611082,
+          "min_nonroot_body_envelope_mm": 0.09214296748644513,
+          "min_cornea_envelope_mm": 0.35799526059887465,
+          "min_globe_envelope_mm": 1.798723473909524
+        },
+        {
+          "root_world_mm": [
+            30.306236267089844,
+            -100.79940032958984,
+            160.8352813720703
+          ],
+          "root_offset_mm": 0.059999525084431,
+          "root_body_signed_mm": 0.054432222334810376,
+          "actual_length_mm": 2.808799168482431,
+          "point_count": 9,
+          "root_radius_um": 47.6733663999565,
+          "tip_radius_um": 2.1453014879980423,
+          "min_nonroot_body_envelope_mm": 0.06932378714695082,
+          "min_cornea_envelope_mm": 0.22234644557831615,
+          "min_globe_envelope_mm": 2.032275683912323
+        },
+        {
+          "root_world_mm": [
+            30.6402587890625,
+            -100.85425567626953,
+            160.81179809570312
+          ],
+          "root_offset_mm": 0.059999525084431,
+          "root_body_signed_mm": 0.054611600106113656,
+          "actual_length_mm": 3.388264746257145,
+          "point_count": 9,
+          "root_radius_um": 49.78055664693328,
+          "tip_radius_um": 2.2401250491119975,
+          "min_nonroot_body_envelope_mm": 0.084097091354818,
+          "min_cornea_envelope_mm": 0.21212704098573798,
+          "min_globe_envelope_mm": 2.1013581027814645
+        },
+        {
+          "root_world_mm": [
+            31.381908416748047,
+            -100.96339416503906,
+            160.76597595214844
+          ],
+          "root_offset_mm": 0.059999525084431,
+          "root_body_signed_mm": 0.05462634831765456,
+          "actual_length_mm": 2.072611645534639,
+          "point_count": 9,
+          "root_radius_um": 39.40020733426999,
+          "tip_radius_um": 1.7730093300421497,
+          "min_nonroot_body_envelope_mm": 0.03679941933647461,
+          "min_cornea_envelope_mm": 0.1846813710464493,
+          "min_globe_envelope_mm": 2.25861666322015
+        },
+        {
+          "root_world_mm": [
+            32.462650299072266,
+            -101.07170104980469,
+            160.71908569335938
+          ],
+          "root_offset_mm": 0.059999525084431,
+          "root_body_signed_mm": 0.052339245629084985,
+          "actual_length_mm": 3.020904867585373,
+          "point_count": 9,
+          "root_radius_um": 42.309814075413634,
+          "tip_radius_um": 1.9039416333936134,
+          "min_nonroot_body_envelope_mm": 0.0529453714377628,
+          "min_cornea_envelope_mm": 0.13568591039533387,
+          "min_globe_envelope_mm": 2.3595329241192458
+        },
+        {
+          "root_world_mm": [
+            33.18177795410156,
+            -101.1316146850586,
+            160.69293212890625
+          ],
+          "root_offset_mm": 0.059999525084431,
+          "root_body_signed_mm": 0.05232004639710297,
+          "actual_length_mm": 3.489077145565381,
+          "point_count": 9,
+          "root_radius_um": 43.19203747430929,
+          "tip_radius_um": 1.9436416863439179,
+          "min_nonroot_body_envelope_mm": 0.051228028433893624,
+          "min_cornea_envelope_mm": 0.14080027264580866,
+          "min_globe_envelope_mm": 2.3815073605598265
+        },
+        {
+          "root_world_mm": [
+            33.61572265625,
+            -101.13223266601562,
+            160.698486328125
+          ],
+          "root_offset_mm": 0.059999525084431,
+          "root_body_signed_mm": 0.052303473584647264,
+          "actual_length_mm": 2.331193982520796,
+          "point_count": 9,
+          "root_radius_um": 39.503491698819744,
+          "tip_radius_um": 1.7776571264468888,
+          "min_nonroot_body_envelope_mm": 0.0324642957798638,
+          "min_cornea_envelope_mm": 0.15141569637252816,
+          "min_globe_envelope_mm": 2.3391280133540886
+        },
+        {
+          "root_world_mm": [
+            34.52925491333008,
+            -101.11844635009766,
+            160.71018981933594
+          ],
+          "root_offset_mm": 0.059999525084431,
+          "root_body_signed_mm": 0.04939271726633887,
+          "actual_length_mm": 3.5013381653093325,
+          "point_count": 9,
+          "root_radius_um": 49.30769033048565,
+          "tip_radius_um": 2.2188460648718538,
+          "min_nonroot_body_envelope_mm": 0.023285483734771253,
+          "min_cornea_envelope_mm": 0.2193095180181015,
+          "min_globe_envelope_mm": 2.169974887822584
+        },
+        {
+          "root_world_mm": [
+            35.289146423339844,
+            -101.08135986328125,
+            160.73367309570312
+          ],
+          "root_offset_mm": 0.059999525084431,
+          "root_body_signed_mm": 0.04808704594566615,
+          "actual_length_mm": 3.083810506223305,
+          "point_count": 9,
+          "root_radius_um": 49.88804746719846,
+          "tip_radius_um": 2.244962136023931,
+          "min_nonroot_body_envelope_mm": 0.015923346762229822,
+          "min_cornea_envelope_mm": 0.32383967365856214,
+          "min_globe_envelope_mm": 1.9835446143795474
+        },
+        {
+          "root_world_mm": [
+            36.282501220703125,
+            -100.93204498291016,
+            160.79806518554688
+          ],
+          "root_offset_mm": 0.059999525084431,
+          "root_body_signed_mm": 0.03783057402856338,
+          "actual_length_mm": 2.6473296687378163,
+          "point_count": 9,
+          "root_radius_um": 49.98683173886116,
+          "tip_radius_um": 2.249407428248752,
+          "min_nonroot_body_envelope_mm": 0.012641833405987948,
+          "min_cornea_envelope_mm": 0.47849601220827,
+          "min_globe_envelope_mm": 1.730472819152825
+        },
+        {
+          "root_world_mm": [
+            36.936058044433594,
+            -100.73477172851562,
+            160.85227966308594
+          ],
+          "root_offset_mm": 0.059999525084431,
+          "root_body_signed_mm": 0.012455951257095421,
+          "actual_length_mm": 3.9251781030215085,
+          "point_count": 9,
+          "root_radius_um": 45.53492462167585,
+          "tip_radius_um": 2.049071607975413,
+          "min_nonroot_body_envelope_mm": 0.008873676115459174,
+          "min_cornea_envelope_mm": 0.5595675947084271,
+          "min_globe_envelope_mm": 1.5089676099163623
+        },
+        {
+          "root_world_mm": [
+            40.984134674072266,
+            -99.13394927978516,
+            162.31581115722656
+          ],
+          "root_offset_mm": 0.059999525084431,
+          "root_body_signed_mm": 0.02352763021917781,
+          "actual_length_mm": 3.8735937006336467,
+          "point_count": 9,
+          "root_radius_um": 42.66772935002974,
+          "tip_radius_um": 1.9200478207513383,
+          "min_nonroot_body_envelope_mm": 0.01623877737490026,
+          "min_cornea_envelope_mm": 0.6262854353270477,
+          "min_globe_envelope_mm": 0.7899446195086448
+        },
+        {
+          "root_world_mm": [
+            41.90898895263672,
+            -98.513427734375,
+            162.98194885253906
+          ],
+          "root_offset_mm": 0.059999525084431,
+          "root_body_signed_mm": 0.023602924670740322,
+          "actual_length_mm": 2.411372932667904,
+          "point_count": 9,
+          "root_radius_um": 50.06953223759611,
+          "tip_radius_um": 2.2531289506918246,
+          "min_nonroot_body_envelope_mm": 0.019923091275368583,
+          "min_cornea_envelope_mm": 0.5327199543057375,
+          "min_globe_envelope_mm": 0.7458332694181606
+        },
+        {
+          "root_world_mm": [
+            42.27537155151367,
+            -98.18647766113281,
+            163.26882934570312
+          ],
+          "root_offset_mm": 0.059999525084431,
+          "root_body_signed_mm": 0.02358206688768405,
+          "actual_length_mm": 2.44297771845296,
+          "point_count": 9,
+          "root_radius_um": 37.80482680727746,
+          "tip_radius_um": 1.7012172063274855,
+          "min_nonroot_body_envelope_mm": 0.021464038140020576,
+          "min_cornea_envelope_mm": 0.4777637967339075,
+          "min_globe_envelope_mm": 0.6980132896745459
+        },
+        {
+          "root_world_mm": [
+            42.78786087036133,
+            -97.6739730834961,
+            163.69313049316406
+          ],
+          "root_offset_mm": 0.059999525084431,
+          "root_body_signed_mm": 0.027618076046564966,
+          "actual_length_mm": 2.4016999323725075,
+          "point_count": 9,
+          "root_radius_um": 41.991504050527325,
+          "tip_radius_um": 1.8896176822737298,
+          "min_nonroot_body_envelope_mm": 0.020456294836934532,
+          "min_cornea_envelope_mm": 0.3376333432048724,
+          "min_globe_envelope_mm": 0.5686855875216154
+        },
+        {
+          "root_world_mm": [
+            43.29952621459961,
+            -97.1209487915039,
+            164.1834716796875
+          ],
+          "root_offset_mm": 0.059999525084431,
+          "root_body_signed_mm": 0.027340277938492363,
+          "actual_length_mm": 2.9060231993795904,
+          "point_count": 9,
+          "root_radius_um": 48.48854898421162,
+          "tip_radius_um": 2.1819847042895226,
+          "min_nonroot_body_envelope_mm": 0.003155315254230828,
+          "min_cornea_envelope_mm": 0.15897940200181726,
+          "min_globe_envelope_mm": 0.399473390259912
+        }
+      ],
+      "native_curves_independently_editable": true
+    }
+  ]
+}

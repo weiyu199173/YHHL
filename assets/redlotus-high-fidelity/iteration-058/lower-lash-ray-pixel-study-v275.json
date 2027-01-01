@@ -1,0 +1,346 @@
+{
+  "selected_variant": "C",
+  "ray_scope": "geometric first-hit (not alpha-composited visibility), paired fixed-camera sample coordinates",
+  "views": {
+    "front": {
+      "L_lower": {
+        "geometric_counts_baseline_A_B_C_final": [
+          {
+            "other": 1227,
+            "body_skin": 12379,
+            "eye_globe_cornea": 2431,
+            "old_alpha_cards": 4661
+          },
+          {
+            "other": 1332,
+            "body_skin": 16794,
+            "eye_globe_cornea": 2496,
+            "old_alpha_cards": 63,
+            "new_lower_fibers": 13
+          },
+          {
+            "other": 1329,
+            "body_skin": 16780,
+            "eye_globe_cornea": 2496,
+            "old_alpha_cards": 63,
+            "new_lower_fibers": 30
+          },
+          {
+            "other": 1326,
+            "body_skin": 16739,
+            "eye_globe_cornea": 2496,
+            "old_alpha_cards": 63,
+            "new_lower_fibers": 74
+          },
+          {
+            "other": 1326,
+            "body_skin": 16739,
+            "eye_globe_cornea": 2496,
+            "old_alpha_cards": 63,
+            "new_lower_fibers": 74
+          }
+        ],
+        "shared_first_hit_pixels": 20698,
+        "same_first_object": 16096,
+        "max_same_object_hit_world_difference_mm": 0.0
+      },
+      "R_lower": {
+        "geometric_counts_baseline_A_B_C_final": [
+          {
+            "body_skin": 13765,
+            "old_alpha_cards": 5095,
+            "eye_globe_cornea": 2607,
+            "other": 1127
+          },
+          {
+            "body_skin": 18596,
+            "old_alpha_cards": 57,
+            "eye_globe_cornea": 2686,
+            "new_lower_fibers": 18,
+            "other": 1237
+          },
+          {
+            "body_skin": 18579,
+            "old_alpha_cards": 57,
+            "eye_globe_cornea": 2686,
+            "new_lower_fibers": 38,
+            "other": 1234
+          },
+          {
+            "body_skin": 18540,
+            "old_alpha_cards": 57,
+            "eye_globe_cornea": 2686,
+            "other": 1233,
+            "new_lower_fibers": 78
+          },
+          {
+            "body_skin": 18540,
+            "old_alpha_cards": 57,
+            "eye_globe_cornea": 2686,
+            "other": 1233,
+            "new_lower_fibers": 78
+          }
+        ],
+        "shared_first_hit_pixels": 22594,
+        "same_first_object": 17554,
+        "max_same_object_hit_world_difference_mm": 0.0
+      },
+      "L_upper": {
+        "geometric_counts_baseline_A_B_C_final": [
+          {
+            "other": 208,
+            "body_skin": 1682,
+            "old_alpha_cards": 894,
+            "eye_globe_cornea": 622
+          },
+          {
+            "other": 208,
+            "body_skin": 1682,
+            "old_alpha_cards": 894,
+            "eye_globe_cornea": 622
+          },
+          {
+            "other": 208,
+            "body_skin": 1682,
+            "old_alpha_cards": 894,
+            "eye_globe_cornea": 622
+          },
+          {
+            "other": 208,
+            "body_skin": 1682,
+            "old_alpha_cards": 894,
+            "eye_globe_cornea": 622
+          },
+          {
+            "other": 208,
+            "body_skin": 1682,
+            "old_alpha_cards": 894,
+            "eye_globe_cornea": 622
+          }
+        ],
+        "shared_first_hit_pixels": 3406,
+        "same_first_object": 3406,
+        "max_same_object_hit_world_difference_mm": 0.0
+      },
+      "R_upper": {
+        "geometric_counts_baseline_A_B_C_final": [
+          {
+            "body_skin": 1957,
+            "old_alpha_cards": 1030,
+            "eye_globe_cornea": 730,
+            "prior_upper_fibers": 1
+          },
+          {
+            "body_skin": 1957,
+            "old_alpha_cards": 1030,
+            "eye_globe_cornea": 730,
+            "prior_upper_fibers": 1
+          },
+          {
+            "body_skin": 1957,
+            "old_alpha_cards": 1030,
+            "eye_globe_cornea": 730,
+            "prior_upper_fibers": 1
+          },
+          {
+            "body_skin": 1957,
+            "old_alpha_cards": 1030,
+            "eye_globe_cornea": 730,
+            "prior_upper_fibers": 1
+          },
+          {
+            "body_skin": 1957,
+            "old_alpha_cards": 1030,
+            "eye_globe_cornea": 730,
+            "prior_upper_fibers": 1
+          }
+        ],
+        "shared_first_hit_pixels": 3718,
+        "same_first_object": 3718,
+        "max_same_object_hit_world_difference_mm": 0.0
+      },
+      "nose_control": {
+        "geometric_counts_baseline_A_B_C_final": [
+          {
+            "body_skin": 1050
+          },
+          {
+            "body_skin": 1050
+          },
+          {
+            "body_skin": 1050
+          },
+          {
+            "body_skin": 1050
+          },
+          {
+            "body_skin": 1050
+          }
+        ],
+        "shared_first_hit_pixels": 1050,
+        "same_first_object": 1050,
+        "max_same_object_hit_world_difference_mm": 0.0
+      },
+      "lip_control": {
+        "geometric_counts_baseline_A_B_C_final": [
+          {
+            "body_skin": 836
+          },
+          {
+            "body_skin": 836
+          },
+          {
+            "body_skin": 836
+          },
+          {
+            "body_skin": 836
+          },
+          {
+            "body_skin": 836
+          }
+        ],
+        "shared_first_hit_pixels": 836,
+        "same_first_object": 836,
+        "max_same_object_hit_world_difference_mm": 0.0
+      }
+    },
+    "side": {
+      "lower_lid": {
+        "geometric_counts_baseline_A_B_C_final": [
+          {
+            "body_skin": 8491,
+            "other": 1945
+          },
+          {
+            "body_skin": 8491,
+            "other": 1945
+          },
+          {
+            "body_skin": 8491,
+            "other": 1945
+          },
+          {
+            "body_skin": 8491,
+            "other": 1945
+          },
+          {
+            "body_skin": 8491,
+            "other": 1945
+          }
+        ],
+        "shared_first_hit_pixels": 10436,
+        "same_first_object": 10436,
+        "max_same_object_hit_world_difference_mm": 0.0
+      },
+      "nose_control": {
+        "geometric_counts_baseline_A_B_C_final": [
+          {
+            "body_skin": 304
+          },
+          {
+            "body_skin": 304
+          },
+          {
+            "body_skin": 304
+          },
+          {
+            "body_skin": 304
+          },
+          {
+            "body_skin": 304
+          }
+        ],
+        "shared_first_hit_pixels": 304,
+        "same_first_object": 304,
+        "max_same_object_hit_world_difference_mm": 0.0
+      },
+      "lip_control": {
+        "geometric_counts_baseline_A_B_C_final": [
+          {
+            "body_skin": 158
+          },
+          {
+            "body_skin": 158
+          },
+          {
+            "body_skin": 158
+          },
+          {
+            "body_skin": 158
+          },
+          {
+            "body_skin": 158
+          }
+        ],
+        "shared_first_hit_pixels": 158,
+        "same_first_object": 158,
+        "max_same_object_hit_world_difference_mm": 0.0
+      }
+    }
+  },
+  "actual_same_macro_pixel_diagnostics": {
+    "lower_left": {
+      "baseline_to_A_B_C_final_MAE": [
+        8.649169921875,
+        8.547553062438965,
+        8.253631591796875,
+        8.253631591796875
+      ],
+      "baseline_to_final_gt16": 2828
+    },
+    "lower_right": {
+      "baseline_to_A_B_C_final_MAE": [
+        9.43188190460205,
+        9.302656173706055,
+        9.04615592956543,
+        9.04615592956543
+      ],
+      "baseline_to_final_gt16": 2948
+    },
+    "upper_left": {
+      "baseline_to_A_B_C_final_MAE": [
+        0.7934480309486389,
+        0.7875391244888306,
+        0.7771984934806824,
+        0.7771984934806824
+      ],
+      "baseline_to_final_gt16": 75
+    },
+    "upper_right": {
+      "baseline_to_A_B_C_final_MAE": [
+        0.7197189331054688,
+        0.7151960134506226,
+        0.7095067501068115,
+        0.7095067501068115
+      ],
+      "baseline_to_final_gt16": 43
+    },
+    "nose_between": {
+      "baseline_to_A_B_C_final_MAE": [
+        0.14086318016052246,
+        0.13861340284347534,
+        0.1362258940935135,
+        0.1362258940935135
+      ],
+      "baseline_to_final_gt16": 0
+    },
+    "brow_left": {
+      "baseline_to_A_B_C_final_MAE": [
+        0.1252322494983673,
+        0.12527871131896973,
+        0.12416388094425201,
+        0.12416388094425201
+      ],
+      "baseline_to_final_gt16": 1
+    },
+    "brow_right": {
+      "baseline_to_A_B_C_final_MAE": [
+        0.14022915065288544,
+        0.1395551860332489,
+        0.1389884501695633,
+        0.1389884501695633
+      ],
+      "baseline_to_final_gt16": 0
+    }
+  }
+}

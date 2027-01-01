@@ -1,0 +1,55 @@
+{
+  "source": "V275",
+  "actual_source_curve_groups": [
+    {
+      "object": "V275 baked native L lower fiber sweeps",
+      "native_spline_count": 28,
+      "actual_evaluated_vertices": 2464,
+      "evaluated_faces": 2128,
+      "triangles": 3920,
+      "native_material_slots": [
+        "V275 fine natural lower lash tone 0",
+        "V275 fine natural lower lash tone 1",
+        "V275 fine natural lower lash tone 2"
+      ]
+    },
+    {
+      "object": "V275 baked native R lower fiber sweeps",
+      "native_spline_count": 26,
+      "actual_evaluated_vertices": 2288,
+      "evaluated_faces": 1976,
+      "triangles": 3640,
+      "native_material_slots": [
+        "V275 fine natural lower lash tone 0",
+        "V275 fine natural lower lash tone 1",
+        "V275 fine natural lower lash tone 2"
+      ]
+    }
+  ],
+  "actual_GLTF_mesh_count": 2,
+  "reimported": [
+    {
+      "name": "V275 baked native L lower fiber sweeps.001",
+      "vertices": 2716,
+      "triangles": 3920,
+      "material_slots": [
+        "V275 fine natural lower lash tone 0.001",
+        "V275 fine natural lower lash tone 1.001",
+        "V275 fine natural lower lash tone 2.001"
+      ]
+    },
+    {
+      "name": "V275 baked native R lower fiber sweeps.001",
+      "vertices": 2522,
+      "triangles": 3640,
+      "material_slots": [
+        "V275 fine natural lower lash tone 0.001",
+        "V275 fine natural lower lash tone 1.001",
+        "V275 fine natural lower lash tone 2.001"
+      ]
+    }
+  ],
+  "actual_glb_byte_count": 213744,
+  "actual_glb_sha256": "83e573ef686d56291820728613fcd7f253dbb73760fe8b413165d8d771e18dfd",
+  "scope": "two actual evaluated lower fiber sweep groups, not full body rig, PBR hair texture, or dynamic eyelid binding"
+}

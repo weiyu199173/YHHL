@@ -1,0 +1,234 @@
+[
+  {
+    "object": "V249 L actual lower mucosal edge",
+    "type": "CURVE",
+    "data_name": "V249 L actual lower mucosal edge",
+    "material": [
+      {
+        "name": "V249 restrained lower mucosal edge",
+        "nodes": 2,
+        "basecolor": [
+          0.24500000476837158,
+          0.09399999678134918,
+          0.0820000022649765,
+          1.0
+        ],
+        "roughness": 0.3100000023841858,
+        "specular": 0.5
+      }
+    ],
+    "vertex_count": null,
+    "curve_splines": 1,
+    "bevel_depth": 8.499999967170879e-05,
+    "point_count": 103
+  },
+  {
+    "object": "V249 L actual upper lid margin",
+    "type": "CURVE",
+    "data_name": "V249 L actual upper lid margin",
+    "material": [
+      {
+        "name": "V249 soft upper lash margin",
+        "nodes": 2,
+        "basecolor": [
+          0.10199999809265137,
+          0.03799999877810478,
+          0.032999999821186066,
+          1.0
+        ],
+        "roughness": 0.44999998807907104,
+        "specular": 0.5
+      }
+    ],
+    "vertex_count": null,
+    "curve_splines": 1,
+    "bevel_depth": 7.200000254670158e-05,
+    "point_count": 103
+  },
+  {
+    "object": "V249 L separate tear film meniscus",
+    "type": "CURVE",
+    "data_name": "V249 L separate tear film meniscus",
+    "material": [
+      {
+        "name": "V249 thin tear meniscus dark rose",
+        "nodes": 2,
+        "basecolor": [
+          0.2199999988079071,
+          0.10499999672174454,
+          0.09099999815225601,
+          1.0
+        ],
+        "roughness": 0.20000000298023224,
+        "specular": 0.5
+      }
+    ],
+    "vertex_count": null,
+    "curve_splines": 1,
+    "bevel_depth": 4.3000000005122274e-05,
+    "point_count": 103
+  },
+  {
+    "object": "V249 R actual lower mucosal edge",
+    "type": "CURVE",
+    "data_name": "V249 R actual lower mucosal edge",
+    "material": [
+      {
+        "name": "V249 restrained lower mucosal edge",
+        "nodes": 2,
+        "basecolor": [
+          0.24500000476837158,
+          0.09399999678134918,
+          0.0820000022649765,
+          1.0
+        ],
+        "roughness": 0.3100000023841858,
+        "specular": 0.5
+      }
+    ],
+    "vertex_count": null,
+    "curve_splines": 1,
+    "bevel_depth": 8.499999967170879e-05,
+    "point_count": 109
+  },
+  {
+    "object": "V249 R actual upper lid margin",
+    "type": "CURVE",
+    "data_name": "V249 R actual upper lid margin",
+    "material": [
+      {
+        "name": "V249 soft upper lash margin",
+        "nodes": 2,
+        "basecolor": [
+          0.10199999809265137,
+          0.03799999877810478,
+          0.032999999821186066,
+          1.0
+        ],
+        "roughness": 0.44999998807907104,
+        "specular": 0.5
+      }
+    ],
+    "vertex_count": null,
+    "curve_splines": 1,
+    "bevel_depth": 7.200000254670158e-05,
+    "point_count": 109
+  },
+  {
+    "object": "V249 R separate tear film meniscus",
+    "type": "CURVE",
+    "data_name": "V249 R separate tear film meniscus",
+    "material": [
+      {
+        "name": "V249 thin tear meniscus dark rose",
+        "nodes": 2,
+        "basecolor": [
+          0.2199999988079071,
+          0.10499999672174454,
+          0.09099999815225601,
+          1.0
+        ],
+        "roughness": 0.20000000298023224,
+        "specular": 0.5
+      }
+    ],
+    "vertex_count": null,
+    "curve_splines": 1,
+    "bevel_depth": 4.3000000005122274e-05,
+    "point_count": 109
+  },
+  {
+    "object": "V250 L actual aperture-rooted upper lashes",
+    "type": "CURVE",
+    "data_name": "V250 L actual aperture-rooted upper lashes",
+    "material": [
+      {
+        "name": "V250 L satin lash 0",
+        "nodes": 2,
+        "basecolor": [
+          0.03200000151991844,
+          0.012000000104308128,
+          0.01600000075995922,
+          1.0
+        ],
+        "roughness": 0.6100000143051147,
+        "specular": 0.5
+      },
+      {
+        "name": "V250 L satin lash 1",
+        "nodes": 2,
+        "basecolor": [
+          0.04600000008940697,
+          0.017000000923871994,
+          0.020999999716877937,
+          1.0
+        ],
+        "roughness": 0.6100000143051147,
+        "specular": 0.5
+      },
+      {
+        "name": "V250 L satin lash 2",
+        "nodes": 2,
+        "basecolor": [
+          0.019999999552965164,
+          0.007000000216066837,
+          0.010999999940395355,
+          1.0
+        ],
+        "roughness": 0.6100000143051147,
+        "specular": 0.5
+      }
+    ],
+    "vertex_count": null,
+    "curve_splines": 76,
+    "bevel_depth": 1.8000000636675395e-05,
+    "point_count": 608
+  },
+  {
+    "object": "V250 R actual aperture-rooted upper lashes",
+    "type": "CURVE",
+    "data_name": "V250 R actual aperture-rooted upper lashes",
+    "material": [
+      {
+        "name": "V250 R satin lash 0",
+        "nodes": 2,
+        "basecolor": [
+          0.03200000151991844,
+          0.012000000104308128,
+          0.01600000075995922,
+          1.0
+        ],
+        "roughness": 0.6100000143051147,
+        "specular": 0.5
+      },
+      {
+        "name": "V250 R satin lash 1",
+        "nodes": 2,
+        "basecolor": [
+          0.04600000008940697,
+          0.017000000923871994,
+          0.020999999716877937,
+          1.0
+        ],
+        "roughness": 0.6100000143051147,
+        "specular": 0.5
+      },
+      {
+        "name": "V250 R satin lash 2",
+        "nodes": 2,
+        "basecolor": [
+          0.019999999552965164,
+          0.007000000216066837,
+          0.010999999940395355,
+          1.0
+        ],
+        "roughness": 0.6100000143051147,
+        "specular": 0.5
+      }
+    ],
+    "vertex_count": null,
+    "curve_splines": 76,
+    "bevel_depth": 1.8000000636675395e-05,
+    "point_count": 608
+  }
+]
