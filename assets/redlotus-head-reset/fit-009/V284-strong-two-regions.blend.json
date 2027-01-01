@@ -1,0 +1,83 @@
+{
+  "scope": "2 original independently editable region meshes; six actual 2K UV baked maps; existing non-baked material properties retained",
+  "objects": [
+    {
+      "name": "V281 B | independent evaluated head, separate detachable neck",
+      "vertices": 47890,
+      "faces": 47802,
+      "uvs": 1,
+      "coordinate_sha256": "e38ecfb9b92dc69536de68bb720d5362fdbb293985d2bb302c50f0ff2ac99374",
+      "base_image": "V284_head_base",
+      "rough_image": "V284_head_rough",
+      "normal_image": "V284_head_normal"
+    },
+    {
+      "name": "V38 dense anatomical sculpted flexible suit shell",
+      "vertices": 48042,
+      "faces": 47758,
+      "uvs": 1,
+      "coordinate_sha256": "a9dba16793f90dd55a5a3e5115dd2e504833710a1003aa0101cc01fd4d1171bf",
+      "base_image": "V284_suit_base",
+      "rough_image": "V284_suit_rough",
+      "normal_image": "V284_suit_normal"
+    }
+  ],
+  "images": [
+    {
+      "name": "V284_head_base",
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "sRGB",
+      "packed_sha256": "a76408dc0b97e47e0762316f08598ce6a3f21bfe5eab6df1dfdc08f474ef24f7"
+    },
+    {
+      "name": "V284_head_normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "packed_sha256": "c6fd6a0ef31f89dd1c86b0c395fa6a5dde00009e5d0f03684572b508fe27e3a3"
+    },
+    {
+      "name": "V284_head_rough",
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "packed_sha256": "aac16a97ca65156bd077c53f6d1ed4d285087564f9a74df625b42bdc3424a8c3"
+    },
+    {
+      "name": "V284_suit_base",
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "sRGB",
+      "packed_sha256": "b31ca854c4d7c9b8e92d82c7996587d95855fecd7aa32758cfe200a7405af430"
+    },
+    {
+      "name": "V284_suit_normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "packed_sha256": "e9814e9a642588db789a3638473bf87ba474f10a7b080c75616cdd1a3608f4bb"
+    },
+    {
+      "name": "V284_suit_rough",
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "packed_sha256": "ef10dd4d641498db5ffd3f2ff02eac070da32b8d883e77d7ca4c07cfcb344bbf"
+    }
+  ],
+  "bytes": 10628290,
+  "sha256": "6fcd7f6af69e05bc687a0e94728546309e9d3aa7bf30d0967d6aef5a313ea690"
+}

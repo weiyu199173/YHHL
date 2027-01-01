@@ -1,0 +1,83 @@
+{
+  "objects": [
+    {
+      "name": "V281 B | independent evaluated head, separate detachable neck",
+      "vertices": 47890,
+      "faces": 47802,
+      "uvs": 1,
+      "coordinate_sha256": "e38ecfb9b92dc69536de68bb720d5362fdbb293985d2bb302c50f0ff2ac99374",
+      "base_image": "V284_head_base",
+      "rough_image": "V284_head_rough",
+      "normal_image": "V284_head_normal"
+    },
+    {
+      "name": "V38 dense anatomical sculpted flexible suit shell",
+      "vertices": 48042,
+      "faces": 47758,
+      "uvs": 1,
+      "coordinate_sha256": "a9dba16793f90dd55a5a3e5115dd2e504833710a1003aa0101cc01fd4d1171bf",
+      "base_image": "V284_suit_base",
+      "rough_image": "V284_suit_rough",
+      "normal_image": "V284_suit_normal"
+    }
+  ],
+  "images": [
+    {
+      "name": "V284_head_base",
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "sRGB",
+      "packed_sha256": "041232ca1fef6e824af299ec6f16f652dcf33f08e1a7f8ace5fb7901df07da6a"
+    },
+    {
+      "name": "V284_head_normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "packed_sha256": "674b406b4657749c975a60c8323e7736e5016e1d3e48fe52a62295bb69c67cde"
+    },
+    {
+      "name": "V284_head_rough",
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "packed_sha256": "83d591a77b4b054b2228c46294a36cc6c6537500bd4184afeccc3dd743fae5af"
+    },
+    {
+      "name": "V284_suit_base",
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "sRGB",
+      "packed_sha256": "58608f59daf9d2ae283050ae144b9ef1cb5af857d9eaaa8bbba6dc9a2425f821"
+    },
+    {
+      "name": "V284_suit_normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "packed_sha256": "c2b9eb88759cfb309faefcf27eef275db3a130e9494e2fabb3e1dfdb2bfb9066"
+    },
+    {
+      "name": "V284_suit_rough",
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "packed_sha256": "813e6e7ec98bf771afe3e274d873c8b26b75e3739466c07ddad66d124cd4a4c4"
+    }
+  ],
+  "libraries": 0,
+  "texts": 0,
+  "verified": true
+}

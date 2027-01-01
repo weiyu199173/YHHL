@@ -1,0 +1,124 @@
+{
+  "V284-neutral-two-regions.blend": {
+    "bytes": 10786810,
+    "sha256": "20d338331d10d33ae7c59f957d3b61cd286eedf047fbaf36c2d29bedf5b0a0d0",
+    "parts": [
+      {
+        "file": "V284-neutral-two-regions.blend.part000",
+        "bytes": 983040,
+        "sha256": "8750dfcdba990577db5badd4fddbef4697d9061ad25b7e9641d054b665c83b94"
+      },
+      {
+        "file": "V284-neutral-two-regions.blend.part001",
+        "bytes": 983040,
+        "sha256": "120d7e87fbb7e9fe56c822974b657ac0c0f6ea1435bc8a5d7d67fd2c6189d4fe"
+      },
+      {
+        "file": "V284-neutral-two-regions.blend.part002",
+        "bytes": 983040,
+        "sha256": "1b57616b85233ced7a0eccfcdff4d28290cbe80681f63b4efc0e2c9acda1f577"
+      },
+      {
+        "file": "V284-neutral-two-regions.blend.part003",
+        "bytes": 983040,
+        "sha256": "1e7aebfa018a9bd190878d286fa08b9148d6b0de013d3faf4c76fb5bb7638121"
+      },
+      {
+        "file": "V284-neutral-two-regions.blend.part004",
+        "bytes": 983040,
+        "sha256": "53be5b940f08fc96a522cc01137302a78cd4becb0bd712abe5e1590e6238824f"
+      },
+      {
+        "file": "V284-neutral-two-regions.blend.part005",
+        "bytes": 983040,
+        "sha256": "aedbf65677110a5940cd8429b64744351fcb85685c354b4bae4648d36d1e0038"
+      },
+      {
+        "file": "V284-neutral-two-regions.blend.part006",
+        "bytes": 983040,
+        "sha256": "622d2b7f0bc253512f36c2df0b2759fc2f4dd4852060363293a7a34d2219c209"
+      },
+      {
+        "file": "V284-neutral-two-regions.blend.part007",
+        "bytes": 983040,
+        "sha256": "43326eb05a84e18f62bfcfe773d76434b402d75f73499d4997615969a33fdf6e"
+      },
+      {
+        "file": "V284-neutral-two-regions.blend.part008",
+        "bytes": 983040,
+        "sha256": "2f93ea916fda835eec01d89b8532968f40a398cef8015fc44e0f51e2b9606b01"
+      },
+      {
+        "file": "V284-neutral-two-regions.blend.part009",
+        "bytes": 983040,
+        "sha256": "4a8c8adec94d3d8ab6aa0f05f7cc8441ae2b60e9d81650fa7efd676fbb5d5f42"
+      },
+      {
+        "file": "V284-neutral-two-regions.blend.part010",
+        "bytes": 956410,
+        "sha256": "221b071adf24626eb843ed7f0995edd3796da77389d6ca8038018a18610774dd"
+      }
+    ]
+  },
+  "V284-strong-two-regions.blend": {
+    "bytes": 10628290,
+    "sha256": "6fcd7f6af69e05bc687a0e94728546309e9d3aa7bf30d0967d6aef5a313ea690",
+    "parts": [
+      {
+        "file": "V284-strong-two-regions.blend.part000",
+        "bytes": 983040,
+        "sha256": "93700c5ab2c25bd2f1f4f45d544c0d1203405b9eea24e5eb0b3e5693a4c2bca1"
+      },
+      {
+        "file": "V284-strong-two-regions.blend.part001",
+        "bytes": 983040,
+        "sha256": "31b4a8757179dbfb63b939f8716479c94322dca86a9d43a6511ffb50e56db30c"
+      },
+      {
+        "file": "V284-strong-two-regions.blend.part002",
+        "bytes": 983040,
+        "sha256": "741c9c9919f2d3d5287c9c4489e03bd4e23ad296140b881a7d555a9d8e698ec1"
+      },
+      {
+        "file": "V284-strong-two-regions.blend.part003",
+        "bytes": 983040,
+        "sha256": "0c4ad0f8c20ca870ee0180bcf84d28b6d9d4be3217d4f7ccb112c8d2608361c7"
+      },
+      {
+        "file": "V284-strong-two-regions.blend.part004",
+        "bytes": 983040,
+        "sha256": "8b7f8776c85428e21c0409322d11ce7ed2f663c58d4b46afa0217156d30f6a02"
+      },
+      {
+        "file": "V284-strong-two-regions.blend.part005",
+        "bytes": 983040,
+        "sha256": "8b99f1a6486f37a90234904e0c70d30258deb2ab306302cc7a24956905e782e7"
+      },
+      {
+        "file": "V284-strong-two-regions.blend.part006",
+        "bytes": 983040,
+        "sha256": "2820bafa192afdae1470f12fa75510c511d2224b860e3e28fee4e3adff144efa"
+      },
+      {
+        "file": "V284-strong-two-regions.blend.part007",
+        "bytes": 983040,
+        "sha256": "2c85052f93180de4f4d14450186649ba328ee2f709ae35b2cc62d505a45a0b70"
+      },
+      {
+        "file": "V284-strong-two-regions.blend.part008",
+        "bytes": 983040,
+        "sha256": "0a18837f969578623e48578443eae1161c8fe1aa1e20163f4cb4bbc728061f91"
+      },
+      {
+        "file": "V284-strong-two-regions.blend.part009",
+        "bytes": 983040,
+        "sha256": "0b8b47bfeb16d957e1b69aa8abea6709372d52944f4dde872b08592d48820473"
+      },
+      {
+        "file": "V284-strong-two-regions.blend.part010",
+        "bytes": 797890,
+        "sha256": "ffc9ea15f3900ba3fc0172316d6c9ed057e300d9bf6b3831afc3adb24aa7b5a2"
+      }
+    ]
+  }
+}
