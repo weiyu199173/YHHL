@@ -1,0 +1,151 @@
+{
+  "baseline": {
+    "n": 154,
+    "mean_abs_radial_change_mm": 1.2417071403970554,
+    "p90_abs_mm": 2.154241587429781,
+    "max_outward_gap_change_mm": 2.544453951283069,
+    "max_inward_change_mm": -2.632113739311283
+  },
+  "original_fit": {
+    "n": 154,
+    "mean_abs_radial_change_mm": 1.0663790721411903,
+    "p90_abs_mm": 1.413802398179412,
+    "max_outward_gap_change_mm": 1.5734506193430633,
+    "max_inward_change_mm": 0.10188330888720643
+  },
+  "orbital_fit": {
+    "n": 154,
+    "mean_abs_radial_change_mm": 1.0663790721411903,
+    "p90_abs_mm": 1.413802398179412,
+    "max_outward_gap_change_mm": 1.5734506193430633,
+    "max_inward_change_mm": 0.10188330888720643
+  },
+  "trials": [
+    {
+      "parameters": [
+        16.0,
+        0.0,
+        false
+      ],
+      "pairs": 205,
+      "new": 3,
+      "removed": 1,
+      "contact": {
+        "n": 154,
+        "mean_abs_radial_change_mm": 0.0004945999749374983,
+        "p90_abs_mm": 3.552713678800501e-15,
+        "max_outward_gap_change_mm": 0.012369719926841327,
+        "max_inward_change_mm": -3.552713678800501e-15
+      },
+      "max_delta_mm": 1.5734506193430629,
+      "new_regions": {
+        "deep_orbit": 3
+      }
+    },
+    {
+      "parameters": [
+        18.0,
+        0.25,
+        false
+      ],
+      "pairs": 205,
+      "new": 3,
+      "removed": 1,
+      "contact": {
+        "n": 154,
+        "mean_abs_radial_change_mm": 0.0023377280024023807,
+        "p90_abs_mm": 0.004842484842775364,
+        "max_outward_gap_change_mm": 0.003957251039444998,
+        "max_inward_change_mm": -0.006657495848449102
+      },
+      "max_delta_mm": 1.5798423172652796,
+      "new_regions": {
+        "deep_orbit": 3
+      }
+    },
+    {
+      "parameters": [
+        19.0,
+        0.65,
+        true
+      ],
+      "pairs": 205,
+      "new": 3,
+      "removed": 1,
+      "contact": {
+        "n": 154,
+        "mean_abs_radial_change_mm": 0.002785452787447103,
+        "p90_abs_mm": 0.005875808055138877,
+        "max_outward_gap_change_mm": 0.0025851755953301137,
+        "max_inward_change_mm": -0.008078249874277077
+      },
+      "max_delta_mm": 1.7233708541934674,
+      "new_regions": {
+        "deep_orbit": 3
+      }
+    },
+    {
+      "parameters": [
+        21.0,
+        0.85,
+        true
+      ],
+      "pairs": 205,
+      "new": 3,
+      "removed": 1,
+      "contact": {
+        "n": 154,
+        "mean_abs_radial_change_mm": 0.0015613840353064603,
+        "p90_abs_mm": 0.0032926713555943015,
+        "max_outward_gap_change_mm": 0.0014627636438859781,
+        "max_inward_change_mm": -0.004526686853390416
+      },
+      "max_delta_mm": 1.7233708541934674,
+      "new_regions": {
+        "deep_orbit": 3
+      }
+    },
+    {
+      "parameters": [
+        23.0,
+        1.0,
+        true
+      ],
+      "pairs": 205,
+      "new": 3,
+      "removed": 1,
+      "contact": {
+        "n": 154,
+        "mean_abs_radial_change_mm": 4.527046677836257e-05,
+        "p90_abs_mm": 1.7763568394002505e-15,
+        "max_outward_gap_change_mm": 0.0011399051301808072,
+        "max_inward_change_mm": -1.7763568394002505e-15
+      },
+      "max_delta_mm": 1.7233708541934674,
+      "new_regions": {
+        "deep_orbit": 3
+      }
+    }
+  ],
+  "selected": {
+    "parameters": [
+      23.0,
+      1.0,
+      true
+    ],
+    "pairs": 205,
+    "new": 3,
+    "removed": 1,
+    "contact": {
+      "n": 154,
+      "mean_abs_radial_change_mm": 4.527046677836257e-05,
+      "p90_abs_mm": 1.7763568394002505e-15,
+      "max_outward_gap_change_mm": 0.0011399051301808072,
+      "max_inward_change_mm": -1.7763568394002505e-15
+    },
+    "max_delta_mm": 1.7233708541934674,
+    "new_regions": {
+      "deep_orbit": 3
+    }
+  }
+}

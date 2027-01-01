@@ -1,0 +1,75 @@
+{
+  "actual_final_geometry": {
+    "edge_stretch_ratio_percentiles": {
+      "0": 0.5651674763558051,
+      "1": 0.8997821812880394,
+      "5": 0.9168052012711454,
+      "50": 1.0,
+      "95": 1.0797159040227013,
+      "99": 1.1578230988520175,
+      "100": 1.3591238902246245
+    },
+    "face_area_ratio_percentiles": {
+      "0": 0.5984867268432156,
+      "1": 0.8312705229406383,
+      "5": 0.8797652256087267,
+      "50": 1.0,
+      "95": 1.1191811881562996,
+      "99": 1.275371498020653,
+      "100": 1.4173677024510507
+    },
+    "triangles_normal_change_cos_min": 0.8546265130961991,
+    "negative_or_zero_normal_dot": 0,
+    "degenerate_final_triangles": 0,
+    "source_degenerate_triangles": 0,
+    "max_vertex_displacement_mm": 6.378397809268263,
+    "uv_connectivity_exact_verified_in_blender": true
+  },
+  "anatomical_eye_contact_proxy": {
+    "source_contact_vertices": 154,
+    "absolute_radial_change_p90_mm": 1.7763568394002505e-15,
+    "max_outward_radial_change_mm": 0.0011399051301808072,
+    "max_inward_radial_change_mm": -1.7763568394002505e-15,
+    "proxy_only_not_complete_eye_motion_validation": true
+  },
+  "actual_surface_reprojection": {
+    "front": {
+      "baseline": {
+        "n": 18,
+        "median": 3.303791889432439,
+        "p90": 7.6820336917306715
+      },
+      "final": {
+        "n": 18,
+        "median": 2.318109558435527,
+        "p90": 3.9086825951537167
+      },
+      "all_jaw_baseline": {
+        "n": 6,
+        "median": 7.797099721293829,
+        "p90": 11.81411918042271
+      },
+      "all_jaw_final": {
+        "n": 6,
+        "median": 2.788099314853984,
+        "p90": 5.859054196810201
+      }
+    },
+    "side": {
+      "baseline": {
+        "n": 9,
+        "median": 1.495131242238842,
+        "p90": 3.055296842008058
+      },
+      "final": {
+        "n": 9,
+        "median": 2.171038613347371,
+        "p90": 3.2845673695485047
+      },
+      "all_jaw_baseline": null,
+      "all_jaw_final": null
+    }
+  },
+  "reprojection_units": "percent of independently annotated eye-to-chin distance; approximate author reference, not physical 3D metrology",
+  "landmark_actual_source_surface_nearest_distance_max_mm": 0.016867812519194558
+}

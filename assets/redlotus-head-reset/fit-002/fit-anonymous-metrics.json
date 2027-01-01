@@ -1,0 +1,170 @@
+{
+  "source": "Blender Studio Human Base Meshes v1.4.1; A realistic female head subset",
+  "comparison": [
+    {
+      "stage": "baseline",
+      "reprojection": {
+        "front": {
+          "n": 18,
+          "median_percent_face_height": 3.303791889432439,
+          "p90_percent_face_height": 7.6820336917306715,
+          "rms_mm": 5.840939261325279
+        },
+        "side": {
+          "n": 9,
+          "median_percent_face_height": 1.495131242238842,
+          "p90_percent_face_height": 3.055296842008058,
+          "rms_mm": 2.532776921945234
+        }
+      },
+      "geometry": {
+        "edge_stretch_percentiles": {
+          "0": 1.0,
+          "1": 1.0,
+          "5": 1.0,
+          "50": 1.0,
+          "95": 1.0,
+          "99": 1.0,
+          "100": 1.0
+        },
+        "face_area_ratio_percentiles": {
+          "0": 1.0,
+          "1": 1.0,
+          "50": 1.0,
+          "99": 1.0,
+          "100": 1.0
+        },
+        "normal_dot_min": 0.9999999999999998,
+        "normal_dot_le_zero": 0,
+        "degenerate_candidate_triangles": 0,
+        "neck_bottom_displacement_max_mm": 0.0,
+        "max_displacement_mm": 0.0
+      }
+    },
+    {
+      "stage": "global",
+      "reprojection": {
+        "front": {
+          "n": 18,
+          "median_percent_face_height": 2.7298636616313696,
+          "p90_percent_face_height": 4.46323367600334,
+          "rms_mm": 3.628132304613076
+        },
+        "side": {
+          "n": 9,
+          "median_percent_face_height": 2.299366804520616,
+          "p90_percent_face_height": 3.1871639646982195,
+          "rms_mm": 2.6589024117414164
+        }
+      },
+      "geometry": {
+        "edge_stretch_percentiles": {
+          "0": 0.8791292814503366,
+          "1": 0.900907940383998,
+          "5": 0.9149489673247875,
+          "50": 0.998317313914765,
+          "95": 1.0723914620495107,
+          "99": 1.0904789804314559,
+          "100": 1.1339233055067437
+        },
+        "face_area_ratio_percentiles": {
+          "0": 0.792595747853625,
+          "1": 0.8245428451631682,
+          "50": 1.0066796262484277,
+          "99": 1.1029115996679715,
+          "100": 1.118213694168021
+        },
+        "normal_dot_min": 0.9863799140259584,
+        "normal_dot_le_zero": 0,
+        "degenerate_candidate_triangles": 0,
+        "neck_bottom_displacement_max_mm": 0.8419438551705885,
+        "max_displacement_mm": 6.109538176509556
+      }
+    },
+    {
+      "stage": "global_plus_local",
+      "reprojection": {
+        "front": {
+          "n": 18,
+          "median_percent_face_height": 2.119039585391194,
+          "p90_percent_face_height": 3.8162919575488914,
+          "rms_mm": 3.0870958839506186
+        },
+        "side": {
+          "n": 9,
+          "median_percent_face_height": 2.1760765918188825,
+          "p90_percent_face_height": 3.286327571906166,
+          "rms_mm": 2.6849223348664095
+        }
+      },
+      "geometry": {
+        "edge_stretch_percentiles": {
+          "0": 0.5651674763558051,
+          "1": 0.8997821812880394,
+          "5": 0.9168052012711454,
+          "50": 1.00462303132699,
+          "95": 1.091039949669474,
+          "99": 1.1408571559678504,
+          "100": 1.1895706536240875
+        },
+        "face_area_ratio_percentiles": {
+          "0": 0.5984867268432156,
+          "1": 0.8312705229406383,
+          "50": 1.0157660762433431,
+          "99": 1.248229608319096,
+          "100": 1.3399309733369473
+        },
+        "normal_dot_min": 0.9820351402795554,
+        "normal_dot_le_zero": 0,
+        "degenerate_candidate_triangles": 0,
+        "neck_bottom_displacement_max_mm": 0.86067701841902,
+        "max_displacement_mm": 6.378397809268263
+      }
+    }
+  ],
+  "selected_candidate": "global_plus_local",
+  "selected_reprojection": {
+    "front": {
+      "n": 18,
+      "median_percent_face_height": 2.119039585391194,
+      "p90_percent_face_height": 3.8162919575488914,
+      "rms_mm": 3.0870958839506186
+    },
+    "side": {
+      "n": 9,
+      "median_percent_face_height": 2.1760765918188825,
+      "p90_percent_face_height": 3.286327571906166,
+      "rms_mm": 2.6849223348664095
+    }
+  },
+  "selected_geometry": {
+    "edge_stretch_percentiles": {
+      "0": 0.5651674763558051,
+      "1": 0.8997821812880394,
+      "5": 0.9168052012711454,
+      "50": 1.00462303132699,
+      "95": 1.091039949669474,
+      "99": 1.1408571559678504,
+      "100": 1.1895706536240875
+    },
+    "face_area_ratio_percentiles": {
+      "0": 0.5984867268432156,
+      "1": 0.8312705229406383,
+      "50": 1.0157660762433431,
+      "99": 1.248229608319096,
+      "100": 1.3399309733369473
+    },
+    "normal_dot_min": 0.9820351402795554,
+    "normal_dot_le_zero": 0,
+    "degenerate_candidate_triangles": 0,
+    "neck_bottom_displacement_max_mm": 0.86067701841902,
+    "max_displacement_mm": 6.378397809268263
+  },
+  "source_and_target_annotations_are_approximate": true,
+  "cameras_independent": true,
+  "camera_type": "orthographic surrogate with bounded pose and independent scale",
+  "error_denominator": "eye center to chin in each original image; highish confidence weighted subset; 2D annotation error not 3D accuracy",
+  "eyes": "rigid translation only; no anisotropic scale",
+  "old_face_used": false,
+  "private_target_not_embedded": true
+}

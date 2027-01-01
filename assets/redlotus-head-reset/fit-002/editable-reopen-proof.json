@@ -1,0 +1,51 @@
+{
+  "file": "V277-new-head-detachable-study.blend",
+  "file_size": 979336,
+  "SHA256": "fff509a1e9be1d1be8e2bff3307499f484365cf57545c2c4b765fe774e9743f1",
+  "reopen_pass": true,
+  "scene_count": 3,
+  "objects": {
+    "A00": {
+      "head": "A00 neutral source head",
+      "vertices": 3706,
+      "polygons": 3681,
+      "coordinates_SHA256": "a0c855aab49f8010c657cb0f54c0bf9dd49b4865e79b2be8104d5febcb2d28fa",
+      "UV_layers": [
+        "UVMap"
+      ],
+      "independent_eye_meshes": 2
+    },
+    "A01": {
+      "head": "A01 fitted female head (source topology retained)",
+      "vertices": 3706,
+      "polygons": 3681,
+      "coordinates_SHA256": "ecf1744aa3d726a2a1f35a361d055dbf1f911284fa66763a9db942673e809afa",
+      "UV_layers": [
+        "UVMap"
+      ],
+      "independent_eye_meshes": 2
+    },
+    "A02": {
+      "head": "A02 A01 fitted female head (source topology retained)",
+      "vertices": 3669,
+      "polygons": 3644,
+      "coordinates_SHA256": "682df5556ce0e1d8dd8320685a8cce6bcf3e98ef30db803739ac585a0c8ce67f",
+      "UV_layers": [
+        "UVMap"
+      ],
+      "independent_eye_meshes": 2
+    }
+  },
+  "source_vertices_exact": true,
+  "actual_fitted_vertices_exact_with_float32_write_tolerance": true,
+  "source_fitted_topology_and_UV_exact": true,
+  "A02_boundary_single_closed_edge_loop": true,
+  "A02_boundary_vertices_edges": [
+    68,
+    68
+  ],
+  "private_images": false,
+  "text_datablocks": [],
+  "external_libraries": [],
+  "rigged": false
+}

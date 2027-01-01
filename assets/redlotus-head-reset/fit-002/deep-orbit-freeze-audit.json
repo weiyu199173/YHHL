@@ -1,0 +1,53 @@
+{
+  "baseline_pairs": 203,
+  "before_pairs": 205,
+  "before_new": 3,
+  "trials": [
+    {
+      "bounds_mm": [
+        4,
+        9,
+        17,
+        22,
+        42,
+        49,
+        12,
+        21,
+        22,
+        36
+      ],
+      "pairs": 203,
+      "new": 0,
+      "removed": 0,
+      "fully_frozen_vertices": 278,
+      "max_delta_mm": 2.6975476317986247,
+      "new_regions": {
+        "deep_orbit": 0,
+        "other": 0
+      }
+    }
+  ],
+  "selected": {
+    "bounds_mm": [
+      4,
+      9,
+      17,
+      22,
+      42,
+      49,
+      12,
+      21,
+      22,
+      36
+    ],
+    "pairs": 203,
+    "new": 0,
+    "removed": 0,
+    "fully_frozen_vertices": 278,
+    "max_delta_mm": 2.6975476317986247,
+    "new_regions": {
+      "deep_orbit": 0,
+      "other": 0
+    }
+  }
+}

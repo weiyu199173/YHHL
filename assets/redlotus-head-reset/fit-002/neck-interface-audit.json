@@ -1,0 +1,24 @@
+{
+  "separate_scene": "A02 | detachable head - planar neck interface study",
+  "base_and_global_fit_unchanged": true,
+  "cut_plane_m": -0.136,
+  "open_neck_ring_vertices": 68,
+  "open_neck_ring_edges": 68,
+  "connected_boundary_loops": 1,
+  "boundary_degree_error": 0,
+  "boundary_planarity_error_m": 7.390975942378475e-09,
+  "other_nonmanifold_or_wire_edges": 0,
+  "new_head_base_vertices": 3669,
+  "new_head_polygons": 3644,
+  "UV_layers_preserved": [
+    "UVMap"
+  ],
+  "note": "Open modular attachment interface only; torso fit, ring retopology and rigging are still pending. The original source and complete A01 fit remain editable and uncut.",
+  "file_size": 979336,
+  "sha256": "fff509a1e9be1d1be8e2bff3307499f484365cf57545c2c4b765fe774e9743f1",
+  "scenes": [
+    "A00 | new female source (unfitted)",
+    "A01 | constrained multiview fitted head",
+    "A02 | detachable head - planar neck interface study"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "source_topology": {
+    "vertices": 3706,
+    "triangles": 7342,
+    "quad_polygons": 3681,
+    "evaluated_vertices": 58953,
+    "evaluated_triangles": 117632,
+    "unchanged_candidate_connectivity": true,
+    "uv_loop_count": 14704,
+    "uv_exact": true
+  },
+  "self_overlap_bvh_nonadjacent_triangle_pairs": {
+    "base_source": 108,
+    "base_fit": 108,
+    "base_new": 0,
+    "subdiv_source": 203,
+    "subdiv_fit": 203,
+    "subdiv_new": 0,
+    "subdiv_removed": 0,
+    "note": "BVH primitive overlaps excluding triangles sharing a vertex; diagnostic comparison, not a complete manifold/intersection certification"
+  },
+  "eyes_rigid_translation": true,
+  "private_reference_images_embedded": false,
+  "skinned_or_rigged": false,
+  "old_face_used": false,
+  "blend_bytes": 901089,
+  "blend_sha256": "e4ea814ab1a0fb113fc62e65f10dde6df612ce935de7945cbc2aa2602b2c9389",
+  "scenes": [
+    "A00 | new female source (unfitted)",
+    "A01 | constrained multiview fitted head"
+  ],
+  "image_datablocks": [
+    "Render Result"
+  ],
+  "text_datablocks": [],
+  "linked_libraries": []
+}
