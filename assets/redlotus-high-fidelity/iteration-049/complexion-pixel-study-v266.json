@@ -1,0 +1,418 @@
+{
+  "actual_emission_basecolor_diagnostic": {
+    "forehead_control": {
+      "bounds_px": [
+        340,
+        290,
+        440,
+        375
+      ],
+      "source_cc0_atlas_rgb_median": [
+        244.0,
+        201.0,
+        172.0
+      ],
+      "baseline_actual_shader_rgb_median": [
+        195.0,
+        152.0,
+        132.0
+      ],
+      "rejected_draft_A_rgb_median": [
+        195.0,
+        152.0,
+        132.0
+      ],
+      "candidate_actual_shader_rgb_median": [
+        195.0,
+        152.0,
+        132.0
+      ],
+      "actual_rgb_mae": 0.0
+    },
+    "left_cheek": {
+      "bounds_px": [
+        210,
+        525,
+        305,
+        610
+      ],
+      "source_cc0_atlas_rgb_median": [
+        238.0,
+        191.0,
+        164.0
+      ],
+      "baseline_actual_shader_rgb_median": [
+        165.0,
+        118.0,
+        108.0
+      ],
+      "rejected_draft_A_rgb_median": [
+        182.0,
+        136.0,
+        121.0
+      ],
+      "candidate_actual_shader_rgb_median": [
+        182.0,
+        136.0,
+        121.0
+      ],
+      "actual_rgb_mae": 15.701424148606812
+    },
+    "right_cheek": {
+      "bounds_px": [
+        480,
+        525,
+        565,
+        610
+      ],
+      "source_cc0_atlas_rgb_median": [
+        235.0,
+        184.0,
+        152.0
+      ],
+      "baseline_actual_shader_rgb_median": [
+        162.0,
+        113.0,
+        100.0
+      ],
+      "rejected_draft_A_rgb_median": [
+        179.0,
+        130.0,
+        112.0
+      ],
+      "candidate_actual_shader_rgb_median": [
+        179.0,
+        130.0,
+        112.0
+      ],
+      "actual_rgb_mae": 15.333194925028835
+    },
+    "lower_cheek": {
+      "bounds_px": [
+        245,
+        605,
+        310,
+        670
+      ],
+      "source_cc0_atlas_rgb_median": [
+        240.0,
+        194.0,
+        167.0
+      ],
+      "baseline_actual_shader_rgb_median": [
+        169.0,
+        124.0,
+        112.0
+      ],
+      "rejected_draft_A_rgb_median": [
+        187.0,
+        144.0,
+        128.0
+      ],
+      "candidate_actual_shader_rgb_median": [
+        187.0,
+        144.0,
+        128.0
+      ],
+      "actual_rgb_mae": 17.19147928994083
+    },
+    "left_orbital": {
+      "bounds_px": [
+        220,
+        445,
+        251,
+        470
+      ],
+      "source_cc0_atlas_rgb_median": [
+        201.0,
+        152.0,
+        122.0
+      ],
+      "baseline_actual_shader_rgb_median": [
+        155.0,
+        109.0,
+        90.0
+      ],
+      "rejected_draft_A_rgb_median": [
+        156.0,
+        110.0,
+        91.0
+      ],
+      "candidate_actual_shader_rgb_median": [
+        156.0,
+        110.0,
+        91.0
+      ],
+      "actual_rgb_mae": 1.0812903225806452
+    },
+    "right_orbital": {
+      "bounds_px": [
+        525,
+        445,
+        555,
+        470
+      ],
+      "source_cc0_atlas_rgb_median": [
+        169.0,
+        123.0,
+        98.0
+      ],
+      "baseline_actual_shader_rgb_median": [
+        126.5,
+        84.0,
+        70.0
+      ],
+      "rejected_draft_A_rgb_median": [
+        127.0,
+        86.0,
+        71.5
+      ],
+      "candidate_actual_shader_rgb_median": [
+        127.0,
+        86.0,
+        71.5
+      ],
+      "actual_rgb_mae": 1.3466666666666667
+    },
+    "left_under_eye": {
+      "bounds_px": [
+        255,
+        485,
+        330,
+        518
+      ],
+      "source_cc0_atlas_rgb_median": [
+        214.0,
+        167.0,
+        142.0
+      ],
+      "baseline_actual_shader_rgb_median": [
+        162.0,
+        116.0,
+        102.0
+      ],
+      "rejected_draft_A_rgb_median": [
+        164.0,
+        120.0,
+        106.0
+      ],
+      "candidate_actual_shader_rgb_median": [
+        164.0,
+        120.0,
+        106.0
+      ],
+      "actual_rgb_mae": 4.954074074074074
+    },
+    "right_under_eye": {
+      "bounds_px": [
+        450,
+        485,
+        525,
+        518
+      ],
+      "source_cc0_atlas_rgb_median": [
+        207.0,
+        157.0,
+        129.0
+      ],
+      "baseline_actual_shader_rgb_median": [
+        158.0,
+        110.0,
+        93.0
+      ],
+      "rejected_draft_A_rgb_median": [
+        159.0,
+        113.0,
+        97.0
+      ],
+      "candidate_actual_shader_rgb_median": [
+        159.0,
+        113.0,
+        97.0
+      ],
+      "actual_rgb_mae": 4.317845117845118
+    },
+    "nose_control": {
+      "bounds_px": [
+        368,
+        515,
+        410,
+        595
+      ],
+      "source_cc0_atlas_rgb_median": [
+        225.0,
+        168.0,
+        136.0
+      ],
+      "baseline_actual_shader_rgb_median": [
+        177.0,
+        125.0,
+        103.0
+      ],
+      "rejected_draft_A_rgb_median": [
+        177.0,
+        125.0,
+        103.0
+      ],
+      "candidate_actual_shader_rgb_median": [
+        177.0,
+        125.0,
+        103.0
+      ],
+      "actual_rgb_mae": 0.0
+    },
+    "lip": {
+      "bounds_px": [
+        350,
+        680,
+        435,
+        712
+      ],
+      "source_cc0_atlas_rgb_median": [
+        211.0,
+        131.0,
+        116.0
+      ],
+      "baseline_actual_shader_rgb_median": [
+        125.0,
+        69.0,
+        72.0
+      ],
+      "rejected_draft_A_rgb_median": [
+        143.0,
+        79.0,
+        75.0
+      ],
+      "candidate_actual_shader_rgb_median": [
+        132.0,
+        68.0,
+        70.0
+      ],
+      "actual_rgb_mae": 2.8889705882352943
+    },
+    "chin_control": {
+      "bounds_px": [
+        350,
+        730,
+        430,
+        755
+      ],
+      "source_cc0_atlas_rgb_median": [
+        235.0,
+        184.0,
+        151.0
+      ],
+      "baseline_actual_shader_rgb_median": [
+        187.0,
+        139.0,
+        115.0
+      ],
+      "rejected_draft_A_rgb_median": [
+        187.0,
+        139.0,
+        115.0
+      ],
+      "candidate_actual_shader_rgb_median": [
+        187.0,
+        139.0,
+        115.0
+      ],
+      "actual_rgb_mae": 0.0
+    }
+  },
+  "draft_A_rejected_reason": "lip too light/warm; B restores richer lip hue while retaining cheek correction",
+  "actual_same_125mm_24spp_front": {
+    "left_cheek": {
+      "mae": 6.43392832995267,
+      "pixels_max_channel_delta_gt_16": 3834,
+      "bounds_px": [
+        205,
+        490,
+        350,
+        660
+      ]
+    },
+    "right_cheek": {
+      "mae": 6.359959432048681,
+      "pixels_max_channel_delta_gt_16": 3798,
+      "bounds_px": [
+        430,
+        490,
+        575,
+        660
+      ]
+    },
+    "nose_control": {
+      "mae": 0.11610861236048642,
+      "pixels_max_channel_delta_gt_16": 0,
+      "bounds_px": [
+        360,
+        505,
+        418,
+        643
+      ]
+    },
+    "eyes": {
+      "mae": 2.0954234972677597,
+      "pixels_max_channel_delta_gt_16": 164,
+      "bounds_px": [
+        240,
+        450,
+        545,
+        498
+      ]
+    },
+    "lip": {
+      "mae": 2.0042317708333335,
+      "pixels_max_channel_delta_gt_16": 15,
+      "bounds_px": [
+        326,
+        668,
+        454,
+        724
+      ]
+    },
+    "earcup_control": {
+      "mae": 0.022528735632183907,
+      "pixels_max_channel_delta_gt_16": 0,
+      "bounds_px": [
+        87,
+        450,
+        145,
+        575
+      ]
+    }
+  },
+  "actual_same_85mm_16spp_side": {
+    "cheek": {
+      "mae": 3.7730603231958244,
+      "pixels_max_channel_delta_gt_16": 1220,
+      "bounds_px": [
+        442,
+        355,
+        565,
+        490
+      ]
+    },
+    "nose": {
+      "mae": 0.6588344617018452,
+      "pixels_max_channel_delta_gt_16": 50,
+      "bounds_px": [
+        548,
+        340,
+        575,
+        433
+      ]
+    },
+    "earcup": {
+      "mae": 0.00018391194861783097,
+      "pixels_max_channel_delta_gt_16": 0,
+      "bounds_px": [
+        280,
+        255,
+        433,
+        409
+      ]
+    }
+  }
+}

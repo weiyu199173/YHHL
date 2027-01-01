@@ -1,0 +1,13 @@
+{
+  "actual_UV_bake_dimensions": [
+    1024,
+    1024
+  ],
+  "both_nonblack_texels_proxy_for_baked_islands": 237051,
+  "nonblack_occupancy_changed_pixels": 0,
+  "alpha_is_uniform_not_coverage": true,
+  "actual_nonblack_RGB_mae": 0.6246011758369858,
+  "actual_nonblack_pixels_max_channel_delta_gt_4": 16399,
+  "actual_nonblack_pixels_max_channel_delta_gt_16": 2271,
+  "actual_uv_bakes": "Cycles EMIT basecolor only, not final PBR atlas"
+}

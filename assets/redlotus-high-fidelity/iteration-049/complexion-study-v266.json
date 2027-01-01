@@ -1,0 +1,53 @@
+{
+  "baseline": "V265",
+  "candidate": "V266",
+  "unchanged_native_shape_key_count": 47,
+  "mask_name": "V266 native local complexion",
+  "mask_sha256": "f2a75686be11e158a4aaa9d48bc6c55dc66dfa12355b45432758b21b1ef788cc",
+  "mask_native_points": 13380,
+  "affected_skin_native_points": 1924,
+  "non_skin_vertex_count_modified": 0,
+  "cheek_mask_points_gt_1e_6": 480,
+  "cheek_mask_max": 0.8162354826927185,
+  "orbital_mask_points_gt_1e_6": 1255,
+  "orbital_mask_max": 0.42945876717567444,
+  "lip_mask_points_gt_1e_6": 292,
+  "lip_mask_max": 0.32,
+  "original_isolated_material": "V252 skin \u2022 warm capillary and pigment strata",
+  "new_material": "V266 skin \u2022 locally balanced atlas complexion",
+  "original_material_fake_user_retained": true,
+  "linear_cc0_color_scales": [
+    [
+      "cheek",
+      "Red",
+      [
+        0.62,
+        0.57,
+        0.61,
+        1.0
+      ]
+    ],
+    [
+      "soft orbital",
+      "Green",
+      [
+        0.59,
+        0.55,
+        0.62,
+        1.0
+      ]
+    ],
+    [
+      "warm lip",
+      "Blue",
+      [
+        0.42,
+        0.24,
+        0.31,
+        1.0
+      ]
+    ]
+  ],
+  "all_other_shader_paths_preserved": true,
+  "scope": "native vertex masks + actual prior CC0 atlas and shader color blend; no new image or geometry, no reference input, neutral pose study"
+}
