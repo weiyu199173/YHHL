@@ -1,0 +1,13 @@
+{
+  "actual_source_master": "V272",
+  "actual_skin_subset_native_vertices": 4229,
+  "actual_skin_subset_polygons": 4204,
+  "actual_exported_morph_targets": 48,
+  "actual_reimported_morph_targets": 48,
+  "actual_reimported_UV": true,
+  "actual_GLTF_embedded_baked_color_images": 1,
+  "actual_bake_sha256": "2c6d0fd0c3dab56c1607ed634f56fa7020b21abf2f3708d0d6631f366e78d3fd",
+  "actual_glb_byte_count": 3469128,
+  "actual_glb_sha256": "02f6c438e97934619628bd0d769d0271f76e31c3b7cec966cd65a6bec01eb7ad",
+  "scope": "actual baked albedo + native head skin-only morph interchange, not whole body, SSS, normal, eyes or complete rig"
+}

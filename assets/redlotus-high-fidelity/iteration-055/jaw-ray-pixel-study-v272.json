@@ -1,0 +1,231 @@
+{
+  "front": {
+    "left_jaw": {
+      "baseline_skin_hits": 2314,
+      "A_skin_hits": 2318,
+      "B_skin_hits": 2318,
+      "same_first_object": 3630,
+      "first_object_sample_count": 3634,
+      "common_skin_ray_world_difference_median_mm": 0.012891850558275476,
+      "common_skin_ray_world_difference_max_mm": 31.67868150372598
+    },
+    "right_jaw": {
+      "baseline_skin_hits": 2437,
+      "A_skin_hits": 2442,
+      "B_skin_hits": 2442,
+      "same_first_object": 3230,
+      "first_object_sample_count": 3235,
+      "common_skin_ray_world_difference_median_mm": 0.012295537762748372,
+      "common_skin_ray_world_difference_max_mm": 34.48460504344829
+    },
+    "chin_neck": {
+      "baseline_skin_hits": 2698,
+      "A_skin_hits": 2698,
+      "B_skin_hits": 2698,
+      "same_first_object": 3939,
+      "first_object_sample_count": 3939,
+      "common_skin_ray_world_difference_median_mm": 0.06711440320651035,
+      "common_skin_ray_world_difference_max_mm": 43.40486034509068
+    },
+    "lip_control": {
+      "baseline_skin_hits": 893,
+      "A_skin_hits": 893,
+      "B_skin_hits": 893,
+      "same_first_object": 893,
+      "first_object_sample_count": 893,
+      "common_skin_ray_world_difference_median_mm": 0.0,
+      "common_skin_ray_world_difference_max_mm": 0.04744818651278715
+    },
+    "eye_control": {
+      "baseline_skin_hits": 1067,
+      "A_skin_hits": 1067,
+      "B_skin_hits": 1067,
+      "same_first_object": 1921,
+      "first_object_sample_count": 1921,
+      "common_skin_ray_world_difference_median_mm": 0.0,
+      "common_skin_ray_world_difference_max_mm": 0.0
+    }
+  },
+  "side": {
+    "underside": {
+      "baseline_skin_hits": 873,
+      "A_skin_hits": 830,
+      "B_skin_hits": 846,
+      "same_first_object": 1028,
+      "first_object_sample_count": 1055,
+      "common_skin_ray_world_difference_median_mm": 0.1539235183001733,
+      "common_skin_ray_world_difference_max_mm": 14.026565571000841
+    },
+    "chin": {
+      "baseline_skin_hits": 252,
+      "A_skin_hits": 233,
+      "B_skin_hits": 243,
+      "same_first_object": 243,
+      "first_object_sample_count": 252,
+      "common_skin_ray_world_difference_median_mm": 0.11644075258962194,
+      "common_skin_ray_world_difference_max_mm": 7.525927153699277
+    },
+    "lip_control": {
+      "baseline_skin_hits": 102,
+      "A_skin_hits": 102,
+      "B_skin_hits": 102,
+      "same_first_object": 102,
+      "first_object_sample_count": 102,
+      "common_skin_ray_world_difference_median_mm": 0.0,
+      "common_skin_ray_world_difference_max_mm": 0.02348765724760231
+    },
+    "eye_control": {
+      "baseline_skin_hits": 141,
+      "A_skin_hits": 141,
+      "B_skin_hits": 141,
+      "same_first_object": 202,
+      "first_object_sample_count": 202,
+      "common_skin_ray_world_difference_median_mm": 0.0,
+      "common_skin_ray_world_difference_max_mm": 0.0
+    }
+  },
+  "side_actual_lower_skin_silhouette": [
+    {
+      "column_x": 438,
+      "baseline_bottom_y": 535,
+      "A_bottom_y": 535,
+      "B_bottom_y": 535,
+      "baseline_world_z_mm": 50.02991110086441,
+      "A_world_z_mm": 50.02899467945099,
+      "B_world_z_mm": 50.02839118242264
+    },
+    {
+      "column_x": 450,
+      "baseline_bottom_y": 526,
+      "A_bottom_y": 526,
+      "B_bottom_y": 526,
+      "baseline_world_z_mm": 55.18939346075058,
+      "A_world_z_mm": 55.075377225875854,
+      "B_world_z_mm": 55.052749812603
+    },
+    {
+      "column_x": 462,
+      "baseline_bottom_y": 523,
+      "A_bottom_y": 520,
+      "B_bottom_y": 520,
+      "baseline_world_z_mm": 56.95978179574013,
+      "A_world_z_mm": 58.67410823702812,
+      "B_world_z_mm": 58.60356241464615
+    },
+    {
+      "column_x": 474,
+      "baseline_bottom_y": 520,
+      "A_bottom_y": 517,
+      "B_bottom_y": 517,
+      "baseline_world_z_mm": 58.8909387588501,
+      "A_world_z_mm": 60.4226253926754,
+      "B_world_z_mm": 60.3703036904335
+    },
+    {
+      "column_x": 486,
+      "baseline_bottom_y": 520,
+      "A_bottom_y": 514,
+      "B_bottom_y": 517,
+      "baseline_world_z_mm": 58.8865801692009,
+      "A_world_z_mm": 62.3430497944355,
+      "B_world_z_mm": 60.337621718645096
+    },
+    {
+      "column_x": 498,
+      "baseline_bottom_y": 520,
+      "A_bottom_y": 514,
+      "B_bottom_y": 517,
+      "baseline_world_z_mm": 58.897413313388824,
+      "A_world_z_mm": 62.334511429071426,
+      "B_world_z_mm": 60.568246990442276
+    },
+    {
+      "column_x": 510,
+      "baseline_bottom_y": 520,
+      "A_bottom_y": 514,
+      "B_bottom_y": 517,
+      "baseline_world_z_mm": 58.86887386441231,
+      "A_world_z_mm": 62.37265467643738,
+      "B_world_z_mm": 60.67558005452156
+    },
+    {
+      "column_x": 522,
+      "baseline_bottom_y": 520,
+      "A_bottom_y": 514,
+      "B_bottom_y": 517,
+      "baseline_world_z_mm": 58.5799515247345,
+      "A_world_z_mm": 62.406837940216064,
+      "B_world_z_mm": 60.64259633421898
+    },
+    {
+      "column_x": 534,
+      "baseline_bottom_y": 514,
+      "A_bottom_y": 514,
+      "B_bottom_y": 514,
+      "baseline_world_z_mm": 62.27295845746994,
+      "A_world_z_mm": 62.22857162356377,
+      "B_world_z_mm": 62.22989037632942
+    }
+  ],
+  "actual_same_camera_pixel_diagnostics": {
+    "front": {
+      "left_jaw": {
+        "baseline_to_A_MAE": 2.063537836074829,
+        "baseline_to_B_MAE": 1.9227635860443115,
+        "A_to_B_MAE": 0.37764066457748413,
+        "baseline_to_B_pixels_gt16": 1094
+      },
+      "right_jaw": {
+        "baseline_to_A_MAE": 1.723535418510437,
+        "baseline_to_B_MAE": 1.5802720785140991,
+        "A_to_B_MAE": 0.3520359694957733,
+        "baseline_to_B_pixels_gt16": 826
+      },
+      "chin_neck": {
+        "baseline_to_A_MAE": 3.757183790206909,
+        "baseline_to_B_MAE": 2.881622552871704,
+        "A_to_B_MAE": 1.8557318449020386,
+        "baseline_to_B_pixels_gt16": 2035
+      },
+      "lip_control": {
+        "baseline_to_A_MAE": 0.1257466822862625,
+        "baseline_to_B_MAE": 0.11153259128332138,
+        "A_to_B_MAE": 0.04613036662340164,
+        "baseline_to_B_pixels_gt16": 2
+      },
+      "eye_control": {
+        "baseline_to_A_MAE": 2.012639379245229e-05,
+        "baseline_to_B_MAE": 0.0,
+        "A_to_B_MAE": 2.012639379245229e-05,
+        "baseline_to_B_pixels_gt16": 0
+      }
+    },
+    "side": {
+      "underside": {
+        "baseline_to_A_MAE": 6.511890888214111,
+        "baseline_to_B_MAE": 5.328581809997559,
+        "A_to_B_MAE": 2.605823516845703,
+        "baseline_to_B_pixels_gt16": 1443
+      },
+      "chin": {
+        "baseline_to_A_MAE": 8.512364387512207,
+        "baseline_to_B_MAE": 4.389975070953369,
+        "A_to_B_MAE": 4.472598075866699,
+        "baseline_to_B_pixels_gt16": 333
+      },
+      "lip_control": {
+        "baseline_to_A_MAE": 0.0026960785035043955,
+        "baseline_to_B_MAE": 0.0026960785035043955,
+        "A_to_B_MAE": 0.0,
+        "baseline_to_B_pixels_gt16": 0
+      },
+      "eye_control": {
+        "baseline_to_A_MAE": 0.00018477457342669368,
+        "baseline_to_B_MAE": 0.00018477457342669368,
+        "A_to_B_MAE": 0.0,
+        "baseline_to_B_pixels_gt16": 0
+      }
+    }
+  },
+  "scope": "real sampled skin first-hit and visible silhouette; ray depth change at occlusions must not be confused with actual native point displacement; fixed physical camera and lighting"
+}

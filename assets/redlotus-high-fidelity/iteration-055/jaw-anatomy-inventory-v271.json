@@ -1,0 +1,639 @@
+{
+  "native_skin_y_slices": {
+    "20": {
+      "count": 9,
+      "xmin_mm": -21.580577850341797,
+      "xmax_mm": 21.580577850341797,
+      "ymin_mm": -34.338157653808594,
+      "ymax_mm": -28.58179473876953,
+      "anterior_midline_ymin_mm": -34.338157653808594,
+      "max_abs_x_mm": 21.580577850341797
+    },
+    "25": {
+      "count": 2,
+      "xmin_mm": -26.6704158782959,
+      "xmax_mm": 26.6704158782959,
+      "ymin_mm": -25.648048400878906,
+      "ymax_mm": -25.648048400878906,
+      "anterior_midline_ymin_mm": null,
+      "max_abs_x_mm": 26.6704158782959
+    },
+    "30": {
+      "count": 11,
+      "xmin_mm": -25.55365562438965,
+      "xmax_mm": 25.55365562438965,
+      "ymin_mm": -37.56083679199219,
+      "ymax_mm": -27.937259674072266,
+      "anterior_midline_ymin_mm": -37.56083679199219,
+      "max_abs_x_mm": 25.55365562438965
+    },
+    "40": {
+      "count": 11,
+      "xmin_mm": -25.392709732055664,
+      "xmax_mm": 25.13845443725586,
+      "ymin_mm": -40.572364807128906,
+      "ymax_mm": -31.370576858520508,
+      "anterior_midline_ymin_mm": -40.572364807128906,
+      "max_abs_x_mm": 25.392709732055664
+    },
+    "45": {
+      "count": 4,
+      "xmin_mm": -34.62030792236328,
+      "xmax_mm": 34.40706253051758,
+      "ymin_mm": -28.5817928314209,
+      "ymax_mm": -25.281328201293945,
+      "anterior_midline_ymin_mm": null,
+      "max_abs_x_mm": 34.62030792236328
+    },
+    "50": {
+      "count": 9,
+      "xmin_mm": -21.8002986907959,
+      "xmax_mm": 21.355802536010742,
+      "ymin_mm": -44.971187591552734,
+      "ymax_mm": -38.99272918701172,
+      "anterior_midline_ymin_mm": -44.971187591552734,
+      "max_abs_x_mm": 21.8002986907959
+    },
+    "55": {
+      "count": 14,
+      "xmin_mm": -31.06950569152832,
+      "xmax_mm": 30.769018173217773,
+      "ymin_mm": -85.91468811035156,
+      "ymax_mm": -34.170597076416016,
+      "anterior_midline_ymin_mm": -85.91468811035156,
+      "max_abs_x_mm": 31.06950569152832
+    },
+    "60": {
+      "count": 48,
+      "xmin_mm": -39.20974349975586,
+      "xmax_mm": 39.12469482421875,
+      "ymin_mm": -102.09504699707031,
+      "ymax_mm": -27.18594741821289,
+      "anterior_midline_ymin_mm": -102.09504699707031,
+      "max_abs_x_mm": 39.20974349975586
+    },
+    "65": {
+      "count": 40,
+      "xmin_mm": -31.750347137451172,
+      "xmax_mm": 31.55543327331543,
+      "ymin_mm": -104.0859603881836,
+      "ymax_mm": -39.51430892944336,
+      "anterior_midline_ymin_mm": -104.0859603881836,
+      "max_abs_x_mm": 31.750347137451172
+    },
+    "70": {
+      "count": 40,
+      "xmin_mm": -35.98922348022461,
+      "xmax_mm": 39.41510009765625,
+      "ymin_mm": -102.93970489501953,
+      "ymax_mm": -25.11925506591797,
+      "anterior_midline_ymin_mm": -102.93970489501953,
+      "max_abs_x_mm": 39.41510009765625
+    },
+    "75": {
+      "count": 40,
+      "xmin_mm": -43.16525650024414,
+      "xmax_mm": 43.37181091308594,
+      "ymin_mm": -101.69371795654297,
+      "ymax_mm": -27.760435104370117,
+      "anterior_midline_ymin_mm": -101.69371795654297,
+      "max_abs_x_mm": 43.37181091308594
+    },
+    "80": {
+      "count": 57,
+      "xmin_mm": -39.45244598388672,
+      "xmax_mm": 44.880348205566406,
+      "ymin_mm": -107.59762573242188,
+      "ymax_mm": -31.911556243896484,
+      "anterior_midline_ymin_mm": -107.59762573242188,
+      "max_abs_x_mm": 44.880348205566406
+    },
+    "85": {
+      "count": 96,
+      "xmin_mm": -49.315582275390625,
+      "xmax_mm": 49.60667419433594,
+      "ymin_mm": -110.25275421142578,
+      "ymax_mm": -28.480409622192383,
+      "anterior_midline_ymin_mm": -110.25275421142578,
+      "max_abs_x_mm": 49.60667419433594
+    },
+    "90": {
+      "count": 272,
+      "xmin_mm": -45.680355072021484,
+      "xmax_mm": 46.06130599975586,
+      "ymin_mm": -110.18685150146484,
+      "ymax_mm": -47.52689743041992,
+      "anterior_midline_ymin_mm": -110.18685150146484,
+      "max_abs_x_mm": 46.06130599975586
+    },
+    "95": {
+      "count": 131,
+      "xmin_mm": -54.199466705322266,
+      "xmax_mm": 56.166725158691406,
+      "ymin_mm": -111.89196014404297,
+      "ymax_mm": -34.06082534790039,
+      "anterior_midline_ymin_mm": -111.89196014404297,
+      "max_abs_x_mm": 56.166725158691406
+    },
+    "100": {
+      "count": 78,
+      "xmin_mm": -56.131195068359375,
+      "xmax_mm": 53.63591003417969,
+      "ymin_mm": -111.73262023925781,
+      "ymax_mm": -43.86716079711914,
+      "anterior_midline_ymin_mm": -111.73262023925781,
+      "max_abs_x_mm": 56.131195068359375
+    },
+    "105": {
+      "count": 42,
+      "xmin_mm": -64.39383697509766,
+      "xmax_mm": 64.15886688232422,
+      "ymin_mm": -109.3915023803711,
+      "ymax_mm": -29.668445587158203,
+      "anterior_midline_ymin_mm": -109.3915023803711,
+      "max_abs_x_mm": 64.39383697509766
+    },
+    "110": {
+      "count": 46,
+      "xmin_mm": -65.45266723632812,
+      "xmax_mm": 65.09029388427734,
+      "ymin_mm": -109.18775939941406,
+      "ymax_mm": -35.702205657958984,
+      "anterior_midline_ymin_mm": -109.18775939941406,
+      "max_abs_x_mm": 65.45266723632812
+    },
+    "115": {
+      "count": 74,
+      "xmin_mm": -63.17599105834961,
+      "xmax_mm": 62.872215270996094,
+      "ymin_mm": -116.60554504394531,
+      "ymax_mm": -35.73361587524414,
+      "anterior_midline_ymin_mm": -116.60554504394531,
+      "max_abs_x_mm": 63.17599105834961
+    },
+    "120": {
+      "count": 157,
+      "xmin_mm": -64.5430908203125,
+      "xmax_mm": 64.09822082519531,
+      "ymin_mm": -120.16503143310547,
+      "ymax_mm": -37.38664245605469,
+      "anterior_midline_ymin_mm": -120.16503143310547,
+      "max_abs_x_mm": 64.5430908203125
+    },
+    "125": {
+      "count": 66,
+      "xmin_mm": -77.06928253173828,
+      "xmax_mm": 76.99262237548828,
+      "ymin_mm": -121.69374084472656,
+      "ymax_mm": -25.30061912536621,
+      "anterior_midline_ymin_mm": -121.69374084472656,
+      "max_abs_x_mm": 77.06928253173828
+    },
+    "130": {
+      "count": 73,
+      "xmin_mm": -79.92622375488281,
+      "xmax_mm": 79.9664077758789,
+      "ymin_mm": -121.27236938476562,
+      "ymax_mm": -25.743366241455078,
+      "anterior_midline_ymin_mm": -121.27236938476562,
+      "max_abs_x_mm": 79.9664077758789
+    },
+    "135": {
+      "count": 64,
+      "xmin_mm": -77.16880798339844,
+      "xmax_mm": 77.1668472290039,
+      "ymin_mm": -120.50325012207031,
+      "ymax_mm": -38.7080078125,
+      "anterior_midline_ymin_mm": -120.50325012207031,
+      "max_abs_x_mm": 77.16880798339844
+    },
+    "140": {
+      "count": 35,
+      "xmin_mm": -83.1767349243164,
+      "xmax_mm": 83.37081146240234,
+      "ymin_mm": -118.83343505859375,
+      "ymax_mm": -25.971376419067383,
+      "anterior_midline_ymin_mm": -118.83343505859375,
+      "max_abs_x_mm": 83.37081146240234
+    },
+    "145": {
+      "count": 42,
+      "xmin_mm": -81.60816192626953,
+      "xmax_mm": 81.83366394042969,
+      "ymin_mm": -116.92922973632812,
+      "ymax_mm": -30.428451538085938,
+      "anterior_midline_ymin_mm": -116.92922973632812,
+      "max_abs_x_mm": 81.83366394042969
+    },
+    "150": {
+      "count": 119,
+      "xmin_mm": -83.1776351928711,
+      "xmax_mm": 83.58009338378906,
+      "ymin_mm": -114.74874114990234,
+      "ymax_mm": -26.709856033325195,
+      "anterior_midline_ymin_mm": -114.74874114990234,
+      "max_abs_x_mm": 83.58009338378906
+    }
+  },
+  "all_native_shape_keys": [
+    [
+      "Basis \u2022 existing V204 organic master",
+      0.0
+    ],
+    [
+      "Native face \u2022 soft-jaw-shape",
+      0.6299999952316284
+    ],
+    [
+      "Native face \u2022 chin-height-decr",
+      0.30000001192092896
+    ],
+    [
+      "Native face \u2022 head-oval",
+      0.1899999976158142
+    ],
+    [
+      "Native face \u2022 l-cheek-volume-incr",
+      0.10000000149011612
+    ],
+    [
+      "Native face \u2022 r-cheek-volume-incr",
+      0.10000000149011612
+    ],
+    [
+      "Native face \u2022 l-cheek-trans-up",
+      0.27000001072883606
+    ],
+    [
+      "Native face \u2022 r-cheek-trans-up",
+      0.27000001072883606
+    ],
+    [
+      "Native face \u2022 mouth-scale-horiz-decr",
+      0.5400000214576721
+    ],
+    [
+      "Native face \u2022 mouth-lowerlip-volume-decr",
+      0.5799999833106995
+    ],
+    [
+      "Native face \u2022 mouth-upperlip-volume-decr",
+      0.5199999809265137
+    ],
+    [
+      "Native face \u2022 mouth-cupidsbow-incr",
+      0.2199999988079071
+    ],
+    [
+      "Native face \u2022 mouth-angles-up",
+      0.11999999731779099
+    ],
+    [
+      "Native face \u2022 nose-point-width-decr",
+      0.41999998688697815
+    ],
+    [
+      "Native face \u2022 nose-width2-decr",
+      0.2800000011920929
+    ],
+    [
+      "Native face \u2022 nose-scale-horiz-decr",
+      0.2800000011920929
+    ],
+    [
+      "Native face \u2022 nose-scale-vert-decr",
+      0.20000000298023224
+    ],
+    [
+      "Native face \u2022 nose-point-up",
+      0.10000000149011612
+    ],
+    [
+      "Native face \u2022 nose-greek-decr",
+      0.054999999701976776
+    ],
+    [
+      "Native face \u2022 l-eye-height2-decr",
+      0.8299999833106995
+    ],
+    [
+      "Native face \u2022 r-eye-height2-decr",
+      0.8299999833106995
+    ],
+    [
+      "Native face \u2022 l-eye-corner2-up",
+      0.20000000298023224
+    ],
+    [
+      "Native face \u2022 r-eye-corner2-up",
+      0.20000000298023224
+    ],
+    [
+      "Native face \u2022 l-eye-eyefold-convex",
+      0.18000000715255737
+    ],
+    [
+      "Native face \u2022 r-eye-eyefold-convex",
+      0.18000000715255737
+    ],
+    [
+      "Native face \u2022 l-eye-bag-decr",
+      0.3799999952316284
+    ],
+    [
+      "Native face \u2022 r-eye-bag-decr",
+      0.3799999952316284
+    ],
+    [
+      "Native face \u2022 eyebrows-trans-up",
+      0.04500000178813934
+    ],
+    [
+      "Native face \u2022 aligned local phenotype residual",
+      0.7200000286102295
+    ],
+    [
+      "Native face \u2022 chin-width-decr",
+      0.3100000023841858
+    ],
+    [
+      "Native face \u2022 chin-triangle",
+      0.17000000178813934
+    ],
+    [
+      "Native face \u2022 l-eye-eyefold-up",
+      0.1599999964237213
+    ],
+    [
+      "Native face \u2022 r-eye-eyefold-up",
+      0.1599999964237213
+    ],
+    [
+      "Native face \u2022 l-eye-epicanthus-in",
+      0.25
+    ],
+    [
+      "Native face \u2022 r-eye-epicanthus-in",
+      0.25
+    ],
+    [
+      "V223 \u2022 localized lip seam concavity",
+      1.0
+    ],
+    [
+      "V224 \u2022 localized lip edge closure",
+      1.0
+    ],
+    [
+      "Native face \u2022 l-eye-height1-decr",
+      0.7200000286102295
+    ],
+    [
+      "Native face \u2022 r-eye-height1-decr",
+      0.7200000286102295
+    ],
+    [
+      "V227 \u2022 organic nasal bridge and tip profile",
+      1.0
+    ],
+    [
+      "V229 \u2022 localized tapered mandibular transition",
+      1.0
+    ],
+    [
+      "V239 \u2022 localized vertical vermilion refinement",
+      1.0
+    ],
+    [
+      "V241 \u2022 anatomic malar and submalar transition",
+      1.0
+    ],
+    [
+      "V242 \u2022 alar taper and nasal bridge transition",
+      1.0
+    ],
+    [
+      "V243 \u2022 rounded mental contour and chin taper",
+      1.0
+    ],
+    [
+      "V256 \u2022 independent oral anatomy and philtrum relief",
+      1.0
+    ],
+    [
+      "V257 \u2022 reversible malar and mandibular contour",
+      1.0
+    ],
+    [
+      "V265 \u2022 reversible natural midface fullness",
+      1.0
+    ]
+  ],
+  "actual_skin_vertices": 4340,
+  "jaw_keys": {
+    "Native face \u2022 soft-jaw-shape": {
+      "value": 0.6299999952316284,
+      "changed_points": 1740,
+      "max_delta_mm": 7.0849080085754395,
+      "actual_support_world_bounds_mm": [
+        [
+          -0.09204912185668945,
+          -0.11318587511777878,
+          0.057370204478502274
+        ],
+        [
+          0.09211038053035736,
+          0.04285859316587448,
+          0.1571304202079773
+        ]
+      ]
+    },
+    "Native face \u2022 chin-height-decr": {
+      "value": 0.30000001192092896,
+      "changed_points": 246,
+      "max_delta_mm": 11.00154972076416,
+      "actual_support_world_bounds_mm": [
+        [
+          -0.05613119527697563,
+          -0.1089382991194725,
+          0.050546541810035706
+        ],
+        [
+          0.05616672337055206,
+          -0.023288235068321228,
+          0.10471145808696747
+        ]
+      ]
+    },
+    "Native face \u2022 mouth-scale-horiz-decr": {
+      "value": 0.5400000214576721,
+      "changed_points": 710,
+      "max_delta_mm": 6.111969947814941,
+      "actual_support_world_bounds_mm": [
+        [
+          -0.03330310806632042,
+          -0.11600309610366821,
+          0.06882617622613907
+        ],
+        [
+          0.03349309787154198,
+          -0.07926447689533234,
+          0.12135758250951767
+        ]
+      ]
+    },
+    "Native face \u2022 mouth-lowerlip-volume-decr": {
+      "value": 0.5799999833106995,
+      "changed_points": 59,
+      "max_delta_mm": 2.5751678943634033,
+      "actual_support_world_bounds_mm": [
+        [
+          -0.015424573794007301,
+          -0.1102527529001236,
+          0.07833456248044968
+        ],
+        [
+          0.01567324995994568,
+          -0.10132497549057007,
+          0.09092240780591965
+        ]
+      ]
+    },
+    "Native face \u2022 mouth-upperlip-volume-decr": {
+      "value": 0.5199999809265137,
+      "changed_points": 95,
+      "max_delta_mm": 2.567964553833008,
+      "actual_support_world_bounds_mm": [
+        [
+          -0.014703374356031418,
+          -0.1118919625878334,
+          0.09052649885416031
+        ],
+        [
+          0.014751620590686798,
+          -0.10520024597644806,
+          0.10778217017650604
+        ]
+      ]
+    },
+    "Native face \u2022 mouth-cupidsbow-incr": {
+      "value": 0.2199999988079071,
+      "changed_points": 83,
+      "max_delta_mm": 3.3816115856170654,
+      "actual_support_world_bounds_mm": [
+        [
+          -0.012556629255414009,
+          -0.1118919625878334,
+          0.09052649885416031
+        ],
+        [
+          0.012686049565672874,
+          -0.10610629618167877,
+          0.10778217017650604
+        ]
+      ]
+    },
+    "Native face \u2022 mouth-angles-up": {
+      "value": 0.11999999731779099,
+      "changed_points": 414,
+      "max_delta_mm": 5.889713764190674,
+      "actual_support_world_bounds_mm": [
+        [
+          -0.03330310806632042,
+          -0.10757451504468918,
+          0.0761449933052063
+        ],
+        [
+          0.03349309787154198,
+          -0.07926447689533234,
+          0.10683763772249222
+        ]
+      ]
+    },
+    "Native face \u2022 chin-width-decr": {
+      "value": 0.3100000023841858,
+      "changed_points": 141,
+      "max_delta_mm": 5.677259922027588,
+      "actual_support_world_bounds_mm": [
+        [
+          -0.035105135291814804,
+          -0.1043209508061409,
+          0.057902783155441284
+        ],
+        [
+          0.035306043922901154,
+          -0.060896363109350204,
+          0.08790027350187302
+        ]
+      ]
+    },
+    "Native face \u2022 chin-triangle": {
+      "value": 0.17000000178813934,
+      "changed_points": 357,
+      "max_delta_mm": 9.556900978088379,
+      "actual_support_world_bounds_mm": [
+        [
+          -0.08616860210895538,
+          -0.1102527529001236,
+          0.050546541810035706
+        ],
+        [
+          0.0861717090010643,
+          -0.005744269583374262,
+          0.14789773523807526
+        ]
+      ]
+    },
+    "V229 \u2022 localized tapered mandibular transition": {
+      "value": 1.0,
+      "changed_points": 302,
+      "max_delta_mm": 2.664099931716919,
+      "actual_support_world_bounds_mm": [
+        [
+          -0.07284200936555862,
+          -0.10967401415109634,
+          0.05540810525417328
+        ],
+        [
+          0.07268068194389343,
+          -0.022960228845477104,
+          0.12650682032108307
+        ]
+      ]
+    },
+    "V243 \u2022 rounded mental contour and chin taper": {
+      "value": 1.0,
+      "changed_points": 158,
+      "max_delta_mm": 2.539750814437866,
+      "actual_support_world_bounds_mm": [
+        [
+          -0.03367078676819801,
+          -0.10408595949411392,
+          0.05710374936461449
+        ],
+        [
+          0.03381903097033501,
+          -0.059073545038700104,
+          0.08067569881677628
+        ]
+      ]
+    },
+    "V257 \u2022 reversible malar and mandibular contour": {
+      "value": 1.0,
+      "changed_points": 395,
+      "max_delta_mm": 5.173411846160889,
+      "actual_support_world_bounds_mm": [
+        [
+          -0.07284200936555862,
+          -0.11208245158195496,
+          0.06198960542678833
+        ],
+        [
+          0.07268068194389343,
+          -0.03834763541817665,
+          0.14285671710968018
+        ]
+      ]
+    }
+  }
+}

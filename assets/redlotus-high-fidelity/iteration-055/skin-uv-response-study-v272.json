@@ -1,0 +1,36 @@
+{
+  "actual_master": "272",
+  "actual_evaluated_skin_head_vertices": 16911,
+  "actual_evaluated_skin_head_polygons": 16860,
+  "native_uv": "NativeUV",
+  "copied_actual_color_attributes": [
+    "CostumeColor",
+    "MakeupMasksV3",
+    "MakeupMasksV11",
+    "V116SkinZones",
+    "V200ActualFaceToneZones",
+    "V240 original anatomical T-zone response",
+    "V251 native face optical zones",
+    "V252 face complexion distribution",
+    "V266 native local complexion"
+  ],
+  "resolution": [
+    1024,
+    1024
+  ],
+  "samples": 8,
+  "actual_cycles_emission_bakes": {
+    "basecolor": {
+      "file": "v272-skin-basecolor-uv-diagnostic.png",
+      "bytes": 488104,
+      "sha256": "2c6d0fd0c3dab56c1607ed634f56fa7020b21abf2f3708d0d6631f366e78d3fd",
+      "colorspace": "sRGB"
+    }
+  },
+  "optical_rgb_channels_not_baked": [
+    "subsurface_scale_m / .0032",
+    "subsurface_weight / .16",
+    "physical_roughness"
+  ],
+  "scope": "diagnostic evaluated head UV only, no private source images, not final PBR atlas; no change saved to master"
+}
