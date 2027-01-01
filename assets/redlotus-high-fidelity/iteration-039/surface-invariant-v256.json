@@ -1,0 +1,58 @@
+{
+  "old_native_surface_equal": true,
+  "old_shape_keys_equal": 44,
+  "new_keys": {
+    "V256 \u2022 independent oral anatomy and philtrum relief": [
+      "a3ef187cb5da6e7f7b8680525db60719d7218fca18e75485f0212345ba3f9bf1",
+      1.0,
+      "Basis \u2022 existing V204 organic master"
+    ]
+  },
+  "native_surface_hashes": {
+    "verts": "87a6e11a0dd052640a52326cb6e86b3b99ffeed9529c9a4b9ff4edaac84b388e",
+    "edges": "4868a68df9fd81f55219cbbfbcf224be6a1ab96bf699d5677a3bc4aedeaba24b",
+    "loop": "2ed8e59ff91b3382f114a8a2a380b66a9ced585d606f7b13e3f1e69b792bdc1b",
+    "uv": "16cc1fc069f18710c12e3d0e8b75b98acf800332bbc4ca67675ba47dc0d5e835",
+    "materials": "0576b7a56a83e4b8fc50bead618cde294882e1fe6f36f7760afff1d514fe7217",
+    "material_names": [
+      "V253 deep cherry technical polymer and matte textile",
+      "V252 skin \u2022 warm capillary and pigment strata"
+    ],
+    "attrs": {
+      "CostumeColor": "0ec2e608837557a68a77c6c1dbc0f9e64fd7b1702caab44abfd573b94257d58b",
+      "MakeupMasksV3": "c11c4e45b8442856fc967f42b8462ae1b98adb479938b32db54ac135eb6d9c61",
+      "MakeupMasksV11": "57569ab2a11e19521daee77168570712a819fed12939501399c6ebbd21c942f9",
+      "V116SkinZones": "857160803a6a800c20fb4ac66874a34c7521994cf2056bc8201e74d3da9dd0bc",
+      "V200ActualFaceToneZones": "ceb61cc38e9ce7ec0ec18eea2fc3b3f346c8e9687e540f1130e15fb071bf6d30",
+      "V240 original anatomical T-zone response": "fe5115aa1cb35e21113c340315426fc88e14eb1d2574a24c71ecc63ebddf0334",
+      "V251 native face optical zones": "55455206d468573bbfb46056e1389022b1a0f0a38f3e1bea42ba892b8e64c6bd",
+      "V252 face complexion distribution": "b1e629f245b4a201f93cbd4fb611c58cf95abbd9be9eb846f5162f5ff4c9740c"
+    },
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  }
+}

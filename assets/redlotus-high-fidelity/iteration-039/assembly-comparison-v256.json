@@ -1,0 +1,8 @@
+{
+  "baseline": "V255",
+  "candidate": "V256",
+  "actual_independent_identical_fingerprints": 1516,
+  "new_face_shape_keys": 45,
+  "old_face_shape_keys": 44,
+  "changed_independent_objects": []
+}

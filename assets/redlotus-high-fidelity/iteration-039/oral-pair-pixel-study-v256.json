@@ -1,0 +1,52 @@
+{
+  "same_source_shape_key_off_vs_on": true,
+  "actual_samples": 32,
+  "resolution": [
+    304,
+    163
+  ],
+  "mae_full_crop_rgb": 2.315782746744161,
+  "rois": {
+    "upper_vermilion": {
+      "roi_xyxy": [
+        65,
+        61,
+        237,
+        97
+      ],
+      "mae_rgb": 6.015611541774333,
+      "pixels_max_channel_diff_gt16": 689
+    },
+    "lower_vermilion": {
+      "roi_xyxy": [
+        67,
+        98,
+        235,
+        130
+      ],
+      "mae_rgb": 4.7688492063492065,
+      "pixels_max_channel_diff_gt16": 230
+    },
+    "philtrum": {
+      "roi_xyxy": [
+        118,
+        6,
+        188,
+        63
+      ],
+      "mae_rgb": 2.9913951545530493,
+      "pixels_max_channel_diff_gt16": 21
+    },
+    "outer_skin_control": {
+      "roi_xyxy": [
+        1,
+        1,
+        39,
+        40
+      ],
+      "mae_rgb": 0.5811965811965812,
+      "pixels_max_channel_diff_gt16": 0
+    }
+  },
+  "not_aesthetic_score": true
+}

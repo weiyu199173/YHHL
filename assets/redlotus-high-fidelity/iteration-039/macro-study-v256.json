@@ -1,0 +1,100 @@
+{
+  "actual_lights": [
+    {
+      "name": "V30 key broad cinematic softbox",
+      "power": 34,
+      "size": 0.76,
+      "color": [
+        1,
+        0.94,
+        0.91
+      ],
+      "position": [
+        -0.61,
+        -1.12,
+        0.55
+      ]
+    },
+    {
+      "name": "V30 cyan-gray fill",
+      "power": 17,
+      "size": 0.92,
+      "color": [
+        0.94,
+        0.97,
+        1.0
+      ],
+      "position": [
+        0.82,
+        -1.08,
+        0.36
+      ]
+    },
+    {
+      "name": "V30 warm edge upper rear",
+      "power": 13,
+      "size": 0.69,
+      "color": [
+        1.0,
+        0.69,
+        0.63
+      ],
+      "position": [
+        0.36,
+        0.69,
+        0.62
+      ]
+    },
+    {
+      "name": "V30 cool strip reflected silver",
+      "power": 7,
+      "size": 0.55,
+      "color": [
+        0.82,
+        0.91,
+        1.0
+      ],
+      "position": [
+        -0.63,
+        0.5,
+        0.36
+      ]
+    },
+    {
+      "name": "V30 low level soft front bounce",
+      "power": 5,
+      "size": 0.73,
+      "color": [
+        1.0,
+        0.95,
+        0.94
+      ],
+      "position": [
+        0,
+        -1.02,
+        -0.34
+      ]
+    },
+    {
+      "name": "V30 rear neutral costume fill",
+      "power": 7,
+      "size": 0.78,
+      "color": [
+        0.88,
+        0.94,
+        1.0
+      ],
+      "position": [
+        0.83,
+        0.98,
+        0.09
+      ]
+    }
+  ],
+  "actual_perspective_lens_mm": 165.0,
+  "actual_focus_distance_m": 1.1002023220062256,
+  "actual_fstop": 7.099999904632568,
+  "actual_source_master": "V256",
+  "geometry_material_and_master_unchanged": false,
+  "draft_not_accepted": true
+}

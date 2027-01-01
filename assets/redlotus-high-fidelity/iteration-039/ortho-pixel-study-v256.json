@@ -1,0 +1,93 @@
+{
+  "baseline": "V255",
+  "candidate": "V256",
+  "same_camera_samples": 20,
+  "actual_render_pixel_difference_not_aesthetic_score": true,
+  "views": {
+    "front": {
+      "full_mae": 0.004215456674473068,
+      "rois": {
+        "mouth": {
+          "roi_xyxy": [
+            400,
+            212,
+            441,
+            244
+          ],
+          "absolute_mean_rgb": 2.790142276422764,
+          "pixels_max_channel_diff_gt16": 37
+        },
+        "eyes": {
+          "roi_xyxy": [
+            380,
+            167,
+            462,
+            201
+          ],
+          "absolute_mean_rgb": 0.0,
+          "pixels_max_channel_diff_gt16": 0
+        },
+        "torso": {
+          "roi_xyxy": [
+            320,
+            290,
+            530,
+            530
+          ],
+          "absolute_mean_rgb": 0.0024007936507936508,
+          "pixels_max_channel_diff_gt16": 2
+        }
+      }
+    },
+    "side": {
+      "full_mae": 0.00257416081186573,
+      "rois": {
+        "face": {
+          "roi_xyxy": [
+            343,
+            168,
+            385,
+            251
+          ],
+          "absolute_mean_rgb": 0.49541021227768217,
+          "pixels_max_channel_diff_gt16": 32
+        },
+        "torso": {
+          "roi_xyxy": [
+            335,
+            291,
+            480,
+            526
+          ],
+          "absolute_mean_rgb": 0.004225972120322817,
+          "pixels_max_channel_diff_gt16": 4
+        }
+      }
+    },
+    "back": {
+      "full_mae": 0.001160551652354931,
+      "rois": {
+        "head": {
+          "roi_xyxy": [
+            325,
+            90,
+            514,
+            270
+          ],
+          "absolute_mean_rgb": 9.798157946306094e-06,
+          "pixels_max_channel_diff_gt16": 0
+        },
+        "torso": {
+          "roi_xyxy": [
+            294,
+            288,
+            545,
+            552
+          ],
+          "absolute_mean_rgb": 1.0060767032878587e-05,
+          "pixels_max_channel_diff_gt16": 0
+        }
+      }
+    }
+  }
+}
