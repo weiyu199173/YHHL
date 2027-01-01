@@ -1,0 +1,151 @@
+{
+  "method": "two independently detected frontal concept views, canonical symmetry, physical source ray anchors, regularized elastic RBF cage fit, conservative depth; side inferred scale rejected but side reference used visually",
+  "model_points_per_detection": 478,
+  "front_upper_disagreement_468": {
+    "median_mm": 4.711049075372019,
+    "p90_mm": 9.552482471271471
+  },
+  "front_side_disagreement_468": {
+    "median_mm": 37.33259443372144,
+    "p90_mm": 66.2035298421924
+  },
+  "candidates": {
+    "B": [
+      {
+        "alpha": 0.55,
+        "n_anchors": 93,
+        "source_anchors_error": {
+          "median_mm": 4.688745345682544,
+          "p90_mm": 7.953710141625592
+        },
+        "estimated_postfit_anchor_residual": {
+          "median_mm": 2.2701777259630647,
+          "p90_mm": 4.231586879633795
+        },
+        "max_move_mm": 4.8307020201766955,
+        "flips": 0,
+        "edge_p1_p99": [
+          0.9364843001014487,
+          1.1058906397379833
+        ],
+        "edge_min_max": [
+          0.8694099954919203,
+          1.2187356518427068
+        ]
+      },
+      {
+        "alpha": 0.8,
+        "n_anchors": 93,
+        "source_anchors_error": {
+          "median_mm": 4.688745345682544,
+          "p90_mm": 7.953710141625592
+        },
+        "estimated_postfit_anchor_residual": {
+          "median_mm": 1.221943988018376,
+          "p90_mm": 2.674025277785095
+        },
+        "max_move_mm": 7.0264756657115575,
+        "flips": 0,
+        "edge_p1_p99": [
+          0.9103499468762081,
+          1.1564296614200271
+        ],
+        "edge_min_max": [
+          0.811166190240842,
+          1.3192269718727576
+        ]
+      },
+      {
+        "alpha": 1.0,
+        "n_anchors": 93,
+        "source_anchors_error": {
+          "median_mm": 4.688745345682544,
+          "p90_mm": 7.953710141625592
+        },
+        "estimated_postfit_anchor_residual": {
+          "median_mm": 0.4455225756432333,
+          "p90_mm": 2.1704190783419035
+        },
+        "max_move_mm": 8.783094582139446,
+        "flips": 0,
+        "edge_p1_p99": [
+          0.8902370311680856,
+          1.1987945785973293
+        ],
+        "edge_min_max": [
+          0.7652264794590691,
+          1.40002703517966
+        ]
+      }
+    ],
+    "C": [
+      {
+        "alpha": 0.55,
+        "n_anchors": 95,
+        "source_anchors_error": {
+          "median_mm": 6.322272995786761,
+          "p90_mm": 10.594881788967225
+        },
+        "estimated_postfit_anchor_residual": {
+          "median_mm": 3.153019316152367,
+          "p90_mm": 5.498819682189604
+        },
+        "max_move_mm": 5.736292352781551,
+        "flips": 0,
+        "edge_p1_p99": [
+          0.9298115241007013,
+          1.155663326751065
+        ],
+        "edge_min_max": [
+          0.8545724347060588,
+          1.307815068926648
+        ]
+      },
+      {
+        "alpha": 0.8,
+        "n_anchors": 95,
+        "source_anchors_error": {
+          "median_mm": 6.322272995786761,
+          "p90_mm": 10.594881788967225
+        },
+        "estimated_postfit_anchor_residual": {
+          "median_mm": 1.612171026189038,
+          "p90_mm": 3.5259340871213913
+        },
+        "max_move_mm": 8.343697967682248,
+        "flips": 0,
+        "edge_p1_p99": [
+          0.9011590250155315,
+          1.233333410550687
+        ],
+        "edge_min_max": [
+          0.7897881070508237,
+          1.4575652084401944
+        ]
+      },
+      {
+        "alpha": 1.0,
+        "n_anchors": 95,
+        "source_anchors_error": {
+          "median_mm": 6.322272995786761,
+          "p90_mm": 10.594881788967225
+        },
+        "estimated_postfit_anchor_residual": {
+          "median_mm": 0.5159212375084505,
+          "p90_mm": 2.8120691332519527
+        },
+        "max_move_mm": 10.42962245960281,
+        "flips": 0,
+        "edge_p1_p99": [
+          0.8802770030101057,
+          1.2982117728853797
+        ],
+        "edge_min_max": [
+          0.7387634200542239,
+          1.5805605311965265
+        ]
+      }
+    ]
+  },
+  "synthetic_profile_detection_count": 0
+}

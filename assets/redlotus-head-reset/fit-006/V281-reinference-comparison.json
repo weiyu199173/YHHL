@@ -1,0 +1,117 @@
+{
+  "method": "post-render local 3D landmark model re-inference, frontal xz proxy normalized to 64.5 mm interpupil; no objective 3D or aesthetic validation",
+  "results": {
+    "B": {
+      "source": {
+        "all_selected": {
+          "n": 79,
+          "median_mm_proxy": 2.635444921557998,
+          "p90_mm_proxy": 5.1006741939178655
+        },
+        "eyes": {
+          "n": 16,
+          "median_mm_proxy": 1.3229330416236875,
+          "p90_mm_proxy": 2.2738957162389424
+        },
+        "nose": {
+          "n": 20,
+          "median_mm_proxy": 2.9361705719137783,
+          "p90_mm_proxy": 3.9989483095953546
+        },
+        "lips": {
+          "n": 24,
+          "median_mm_proxy": 4.457787542031127,
+          "p90_mm_proxy": 5.508055849590124
+        },
+        "jaw": {
+          "n": 19,
+          "median_mm_proxy": 2.6062135893078042,
+          "p90_mm_proxy": 3.802597315115332
+        }
+      },
+      "fitted": {
+        "all_selected": {
+          "n": 79,
+          "median_mm_proxy": 1.5581251415004618,
+          "p90_mm_proxy": 2.2986090459297004
+        },
+        "eyes": {
+          "n": 16,
+          "median_mm_proxy": 1.4750524514110062,
+          "p90_mm_proxy": 2.4916057717398363
+        },
+        "nose": {
+          "n": 20,
+          "median_mm_proxy": 1.585329628068493,
+          "p90_mm_proxy": 2.169814197887722
+        },
+        "lips": {
+          "n": 24,
+          "median_mm_proxy": 1.1164615942295424,
+          "p90_mm_proxy": 2.1795157081608334
+        },
+        "jaw": {
+          "n": 19,
+          "median_mm_proxy": 1.8899142420157264,
+          "p90_mm_proxy": 2.8186139192996036
+        }
+      }
+    },
+    "C": {
+      "source": {
+        "all_selected": {
+          "n": 79,
+          "median_mm_proxy": 2.7167857798575894,
+          "p90_mm_proxy": 5.22475190863876
+        },
+        "eyes": {
+          "n": 16,
+          "median_mm_proxy": 1.2342900176753513,
+          "p90_mm_proxy": 2.5349764015792324
+        },
+        "nose": {
+          "n": 20,
+          "median_mm_proxy": 3.151025266345001,
+          "p90_mm_proxy": 4.109260347551205
+        },
+        "lips": {
+          "n": 24,
+          "median_mm_proxy": 4.964437395174249,
+          "p90_mm_proxy": 5.544115132208215
+        },
+        "jaw": {
+          "n": 19,
+          "median_mm_proxy": 2.5943637865130893,
+          "p90_mm_proxy": 4.169248265358461
+        }
+      },
+      "fitted": {
+        "all_selected": {
+          "n": 79,
+          "median_mm_proxy": 1.873933361952403,
+          "p90_mm_proxy": 3.2511232006084194
+        },
+        "eyes": {
+          "n": 16,
+          "median_mm_proxy": 1.3538818900579175,
+          "p90_mm_proxy": 2.594259421190582
+        },
+        "nose": {
+          "n": 20,
+          "median_mm_proxy": 1.3367297896230277,
+          "p90_mm_proxy": 2.4124419456336583
+        },
+        "lips": {
+          "n": 24,
+          "median_mm_proxy": 2.37688397770432,
+          "p90_mm_proxy": 3.955524469510244
+        },
+        "jaw": {
+          "n": 19,
+          "median_mm_proxy": 2.8825146963070125,
+          "p90_mm_proxy": 3.2511232006084194
+        }
+      }
+    }
+  }
+}

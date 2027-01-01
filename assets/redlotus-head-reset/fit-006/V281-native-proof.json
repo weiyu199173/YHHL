@@ -1,0 +1,75 @@
+{
+  "file": "V281-independent-BC-fit-editable.blend",
+  "bytes": 1093295,
+  "sha256": "882ec896fc7d07ae22e64c202efc810850e11c2e1bcd446d05f0f86b83a18bcf",
+  "candidates": {
+    "B": {
+      "source_file": "B-candidate-safe.npz",
+      "vertices": 3032,
+      "faces": 3018,
+      "moved_max_mm": 5.517327308654785,
+      "source_sha": "6df508b2716c6170fd007e0df66c0c52dbfde697d97f4773b6885a19802c7255",
+      "fit_sha": "d3c72e3e5f872f4e838a694fc391defe9c7b45e54206d9e2026dc5c3d989f01e",
+      "UV_sha": "7a1503590c2612bcd867337237ec60f807c145811b048985970eccb5f56cff1a",
+      "eyes": [
+        {
+          "name": "B_animation_head GEO-head_animation_realistic.sclera.L",
+          "n_vertices": 546,
+          "corneal_cap_faces": 128
+        },
+        {
+          "name": "B_animation_head GEO-head_animation_realistic.sclera.R",
+          "n_vertices": 546,
+          "corneal_cap_faces": 128
+        },
+        {
+          "name": "B_animation_head GEO-head_animation_realistic.iris.L",
+          "n_vertices": 400,
+          "iris_faces": 400,
+          "central_pupil_faces": 100
+        },
+        {
+          "name": "B_animation_head GEO-head_animation_realistic.iris.R",
+          "n_vertices": 400,
+          "iris_faces": 400,
+          "central_pupil_faces": 100
+        }
+      ],
+      "reversible": true
+    },
+    "C": {
+      "source_file": "C-candidate-safe.npz",
+      "vertices": 3088,
+      "faces": 3072,
+      "moved_max_mm": 7.107717990875244,
+      "source_sha": "677d1b8dce74d5c4dc495a13036b16ee0d1c37680be1046722f04cac7affa1f5",
+      "fit_sha": "82d4542594a4f651920a99c31319d61414316c52d2ee41adf2bcb07e1594aa02",
+      "UV_sha": "5b9df65b7b1a6708248320946aa206f74679d9ad242d17e99be30bebbaf7dc72",
+      "eyes": [
+        {
+          "name": "C_sculpt_head GEO-head_sculpting_realistic.sclera.L",
+          "n_vertices": 546,
+          "corneal_cap_faces": 128
+        },
+        {
+          "name": "C_sculpt_head GEO-head_sculpting_realistic.sclera.R",
+          "n_vertices": 546,
+          "corneal_cap_faces": 128
+        },
+        {
+          "name": "C_sculpt_head GEO-head_sculpting_realistic.iris.L",
+          "n_vertices": 400,
+          "iris_faces": 400,
+          "central_pupil_faces": 100
+        },
+        {
+          "name": "C_sculpt_head GEO-head_sculpting_realistic.iris.R",
+          "n_vertices": 400,
+          "iris_faces": 400,
+          "central_pupil_faces": 100
+        }
+      ],
+      "reversible": true
+    }
+  }
+}

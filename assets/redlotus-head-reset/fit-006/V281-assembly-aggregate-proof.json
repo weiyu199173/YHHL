@@ -1,0 +1,16 @@
+{
+  "preview_only": true,
+  "body_source_sha": "49433b4149deef7372857722da3c9d32731f7c8e5685168352ff3c74bb906166",
+  "head_source_sha": "882ec896fc7d07ae22e64c202efc810850e11c2e1bcd446d05f0f86b83a18bcf",
+  "body_ring_vertices": 100,
+  "head_ring_vertices": 174,
+  "neck_angular_mapping_max_mm": 0.05653338674377281,
+  "neck_morph_limited_below_z_mm": 52,
+  "brow_strands": 540,
+  "independent_head_actual_vertices": 47890,
+  "separate_head_and_body_not_welded": true,
+  "old_face_hidden_and_old_body_above_cut_removed_from_visible_copy": true,
+  "no_original_reference_projected": true,
+  "rigged": false,
+  "fit_of_hair_headset_not_certified": true
+}

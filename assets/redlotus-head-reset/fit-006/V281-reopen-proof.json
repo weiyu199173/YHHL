@@ -1,0 +1,46 @@
+{
+  "file": "V281-independent-BC-fit-editable.blend",
+  "sha256": "882ec896fc7d07ae22e64c202efc810850e11c2e1bcd446d05f0f86b83a18bcf",
+  "reopened": true,
+  "no_private_embeds": true,
+  "results": {
+    "B": {
+      "reopened_exact_source_and_key": true,
+      "uv_exact": true,
+      "actual_audit": {
+        "0": {
+          "source_pairs": 92,
+          "fit_pairs": 92,
+          "new_pairs": 0,
+          "same_triangulation": true
+        },
+        "2": {
+          "source_pairs": 34,
+          "fit_pairs": 34,
+          "new_pairs": 0,
+          "same_triangulation": true
+        }
+      },
+      "eye_components": 4
+    },
+    "C": {
+      "reopened_exact_source_and_key": true,
+      "uv_exact": true,
+      "actual_audit": {
+        "0": {
+          "source_pairs": 156,
+          "fit_pairs": 156,
+          "new_pairs": 0,
+          "same_triangulation": true
+        },
+        "2": {
+          "source_pairs": 255,
+          "fit_pairs": 255,
+          "new_pairs": 0,
+          "same_triangulation": true
+        }
+      },
+      "eye_components": 4
+    }
+  }
+}

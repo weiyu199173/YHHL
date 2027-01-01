@@ -1,0 +1,30 @@
+{
+  "B": [
+    {
+      "alpha": 0.8,
+      "safe_gate_y_mm": -32,
+      "base": 92,
+      "base_source": 92,
+      "base_new": 0,
+      "subdiv2": 34,
+      "subdiv2_source": 34,
+      "subdiv2_new": 0,
+      "max_move_mm": 5.517325913858722,
+      "selected": true
+    }
+  ],
+  "C": [
+    {
+      "alpha": 0.8,
+      "safe_gate_y_mm": -32,
+      "base": 156,
+      "base_source": 156,
+      "base_new": 0,
+      "subdiv2": 255,
+      "subdiv2_source": 255,
+      "subdiv2_new": 0,
+      "max_move_mm": 7.107718056399747,
+      "selected": true
+    }
+  ]
+}
