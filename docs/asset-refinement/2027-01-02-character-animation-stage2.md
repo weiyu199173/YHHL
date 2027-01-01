@@ -18,3 +18,9 @@
 5. Clothing: separate deformable layers; weights and corrective pose shapes for major folds, optionally bounded local secondary deformation; minor details represented in baked maps.
 
 Acceptance: verify neutral appearance against source, local topology and distance error, weight sums, movement poses and collision checks, then combine subsystems, followed by UV/PBR reconstruction, high-to-mid/low baking and realistic shading. No public actual model, texture, design imagery or private archive data.
+
+## T03–T04F · hand geometry defect and repair candidates
+
+The original bilateral arm meshes contained five elongated digit branches and a separate thumb on each hand. This was verified with actual rendered palms and exact triangle/plane intersection contours, not inferred from a generated picture. A preliminary cut that would remove two connected branches was rejected. The later local cut removed only the duplicate long digit; source finger segments were retained and the two adjacent distal digits translated rigidly by ±0.0026 normalized assembly units, with a harmonic transition into the palm. The separated hand candidates underwent local surface reconstruction and tiny voxel artifact filtering. The frozen M05 master remains unchanged.
+
+Both T04F candidates have four distinct elongated digit contours at seven consecutive slice heights from 0.5043 through 0.5223, plus the retained thumb. Each isolated hand is one connected component with no open or nonmanifold edges. Strict non-coplanar triangle crossing checks still found localized intersections (right 2,254, left 1,796); the candidate is therefore not accepted as animation-ready. Intermediate trials causing new finger fusion were rejected. Wrist connection, animation-specific retopology, UV/PBR recovery, detailed finger bones, skinning and grasp verification remain outstanding. The original and candidate geometry are retained privately only.
