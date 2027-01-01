@@ -1,0 +1,191 @@
+{
+  "actual_affected_original_fiber_groups": [
+    "V67 individual front outer crest fiber family 0",
+    "V67 individual front outer crest fiber family 1",
+    "V67 individual front outer crest fiber family 2",
+    "V67 individual front outer crest fiber family 3",
+    "V67 individual front outer crest fiber family 4",
+    "V67 individual front outer crest fiber family 5"
+  ],
+  "actual_fiber_paths": 900,
+  "source_materials_retained": [
+    "V234 physical keratin blend 23",
+    "V234 physical keratin blend 24",
+    "V234 physical keratin blend 25",
+    "V234 physical keratin blend 26",
+    "V234 physical keratin blend 27"
+  ],
+  "isolated_shader_changes": {
+    "V271 isolated rounded crest keratin 23": {
+      "source": "V234 physical keratin blend 23",
+      "changes": {
+        "surface Specular IOR Level": [
+          0.4300000071525574,
+          0.16
+        ],
+        "surface Roughness": [
+          0.36000001430511475,
+          0.52
+        ],
+        "surface Anisotropic": [
+          0.7799999713897705,
+          0.58
+        ],
+        "keratin Roughness": [
+          0.2988000214099884,
+          0.47
+        ],
+        "keratin Radial Roughness": [
+          0.33000001311302185,
+          0.48
+        ],
+        "keratin Coat": [
+          0.02500000037252903,
+          0.0
+        ],
+        "blend": [
+          0.36000001430511475,
+          0.28
+        ]
+      },
+      "native_pigment_unchanged": true
+    },
+    "V271 isolated rounded crest keratin 24": {
+      "source": "V234 physical keratin blend 24",
+      "changes": {
+        "surface Specular IOR Level": [
+          0.4300000071525574,
+          0.16
+        ],
+        "surface Roughness": [
+          0.36000001430511475,
+          0.52
+        ],
+        "surface Anisotropic": [
+          0.7799999713897705,
+          0.58
+        ],
+        "keratin Roughness": [
+          0.2988000214099884,
+          0.47
+        ],
+        "keratin Radial Roughness": [
+          0.33000001311302185,
+          0.48
+        ],
+        "keratin Coat": [
+          0.02500000037252903,
+          0.0
+        ],
+        "blend": [
+          0.36000001430511475,
+          0.28
+        ]
+      },
+      "native_pigment_unchanged": true
+    },
+    "V271 isolated rounded crest keratin 25": {
+      "source": "V234 physical keratin blend 25",
+      "changes": {
+        "surface Specular IOR Level": [
+          0.4300000071525574,
+          0.16
+        ],
+        "surface Roughness": [
+          0.36000001430511475,
+          0.52
+        ],
+        "surface Anisotropic": [
+          0.7799999713897705,
+          0.58
+        ],
+        "keratin Roughness": [
+          0.2988000214099884,
+          0.47
+        ],
+        "keratin Radial Roughness": [
+          0.33000001311302185,
+          0.48
+        ],
+        "keratin Coat": [
+          0.02500000037252903,
+          0.0
+        ],
+        "blend": [
+          0.36000001430511475,
+          0.28
+        ]
+      },
+      "native_pigment_unchanged": true
+    },
+    "V271 isolated rounded crest keratin 26": {
+      "source": "V234 physical keratin blend 26",
+      "changes": {
+        "surface Specular IOR Level": [
+          0.4300000071525574,
+          0.16
+        ],
+        "surface Roughness": [
+          0.36000001430511475,
+          0.52
+        ],
+        "surface Anisotropic": [
+          0.7799999713897705,
+          0.58
+        ],
+        "keratin Roughness": [
+          0.2988000214099884,
+          0.47
+        ],
+        "keratin Radial Roughness": [
+          0.33000001311302185,
+          0.48
+        ],
+        "keratin Coat": [
+          0.02500000037252903,
+          0.0
+        ],
+        "blend": [
+          0.36000001430511475,
+          0.28
+        ]
+      },
+      "native_pigment_unchanged": true
+    },
+    "V271 isolated rounded crest keratin 27": {
+      "source": "V234 physical keratin blend 27",
+      "changes": {
+        "surface Specular IOR Level": [
+          0.4300000071525574,
+          0.16
+        ],
+        "surface Roughness": [
+          0.4000000059604645,
+          0.52
+        ],
+        "surface Anisotropic": [
+          0.7799999713897705,
+          0.58
+        ],
+        "keratin Roughness": [
+          0.3320000171661377,
+          0.47
+        ],
+        "keratin Radial Roughness": [
+          0.33000001311302185,
+          0.48
+        ],
+        "keratin Coat": [
+          0.02500000037252903,
+          0.0
+        ],
+        "blend": [
+          0.36000001430511475,
+          0.28
+        ]
+      },
+      "native_pigment_unchanged": true
+    }
+  },
+  "no_geometry_or_light_changes": true
+}

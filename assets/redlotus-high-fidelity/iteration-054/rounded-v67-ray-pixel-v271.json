@@ -1,0 +1,117 @@
+{
+  "actual_first_hit_ray_comparison": {
+    "visible_top_ribbon": {
+      "before": {
+        "support_mesh_hits": 633,
+        "individual_original_fiber_hits": 6,
+        "total_hits": 3508,
+        "body_hits": 491
+      },
+      "after": {
+        "support_mesh_hits": 72,
+        "individual_original_fiber_hits": 451,
+        "total_hits": 3508,
+        "body_hits": 491
+      },
+      "identity": {
+        "same": 2869,
+        "total": 3508
+      }
+    },
+    "left_sweep": {
+      "before": {
+        "support_mesh_hits": 133,
+        "individual_original_fiber_hits": 1,
+        "total_hits": 2397,
+        "body_hits": 331
+      },
+      "after": {
+        "support_mesh_hits": 6,
+        "individual_original_fiber_hits": 100,
+        "total_hits": 2397,
+        "body_hits": 331
+      },
+      "identity": {
+        "same": 2245,
+        "total": 2397
+      }
+    },
+    "right_hair": {
+      "before": {
+        "support_mesh_hits": 82,
+        "individual_original_fiber_hits": 4,
+        "total_hits": 2723,
+        "body_hits": 1392
+      },
+      "after": {
+        "support_mesh_hits": 19,
+        "individual_original_fiber_hits": 60,
+        "total_hits": 2723,
+        "body_hits": 1392
+      },
+      "identity": {
+        "same": 2648,
+        "total": 2723
+      }
+    },
+    "control_face": {
+      "before": {
+        "support_mesh_hits": 0,
+        "individual_original_fiber_hits": 0,
+        "total_hits": 5200,
+        "body_hits": 5200
+      },
+      "after": {
+        "support_mesh_hits": 0,
+        "individual_original_fiber_hits": 0,
+        "total_hits": 5200,
+        "body_hits": 5200
+      },
+      "identity": {
+        "same": 5200,
+        "total": 5200
+      }
+    }
+  },
+  "actual_same_camera_pixel_ROI": {
+    "visible_top_ribbon": {
+      "baseline_to_A_MAE": 7.314873218536377,
+      "baseline_to_final_MAE": 5.626745223999023,
+      "A_to_final_MAE": 2.2700448036193848,
+      "baseline_to_final_pixels_gt16": 4803
+    },
+    "left_sweep": {
+      "baseline_to_A_MAE": 1.8668233156204224,
+      "baseline_to_final_MAE": 1.5800570249557495,
+      "A_to_final_MAE": 0.5202136635780334,
+      "baseline_to_final_pixels_gt16": 1078
+    },
+    "right_hair": {
+      "baseline_to_A_MAE": 1.3510860204696655,
+      "baseline_to_final_MAE": 1.1475821733474731,
+      "A_to_final_MAE": 0.3762528598308563,
+      "baseline_to_final_pixels_gt16": 606
+    },
+    "control_face": {
+      "baseline_to_A_MAE": 7.1225072133529466e-06,
+      "baseline_to_final_MAE": 7.1225072133529466e-06,
+      "A_to_final_MAE": 0.0,
+      "baseline_to_final_pixels_gt16": 0
+    }
+  },
+  "same_329_actual_exposed_original_fiber_ray_luminance": {
+    "A": {
+      "actual_sampled_fiber_hits": 329,
+      "median_luminance": 85.4254,
+      "p90_luminance": 128.37279999999996,
+      "bright_gt95": 128
+    },
+    "B": {
+      "actual_sampled_fiber_hits": 329,
+      "median_luminance": 74.579,
+      "p90_luminance": 98.76767999999998,
+      "bright_gt95": 50
+    }
+  },
+  "scope": "actual same-camera first ray hits and pixel luminance at identified exposed native strands; not a biological or final visual claim"
+}

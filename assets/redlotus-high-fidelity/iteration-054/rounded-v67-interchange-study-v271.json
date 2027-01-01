@@ -1,0 +1,54 @@
+{
+  "actual_master": "V271",
+  "actual_exported_independent_crown_meshes": 6,
+  "actual_reimported_independent_crown_meshes": 6,
+  "actual_preserved_mesh_morph_keys": 0,
+  "actual_reimported_mesh_morph_keys": 0,
+  "actual_original_meshes": [
+    {
+      "name": "V67 actual outer crest glossy flowing ridge 0",
+      "mesh_data": "V271 native closed crest volume 00",
+      "vertices": 1520,
+      "polygons": 1502,
+      "morph_keys": []
+    },
+    {
+      "name": "V67 actual outer crest glossy flowing ridge 1",
+      "mesh_data": "V271 native closed crest volume 01",
+      "vertices": 1520,
+      "polygons": 1502,
+      "morph_keys": []
+    },
+    {
+      "name": "V67 actual outer crest glossy flowing ridge 2",
+      "mesh_data": "V271 native closed crest volume 02",
+      "vertices": 1520,
+      "polygons": 1502,
+      "morph_keys": []
+    },
+    {
+      "name": "V67 actual outer crest glossy flowing ridge 3",
+      "mesh_data": "V271 native closed crest volume 03",
+      "vertices": 1520,
+      "polygons": 1502,
+      "morph_keys": []
+    },
+    {
+      "name": "V67 actual outer crest glossy flowing ridge 4",
+      "mesh_data": "V271 native closed crest volume 04",
+      "vertices": 1520,
+      "polygons": 1502,
+      "morph_keys": []
+    },
+    {
+      "name": "V67 actual outer crest glossy flowing ridge 5",
+      "mesh_data": "V271 native closed crest volume 05",
+      "vertices": 1520,
+      "polygons": 1502,
+      "morph_keys": []
+    }
+  ],
+  "actual_glb_byte_count": 615544,
+  "actual_glb_sha256": "d3daaa95653d932d842b079d059943a9dd5d3928450146ae9e3b629b618dbd8a",
+  "scope": "six actual closed elliptical native crest locks only, full editable curves retained in packed master, not final runtime LOD"
+}

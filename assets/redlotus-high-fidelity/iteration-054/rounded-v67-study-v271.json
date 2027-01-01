@@ -1,0 +1,211 @@
+{
+  "baseline": "V270",
+  "candidate": "V271 A",
+  "scope": "Actual six independently editable closed 76x20 elliptical native lock volumes; original V270 open mesh and all curves recoverable; rebuild UV root-aligned; original 900 strands retained; no reference textures",
+  "objects": {
+    "V67 actual outer crest glossy flowing ridge 0": {
+      "original_object_archive": "V270 archived original V67 actual outer crest glossy flowing ri",
+      "original_fiber_archive": "V270 archived original V67 individual front outer crest fiber f",
+      "new_native_vertices": 1520,
+      "new_native_faces": 1502,
+      "new_station_count": 76,
+      "new_ring_points": 20,
+      "old_native_open_vertices": 684,
+      "old_native_faces": 600,
+      "new_width_mm_range": [
+        0.6684391921481334,
+        3.23319269434824,
+        6.500631283348585
+      ],
+      "new_height_mm_range": [
+        0.2016,
+        1.2609451507958136,
+        2.5
+      ],
+      "new_native_UV_loops": 6040,
+      "original_fiber_name": "V67 individual front outer crest fiber family 0",
+      "native_fibers_preserved": 150,
+      "native_points_preserved": 11400,
+      "max_fiber_delta_mm": 7.201214319504972,
+      "original_endpoints_retained_exact_pre_save": true,
+      "body_min_mm_before": 17.24778162315488,
+      "body_min_mm_after": 17.469333251938224,
+      "new_body_vertices_negative": 0,
+      "old_body_vertices_negative": 0,
+      "static_row_body_safeguard_adjustments": 0,
+      "max_row_adjustment_mm": 0.0,
+      "local_frame_flip_rows": 7
+    },
+    "V67 actual outer crest glossy flowing ridge 1": {
+      "original_object_archive": "V270 archived original V67 actual outer crest glossy flowin",
+      "original_fiber_archive": "V270 archived original V67 individual front outer crest fib",
+      "new_native_vertices": 1520,
+      "new_native_faces": 1502,
+      "new_station_count": 76,
+      "new_ring_points": 20,
+      "old_native_open_vertices": 684,
+      "old_native_faces": 600,
+      "new_width_mm_range": [
+        0.629747321501219,
+        3.1930358852332716,
+        6.334628532116666
+      ],
+      "new_height_mm_range": [
+        0.2016,
+        1.2346924359833407,
+        2.4705051275254997
+      ],
+      "new_native_UV_loops": 6040,
+      "original_fiber_name": "V67 individual front outer crest fiber family 1",
+      "native_fibers_preserved": 150,
+      "native_points_preserved": 11400,
+      "max_fiber_delta_mm": 3.119935008131016,
+      "original_endpoints_retained_exact_pre_save": true,
+      "body_min_mm_before": 16.858231276273727,
+      "body_min_mm_after": 17.145659774541855,
+      "new_body_vertices_negative": 0,
+      "old_body_vertices_negative": 0,
+      "static_row_body_safeguard_adjustments": 0,
+      "max_row_adjustment_mm": 0.0,
+      "local_frame_flip_rows": 9
+    },
+    "V67 actual outer crest glossy flowing ridge 2": {
+      "original_object_archive": "V270 archived original V67 actual outer crest glossy flowin.001",
+      "original_fiber_archive": "V270 archived original V67 individual front outer crest fib.001",
+      "new_native_vertices": 1520,
+      "new_native_faces": 1502,
+      "new_station_count": 76,
+      "new_ring_points": 20,
+      "old_native_open_vertices": 684,
+      "old_native_faces": 600,
+      "new_width_mm_range": [
+        0.5006548863145126,
+        3.0568931812938893,
+        7.074349198468543
+      ],
+      "new_height_mm_range": [
+        0.2016,
+        1.1921883407046168,
+        2.5
+      ],
+      "new_native_UV_loops": 6040,
+      "original_fiber_name": "V67 individual front outer crest fiber family 2",
+      "native_fibers_preserved": 150,
+      "native_points_preserved": 11400,
+      "max_fiber_delta_mm": 4.525043647305488,
+      "original_endpoints_retained_exact_pre_save": true,
+      "body_min_mm_before": 17.375830677337945,
+      "body_min_mm_after": 18.420073436573148,
+      "new_body_vertices_negative": 0,
+      "old_body_vertices_negative": 0,
+      "static_row_body_safeguard_adjustments": 0,
+      "max_row_adjustment_mm": 0.0,
+      "local_frame_flip_rows": 9
+    },
+    "V67 actual outer crest glossy flowing ridge 3": {
+      "original_object_archive": "V270 archived original V67 actual outer crest glossy flowin.002",
+      "original_fiber_archive": "V270 archived original V67 individual front outer crest fib.002",
+      "new_native_vertices": 1520,
+      "new_native_faces": 1502,
+      "new_station_count": 76,
+      "new_ring_points": 20,
+      "old_native_open_vertices": 684,
+      "old_native_faces": 600,
+      "new_width_mm_range": [
+        0.5974398102946198,
+        2.7969809053347934,
+        5.2819062865579065
+      ],
+      "new_height_mm_range": [
+        0.2016,
+        1.0908225530805695,
+        2.0599434517575834
+      ],
+      "new_native_UV_loops": 6040,
+      "original_fiber_name": "V67 individual front outer crest fiber family 3",
+      "native_fibers_preserved": 150,
+      "native_points_preserved": 11400,
+      "max_fiber_delta_mm": 3.60970455647747,
+      "original_endpoints_retained_exact_pre_save": true,
+      "body_min_mm_before": 22.896507987752557,
+      "body_min_mm_after": 23.31099985167384,
+      "new_body_vertices_negative": 0,
+      "old_body_vertices_negative": 0,
+      "static_row_body_safeguard_adjustments": 0,
+      "max_row_adjustment_mm": 0.0,
+      "local_frame_flip_rows": 8
+    },
+    "V67 actual outer crest glossy flowing ridge 4": {
+      "original_object_archive": "V270 archived original V67 actual outer crest glossy flowin.003",
+      "original_fiber_archive": "V270 archived original V67 individual front outer crest fib.003",
+      "new_native_vertices": 1520,
+      "new_native_faces": 1502,
+      "new_station_count": 76,
+      "new_ring_points": 20,
+      "old_native_open_vertices": 684,
+      "old_native_faces": 600,
+      "new_width_mm_range": [
+        0.5160511502985439,
+        3.1064203654923586,
+        5.188482991357842
+      ],
+      "new_height_mm_range": [
+        0.2016,
+        1.2115039425420198,
+        2.023508366629558
+      ],
+      "new_native_UV_loops": 6040,
+      "original_fiber_name": "V67 individual front outer crest fiber family 4",
+      "native_fibers_preserved": 150,
+      "native_points_preserved": 11400,
+      "max_fiber_delta_mm": 3.285620283231133,
+      "original_endpoints_retained_exact_pre_save": true,
+      "body_min_mm_before": 25.330630131065845,
+      "body_min_mm_after": 25.71546519175172,
+      "new_body_vertices_negative": 0,
+      "old_body_vertices_negative": 0,
+      "static_row_body_safeguard_adjustments": 0,
+      "max_row_adjustment_mm": 0.0,
+      "local_frame_flip_rows": 8
+    },
+    "V67 actual outer crest glossy flowing ridge 5": {
+      "original_object_archive": "V270 archived original V67 actual outer crest glossy flowin.004",
+      "original_fiber_archive": "V270 archived original V67 individual front outer crest fib.004",
+      "new_native_vertices": 1520,
+      "new_native_faces": 1502,
+      "new_station_count": 76,
+      "new_ring_points": 20,
+      "old_native_open_vertices": 684,
+      "old_native_faces": 600,
+      "new_width_mm_range": [
+        0.6146968223143064,
+        3.531707319469287,
+        7.341104979982889
+      ],
+      "new_height_mm_range": [
+        0.2016,
+        1.3773658545930219,
+        2.5
+      ],
+      "new_native_UV_loops": 6040,
+      "original_fiber_name": "V67 individual front outer crest fiber family 5",
+      "native_fibers_preserved": 150,
+      "native_points_preserved": 11400,
+      "max_fiber_delta_mm": 5.13349381324963,
+      "original_endpoints_retained_exact_pre_save": true,
+      "body_min_mm_before": 27.827199548482895,
+      "body_min_mm_after": 27.095091296359897,
+      "new_body_vertices_negative": 0,
+      "old_body_vertices_negative": 0,
+      "static_row_body_safeguard_adjustments": 0,
+      "max_row_adjustment_mm": 0.0,
+      "local_frame_flip_rows": 0
+    },
+    "V258 independent surface microbundles V67 actual outer crest gl": {
+      "original_archive": "V270 archived original V258 independent surface microbundles V6",
+      "native_microbundle_splines": 67,
+      "native_moved_points": 1166,
+      "max_delta_mm": 1.540945793527574
+    }
+  }
+}
