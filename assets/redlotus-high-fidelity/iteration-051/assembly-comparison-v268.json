@@ -1,0 +1,10 @@
+{
+  "unchanged_other_objects": 1520,
+  "only_changed_material_assignments": [
+    "V244 native isolated L inner globe",
+    "V244 native isolated L outer cornea",
+    "V244 native isolated R inner globe",
+    "V244 native isolated R outer cornea"
+  ],
+  "all_objects_same_names": true
+}

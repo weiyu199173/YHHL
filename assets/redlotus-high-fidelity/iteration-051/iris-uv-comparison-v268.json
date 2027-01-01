@@ -1,0 +1,14 @@
+{
+  "actual_size": [
+    1024,
+    1024
+  ],
+  "nonblack_before": 492298,
+  "nonblack_after": 492298,
+  "common_nonblack_texels": 492298,
+  "changed_more_than_4": 67798,
+  "changed_more_than_16": 25736,
+  "median_common_max_delta": 0.0,
+  "max_delta": 20,
+  "scope": "actual Cycles emission UV bake, not occupancy mask or full PBR"
+}

@@ -1,0 +1,308 @@
+{
+  "ROIs": {
+    "left_iris": [
+      222,
+      249,
+      301,
+      307
+    ],
+    "right_iris": [
+      668,
+      247,
+      748,
+      308
+    ],
+    "left_sclera": [
+      179,
+      266,
+      210,
+      293
+    ],
+    "right_sclera": [
+      763,
+      264,
+      785,
+      289
+    ],
+    "forehead": [
+      393,
+      35,
+      566,
+      121
+    ],
+    "left_brow": [
+      207,
+      174,
+      306,
+      211
+    ],
+    "cheek": [
+      366,
+      366,
+      398,
+      412
+    ]
+  },
+  "stats": {
+    "left_iris": {
+      "baseline": {
+        "median_RGB": [
+          61.0,
+          31.0,
+          25.0
+        ],
+        "median_luma": 37.008399963378906,
+        "pixels_luma_gt_130": 299,
+        "pixels_bright_neutral_luma_gt_145_rgb_spread_lt_35": 237,
+        "median_red_minus_blue": 26.0
+      },
+      "cornea_hidden_diagnostic": {
+        "median_RGB": [
+          54.0,
+          23.0,
+          17.0
+        ],
+        "median_luma": 28.87459945678711,
+        "pixels_luma_gt_130": 38,
+        "pixels_bright_neutral_luma_gt_145_rgb_spread_lt_35": 22,
+        "median_red_minus_blue": 35.0
+      },
+      "new_material": {
+        "median_RGB": [
+          62.0,
+          55.0,
+          56.0
+        ],
+        "median_luma": 56.30449676513672,
+        "pixels_luma_gt_130": 348,
+        "pixels_bright_neutral_luma_gt_145_rgb_spread_lt_35": 260,
+        "median_red_minus_blue": 3.0
+      },
+      "pixel_MAE_before_after": 21.801759719848633,
+      "pixel_MAE_before_no_cornea": 23.10846710205078
+    },
+    "right_iris": {
+      "baseline": {
+        "median_RGB": [
+          63.0,
+          33.0,
+          27.0
+        ],
+        "median_luma": 38.8135986328125,
+        "pixels_luma_gt_130": 495,
+        "pixels_bright_neutral_luma_gt_145_rgb_spread_lt_35": 403,
+        "median_red_minus_blue": 24.0
+      },
+      "cornea_hidden_diagnostic": {
+        "median_RGB": [
+          55.0,
+          25.0,
+          18.0
+        ],
+        "median_luma": 30.5635986328125,
+        "pixels_luma_gt_130": 81,
+        "pixels_bright_neutral_luma_gt_145_rgb_spread_lt_35": 52,
+        "median_red_minus_blue": 34.0
+      },
+      "new_material": {
+        "median_RGB": [
+          64.0,
+          56.0,
+          57.0
+        ],
+        "median_luma": 57.2073974609375,
+        "pixels_luma_gt_130": 567,
+        "pixels_bright_neutral_luma_gt_145_rgb_spread_lt_35": 461,
+        "median_red_minus_blue": 3.0
+      },
+      "pixel_MAE_before_after": 22.88422203063965,
+      "pixel_MAE_before_no_cornea": 27.3818302154541
+    },
+    "left_sclera": {
+      "baseline": {
+        "median_RGB": [
+          159.0,
+          150.0,
+          144.0
+        ],
+        "median_luma": 151.62059020996094,
+        "pixels_luma_gt_130": 660,
+        "pixels_bright_neutral_luma_gt_145_rgb_spread_lt_35": 514,
+        "median_red_minus_blue": 15.0
+      },
+      "cornea_hidden_diagnostic": {
+        "median_RGB": [
+          169.0,
+          162.0,
+          155.0
+        ],
+        "median_luma": 162.98280334472656,
+        "pixels_luma_gt_130": 701,
+        "pixels_bright_neutral_luma_gt_145_rgb_spread_lt_35": 628,
+        "median_red_minus_blue": 14.0
+      },
+      "new_material": {
+        "median_RGB": [
+          163.0,
+          155.0,
+          148.0
+        ],
+        "median_luma": 155.98281860351562,
+        "pixels_luma_gt_130": 685,
+        "pixels_bright_neutral_luma_gt_145_rgb_spread_lt_35": 562,
+        "median_red_minus_blue": 14.0
+      },
+      "pixel_MAE_before_after": 6.967343807220459,
+      "pixel_MAE_before_no_cornea": 14.203903198242188
+    },
+    "right_sclera": {
+      "baseline": {
+        "median_RGB": [
+          148.0,
+          134.0,
+          127.0
+        ],
+        "median_luma": 136.61599731445312,
+        "pixels_luma_gt_130": 346,
+        "pixels_bright_neutral_luma_gt_145_rgb_spread_lt_35": 179,
+        "median_red_minus_blue": 21.0
+      },
+      "cornea_hidden_diagnostic": {
+        "median_RGB": [
+          158.0,
+          145.0,
+          137.0
+        ],
+        "median_luma": 147.1475067138672,
+        "pixels_luma_gt_130": 425,
+        "pixels_bright_neutral_luma_gt_145_rgb_spread_lt_35": 296,
+        "median_red_minus_blue": 21.0
+      },
+      "new_material": {
+        "median_RGB": [
+          151.0,
+          137.0,
+          130.0
+        ],
+        "median_luma": 139.6114044189453,
+        "pixels_luma_gt_130": 381,
+        "pixels_bright_neutral_luma_gt_145_rgb_spread_lt_35": 219,
+        "median_red_minus_blue": 21.0
+      },
+      "pixel_MAE_before_after": 7.018181800842285,
+      "pixel_MAE_before_no_cornea": 13.512121200561523
+    },
+    "forehead": {
+      "baseline": {
+        "median_RGB": [
+          222.0,
+          201.0,
+          192.0
+        ],
+        "median_luma": 204.60220336914062,
+        "pixels_luma_gt_130": 14878,
+        "pixels_bright_neutral_luma_gt_145_rgb_spread_lt_35": 13400,
+        "median_red_minus_blue": 30.0
+      },
+      "cornea_hidden_diagnostic": {
+        "median_RGB": [
+          222.0,
+          201.0,
+          192.0
+        ],
+        "median_luma": 204.60220336914062,
+        "pixels_luma_gt_130": 14878,
+        "pixels_bright_neutral_luma_gt_145_rgb_spread_lt_35": 13400,
+        "median_red_minus_blue": 30.0
+      },
+      "new_material": {
+        "median_RGB": [
+          222.0,
+          201.0,
+          192.0
+        ],
+        "median_luma": 204.60220336914062,
+        "pixels_luma_gt_130": 14878,
+        "pixels_bright_neutral_luma_gt_145_rgb_spread_lt_35": 13400,
+        "median_red_minus_blue": 30.0
+      },
+      "pixel_MAE_before_after": 0.0,
+      "pixel_MAE_before_no_cornea": 0.0
+    },
+    "left_brow": {
+      "baseline": {
+        "median_RGB": [
+          127.0,
+          88.0,
+          75.0
+        ],
+        "median_luma": 95.49179077148438,
+        "pixels_luma_gt_130": 1142,
+        "pixels_bright_neutral_luma_gt_145_rgb_spread_lt_35": 4,
+        "median_red_minus_blue": 46.0
+      },
+      "cornea_hidden_diagnostic": {
+        "median_RGB": [
+          127.0,
+          88.0,
+          75.0
+        ],
+        "median_luma": 95.49179077148438,
+        "pixels_luma_gt_130": 1142,
+        "pixels_bright_neutral_luma_gt_145_rgb_spread_lt_35": 4,
+        "median_red_minus_blue": 46.0
+      },
+      "new_material": {
+        "median_RGB": [
+          127.0,
+          88.0,
+          75.0
+        ],
+        "median_luma": 95.49179077148438,
+        "pixels_luma_gt_130": 1142,
+        "pixels_bright_neutral_luma_gt_145_rgb_spread_lt_35": 4,
+        "median_red_minus_blue": 46.0
+      },
+      "pixel_MAE_before_after": 0.0002730002743192017,
+      "pixel_MAE_before_no_cornea": 0.004277004394680262
+    },
+    "cheek": {
+      "baseline": {
+        "median_RGB": [
+          204.0,
+          165.0,
+          151.5
+        ],
+        "median_luma": 172.28260803222656,
+        "pixels_luma_gt_130": 1472,
+        "pixels_bright_neutral_luma_gt_145_rgb_spread_lt_35": 31,
+        "median_red_minus_blue": 52.0
+      },
+      "cornea_hidden_diagnostic": {
+        "median_RGB": [
+          204.0,
+          165.0,
+          151.5
+        ],
+        "median_luma": 172.31210327148438,
+        "pixels_luma_gt_130": 1472,
+        "pixels_bright_neutral_luma_gt_145_rgb_spread_lt_35": 30,
+        "median_red_minus_blue": 52.0
+      },
+      "new_material": {
+        "median_RGB": [
+          204.0,
+          165.0,
+          151.5
+        ],
+        "median_luma": 172.28260803222656,
+        "pixels_luma_gt_130": 1472,
+        "pixels_bright_neutral_luma_gt_145_rgb_spread_lt_35": 31,
+        "median_red_minus_blue": 52.0
+      },
+      "pixel_MAE_before_after": 0.006793478038161993,
+      "pixel_MAE_before_no_cornea": 0.050724636763334274
+    }
+  },
+  "scope": "actual 240mm same camera lighting and render settings; brightness threshold descriptive, not direct physical reflection measurement; stochastic render changes possible"
+}

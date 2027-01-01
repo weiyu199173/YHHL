@@ -1,0 +1,147 @@
+{
+  "47_body_face_shapes_topology_UV_material_attributes_exact": true,
+  "four_eye_native_mesh_geometry_UV_transforms_and_topology_exact": true,
+  "native_eye_fingerprints": {
+    "V244 native isolated L inner globe": {
+      "vertices": 276,
+      "faces": 265,
+      "verts": "8692e78f77d61f9e60234555dd5005c68cffed1b82dbd57f9643a6f481415bf5",
+      "edges": "0fc68c8996623a891a51e9ed66b6ca9f53a3ee3738c5c3626f3ee3f38ffaca70",
+      "loops": "c932fb42ff31a021b4913ca1296c407ccf706cf9efa2feadb04a67a450ccd5ef",
+      "UV": "b21a6496f03bf11868cfff10eb30c3b5c4be82c34f6eec7975973976a3ce5d2c",
+      "material_indices": "d50e2d8474134908822ade46e27717d1a22aaa2d4ebd66ee14c988ecafc01461",
+      "matrix": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.03259315341711044
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -0.08914408087730408
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.1654069572687149
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "V244 native isolated L outer cornea": {
+      "vertices": 256,
+      "faces": 245,
+      "verts": "04faddf90002886552392339517d2931bdfead70579d85c68619338abb5e4c51",
+      "edges": "9556d7b6cf755a01e53ef47d7c1431167a9a695ed0abb6467727459e0d0e102b",
+      "loops": "a5ebb9016717ba74e493d38be70f0c35f566d87b9ba6c8236a66cd6ede7c89c1",
+      "UV": "10974fe433e1854c3212b209d3f47390483b1ab5d777f887cd2345b4ac6d578a",
+      "material_indices": "b4614bfba5e527b16eec1814c756e08eff7338cfc0e1ac7fba72a9685c2c96e2",
+      "matrix": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.03259315341711044
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -0.08914408087730408
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.1654069572687149
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "V244 native isolated R inner globe": {
+      "vertices": 276,
+      "faces": 265,
+      "verts": "00093a16a55143e37df75c2fa0bf8675a0e7e23c5ee6708540126b415b789e67",
+      "edges": "83ef4812e27d597a5946e9ca346ceba850cd97a788b32e44c30be3ba4977bbb1",
+      "loops": "2e5e5eee79135a8910df9b1fdd91f2e21e02b0761505dc1a1084293ab730bef1",
+      "UV": "20351d6e8ff69ebc6b81e301ecfca3f25ad79d781a2e7f7bb824eb60741bae07",
+      "material_indices": "d50e2d8474134908822ade46e27717d1a22aaa2d4ebd66ee14c988ecafc01461",
+      "matrix": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.03304173797369003
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -0.08914753049612045
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.16676530241966248
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "V244 native isolated R outer cornea": {
+      "vertices": 256,
+      "faces": 245,
+      "verts": "5577274a9389c260ca95b6db10131a2703d1878fc425c06b3a62102093769fc3",
+      "edges": "58ba2c8d1080402f79efb07128616db3bb3d7d997ab98471e81da7e6837a97ff",
+      "loops": "d76a02b240098f1bb49752eaebcf304c991b3f519c6f8afc4c8a1788ed30a801",
+      "UV": "3d521b6995c16798936431b56db8b040b45ebf488620bec76d98024389dd2891",
+      "material_indices": "b4614bfba5e527b16eec1814c756e08eff7338cfc0e1ac7fba72a9685c2c96e2",
+      "matrix": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.03304173797369003
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -0.08914753049612045
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.16676530241966248
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    }
+  },
+  "old_two_materials_recoverable": true
+}

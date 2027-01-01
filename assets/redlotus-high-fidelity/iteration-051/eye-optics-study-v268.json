@@ -1,0 +1,79 @@
+{
+  "source": "V267",
+  "target": "V268",
+  "actual_objects": [
+    {
+      "name": "V244 native isolated L outer cornea",
+      "vertices": 256,
+      "faces": 245,
+      "uv": [
+        "NativeUV"
+      ],
+      "material": "V268 unified restrained corneal reflection"
+    },
+    {
+      "name": "V244 native isolated L inner globe",
+      "vertices": 276,
+      "faces": 265,
+      "uv": [
+        "NativeUV"
+      ],
+      "material": "V268 neutral iris \u2022 preserved native radial pigment"
+    },
+    {
+      "name": "V244 native isolated R outer cornea",
+      "vertices": 256,
+      "faces": 245,
+      "uv": [
+        "NativeUV"
+      ],
+      "material": "V268 unified restrained corneal reflection"
+    },
+    {
+      "name": "V244 native isolated R inner globe",
+      "vertices": 276,
+      "faces": 265,
+      "uv": [
+        "NativeUV"
+      ],
+      "material": "V268 neutral iris \u2022 preserved native radial pigment"
+    }
+  ],
+  "old_materials_retained": [
+    "V246 native iris radial microstructure",
+    "V245 independent native cornea \u2022 refractive layer"
+  ],
+  "actual_iris_color": "original native radial shader mixed only within actual iris UV annulus; saturation 0.46, value .76, neutral RGB scale .88/1/1.08; pupil and sclera unchanged in color graph",
+  "inner_specular": [
+    0.045,
+    0.012
+  ],
+  "inner_coat": [
+    0.025,
+    0
+  ],
+  "inner_roughness": [
+    0.31,
+    0.235,
+    0.39,
+    0.32
+  ],
+  "outer_glossy_roughness": [
+    0.16,
+    0.13
+  ],
+  "outer_Fresnel_cap": [
+    0.085,
+    0.05
+  ],
+  "outer_Fresnel_lobe_multiplier": 0.38,
+  "outer_refraction_roughness": [
+    0.035,
+    0.06
+  ],
+  "outer_refraction_mix": [
+    0.18,
+    0.018
+  ],
+  "scope": "real native material response correction, not optical simulation of entire human eye; original geometry untouched; no new textures"
+}

@@ -1,0 +1,110 @@
+{
+  "actual_exported_mesh_objects": 4,
+  "actual_reimported_mesh_objects": 4,
+  "embedded_actual_baked_iris_color_images": 1,
+  "actual_glb_byte_count": 570968,
+  "actual_glb_sha256": "191a8693b9dedfb7c7fc065a188b4e33244eb1db5a8872b3facd26802a49f238",
+  "objects": {
+    "V268_eye_00": {
+      "native_object": "V244 native isolated L inner globe",
+      "vertices": 276,
+      "faces": 265,
+      "bbox": [
+        [
+          -0.0494709387421608,
+          -0.0998256728053093,
+          0.1488586813211441
+        ],
+        [
+          -0.01571536995470524,
+          -0.07846248894929886,
+          0.1819552332162857
+        ]
+      ],
+      "UV": [
+        "NativeUV"
+      ],
+      "actual_reimported_vertices": 276,
+      "actual_reimported_bbox_error_m": 0.0,
+      "actual_reimported_uv_layers": [
+        "UVMap"
+      ]
+    },
+    "V268_eye_01": {
+      "native_object": "V244 native isolated L outer cornea",
+      "vertices": 256,
+      "faces": 245,
+      "bbox": [
+        [
+          -0.05004948377609253,
+          -0.10193014144897461,
+          0.14840815961360931
+        ],
+        [
+          -0.01532004401087761,
+          -0.07825054973363876,
+          0.18241509795188904
+        ]
+      ],
+      "UV": [
+        "NativeUV"
+      ],
+      "actual_reimported_vertices": 256,
+      "actual_reimported_bbox_error_m": 0.0,
+      "actual_reimported_uv_layers": [
+        "UVMap"
+      ]
+    },
+    "V268_eye_02": {
+      "native_object": "V244 native isolated R inner globe",
+      "vertices": 276,
+      "faces": 265,
+      "bbox": [
+        [
+          0.01470160111784935,
+          -0.09988769143819809,
+          0.14868201315402985
+        ],
+        [
+          0.05138187110424042,
+          -0.07840736955404282,
+          0.1848486065864563
+        ]
+      ],
+      "UV": [
+        "NativeUV"
+      ],
+      "actual_reimported_vertices": 276,
+      "actual_reimported_bbox_error_m": 0.0,
+      "actual_reimported_uv_layers": [
+        "UVMap"
+      ]
+    },
+    "V268_eye_03": {
+      "native_object": "V244 native isolated R outer cornea",
+      "vertices": 256,
+      "faces": 245,
+      "bbox": [
+        [
+          0.014262128621339798,
+          -0.1020156741142273,
+          0.14820367097854614
+        ],
+        [
+          0.052118930965662,
+          -0.07820969074964523,
+          0.18536071479320526
+        ]
+      ],
+      "UV": [
+        "NativeUV"
+      ],
+      "actual_reimported_vertices": 268,
+      "actual_reimported_bbox_error_m": 0.0,
+      "actual_reimported_uv_layers": [
+        "UVMap"
+      ]
+    }
+  },
+  "scope": "actual native eye geometry + real shader basecolor UV bake; cornea approximate transparent blend, not identical Blender multilobe shader or finalized facial rig"
+}

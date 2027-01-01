@@ -1,0 +1,82 @@
+{
+  "blend_sha256": "93cd9481d99a2e95120dac80e71bbdb120fe7c3c9eaca4b8f928f4038e38dc2b",
+  "bytes": 78045956,
+  "scene_objects_total": 2761,
+  "character_mesh_objects": 1135,
+  "character_curve_objects": 390,
+  "character_evaluated_mesh_triangles_excluding_curve_conversion": 2339882,
+  "hidden_study_objects": 1220,
+  "character_region_collections": 22,
+  "named_new_cameras": 5,
+  "new_enabled_studio_lights": 6,
+  "images": {
+    "brown_eye.png": {
+      "sha256": "4659691c7295ad6206c78b003e5fd0e5f91dcd53032fa914a229bb48cabe424b",
+      "bytes": 610817,
+      "license": "CC0 system assets"
+    },
+    "eyebrow001.png": {
+      "sha256": "9940f7d0b1b223709a19b05156ba6f6e9e4dbdbced02d7574f4d51d72c58967b",
+      "bytes": 89619,
+      "license": "CC0 system assets"
+    },
+    "eyelashes01.png": {
+      "sha256": "4b69c0fff2648874460e9caf80c31413c444218a5c50afebc425aeaa65484a35",
+      "bytes": 91600,
+      "license": "CC0 system assets"
+    },
+    "ponytail01_diffuse.png": {
+      "sha256": "dcb364300cac06ce8bef91b2f7c0970baf310898bbdd06b0c6b884ee9306eb97",
+      "bytes": 3910782,
+      "license": "CC0 system assets"
+    },
+    "v264-00-lock-albedo.png": {
+      "sha256": "b2e9ff854dff9f109774b1615061bcb9ab241ab9dfc5994c42b64837de1a6c09",
+      "bytes": 27648,
+      "license": "original mathematically generated maps, project asset"
+    },
+    "v264-01-cap-albedo.png": {
+      "sha256": "525922cb8839d39aeb8e11f9bad56e0bee0cdee162876008c83098e2da5ebf1a",
+      "bytes": 103297,
+      "license": "original mathematically generated maps, project asset"
+    },
+    "v264-02-lock-albedo.png": {
+      "sha256": "0e84cb021a1319451c5b5d0bd30cbd5430e007b7f24c763c5c64b6115cb7bf9c",
+      "bytes": 25496,
+      "license": "original mathematically generated maps, project asset"
+    },
+    "v264-03-lock-albedo.png": {
+      "sha256": "ec0312205843688e4a64539a9b0853f1c15bb09a9c290fdbc5e873a516b37b11",
+      "bytes": 25950,
+      "license": "original mathematically generated maps, project asset"
+    },
+    "v264-04-lock-albedo.png": {
+      "sha256": "70e504d73fe87264f9d0bc5a01bbe5c5528388ce4b55a3167182b7f73b536033",
+      "bytes": 27377,
+      "license": "original mathematically generated maps, project asset"
+    },
+    "v264-05-cap-albedo.png": {
+      "sha256": "56e49124092398ca45f430421f9e4cbe4a2cb44a43005d4ea462717f6dde5f7f",
+      "bytes": 98543,
+      "license": "original mathematically generated maps, project asset"
+    },
+    "v264-cap-directional-normal.png": {
+      "sha256": "a72d7fef414ec76b74ee36dbb26f893cc2438860da7d1564ab9a49317a8e673a",
+      "bytes": 578059,
+      "license": "original mathematically generated maps, project asset"
+    },
+    "v264-lock-directional-normal.png": {
+      "sha256": "c5231e2ae839d8bea9dbf620884aa1a8dbe06fcb32d337c5b7f1b3093bd66a8f",
+      "bytes": 158346,
+      "license": "original mathematically generated maps, project asset"
+    },
+    "young_lightskinned_female_diffuse3.png": {
+      "sha256": "1d82f782b7d2da732229633bd2d14754d873fff53cdb1d088977bcf67ae19dde",
+      "bytes": 3884420,
+      "license": "CC0 system assets"
+    }
+  },
+  "private_reference_images_embedded": 0,
+  "camera_active": "V30 FRONT \u2022 exact orthographic",
+  "draft_not_accepted": true
+}
