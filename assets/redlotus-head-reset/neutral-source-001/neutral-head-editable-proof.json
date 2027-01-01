@@ -1,0 +1,258 @@
+{
+  "scenes": [
+    {
+      "name": "A_female_base | source-only baseline",
+      "objects": [
+        {
+          "name": "A_female_base neutral head subset",
+          "type": "MESH",
+          "vertices": 3706,
+          "polys": 3681,
+          "morphs": 0,
+          "UV": [
+            "UVMap"
+          ]
+        },
+        {
+          "name": "A_female_base GEO-body_female_realistic.eye.L",
+          "type": "MESH",
+          "vertices": 546,
+          "polys": 544,
+          "morphs": 0,
+          "UV": [
+            "UVMap"
+          ]
+        },
+        {
+          "name": "A_female_base GEO-body_female_realistic.eye.R",
+          "type": "MESH",
+          "vertices": 546,
+          "polys": 544,
+          "morphs": 0,
+          "UV": [
+            "UVMap"
+          ]
+        },
+        {
+          "name": "Neutral key",
+          "type": "LIGHT",
+          "vertices": null,
+          "polys": null,
+          "morphs": 0,
+          "UV": []
+        },
+        {
+          "name": "Neutral fill",
+          "type": "LIGHT",
+          "vertices": null,
+          "polys": null,
+          "morphs": 0,
+          "UV": []
+        },
+        {
+          "name": "Soft rim",
+          "type": "LIGHT",
+          "vertices": null,
+          "polys": null,
+          "morphs": 0,
+          "UV": []
+        },
+        {
+          "name": "Common anatomical camera",
+          "type": "CAMERA",
+          "vertices": null,
+          "polys": null,
+          "morphs": 0,
+          "UV": []
+        }
+      ]
+    },
+    {
+      "name": "B_animation_head | source-only baseline",
+      "objects": [
+        {
+          "name": "B_animation_head neutral head subset",
+          "type": "MESH",
+          "vertices": 3032,
+          "polys": 3018,
+          "morphs": 0,
+          "UV": [
+            "UVMap"
+          ]
+        },
+        {
+          "name": "B_animation_head GEO-head_animation_realistic.sclera.L",
+          "type": "MESH",
+          "vertices": 546,
+          "polys": 544,
+          "morphs": 0,
+          "UV": [
+            "UVMap"
+          ]
+        },
+        {
+          "name": "B_animation_head GEO-head_animation_realistic.sclera.R",
+          "type": "MESH",
+          "vertices": 546,
+          "polys": 544,
+          "morphs": 0,
+          "UV": [
+            "UVMap"
+          ]
+        },
+        {
+          "name": "B_animation_head GEO-head_animation_realistic.iris.L",
+          "type": "MESH",
+          "vertices": 400,
+          "polys": 400,
+          "morphs": 0,
+          "UV": [
+            "UVMap"
+          ]
+        },
+        {
+          "name": "B_animation_head GEO-head_animation_realistic.iris.R",
+          "type": "MESH",
+          "vertices": 400,
+          "polys": 400,
+          "morphs": 0,
+          "UV": [
+            "UVMap"
+          ]
+        },
+        {
+          "name": "Neutral key",
+          "type": "LIGHT",
+          "vertices": null,
+          "polys": null,
+          "morphs": 0,
+          "UV": []
+        },
+        {
+          "name": "Neutral fill",
+          "type": "LIGHT",
+          "vertices": null,
+          "polys": null,
+          "morphs": 0,
+          "UV": []
+        },
+        {
+          "name": "Soft rim",
+          "type": "LIGHT",
+          "vertices": null,
+          "polys": null,
+          "morphs": 0,
+          "UV": []
+        },
+        {
+          "name": "Common anatomical camera",
+          "type": "CAMERA",
+          "vertices": null,
+          "polys": null,
+          "morphs": 0,
+          "UV": []
+        }
+      ]
+    },
+    {
+      "name": "C_sculpt_head | source-only baseline",
+      "objects": [
+        {
+          "name": "C_sculpt_head neutral head subset",
+          "type": "MESH",
+          "vertices": 3088,
+          "polys": 3072,
+          "morphs": 0,
+          "UV": [
+            "UVMap"
+          ]
+        },
+        {
+          "name": "C_sculpt_head GEO-head_sculpting_realistic.sclera.L",
+          "type": "MESH",
+          "vertices": 546,
+          "polys": 544,
+          "morphs": 0,
+          "UV": [
+            "UVMap"
+          ]
+        },
+        {
+          "name": "C_sculpt_head GEO-head_sculpting_realistic.sclera.R",
+          "type": "MESH",
+          "vertices": 546,
+          "polys": 544,
+          "morphs": 0,
+          "UV": [
+            "UVMap"
+          ]
+        },
+        {
+          "name": "C_sculpt_head GEO-head_sculpting_realistic.iris.L",
+          "type": "MESH",
+          "vertices": 400,
+          "polys": 400,
+          "morphs": 0,
+          "UV": [
+            "UVMap"
+          ]
+        },
+        {
+          "name": "C_sculpt_head GEO-head_sculpting_realistic.iris.R",
+          "type": "MESH",
+          "vertices": 400,
+          "polys": 400,
+          "morphs": 0,
+          "UV": [
+            "UVMap"
+          ]
+        },
+        {
+          "name": "Neutral key",
+          "type": "LIGHT",
+          "vertices": null,
+          "polys": null,
+          "morphs": 0,
+          "UV": []
+        },
+        {
+          "name": "Neutral fill",
+          "type": "LIGHT",
+          "vertices": null,
+          "polys": null,
+          "morphs": 0,
+          "UV": []
+        },
+        {
+          "name": "Soft rim",
+          "type": "LIGHT",
+          "vertices": null,
+          "polys": null,
+          "morphs": 0,
+          "UV": []
+        },
+        {
+          "name": "Common anatomical camera",
+          "type": "CAMERA",
+          "vertices": null,
+          "polys": null,
+          "morphs": 0,
+          "UV": []
+        }
+      ]
+    }
+  ],
+  "image_datablocks": [
+    "Render Result"
+  ],
+  "text_datablocks": [],
+  "source_license": "CC0 Blender Studio Human Base Meshes v1.4.1 https://www.blender.org/download/demo-files/",
+  "source_zip_SHA256": "811f43accbb31a88266d932f8f5563b2d13586fca0ba2693aad1f5fe582b3515",
+  "preview_only": true,
+  "blend_bytes": 1184088,
+  "blend_sha256": "f7b219a01de2795df343ac02938d51296aa6b986db4b3b0ea22118a7a6b018d0",
+  "external_libraries": 0,
+  "packed_images": 0,
+  "reopened_source_scene_isolation_verified": true,
+  "raw_zip_sha256": "811f43accbb31a88266d932f8f5563b2d13586fca0ba2693aad1f5fe582b3515"
+}

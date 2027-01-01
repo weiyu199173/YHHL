@@ -1,0 +1,186 @@
+{
+  "source_bundle_sha256": "3c121505651140ceb4d69fd1d8923f7788ffadd81672f5be14845a5f2c75c137",
+  "license_source": "https://www.blender.org/download/demo-files/; Blender Studio Human Base Meshes v1.4.1 CC0",
+  "same_orthographic_view_height_m": 0.29,
+  "source_unfitted_no_old_face_mesh_or_morphs": true,
+  "candidates": [
+    {
+      "candidate": "A_female_base",
+      "source_mesh": "GEO-body_female_realistic",
+      "source_body_or_head_vertices": 10582,
+      "source_body_or_head_polygons": 10590,
+      "head_subset_base_vertices": 3706,
+      "head_subset_base_polygons": 3681,
+      "uv_layer": "UVMap",
+      "source_had_morphs": false,
+      "old_face_morphs_used": 0,
+      "source_cut_z_m": 1.3774398021697998,
+      "eyes": [
+        {
+          "source_name": "GEO-body_female_realistic.eye.L",
+          "source_vertices": 546,
+          "source_polys": 544,
+          "normalized_world_center": [
+            0.03285336494445801,
+            -0.0007044821977615356,
+            1.1920928955078125e-06
+          ]
+        },
+        {
+          "source_name": "GEO-body_female_realistic.eye.R",
+          "source_vertices": 546,
+          "source_polys": 544,
+          "normalized_world_center": [
+            -0.03285324573516846,
+            0.0007044821977615356,
+            -1.3113021850585938e-06
+          ]
+        }
+      ],
+      "head_bounds_m": [
+        [
+          -0.09595108032226562,
+          -0.046497419476509094,
+          -0.15684545040130615
+        ],
+        [
+          0.09611392021179199,
+          0.16700074076652527,
+          0.10689425468444824
+        ]
+      ]
+    },
+    {
+      "candidate": "B_animation_head",
+      "source_mesh": "GEO-head_animation_realistic",
+      "source_body_or_head_vertices": 3242,
+      "source_body_or_head_polygons": 3234,
+      "head_subset_base_vertices": 3032,
+      "head_subset_base_polygons": 3018,
+      "uv_layer": "UVMap",
+      "source_had_morphs": false,
+      "old_face_morphs_used": 0,
+      "source_cut_z_m": 0.6096954398155212,
+      "eyes": [
+        {
+          "source_name": "GEO-head_animation_realistic.sclera.L",
+          "source_vertices": 546,
+          "source_polys": 544,
+          "normalized_world_center": [
+            0.03228890895843506,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "source_name": "GEO-head_animation_realistic.sclera.R",
+          "source_vertices": 546,
+          "source_polys": 544,
+          "normalized_world_center": [
+            -0.03228890895843506,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "source_name": "GEO-head_animation_realistic.iris.L",
+          "source_vertices": 400,
+          "source_polys": 400,
+          "normalized_world_center": [
+            0.03228890895843506,
+            0.0,
+            5.960464477539063e-08
+          ]
+        },
+        {
+          "source_name": "GEO-head_animation_realistic.iris.R",
+          "source_vertices": 400,
+          "source_polys": 400,
+          "normalized_world_center": [
+            -0.03228890895843506,
+            1.4901161193847656e-08,
+            -5.960464477539063e-08
+          ]
+        }
+      ],
+      "head_bounds_m": [
+        [
+          -0.09019339084625244,
+          -0.043261975049972534,
+          -0.15338999032974243
+        ],
+        [
+          0.08884990215301514,
+          0.17339229583740234,
+          0.11361193656921387
+        ]
+      ]
+    },
+    {
+      "candidate": "C_sculpt_head",
+      "source_mesh": "GEO-head_sculpting_realistic",
+      "source_body_or_head_vertices": 3307,
+      "source_body_or_head_polygons": 3300,
+      "head_subset_base_vertices": 3088,
+      "head_subset_base_polygons": 3072,
+      "uv_layer": "UVMap",
+      "source_had_morphs": false,
+      "old_face_morphs_used": 0,
+      "source_cut_z_m": 0.6088567428588867,
+      "eyes": [
+        {
+          "source_name": "GEO-head_sculpting_realistic.sclera.L",
+          "source_vertices": 546,
+          "source_polys": 544,
+          "normalized_world_center": [
+            0.032140374183654785,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "source_name": "GEO-head_sculpting_realistic.sclera.R",
+          "source_vertices": 546,
+          "source_polys": 544,
+          "normalized_world_center": [
+            -0.032140374183654785,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "source_name": "GEO-head_sculpting_realistic.iris.L",
+          "source_vertices": 400,
+          "source_polys": 400,
+          "normalized_world_center": [
+            0.032140254974365234,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "source_name": "GEO-head_sculpting_realistic.iris.R",
+          "source_vertices": 400,
+          "source_polys": 400,
+          "normalized_world_center": [
+            -0.032140254974365234,
+            1.4901161193847656e-08,
+            0.0
+          ]
+        }
+      ],
+      "head_bounds_m": [
+        [
+          -0.08953619003295898,
+          -0.04382772743701935,
+          -0.156455397605896
+        ],
+        [
+          0.08953666687011719,
+          0.17391280829906464,
+          0.11219733953475952
+        ]
+      ]
+    }
+  ]
+}
