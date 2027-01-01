@@ -1,0 +1,55 @@
+{
+  "neutral_pose_actual_evaluated_sweep_samples": [
+    {
+      "side": "L",
+      "evaluated_vertices": 58548,
+      "evaluated_faces": 50184,
+      "paired_topology_equal": true,
+      "baseline_signed_distance_mm_range": [
+        -0.01618919161217036,
+        0.32305943977917195
+      ],
+      "candidate_signed_distance_mm_range": [
+        -0.01090587842256241,
+        0.32141690496700903
+      ],
+      "baseline_existing_below_minus_0p01_mm": 28,
+      "candidate_existing_below_minus_0p01_mm": 1,
+      "new_clear_to_penetrating_samples": 0,
+      "paired_signed_delta_mm_percentiles": [
+        -0.08741843632265045,
+        -0.04118014375382284,
+        0.0,
+        0.08145856395600501,
+        0.12364191422875592
+      ]
+    },
+    {
+      "side": "R",
+      "evaluated_vertices": 58590,
+      "evaluated_faces": 50220,
+      "paired_topology_equal": true,
+      "baseline_signed_distance_mm_range": [
+        -0.013607126504666667,
+        0.3235516151107731
+      ],
+      "candidate_signed_distance_mm_range": [
+        -0.006059450900597341,
+        0.3235516151107731
+      ],
+      "baseline_existing_below_minus_0p01_mm": 3,
+      "candidate_existing_below_minus_0p01_mm": 0,
+      "new_clear_to_penetrating_samples": 0,
+      "paired_signed_delta_mm_percentiles": [
+        -0.09129825139098102,
+        -0.03993404046013893,
+        0.0,
+        0.07468287071358053,
+        0.12166412938086069
+      ]
+    }
+  ],
+  "clear_threshold_mm": 0.005,
+  "penetration_threshold_mm": -0.01,
+  "not_dynamic_collision_guarantee": true
+}

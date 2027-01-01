@@ -1,0 +1,63 @@
+{
+  "source": "V276",
+  "actual_source_curve_groups": [
+    {
+      "object": "V276 baked native L brow fiber sweeps",
+      "native_spline_count": 1394,
+      "actual_evaluated_vertices": 58548,
+      "evaluated_faces": 50184,
+      "triangles": 100368,
+      "native_material_slots": [
+        "V267 L deep neutral brow keratin 0",
+        "V267 L deep neutral brow keratin 1",
+        "V267 L deep neutral brow keratin 2",
+        "V267 L deep neutral brow keratin 3",
+        "V267 L deep neutral brow keratin 4"
+      ]
+    },
+    {
+      "object": "V276 baked native R brow fiber sweeps",
+      "native_spline_count": 1395,
+      "actual_evaluated_vertices": 58590,
+      "evaluated_faces": 50220,
+      "triangles": 100440,
+      "native_material_slots": [
+        "V267 R deep neutral brow keratin 0",
+        "V267 R deep neutral brow keratin 1",
+        "V267 R deep neutral brow keratin 2",
+        "V267 R deep neutral brow keratin 3",
+        "V267 R deep neutral brow keratin 4"
+      ]
+    }
+  ],
+  "actual_GLTF_mesh_count": 2,
+  "reimported": [
+    {
+      "name": "V276 baked native L brow fiber sweeps.001",
+      "vertices": 68306,
+      "triangles": 100368,
+      "material_slots": [
+        "V267 L deep neutral brow keratin 0.001",
+        "V267 L deep neutral brow keratin 1.001",
+        "V267 L deep neutral brow keratin 2.001",
+        "V267 L deep neutral brow keratin 3.001",
+        "V267 L deep neutral brow keratin 4.001"
+      ]
+    },
+    {
+      "name": "V276 baked native R brow fiber sweeps.001",
+      "vertices": 68355,
+      "triangles": 100440,
+      "material_slots": [
+        "V267 R deep neutral brow keratin 0.001",
+        "V267 R deep neutral brow keratin 1.001",
+        "V267 R deep neutral brow keratin 2.001",
+        "V267 R deep neutral brow keratin 3.001",
+        "V267 R deep neutral brow keratin 4.001"
+      ]
+    }
+  ],
+  "actual_glb_byte_count": 5589240,
+  "actual_glb_sha256": "f4025bface2d3331d5be0cc850494de53636d2adfc3a292433e44540dc4525af",
+  "scope": "two actual evaluated eyebrow fiber sweep groups, not full body rig, PBR hair texture, or dynamic eyelid binding"
+}
