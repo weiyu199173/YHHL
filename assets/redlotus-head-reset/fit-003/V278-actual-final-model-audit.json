@@ -1,0 +1,91 @@
+{
+  "selected": "contour_hybrid_large_eye",
+  "source_vertices": 3706,
+  "source_triangles": 7342,
+  "source_polygons": 3681,
+  "evaluated_vertices": 58953,
+  "evaluated_triangles": 117632,
+  "UV_exact": true,
+  "connectivity_exact": true,
+  "baseline_geometry_unchanged": true,
+  "base_BVH_pairs_before": 108,
+  "base_BVH_pairs_after": 108,
+  "base_BVH_new": 0,
+  "subdiv_BVH_pairs_before": 203,
+  "subdiv_BVH_pairs_after": 203,
+  "subdiv_BVH_new": 0,
+  "existing_intersections_retained_not_zero_self_intersection": true,
+  "eyes": [
+    {
+      "side": "L",
+      "source_world_center_mm": [
+        32.04196318984032,
+        -1.31311547011137,
+        2.495463006198406
+      ],
+      "uniform_scale": 1.075,
+      "transform_error_max_mm": 1.6921919107494215e-06,
+      "source_eye_diameter_mm_xyz": [
+        23.998141288757324,
+        23.895971477031708,
+        24.022459983825684
+      ],
+      "selected_eye_diameter_mm_xyz": [
+        25.798000395298004,
+        25.6881695240736,
+        25.82414448261261
+      ],
+      "contact_count": 77,
+      "radial_proxy_p90_abs_mm": 0.06759554831627455,
+      "radial_proxy_max_outward_mm": 0.100786457842446
+    },
+    {
+      "side": "R",
+      "source_world_center_mm": [
+        -32.13217202574015,
+        -1.123637892305851,
+        2.490609884262085
+      ],
+      "uniform_scale": 1.075,
+      "transform_error_max_mm": 1.7973635965469315e-06,
+      "source_eye_diameter_mm_xyz": [
+        24.004457518458366,
+        23.91737699508667,
+        24.022459983825684
+      ],
+      "selected_eye_diameter_mm_xyz": [
+        25.80479346215725,
+        25.7111806422472,
+        25.82414448261261
+      ],
+      "contact_count": 77,
+      "radial_proxy_p90_abs_mm": 0.06905990992282725,
+      "radial_proxy_max_outward_mm": 0.10265676556474723
+    }
+  ],
+  "neck_interface": {
+    "vertices": 3669,
+    "polygons": 3644,
+    "ring_vertices": 68,
+    "ring_edges": 68,
+    "connected_loops": 1,
+    "other_nonmanifold_edges": 0,
+    "plane_z_m": -0.136,
+    "planarity_error_m": 7.390975942378475e-09,
+    "neck_below_neg135mm_unchanged": true
+  },
+  "rigged": false,
+  "private_image_embedded": false,
+  "file": "V278-selected-new-anatomy.blend",
+  "bytes": 1042144,
+  "SHA256": "20399c0b76fad7b57168e2e68db88e479050e7ac55cd4469f06528830505e666",
+  "scenes": [
+    "A00 | new female source (unfitted)",
+    "A01 | constrained multiview fitted head",
+    "A02 | detachable head - planar neck interface study",
+    "A03 | V278 selected anatomical contour",
+    "A04 | V278 selected detachable head"
+  ],
+  "eyes_reopened_world_basis_verified": true,
+  "eye_audit_note": "Recomputed using explicit unparented object basis on reopened file, not the stale inactive-scene matrix_world. The saved model and actual renders are unchanged."
+}

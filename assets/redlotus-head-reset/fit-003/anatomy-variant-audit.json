@@ -1,0 +1,310 @@
+{
+  "source": "V277 A01 female independent fitted head; source 203 nonadjacent evaluated overlap pairs",
+  "baseline": {
+    "scan": {
+      "mouth_open_slit_area_mm2": 67.2,
+      "mouth_middle_median_gap_mm": 2.0,
+      "mouth_max_gap_mm": 2.1,
+      "eye_visibility": [
+        {
+          "name": "A01 fitted GEO-body_female_realistic.eye.L",
+          "visible_area_mm2": 188.125,
+          "width_mm": 23.0,
+          "height_mm": 10.5,
+          "height_width_ratio": 0.45652173913043476
+        },
+        {
+          "name": "A01 fitted GEO-body_female_realistic.eye.R",
+          "visible_area_mm2": 191.0625,
+          "width_mm": 23.0,
+          "height_mm": 10.5,
+          "height_width_ratio": 0.45652173913043476
+        }
+      ]
+    },
+    "evaluated_overlap_pairs": 203
+  },
+  "trials": [
+    {
+      "config": {
+        "name": "mild",
+        "closure": 0.8,
+        "upper_volume": 0.42,
+        "lower_volume": 0.5,
+        "cupid_peak": 0.35,
+        "canthus_tilt_deg": 4.0,
+        "upper_lid": 0.48,
+        "lower_lid": 0.16,
+        "cheek": 0.45,
+        "nose_root": 0.6,
+        "nose_tip": 0.3
+      },
+      "scan": {
+        "mouth_open_slit_area_mm2": 42.0,
+        "mouth_middle_median_gap_mm": 1.2000000000000002,
+        "mouth_max_gap_mm": 1.2000000000000002,
+        "eye_visibility": [
+          {
+            "name": "A01 fitted GEO-body_female_realistic.eye.L",
+            "visible_area_mm2": 180.125,
+            "width_mm": 23.0,
+            "height_mm": 10.25,
+            "height_width_ratio": 0.44565217391304346
+          },
+          {
+            "name": "A01 fitted GEO-body_female_realistic.eye.R",
+            "visible_area_mm2": 182.1875,
+            "width_mm": 23.0,
+            "height_mm": 10.0,
+            "height_width_ratio": 0.43478260869565216
+          }
+        ]
+      },
+      "geometry": {
+        "normal_dot_min": 0.9920550829517574,
+        "negative_or_zero_normal_dot": 0,
+        "degenerate_triangles": 0,
+        "edge_stretch_ratio_percentiles": {
+          "0": 0.8959442974463216,
+          "1": 0.9496028698076936,
+          "5": 0.9926512114683992,
+          "50": 1.0,
+          "95": 1.018039250745801,
+          "99": 1.0604750922318946,
+          "100": 1.102141340731056
+        },
+        "max_displacement_mm": 1.1580695799377878
+      },
+      "evaluated_overlap_pairs": 205,
+      "new_pairs": 3,
+      "removed_pairs": 1,
+      "new_regions": {
+        "deep_orbit": 3
+      }
+    },
+    {
+      "config": {
+        "name": "defined",
+        "closure": 1.05,
+        "upper_volume": 0.85,
+        "lower_volume": 0.82,
+        "cupid_peak": 0.7,
+        "canthus_tilt_deg": 7.0,
+        "upper_lid": 0.8,
+        "lower_lid": 0.24,
+        "cheek": 0.75,
+        "nose_root": 0.95,
+        "nose_tip": 0.45
+      },
+      "scan": {
+        "mouth_open_slit_area_mm2": 35.550000000000004,
+        "mouth_middle_median_gap_mm": 1.0,
+        "mouth_max_gap_mm": 1.1,
+        "eye_visibility": [
+          {
+            "name": "A01 fitted GEO-body_female_realistic.eye.L",
+            "visible_area_mm2": 174.625,
+            "width_mm": 23.0,
+            "height_mm": 10.0,
+            "height_width_ratio": 0.43478260869565216
+          },
+          {
+            "name": "A01 fitted GEO-body_female_realistic.eye.R",
+            "visible_area_mm2": 176.3125,
+            "width_mm": 22.75,
+            "height_mm": 9.75,
+            "height_width_ratio": 0.42857142857142855
+          }
+        ]
+      },
+      "geometry": {
+        "normal_dot_min": 0.9762027830891383,
+        "negative_or_zero_normal_dot": 0,
+        "degenerate_triangles": 0,
+        "edge_stretch_ratio_percentiles": {
+          "0": 0.8250261128996501,
+          "1": 0.9171591999146224,
+          "5": 0.9888112672123783,
+          "50": 1.0,
+          "95": 1.031400755823487,
+          "99": 1.0973065688975956,
+          "100": 1.1758891808752616
+        },
+        "max_displacement_mm": 2.0106688129148904
+      },
+      "evaluated_overlap_pairs": 203,
+      "new_pairs": 0,
+      "removed_pairs": 0,
+      "new_regions": {}
+    },
+    {
+      "config": {
+        "name": "defined_lip_only",
+        "closure": 1.05,
+        "upper_volume": 0.85,
+        "lower_volume": 0.82,
+        "cupid_peak": 0.7,
+        "canthus_tilt_deg": 3.0,
+        "upper_lid": 0.4,
+        "lower_lid": 0.1,
+        "cheek": 0.45,
+        "nose_root": 0.35,
+        "nose_tip": 0.15
+      },
+      "scan": {
+        "mouth_open_slit_area_mm2": 35.550000000000004,
+        "mouth_middle_median_gap_mm": 1.0,
+        "mouth_max_gap_mm": 1.1,
+        "eye_visibility": [
+          {
+            "name": "A01 fitted GEO-body_female_realistic.eye.L",
+            "visible_area_mm2": 182.4375,
+            "width_mm": 23.0,
+            "height_mm": 10.25,
+            "height_width_ratio": 0.44565217391304346
+          },
+          {
+            "name": "A01 fitted GEO-body_female_realistic.eye.R",
+            "visible_area_mm2": 184.5625,
+            "width_mm": 23.0,
+            "height_mm": 10.25,
+            "height_width_ratio": 0.44565217391304346
+          }
+        ]
+      },
+      "geometry": {
+        "normal_dot_min": 0.988534020263149,
+        "negative_or_zero_normal_dot": 0,
+        "degenerate_triangles": 0,
+        "edge_stretch_ratio_percentiles": {
+          "0": 0.8763514293232074,
+          "1": 0.9579005533395664,
+          "5": 0.9939170454556578,
+          "50": 1.0,
+          "95": 1.0185726187847053,
+          "99": 1.060536577750428,
+          "100": 1.1407617774531522
+        },
+        "max_displacement_mm": 1.0420038829093194
+      },
+      "evaluated_overlap_pairs": 205,
+      "new_pairs": 3,
+      "removed_pairs": 1,
+      "new_regions": {
+        "deep_orbit": 3
+      }
+    },
+    {
+      "config": {
+        "name": "relaxed",
+        "closure": 1.65,
+        "closure_width": 1.6,
+        "upper_volume": 1.2,
+        "lower_volume": 1.1,
+        "cupid_peak": 0.85,
+        "canthus_tilt_deg": 8.5,
+        "upper_lid": 1.25,
+        "lower_lid": 0.38,
+        "cheek": 1.0,
+        "nose_root": 1.25,
+        "nose_tip": 0.55
+      },
+      "scan": {
+        "mouth_open_slit_area_mm2": 28.25,
+        "mouth_middle_median_gap_mm": 0.8,
+        "mouth_max_gap_mm": 0.9,
+        "eye_visibility": [
+          {
+            "name": "A01 fitted GEO-body_female_realistic.eye.L",
+            "visible_area_mm2": 165.4375,
+            "width_mm": 22.5,
+            "height_mm": 9.5,
+            "height_width_ratio": 0.4222222222222222
+          },
+          {
+            "name": "A01 fitted GEO-body_female_realistic.eye.R",
+            "visible_area_mm2": 168.125,
+            "width_mm": 22.75,
+            "height_mm": 9.5,
+            "height_width_ratio": 0.4175824175824176
+          }
+        ]
+      },
+      "geometry": {
+        "normal_dot_min": 0.9523419450750769,
+        "negative_or_zero_normal_dot": 0,
+        "degenerate_triangles": 0,
+        "edge_stretch_ratio_percentiles": {
+          "0": 0.7656128914653306,
+          "1": 0.8917330105987189,
+          "5": 0.9852899789015261,
+          "50": 1.0,
+          "95": 1.0445298876879012,
+          "99": 1.1320325405796536,
+          "100": 1.2175894894504051
+        },
+        "max_displacement_mm": 2.589230637958475
+      },
+      "evaluated_overlap_pairs": 203,
+      "new_pairs": 0,
+      "removed_pairs": 0,
+      "new_regions": {}
+    },
+    {
+      "config": {
+        "name": "relaxed_profile_hold",
+        "closure": 1.65,
+        "closure_width": 1.6,
+        "upper_volume": 1.2,
+        "lower_volume": 1.1,
+        "cupid_peak": 0.85,
+        "canthus_tilt_deg": 7.0,
+        "upper_lid": 1.2,
+        "lower_lid": 0.35,
+        "cheek": 0.85,
+        "nose_root": 0.6,
+        "nose_tip": 0.0
+      },
+      "scan": {
+        "mouth_open_slit_area_mm2": 28.25,
+        "mouth_middle_median_gap_mm": 0.8,
+        "mouth_max_gap_mm": 0.9,
+        "eye_visibility": [
+          {
+            "name": "A01 fitted GEO-body_female_realistic.eye.L",
+            "visible_area_mm2": 167.25,
+            "width_mm": 23.0,
+            "height_mm": 9.5,
+            "height_width_ratio": 0.41304347826086957
+          },
+          {
+            "name": "A01 fitted GEO-body_female_realistic.eye.R",
+            "visible_area_mm2": 169.75,
+            "width_mm": 23.0,
+            "height_mm": 9.5,
+            "height_width_ratio": 0.41304347826086957
+          }
+        ]
+      },
+      "geometry": {
+        "normal_dot_min": 0.9618834755837498,
+        "negative_or_zero_normal_dot": 0,
+        "degenerate_triangles": 0,
+        "edge_stretch_ratio_percentiles": {
+          "0": 0.7729647879789417,
+          "1": 0.9009623967252561,
+          "5": 0.9889302926260513,
+          "50": 1.0,
+          "95": 1.0400822443137299,
+          "99": 1.1209238353628326,
+          "100": 1.2085861038553871
+        },
+        "max_displacement_mm": 2.2197438119489874
+      },
+      "evaluated_overlap_pairs": 203,
+      "new_pairs": 0,
+      "removed_pairs": 0,
+      "new_regions": {}
+    }
+  ]
+}

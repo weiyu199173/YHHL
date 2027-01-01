@@ -1,0 +1,94 @@
+{
+  "file": "V278-selected-new-anatomy.blend",
+  "size": 1042144,
+  "SHA256": "20399c0b76fad7b57168e2e68db88e479050e7ac55cd4469f06528830505e666",
+  "reopen_pass": true,
+  "exact_V277_A00_A01_A02_coordinates": true,
+  "A03_expected_coordinates_exact_float32": true,
+  "A01_A03_topology_UV_exact": true,
+  "source_scene_count": 3,
+  "new_scene_count": 2,
+  "geometry": {
+    "A00": {
+      "vertices": 3706,
+      "polygons": 3681,
+      "coordinates_SHA256": "a0c855aab49f8010c657cb0f54c0bf9dd49b4865e79b2be8104d5febcb2d28fa",
+      "eyes": 2
+    },
+    "A01": {
+      "vertices": 3706,
+      "polygons": 3681,
+      "coordinates_SHA256": "ecf1744aa3d726a2a1f35a361d055dbf1f911284fa66763a9db942673e809afa",
+      "eyes": 2
+    },
+    "A02": {
+      "vertices": 3669,
+      "polygons": 3644,
+      "coordinates_SHA256": "682df5556ce0e1d8dd8320685a8cce6bcf3e98ef30db803739ac585a0c8ce67f",
+      "eyes": 2
+    },
+    "A03": {
+      "vertices": 3706,
+      "polygons": 3681,
+      "coordinates_SHA256": "3d990f6d1f64ddf3345b23b785006a0548df4334bf0ffa6e1b73943dd528adc9",
+      "eyes": 2
+    },
+    "A04": {
+      "vertices": 3669,
+      "polygons": 3644,
+      "coordinates_SHA256": "0d7044e5c8a6211f865724d3fd7e21dc495c3a8fd643604ba9842614627a05d4",
+      "eyes": 2
+    }
+  },
+  "eye_world_reference_audit": [
+    {
+      "side": "L",
+      "source_world_center_mm": [
+        32.04196318984032,
+        -1.31311547011137,
+        2.495463006198406
+      ],
+      "uniform_scale": 1.075,
+      "transform_error_max_mm": 1.6921919107494215e-06,
+      "source_eye_diameter_mm_xyz": [
+        23.998141288757324,
+        23.895971477031708,
+        24.022459983825684
+      ],
+      "selected_eye_diameter_mm_xyz": [
+        25.798000395298004,
+        25.6881695240736,
+        25.82414448261261
+      ],
+      "contact_count": 77,
+      "radial_proxy_p90_abs_mm": 0.06759554831627455,
+      "radial_proxy_max_outward_mm": 0.100786457842446
+    },
+    {
+      "side": "R",
+      "source_world_center_mm": [
+        -32.13217202574015,
+        -1.123637892305851,
+        2.490609884262085
+      ],
+      "uniform_scale": 1.075,
+      "transform_error_max_mm": 1.7973635965469315e-06,
+      "source_eye_diameter_mm_xyz": [
+        24.004457518458366,
+        23.91737699508667,
+        24.022459983825684
+      ],
+      "selected_eye_diameter_mm_xyz": [
+        25.80479346215725,
+        25.7111806422472,
+        25.82414448261261
+      ],
+      "contact_count": 77,
+      "radial_proxy_p90_abs_mm": 0.06905990992282725,
+      "radial_proxy_max_outward_mm": 0.10265676556474723
+    }
+  ],
+  "A04_neck_one_ring_68": true,
+  "no_private_image_no_text_no_external_libraries": true,
+  "rigged": false
+}
