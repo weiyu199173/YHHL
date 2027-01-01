@@ -1,0 +1,16 @@
+# Red Lotus V262 — actual ponytail morphology study
+
+Based on V261, fixed commit ade44927cd2481657b21653c24c56df262410dc9. This is an editable high-poly candidate, not accepted final art or runtime LOD. The original privately inspected design requires naturally flowing dark burgundy ponytail from crown past shoulder height; no original reference pixels are included.
+
+## Actual source revision
+The rear 85mm camera ray grid located 1,161 hits on actual target hair objects (principally V25 and V165 sculpted locks with associated physical filaments). All 40 native lock meshes and 97 linked curve groups receive the same continuous, root-anchored spatial field. The upper-mid tail gathers with a narrower silhouette, winding S-shaped center drift, and a reduced rear bow; the ends taper. The first draft exposed three newly visible body samples; the second revision explicitly preserves lateral nape coverage, reducing this to one sampled point. Both draft evidence and source script have been retained.
+
+Reopening the packed actual source confirms 1,210,657 native coordinates changed by over 1 micrometre, maximum 20.912 mm. The 114,265 anchored coordinates have zero shifts above 10 micrometres, and all 137 targeted native topology/UV/material/curve structures match their baseline. 1,387 other independent character objects are identical by native geometry fingerprint; native body, UV, topology, materials, and all 46 facial shape keys match exactly. Evaluated body nearest-surface test: 44,424 moved native mesh vertices; zero newly penetrated by more than 0.5 mm among vertices originally more than 1 mm clear. Existing overlaps and dynamic armor/body animation collisions are not claimed repaired or proven. This is not an animation-ready approval.
+
+## Real render and interchange
+- Same actual 85 mm rear lens, identical camera and lighting and 24 samples before/after. 222 matching target rays move median 3.784 mm; actual tail ROI image mean absolute pixel difference 17.789, 85,300 pixels >16 max channel change.
+- Matched actual 85mm side 16 samples: tail ROI mean difference 12.063; face control 0.00107. Full orthographic three views, 20 samples; only disposable rendering copy reduces some hair cross sections. No replacement generated image or paintover.
+- Original retained independent 40 affected meshes exported and reimported as a verified GLB. The 97 independent editable curve groups are retained in the complete native Blender master, not in this focused mesh-only interchange.
+- Actual complete packed master 76,177,291 bytes SHA256 1d45013543d3b4136f2d77d2458c91970e2908dfdd40ff89c6bc3db3bb0a8d75. Restore using `python restore_master.py`; affected ponytail mesh GLB restore using `python restore_tail_glb.py`. Verify the tracked files and manifests before opening.
+- Packed five pre-existing CC0 images byte-identical; zero private references/text datablocks/external linked libraries. No raw reference images, credentials, or private data.
+- Still not a final visual match: broad glossy sculpted strips, lower curls, side gap, and one newly visible sampled nape point need further work. Next step: isolate actual raised strip meshes and attached fibers from rear rays and shape their cross-sections, not more global crown compression.

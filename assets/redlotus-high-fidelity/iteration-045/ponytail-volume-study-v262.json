@@ -1,0 +1,978 @@
+{
+  "actual_baseline_target_ray_hits": 1161,
+  "actual_baseline_target_ray_counts": {
+    "V194 actual continuous gathered crown-tail lock 04": 3,
+    "V194 actual continuous gathered crown-tail lock 03": 3,
+    "V194 actual continuous gathered crown-tail lock 02": 2,
+    "V194 actual continuous gathered crown-tail lock 01": 3,
+    "V194 actual continuous gathered crown-tail lock 01 true fine fi": 1,
+    "V39 independent rear wave fibers family 10": 7,
+    "V194 actual continuous gathered crown-tail lock 00": 2,
+    "V194 actual continuous gathered crown-tail lock 02 true fine fi": 1,
+    "V25 high gathered individually tapering wavy lock 03 real filam": 40,
+    "V194 actual continuous gathered crown-tail lock 00 true fine fi": 1,
+    "V39 independent rear wave fibers family 21": 15,
+    "V25 loose long individual strand wave 11": 9,
+    "V25 loose long individual strand wave 07": 7,
+    "V25 high gathered individually tapering wavy lock 02 real filam": 63,
+    "V25 loose long individual strand wave 03": 9,
+    "V39 independent rear wave fibers family 23": 10,
+    "V25 high gathered individually tapering wavy lock 11 real filam": 53,
+    "V25 high gathered individually tapering wavy lock 07 real filam": 37,
+    "V39 independent rear wave fibers family 00": 14,
+    "R natural shorter nape wave 3": 17,
+    "V165 independent rear flowing supported burgundy lock 2 genuine": 23,
+    "V165 independent rear flowing supported burgundy lock 1 genuine": 7,
+    "R natural shorter nape wave 2": 13,
+    "V39 independent rear wave fibers family 22": 16,
+    "V25 high gathered individually tapering wavy lock 11 coherent c": 11,
+    "V39 independent rear wave fibers family 09": 5,
+    "V165 independent rear flowing supported burgundy lock 2": 36,
+    "V25 high gathered individually tapering wavy lock 01 coherent c": 10,
+    "L natural shorter nape wave 1": 7,
+    "L natural shorter nape wave 3": 13,
+    "R natural shorter nape wave 1": 17,
+    "V39 independent rear wave fibers family 12": 9,
+    "V39 independent rear wave fibers family 11": 11,
+    "V39 independent rear wave fibers family 08": 6,
+    "V25 high gathered individually tapering wavy lock 10 real filam": 25,
+    "V165 independent rear flowing supported burgundy lock 3": 15,
+    "V39 independent rear wave fibers family 07": 8,
+    "V39 independent rear wave fibers family 01": 21,
+    "L natural shorter nape wave 2": 11,
+    "R natural shorter nape wave 0": 13,
+    "V19 extra individual hair strands 09": 2,
+    "V39 independent rear wave fibers family 19": 4,
+    "V39 independent rear wave fibers family 13": 12,
+    "V25 high gathered individually tapering wavy lock 05 real filam": 20,
+    "V25 high gathered individually tapering wavy lock 01 real filam": 33,
+    "L natural shorter nape wave 0": 7,
+    "V19 extra individual hair strands 10": 5,
+    "V19 extra individual hair strands 08": 5,
+    "V25 high gathered individually tapering wavy lock 06 real filam": 21,
+    "V25 loose long individual strand wave 00": 4,
+    "V39 independent rear wave fibers family 02": 16,
+    "V25 loose long individual strand wave 10": 4,
+    "V39 independent rear wave fibers family 16": 9,
+    "V165 independent rear flowing supported burgundy lock 4 genuine": 9,
+    "V165 independent rear flowing supported burgundy lock 4": 25,
+    "V165 independent rear flowing supported burgundy lock 1": 13,
+    "V39 independent rear wave fibers family 06": 4,
+    "V39 independent rear wave fibers family 17": 10,
+    "V39 independent rear wave fibers family 04": 14,
+    "V39 independent rear wave fibers family 18": 5,
+    "V25 high gathered individually tapering wavy lock 13 real filam": 15,
+    "V113 natural separate rear red-brown fiber family 2": 2,
+    "V25 high gathered individually tapering wavy lock 04 real filam": 4,
+    "V25 high gathered individually tapering wavy lock 00 real filam": 13,
+    "V25 high gathered individually tapering wavy lock 03 coherent c": 12,
+    "V39 independent rear wave fibers family 15": 10,
+    "V25 high gathered individually tapering wavy lock 06 coherent c": 8,
+    "V17 separately sculpted long wavy ponytail lock 02 real filamen": 7,
+    "V25 high gathered individually tapering wavy lock 10 coherent c": 5,
+    "V165 independent rear flowing supported burgundy lock 5 genuine": 5,
+    "V17 separately sculpted long wavy ponytail lock 06 real filamen": 1,
+    "V165 independent rear flowing supported burgundy lock 3 genuine": 7,
+    "V25 high gathered individually tapering wavy lock 05 coherent c": 3,
+    "V113 physical rear burgundy flowing sculpted ridge 0": 2,
+    "V25 high gathered individually tapering wavy lock 02 coherent c": 24,
+    "V39 independent rear wave fibers family 03": 12,
+    "V25 loose long individual strand wave 09": 3,
+    "V25 high gathered individually tapering wavy lock 09 real filam": 19,
+    "V39 independent rear wave fibers family 20": 11,
+    "V165 independent rear flowing supported burgundy lock 5": 20,
+    "V39 independent rear wave fibers family 05": 8,
+    "V19 extra individual hair strands 02": 1,
+    "V25 high gathered individually tapering wavy lock 09 coherent c": 3,
+    "V17 separately sculpted long wavy ponytail lock 03 real filamen": 5,
+    "V17 separately sculpted long wavy ponytail lock 00 real filamen": 9,
+    "V113 natural separate rear red-brown fiber family 4": 3,
+    "V39 independent rear wave fibers family 14": 9,
+    "V17 separately sculpted long wavy ponytail lock 03 coherent cur": 2,
+    "V25 high gathered individually tapering wavy lock 12 real filam": 10,
+    "V17 separately sculpted long wavy ponytail lock 05 real filamen": 5,
+    "V25 loose long individual strand wave 08": 2,
+    "V17 separately sculpted long wavy ponytail lock 05 coherent cur": 1,
+    "V113 physical rear burgundy flowing sculpted ridge 2": 3,
+    "V25 loose long individual strand wave 02": 12,
+    "V25 loose long individual strand wave 01": 1,
+    "V25 loose long individual strand wave 13": 10,
+    "V25 high gathered individually tapering wavy lock 08 real filam": 12,
+    "V25 high gathered individually tapering wavy lock 08 coherent c": 10,
+    "V17 separately sculpted long wavy ponytail lock 02 coherent cur": 5,
+    "V25 high gathered individually tapering wavy lock 04 coherent c": 1,
+    "V17 separately sculpted long wavy ponytail lock 04 coherent cur": 4,
+    "V17 separately sculpted long wavy ponytail lock 01 real filamen": 5,
+    "V17 separately sculpted long wavy ponytail lock 04 real filamen": 4,
+    "V17 separately sculpted long wavy ponytail lock 00 coherent cur": 4,
+    "V25 high gathered individually tapering wavy lock 13 coherent c": 11,
+    "V17 separately sculpted long wavy ponytail lock 07 real filamen": 1,
+    "V17 separately sculpted long wavy ponytail lock 10 coherent cur": 4,
+    "V19 extra individual hair strands 00": 1,
+    "V17 separately sculpted long wavy ponytail lock 10 real filamen": 6,
+    "V113 physical rear burgundy flowing sculpted ridge 3": 2,
+    "V113 physical rear burgundy flowing sculpted ridge 4": 1,
+    "V25 loose long individual strand wave 05": 3,
+    "V25 loose long individual strand wave 04": 2,
+    "V17 separately sculpted long wavy ponytail lock 09 real filamen": 4,
+    "V25 high gathered individually tapering wavy lock 07 coherent c": 7,
+    "V17 separately sculpted long wavy ponytail lock 08 real filamen": 1,
+    "V17 separately sculpted long wavy ponytail lock 01 coherent cur": 2,
+    "V25 high gathered individually tapering wavy lock 12 coherent c": 1,
+    "V17 separately sculpted long wavy ponytail lock 09 coherent cur": 1,
+    "V25 high gathered individually tapering wavy lock 00 coherent c": 2,
+    "V25 loose long individual strand wave 12": 2,
+    "V25 loose long individual strand wave 06": 1,
+    "V113 natural separate rear red-brown fiber family 3": 1
+  },
+  "baseline": "V261",
+  "candidate": "V262",
+  "actual_changed_objects": [
+    {
+      "object": "L natural shorter nape wave 0",
+      "type": "CURVE",
+      "changed_native_coordinates": 8165,
+      "max_displacement_mm": 11.068612975806394
+    },
+    {
+      "object": "L natural shorter nape wave 1",
+      "type": "CURVE",
+      "changed_native_coordinates": 8129,
+      "max_displacement_mm": 11.610675588324705
+    },
+    {
+      "object": "L natural shorter nape wave 2",
+      "type": "CURVE",
+      "changed_native_coordinates": 8142,
+      "max_displacement_mm": 11.87827513141552
+    },
+    {
+      "object": "L natural shorter nape wave 3",
+      "type": "CURVE",
+      "changed_native_coordinates": 8148,
+      "max_displacement_mm": 12.124886616337513
+    },
+    {
+      "object": "R natural shorter nape wave 0",
+      "type": "CURVE",
+      "changed_native_coordinates": 8494,
+      "max_displacement_mm": 12.53181164993456
+    },
+    {
+      "object": "R natural shorter nape wave 1",
+      "type": "CURVE",
+      "changed_native_coordinates": 8447,
+      "max_displacement_mm": 12.5103461467097
+    },
+    {
+      "object": "R natural shorter nape wave 2",
+      "type": "CURVE",
+      "changed_native_coordinates": 8402,
+      "max_displacement_mm": 12.92916231141304
+    },
+    {
+      "object": "R natural shorter nape wave 3",
+      "type": "CURVE",
+      "changed_native_coordinates": 8363,
+      "max_displacement_mm": 13.994922863199042
+    },
+    {
+      "object": "V113 natural separate rear red-brown fiber family 0",
+      "type": "CURVE",
+      "changed_native_coordinates": 3690,
+      "max_displacement_mm": 17.190838314832604
+    },
+    {
+      "object": "V113 natural separate rear red-brown fiber family 1",
+      "type": "CURVE",
+      "changed_native_coordinates": 2970,
+      "max_displacement_mm": 10.46232472344976
+    },
+    {
+      "object": "V113 natural separate rear red-brown fiber family 2",
+      "type": "CURVE",
+      "changed_native_coordinates": 4961,
+      "max_displacement_mm": 11.315179702906764
+    },
+    {
+      "object": "V113 natural separate rear red-brown fiber family 3",
+      "type": "CURVE",
+      "changed_native_coordinates": 4140,
+      "max_displacement_mm": 10.831792246612498
+    },
+    {
+      "object": "V113 natural separate rear red-brown fiber family 4",
+      "type": "CURVE",
+      "changed_native_coordinates": 4230,
+      "max_displacement_mm": 13.988763294552212
+    },
+    {
+      "object": "V113 physical rear burgundy flowing sculpted ridge 0",
+      "type": "MESH",
+      "changed_native_coordinates": 451,
+      "max_displacement_mm": 17.16046833090875
+    },
+    {
+      "object": "V113 physical rear burgundy flowing sculpted ridge 1",
+      "type": "MESH",
+      "changed_native_coordinates": 363,
+      "max_displacement_mm": 10.43277106398169
+    },
+    {
+      "object": "V113 physical rear burgundy flowing sculpted ridge 2",
+      "type": "MESH",
+      "changed_native_coordinates": 605,
+      "max_displacement_mm": 11.315377099177118
+    },
+    {
+      "object": "V113 physical rear burgundy flowing sculpted ridge 3",
+      "type": "MESH",
+      "changed_native_coordinates": 506,
+      "max_displacement_mm": 10.831860762081828
+    },
+    {
+      "object": "V113 physical rear burgundy flowing sculpted ridge 4",
+      "type": "MESH",
+      "changed_native_coordinates": 517,
+      "max_displacement_mm": 13.988825173479583
+    },
+    {
+      "object": "V165 independent rear flowing supported burgundy lock 1",
+      "type": "MESH",
+      "changed_native_coordinates": 1984,
+      "max_displacement_mm": 19.055243637256172
+    },
+    {
+      "object": "V165 independent rear flowing supported burgundy lock 1 genuine",
+      "type": "CURVE",
+      "changed_native_coordinates": 12400,
+      "max_displacement_mm": 19.114852679804184
+    },
+    {
+      "object": "V165 independent rear flowing supported burgundy lock 2",
+      "type": "MESH",
+      "changed_native_coordinates": 2240,
+      "max_displacement_mm": 18.516711849996565
+    },
+    {
+      "object": "V165 independent rear flowing supported burgundy lock 2 genuine",
+      "type": "CURVE",
+      "changed_native_coordinates": 14000,
+      "max_displacement_mm": 18.59916308112907
+    },
+    {
+      "object": "V165 independent rear flowing supported burgundy lock 3",
+      "type": "MESH",
+      "changed_native_coordinates": 2240,
+      "max_displacement_mm": 13.623405912145454
+    },
+    {
+      "object": "V165 independent rear flowing supported burgundy lock 3 genuine",
+      "type": "CURVE",
+      "changed_native_coordinates": 14000,
+      "max_displacement_mm": 13.655622225689328
+    },
+    {
+      "object": "V165 independent rear flowing supported burgundy lock 4",
+      "type": "MESH",
+      "changed_native_coordinates": 2128,
+      "max_displacement_mm": 14.334914758646377
+    },
+    {
+      "object": "V165 independent rear flowing supported burgundy lock 4 genuine",
+      "type": "CURVE",
+      "changed_native_coordinates": 13300,
+      "max_displacement_mm": 14.36218280477077
+    },
+    {
+      "object": "V165 independent rear flowing supported burgundy lock 5",
+      "type": "MESH",
+      "changed_native_coordinates": 2240,
+      "max_displacement_mm": 14.334363726446375
+    },
+    {
+      "object": "V165 independent rear flowing supported burgundy lock 5 genuine",
+      "type": "CURVE",
+      "changed_native_coordinates": 14000,
+      "max_displacement_mm": 14.35717284752509
+    },
+    {
+      "object": "V17 separately sculpted long wavy ponytail lock 00 coherent cur",
+      "type": "MESH",
+      "changed_native_coordinates": 1056,
+      "max_displacement_mm": 12.738483199632883
+    },
+    {
+      "object": "V17 separately sculpted long wavy ponytail lock 00 real filamen",
+      "type": "CURVE",
+      "changed_native_coordinates": 17060,
+      "max_displacement_mm": 13.342697618924399
+    },
+    {
+      "object": "V17 separately sculpted long wavy ponytail lock 01 coherent cur",
+      "type": "MESH",
+      "changed_native_coordinates": 1056,
+      "max_displacement_mm": 11.98083618123576
+    },
+    {
+      "object": "V17 separately sculpted long wavy ponytail lock 01 real filamen",
+      "type": "CURVE",
+      "changed_native_coordinates": 17237,
+      "max_displacement_mm": 12.61589645627736
+    },
+    {
+      "object": "V17 separately sculpted long wavy ponytail lock 02 coherent cur",
+      "type": "MESH",
+      "changed_native_coordinates": 1056,
+      "max_displacement_mm": 10.865979346222806
+    },
+    {
+      "object": "V17 separately sculpted long wavy ponytail lock 02 real filamen",
+      "type": "CURVE",
+      "changed_native_coordinates": 17250,
+      "max_displacement_mm": 11.664183892738109
+    },
+    {
+      "object": "V17 separately sculpted long wavy ponytail lock 03 coherent cur",
+      "type": "MESH",
+      "changed_native_coordinates": 1040,
+      "max_displacement_mm": 10.843585677500087
+    },
+    {
+      "object": "V17 separately sculpted long wavy ponytail lock 03 real filamen",
+      "type": "CURVE",
+      "changed_native_coordinates": 16850,
+      "max_displacement_mm": 11.514494538975148
+    },
+    {
+      "object": "V17 separately sculpted long wavy ponytail lock 04 coherent cur",
+      "type": "MESH",
+      "changed_native_coordinates": 1040,
+      "max_displacement_mm": 11.402303375939292
+    },
+    {
+      "object": "V17 separately sculpted long wavy ponytail lock 04 real filamen",
+      "type": "CURVE",
+      "changed_native_coordinates": 16953,
+      "max_displacement_mm": 12.914264729600092
+    },
+    {
+      "object": "V17 separately sculpted long wavy ponytail lock 05 coherent cur",
+      "type": "MESH",
+      "changed_native_coordinates": 1056,
+      "max_displacement_mm": 13.816386816075797
+    },
+    {
+      "object": "V17 separately sculpted long wavy ponytail lock 05 real filamen",
+      "type": "CURVE",
+      "changed_native_coordinates": 17084,
+      "max_displacement_mm": 14.686968429921711
+    },
+    {
+      "object": "V17 separately sculpted long wavy ponytail lock 06 coherent cur",
+      "type": "MESH",
+      "changed_native_coordinates": 1040,
+      "max_displacement_mm": 13.592189522064984
+    },
+    {
+      "object": "V17 separately sculpted long wavy ponytail lock 06 real filamen",
+      "type": "CURVE",
+      "changed_native_coordinates": 16980,
+      "max_displacement_mm": 14.081927143755617
+    },
+    {
+      "object": "V17 separately sculpted long wavy ponytail lock 07 coherent cur",
+      "type": "MESH",
+      "changed_native_coordinates": 1055,
+      "max_displacement_mm": 14.031478276525535
+    },
+    {
+      "object": "V17 separately sculpted long wavy ponytail lock 07 real filamen",
+      "type": "CURVE",
+      "changed_native_coordinates": 17232,
+      "max_displacement_mm": 14.56512176203947
+    },
+    {
+      "object": "V17 separately sculpted long wavy ponytail lock 08 coherent cur",
+      "type": "MESH",
+      "changed_native_coordinates": 1067,
+      "max_displacement_mm": 14.012889619760374
+    },
+    {
+      "object": "V17 separately sculpted long wavy ponytail lock 08 real filamen",
+      "type": "CURVE",
+      "changed_native_coordinates": 17305,
+      "max_displacement_mm": 14.692657518632563
+    },
+    {
+      "object": "V17 separately sculpted long wavy ponytail lock 09 coherent cur",
+      "type": "MESH",
+      "changed_native_coordinates": 1053,
+      "max_displacement_mm": 13.676282788029258
+    },
+    {
+      "object": "V17 separately sculpted long wavy ponytail lock 09 real filamen",
+      "type": "CURVE",
+      "changed_native_coordinates": 17113,
+      "max_displacement_mm": 14.274668336565485
+    },
+    {
+      "object": "V17 separately sculpted long wavy ponytail lock 10 coherent cur",
+      "type": "MESH",
+      "changed_native_coordinates": 1056,
+      "max_displacement_mm": 14.761834637512122
+    },
+    {
+      "object": "V17 separately sculpted long wavy ponytail lock 10 real filamen",
+      "type": "CURVE",
+      "changed_native_coordinates": 17157,
+      "max_displacement_mm": 15.735025640066013
+    },
+    {
+      "object": "V19 extra individual hair strands 00",
+      "type": "CURVE",
+      "changed_native_coordinates": 10158,
+      "max_displacement_mm": 11.922588919460898
+    },
+    {
+      "object": "V19 extra individual hair strands 01",
+      "type": "CURVE",
+      "changed_native_coordinates": 10198,
+      "max_displacement_mm": 11.347428175689892
+    },
+    {
+      "object": "V19 extra individual hair strands 02",
+      "type": "CURVE",
+      "changed_native_coordinates": 10200,
+      "max_displacement_mm": 10.483563177946918
+    },
+    {
+      "object": "V19 extra individual hair strands 03",
+      "type": "CURVE",
+      "changed_native_coordinates": 9967,
+      "max_displacement_mm": 11.408750482425026
+    },
+    {
+      "object": "V19 extra individual hair strands 04",
+      "type": "CURVE",
+      "changed_native_coordinates": 10005,
+      "max_displacement_mm": 13.463481092772733
+    },
+    {
+      "object": "V19 extra individual hair strands 05",
+      "type": "CURVE",
+      "changed_native_coordinates": 10117,
+      "max_displacement_mm": 14.429572104367438
+    },
+    {
+      "object": "V19 extra individual hair strands 06",
+      "type": "CURVE",
+      "changed_native_coordinates": 10035,
+      "max_displacement_mm": 13.204123129959234
+    },
+    {
+      "object": "V19 extra individual hair strands 07",
+      "type": "CURVE",
+      "changed_native_coordinates": 10185,
+      "max_displacement_mm": 13.877291992458167
+    },
+    {
+      "object": "V19 extra individual hair strands 08",
+      "type": "CURVE",
+      "changed_native_coordinates": 10217,
+      "max_displacement_mm": 14.173547827856702
+    },
+    {
+      "object": "V19 extra individual hair strands 09",
+      "type": "CURVE",
+      "changed_native_coordinates": 10122,
+      "max_displacement_mm": 14.048666989678463
+    },
+    {
+      "object": "V19 extra individual hair strands 10",
+      "type": "CURVE",
+      "changed_native_coordinates": 10123,
+      "max_displacement_mm": 15.23264622811103
+    },
+    {
+      "object": "V194 actual continuous gathered crown-tail lock 00",
+      "type": "MESH",
+      "changed_native_coordinates": 178,
+      "max_displacement_mm": 0.22333581222518006
+    },
+    {
+      "object": "V194 actual continuous gathered crown-tail lock 00 true fine fi",
+      "type": "CURVE",
+      "changed_native_coordinates": 652,
+      "max_displacement_mm": 0.22399798230779794
+    },
+    {
+      "object": "V194 actual continuous gathered crown-tail lock 01",
+      "type": "MESH",
+      "changed_native_coordinates": 187,
+      "max_displacement_mm": 0.4129456420430325
+    },
+    {
+      "object": "V194 actual continuous gathered crown-tail lock 01 true fine fi",
+      "type": "CURVE",
+      "changed_native_coordinates": 683,
+      "max_displacement_mm": 0.41671376677761
+    },
+    {
+      "object": "V194 actual continuous gathered crown-tail lock 02",
+      "type": "MESH",
+      "changed_native_coordinates": 207,
+      "max_displacement_mm": 2.2506243086594857
+    },
+    {
+      "object": "V194 actual continuous gathered crown-tail lock 02 true fine fi",
+      "type": "CURVE",
+      "changed_native_coordinates": 762,
+      "max_displacement_mm": 2.2530681367554095
+    },
+    {
+      "object": "V194 actual continuous gathered crown-tail lock 03",
+      "type": "MESH",
+      "changed_native_coordinates": 72,
+      "max_displacement_mm": 0.08915597733322796
+    },
+    {
+      "object": "V194 actual continuous gathered crown-tail lock 03 true fine fi",
+      "type": "CURVE",
+      "changed_native_coordinates": 269,
+      "max_displacement_mm": 0.089589969782326
+    },
+    {
+      "object": "V194 actual continuous gathered crown-tail lock 04",
+      "type": "MESH",
+      "changed_native_coordinates": 108,
+      "max_displacement_mm": 0.23628864478270797
+    },
+    {
+      "object": "V194 actual continuous gathered crown-tail lock 04 true fine fi",
+      "type": "CURVE",
+      "changed_native_coordinates": 399,
+      "max_displacement_mm": 0.23713521962960624
+    },
+    {
+      "object": "V25 high gathered individually tapering wavy lock 00 coherent c",
+      "type": "MESH",
+      "changed_native_coordinates": 1344,
+      "max_displacement_mm": 13.327431814211627
+    },
+    {
+      "object": "V25 high gathered individually tapering wavy lock 00 real filam",
+      "type": "CURVE",
+      "changed_native_coordinates": 23520,
+      "max_displacement_mm": 13.90117474098159
+    },
+    {
+      "object": "V25 high gathered individually tapering wavy lock 01 coherent c",
+      "type": "MESH",
+      "changed_native_coordinates": 1344,
+      "max_displacement_mm": 13.728128219894593
+    },
+    {
+      "object": "V25 high gathered individually tapering wavy lock 01 real filam",
+      "type": "CURVE",
+      "changed_native_coordinates": 23520,
+      "max_displacement_mm": 14.482078080808591
+    },
+    {
+      "object": "V25 high gathered individually tapering wavy lock 02 coherent c",
+      "type": "MESH",
+      "changed_native_coordinates": 1344,
+      "max_displacement_mm": 14.954977131461984
+    },
+    {
+      "object": "V25 high gathered individually tapering wavy lock 02 real filam",
+      "type": "CURVE",
+      "changed_native_coordinates": 23553,
+      "max_displacement_mm": 15.489194147951356
+    },
+    {
+      "object": "V25 high gathered individually tapering wavy lock 03 coherent c",
+      "type": "MESH",
+      "changed_native_coordinates": 1344,
+      "max_displacement_mm": 17.81112352410551
+    },
+    {
+      "object": "V25 high gathered individually tapering wavy lock 03 real filam",
+      "type": "CURVE",
+      "changed_native_coordinates": 23520,
+      "max_displacement_mm": 18.466893317963265
+    },
+    {
+      "object": "V25 high gathered individually tapering wavy lock 04 coherent c",
+      "type": "MESH",
+      "changed_native_coordinates": 1344,
+      "max_displacement_mm": 11.457787901250725
+    },
+    {
+      "object": "V25 high gathered individually tapering wavy lock 04 real filam",
+      "type": "CURVE",
+      "changed_native_coordinates": 23498,
+      "max_displacement_mm": 12.186496487939475
+    },
+    {
+      "object": "V25 high gathered individually tapering wavy lock 05 coherent c",
+      "type": "MESH",
+      "changed_native_coordinates": 1351,
+      "max_displacement_mm": 9.996809130041413
+    },
+    {
+      "object": "V25 high gathered individually tapering wavy lock 05 real filam",
+      "type": "CURVE",
+      "changed_native_coordinates": 23652,
+      "max_displacement_mm": 10.390420022562523
+    },
+    {
+      "object": "V25 high gathered individually tapering wavy lock 06 coherent c",
+      "type": "MESH",
+      "changed_native_coordinates": 1344,
+      "max_displacement_mm": 10.771477371992349
+    },
+    {
+      "object": "V25 high gathered individually tapering wavy lock 06 real filam",
+      "type": "CURVE",
+      "changed_native_coordinates": 23548,
+      "max_displacement_mm": 11.54238663734446
+    },
+    {
+      "object": "V25 high gathered individually tapering wavy lock 07 coherent c",
+      "type": "MESH",
+      "changed_native_coordinates": 1344,
+      "max_displacement_mm": 12.852407891386587
+    },
+    {
+      "object": "V25 high gathered individually tapering wavy lock 07 real filam",
+      "type": "CURVE",
+      "changed_native_coordinates": 23520,
+      "max_displacement_mm": 13.801592235859822
+    },
+    {
+      "object": "V25 high gathered individually tapering wavy lock 08 coherent c",
+      "type": "MESH",
+      "changed_native_coordinates": 1344,
+      "max_displacement_mm": 13.678729645181784
+    },
+    {
+      "object": "V25 high gathered individually tapering wavy lock 08 real filam",
+      "type": "CURVE",
+      "changed_native_coordinates": 23520,
+      "max_displacement_mm": 14.182512342343253
+    },
+    {
+      "object": "V25 high gathered individually tapering wavy lock 09 coherent c",
+      "type": "MESH",
+      "changed_native_coordinates": 1344,
+      "max_displacement_mm": 15.465700649119736
+    },
+    {
+      "object": "V25 high gathered individually tapering wavy lock 09 real filam",
+      "type": "CURVE",
+      "changed_native_coordinates": 23520,
+      "max_displacement_mm": 15.896357124531624
+    },
+    {
+      "object": "V25 high gathered individually tapering wavy lock 10 coherent c",
+      "type": "MESH",
+      "changed_native_coordinates": 1344,
+      "max_displacement_mm": 14.730647716330898
+    },
+    {
+      "object": "V25 high gathered individually tapering wavy lock 10 real filam",
+      "type": "CURVE",
+      "changed_native_coordinates": 23520,
+      "max_displacement_mm": 15.403288014393391
+    },
+    {
+      "object": "V25 high gathered individually tapering wavy lock 11 coherent c",
+      "type": "MESH",
+      "changed_native_coordinates": 1344,
+      "max_displacement_mm": 14.360122388298212
+    },
+    {
+      "object": "V25 high gathered individually tapering wavy lock 11 real filam",
+      "type": "CURVE",
+      "changed_native_coordinates": 23600,
+      "max_displacement_mm": 14.846153566122958
+    },
+    {
+      "object": "V25 high gathered individually tapering wavy lock 12 coherent c",
+      "type": "MESH",
+      "changed_native_coordinates": 1344,
+      "max_displacement_mm": 13.984086962036242
+    },
+    {
+      "object": "V25 high gathered individually tapering wavy lock 12 real filam",
+      "type": "CURVE",
+      "changed_native_coordinates": 23520,
+      "max_displacement_mm": 14.240791249504445
+    },
+    {
+      "object": "V25 high gathered individually tapering wavy lock 13 coherent c",
+      "type": "MESH",
+      "changed_native_coordinates": 1344,
+      "max_displacement_mm": 15.189272809017162
+    },
+    {
+      "object": "V25 high gathered individually tapering wavy lock 13 real filam",
+      "type": "CURVE",
+      "changed_native_coordinates": 23520,
+      "max_displacement_mm": 15.68244301427632
+    },
+    {
+      "object": "V25 loose long individual strand wave 00",
+      "type": "CURVE",
+      "changed_native_coordinates": 8700,
+      "max_displacement_mm": 12.642475379702894
+    },
+    {
+      "object": "V25 loose long individual strand wave 01",
+      "type": "CURVE",
+      "changed_native_coordinates": 8700,
+      "max_displacement_mm": 13.355004737427771
+    },
+    {
+      "object": "V25 loose long individual strand wave 02",
+      "type": "CURVE",
+      "changed_native_coordinates": 8575,
+      "max_displacement_mm": 14.125958120639863
+    },
+    {
+      "object": "V25 loose long individual strand wave 03",
+      "type": "CURVE",
+      "changed_native_coordinates": 8400,
+      "max_displacement_mm": 15.400984064169307
+    },
+    {
+      "object": "V25 loose long individual strand wave 04",
+      "type": "CURVE",
+      "changed_native_coordinates": 8688,
+      "max_displacement_mm": 10.241114494058866
+    },
+    {
+      "object": "V25 loose long individual strand wave 05",
+      "type": "CURVE",
+      "changed_native_coordinates": 8718,
+      "max_displacement_mm": 8.486178347202923
+    },
+    {
+      "object": "V25 loose long individual strand wave 06",
+      "type": "CURVE",
+      "changed_native_coordinates": 8534,
+      "max_displacement_mm": 9.409209278205662
+    },
+    {
+      "object": "V25 loose long individual strand wave 07",
+      "type": "CURVE",
+      "changed_native_coordinates": 8406,
+      "max_displacement_mm": 10.966281184241582
+    },
+    {
+      "object": "V25 loose long individual strand wave 08",
+      "type": "CURVE",
+      "changed_native_coordinates": 8672,
+      "max_displacement_mm": 13.45708525313802
+    },
+    {
+      "object": "V25 loose long individual strand wave 09",
+      "type": "CURVE",
+      "changed_native_coordinates": 8692,
+      "max_displacement_mm": 14.696046402324288
+    },
+    {
+      "object": "V25 loose long individual strand wave 10",
+      "type": "CURVE",
+      "changed_native_coordinates": 8696,
+      "max_displacement_mm": 14.117806588932897
+    },
+    {
+      "object": "V25 loose long individual strand wave 11",
+      "type": "CURVE",
+      "changed_native_coordinates": 8492,
+      "max_displacement_mm": 13.769814662743789
+    },
+    {
+      "object": "V25 loose long individual strand wave 12",
+      "type": "CURVE",
+      "changed_native_coordinates": 8700,
+      "max_displacement_mm": 13.442438900478212
+    },
+    {
+      "object": "V25 loose long individual strand wave 13",
+      "type": "CURVE",
+      "changed_native_coordinates": 8700,
+      "max_displacement_mm": 14.715292077969188
+    },
+    {
+      "object": "V39 independent rear wave fibers family 00",
+      "type": "CURVE",
+      "changed_native_coordinates": 11084,
+      "max_displacement_mm": 16.372391776187527
+    },
+    {
+      "object": "V39 independent rear wave fibers family 01",
+      "type": "CURVE",
+      "changed_native_coordinates": 11112,
+      "max_displacement_mm": 15.803245454446179
+    },
+    {
+      "object": "V39 independent rear wave fibers family 02",
+      "type": "CURVE",
+      "changed_native_coordinates": 11125,
+      "max_displacement_mm": 15.866641016253
+    },
+    {
+      "object": "V39 independent rear wave fibers family 03",
+      "type": "CURVE",
+      "changed_native_coordinates": 11138,
+      "max_displacement_mm": 15.71823499995206
+    },
+    {
+      "object": "V39 independent rear wave fibers family 04",
+      "type": "CURVE",
+      "changed_native_coordinates": 11122,
+      "max_displacement_mm": 16.623749965484926
+    },
+    {
+      "object": "V39 independent rear wave fibers family 05",
+      "type": "CURVE",
+      "changed_native_coordinates": 11107,
+      "max_displacement_mm": 16.925930412242902
+    },
+    {
+      "object": "V39 independent rear wave fibers family 06",
+      "type": "CURVE",
+      "changed_native_coordinates": 11101,
+      "max_displacement_mm": 16.891941677617496
+    },
+    {
+      "object": "V39 independent rear wave fibers family 07",
+      "type": "CURVE",
+      "changed_native_coordinates": 11069,
+      "max_displacement_mm": 15.597956950601269
+    },
+    {
+      "object": "V39 independent rear wave fibers family 08",
+      "type": "CURVE",
+      "changed_native_coordinates": 11087,
+      "max_displacement_mm": 14.60793715265635
+    },
+    {
+      "object": "V39 independent rear wave fibers family 09",
+      "type": "CURVE",
+      "changed_native_coordinates": 11110,
+      "max_displacement_mm": 12.651940365768501
+    },
+    {
+      "object": "V39 independent rear wave fibers family 10",
+      "type": "CURVE",
+      "changed_native_coordinates": 11131,
+      "max_displacement_mm": 11.92387643615088
+    },
+    {
+      "object": "V39 independent rear wave fibers family 11",
+      "type": "CURVE",
+      "changed_native_coordinates": 11115,
+      "max_displacement_mm": 11.954226719902872
+    },
+    {
+      "object": "V39 independent rear wave fibers family 12",
+      "type": "CURVE",
+      "changed_native_coordinates": 11141,
+      "max_displacement_mm": 12.966170595749505
+    },
+    {
+      "object": "V39 independent rear wave fibers family 13",
+      "type": "CURVE",
+      "changed_native_coordinates": 11145,
+      "max_displacement_mm": 13.65549672988708
+    },
+    {
+      "object": "V39 independent rear wave fibers family 14",
+      "type": "CURVE",
+      "changed_native_coordinates": 11126,
+      "max_displacement_mm": 14.694644509077719
+    },
+    {
+      "object": "V39 independent rear wave fibers family 15",
+      "type": "CURVE",
+      "changed_native_coordinates": 11117,
+      "max_displacement_mm": 15.928906662741001
+    },
+    {
+      "object": "V39 independent rear wave fibers family 16",
+      "type": "CURVE",
+      "changed_native_coordinates": 11085,
+      "max_displacement_mm": 16.83035753611198
+    },
+    {
+      "object": "V39 independent rear wave fibers family 17",
+      "type": "CURVE",
+      "changed_native_coordinates": 11084,
+      "max_displacement_mm": 17.181912075343405
+    },
+    {
+      "object": "V39 independent rear wave fibers family 18",
+      "type": "CURVE",
+      "changed_native_coordinates": 11069,
+      "max_displacement_mm": 16.955451056226302
+    },
+    {
+      "object": "V39 independent rear wave fibers family 19",
+      "type": "CURVE",
+      "changed_native_coordinates": 11085,
+      "max_displacement_mm": 17.045391473644155
+    },
+    {
+      "object": "V39 independent rear wave fibers family 20",
+      "type": "CURVE",
+      "changed_native_coordinates": 11084,
+      "max_displacement_mm": 16.841045274290295
+    },
+    {
+      "object": "V39 independent rear wave fibers family 21",
+      "type": "CURVE",
+      "changed_native_coordinates": 11084,
+      "max_displacement_mm": 16.927863523377738
+    },
+    {
+      "object": "V39 independent rear wave fibers family 22",
+      "type": "CURVE",
+      "changed_native_coordinates": 11100,
+      "max_displacement_mm": 18.494498924256494
+    },
+    {
+      "object": "V39 independent rear wave fibers family 23",
+      "type": "CURVE",
+      "changed_native_coordinates": 11109,
+      "max_displacement_mm": 20.911722829609285
+    }
+  ],
+  "actual_changed_coordinate_entries": 1217452,
+  "native_meshes_changed": 40,
+  "native_curve_groups_changed": 97,
+  "max_actual_displacement_mm": 20.911722829609285,
+  "mesh_vertices_actual_body_tested": 44424,
+  "new_body_penetrations_gt_0_5mm_from_previously_clear": 0,
+  "prior_signed_clearance_mm_percentiles": [
+    -9.659327362896875,
+    11.818396948183363,
+    45.17055447286111,
+    97.71897608879954,
+    132.987022632733
+  ],
+  "after_signed_clearance_mm_percentiles": [
+    -9.660168034315575,
+    11.527261029914373,
+    47.040004650170886,
+    93.53959000436589,
+    120.49590595051995
+  ],
+  "head_root_fixed_z_ge_m": 0.253,
+  "anterior_fixed_y_le_m": 0.062,
+  "old_source_preserved": true,
+  "scope": "native ponytail geometry and fibers; neutral static body clearance only, not full rig or armor collision guarantee"
+}

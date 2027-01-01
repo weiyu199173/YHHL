@@ -1,0 +1,60 @@
+{
+  "real_baseline_ray_grid": 2227,
+  "candidate_A_new_upper_body_visible_hits": [
+    {
+      "pixel": [
+        320,
+        355
+      ],
+      "old": "V25 high gathered individually tapering wavy lock 11 real filam",
+      "new": "Continuous organic body and flexible suit",
+      "new_position_m": [
+        0.047596853226423264,
+        0.03096294403076172,
+        0.12104038894176483
+      ]
+    },
+    {
+      "pixel": [
+        320,
+        365
+      ],
+      "old": "V25 high gathered individually tapering wavy lock 10 real filam",
+      "new": "Continuous organic body and flexible suit",
+      "new_position_m": [
+        0.04741280525922775,
+        0.025350570678710938,
+        0.11432092636823654
+      ]
+    },
+    {
+      "pixel": [
+        310,
+        385
+      ],
+      "old": "V25 high gathered individually tapering wavy lock 11 real filam",
+      "new": "Continuous organic body and flexible suit",
+      "new_position_m": [
+        0.053622376173734665,
+        -0.0001729726791381836,
+        0.10108663141727448
+      ]
+    }
+  ],
+  "candidate_B_new_upper_body_visible_hits": [
+    {
+      "pixel": [
+        310,
+        365
+      ],
+      "old": "V25 high gathered individually tapering wavy lock 11 real filam",
+      "new": "Continuous organic body and flexible suit",
+      "new_position_m": [
+        0.0540105439722538,
+        0.013490557670593262,
+        0.1147146075963974
+      ]
+    }
+  ],
+  "decision": "Reject candidate A because 3 sampled new visible nape body points; candidate B reduces to one. Further nape styling may be needed; do not claim zero visibility change or final acceptance. No raw reference images included."
+}

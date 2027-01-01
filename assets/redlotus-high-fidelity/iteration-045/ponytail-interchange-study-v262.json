@@ -1,0 +1,292 @@
+{
+  "actual_master": "V262",
+  "actual_exported_independent_ponytail_meshes": 40,
+  "actual_reimported_independent_ponytail_meshes": 40,
+  "actual_preserved_mesh_morph_keys": 0,
+  "actual_reimported_mesh_morph_keys": 0,
+  "actual_original_meshes": [
+    {
+      "name": "V113 physical rear burgundy flowing sculpted ridge 0",
+      "mesh_data": "V113 physical rear burgundy flowing sculpted ridge 0",
+      "vertices": 451,
+      "polygons": 400,
+      "morph_keys": []
+    },
+    {
+      "name": "V113 physical rear burgundy flowing sculpted ridge 1",
+      "mesh_data": "V113 physical rear burgundy flowing sculpted ridge 1",
+      "vertices": 363,
+      "polygons": 320,
+      "morph_keys": []
+    },
+    {
+      "name": "V113 physical rear burgundy flowing sculpted ridge 2",
+      "mesh_data": "V113 physical rear burgundy flowing sculpted ridge 2",
+      "vertices": 627,
+      "polygons": 560,
+      "morph_keys": []
+    },
+    {
+      "name": "V113 physical rear burgundy flowing sculpted ridge 3",
+      "mesh_data": "V113 physical rear burgundy flowing sculpted ridge 3",
+      "vertices": 506,
+      "polygons": 450,
+      "morph_keys": []
+    },
+    {
+      "name": "V113 physical rear burgundy flowing sculpted ridge 4",
+      "mesh_data": "V113 physical rear burgundy flowing sculpted ridge 4",
+      "vertices": 517,
+      "polygons": 460,
+      "morph_keys": []
+    },
+    {
+      "name": "V165 independent rear flowing supported burgundy lock 1",
+      "mesh_data": "V165 independent rear flowing supported burgundy lock 1",
+      "vertices": 1984,
+      "polygons": 1970,
+      "morph_keys": []
+    },
+    {
+      "name": "V165 independent rear flowing supported burgundy lock 2",
+      "mesh_data": "V165 independent rear flowing supported burgundy lock 2",
+      "vertices": 2272,
+      "polygons": 2258,
+      "morph_keys": []
+    },
+    {
+      "name": "V165 independent rear flowing supported burgundy lock 3",
+      "mesh_data": "V165 independent rear flowing supported burgundy lock 3",
+      "vertices": 2272,
+      "polygons": 2258,
+      "morph_keys": []
+    },
+    {
+      "name": "V165 independent rear flowing supported burgundy lock 4",
+      "mesh_data": "V165 independent rear flowing supported burgundy lock 4",
+      "vertices": 2128,
+      "polygons": 2114,
+      "morph_keys": []
+    },
+    {
+      "name": "V165 independent rear flowing supported burgundy lock 5",
+      "mesh_data": "V165 independent rear flowing supported burgundy lock 5",
+      "vertices": 2240,
+      "polygons": 2226,
+      "morph_keys": []
+    },
+    {
+      "name": "V17 separately sculpted long wavy ponytail lock 00 coherent cur",
+      "mesh_data": "V17 separately sculpted long wavy ponytail lock 00 coherent cur",
+      "vertices": 1136,
+      "polygons": 1122,
+      "morph_keys": []
+    },
+    {
+      "name": "V17 separately sculpted long wavy ponytail lock 01 coherent cur",
+      "mesh_data": "V17 separately sculpted long wavy ponytail lock 01 coherent cur",
+      "vertices": 1136,
+      "polygons": 1122,
+      "morph_keys": []
+    },
+    {
+      "name": "V17 separately sculpted long wavy ponytail lock 02 coherent cur",
+      "mesh_data": "V17 separately sculpted long wavy ponytail lock 02 coherent cur",
+      "vertices": 1136,
+      "polygons": 1122,
+      "morph_keys": []
+    },
+    {
+      "name": "V17 separately sculpted long wavy ponytail lock 03 coherent cur",
+      "mesh_data": "V17 separately sculpted long wavy ponytail lock 03 coherent cur",
+      "vertices": 1136,
+      "polygons": 1122,
+      "morph_keys": []
+    },
+    {
+      "name": "V17 separately sculpted long wavy ponytail lock 04 coherent cur",
+      "mesh_data": "V17 separately sculpted long wavy ponytail lock 04 coherent cur",
+      "vertices": 1136,
+      "polygons": 1122,
+      "morph_keys": []
+    },
+    {
+      "name": "V17 separately sculpted long wavy ponytail lock 05 coherent cur",
+      "mesh_data": "V17 separately sculpted long wavy ponytail lock 05 coherent cur",
+      "vertices": 1136,
+      "polygons": 1122,
+      "morph_keys": []
+    },
+    {
+      "name": "V17 separately sculpted long wavy ponytail lock 06 coherent cur",
+      "mesh_data": "V17 separately sculpted long wavy ponytail lock 06 coherent cur",
+      "vertices": 1136,
+      "polygons": 1122,
+      "morph_keys": []
+    },
+    {
+      "name": "V17 separately sculpted long wavy ponytail lock 07 coherent cur",
+      "mesh_data": "V17 separately sculpted long wavy ponytail lock 07 coherent cur",
+      "vertices": 1136,
+      "polygons": 1122,
+      "morph_keys": []
+    },
+    {
+      "name": "V17 separately sculpted long wavy ponytail lock 08 coherent cur",
+      "mesh_data": "V17 separately sculpted long wavy ponytail lock 08 coherent cur",
+      "vertices": 1136,
+      "polygons": 1122,
+      "morph_keys": []
+    },
+    {
+      "name": "V17 separately sculpted long wavy ponytail lock 09 coherent cur",
+      "mesh_data": "V17 separately sculpted long wavy ponytail lock 09 coherent cur",
+      "vertices": 1136,
+      "polygons": 1122,
+      "morph_keys": []
+    },
+    {
+      "name": "V17 separately sculpted long wavy ponytail lock 10 coherent cur",
+      "mesh_data": "V17 separately sculpted long wavy ponytail lock 10 coherent cur",
+      "vertices": 1136,
+      "polygons": 1122,
+      "morph_keys": []
+    },
+    {
+      "name": "V194 actual continuous gathered crown-tail lock 00",
+      "mesh_data": "V194 actual continuous gathered crown-tail lock 00",
+      "vertices": 1212,
+      "polygons": 1202,
+      "morph_keys": []
+    },
+    {
+      "name": "V194 actual continuous gathered crown-tail lock 01",
+      "mesh_data": "V194 actual continuous gathered crown-tail lock 01",
+      "vertices": 1212,
+      "polygons": 1202,
+      "morph_keys": []
+    },
+    {
+      "name": "V194 actual continuous gathered crown-tail lock 02",
+      "mesh_data": "V194 actual continuous gathered crown-tail lock 02",
+      "vertices": 1212,
+      "polygons": 1202,
+      "morph_keys": []
+    },
+    {
+      "name": "V194 actual continuous gathered crown-tail lock 03",
+      "mesh_data": "V194 actual continuous gathered crown-tail lock 03",
+      "vertices": 1212,
+      "polygons": 1202,
+      "morph_keys": []
+    },
+    {
+      "name": "V194 actual continuous gathered crown-tail lock 04",
+      "mesh_data": "V194 actual continuous gathered crown-tail lock 04",
+      "vertices": 1212,
+      "polygons": 1202,
+      "morph_keys": []
+    },
+    {
+      "name": "V25 high gathered individually tapering wavy lock 00 coherent c",
+      "mesh_data": "V25 high gathered individually tapering wavy lock 00 coherent c",
+      "vertices": 1456,
+      "polygons": 1442,
+      "morph_keys": []
+    },
+    {
+      "name": "V25 high gathered individually tapering wavy lock 01 coherent c",
+      "mesh_data": "V25 high gathered individually tapering wavy lock 01 coherent c",
+      "vertices": 1456,
+      "polygons": 1442,
+      "morph_keys": []
+    },
+    {
+      "name": "V25 high gathered individually tapering wavy lock 02 coherent c",
+      "mesh_data": "V25 high gathered individually tapering wavy lock 02 coherent c",
+      "vertices": 1456,
+      "polygons": 1442,
+      "morph_keys": []
+    },
+    {
+      "name": "V25 high gathered individually tapering wavy lock 03 coherent c",
+      "mesh_data": "V25 high gathered individually tapering wavy lock 03 coherent c",
+      "vertices": 1456,
+      "polygons": 1442,
+      "morph_keys": []
+    },
+    {
+      "name": "V25 high gathered individually tapering wavy lock 04 coherent c",
+      "mesh_data": "V25 high gathered individually tapering wavy lock 04 coherent c",
+      "vertices": 1456,
+      "polygons": 1442,
+      "morph_keys": []
+    },
+    {
+      "name": "V25 high gathered individually tapering wavy lock 05 coherent c",
+      "mesh_data": "V25 high gathered individually tapering wavy lock 05 coherent c",
+      "vertices": 1456,
+      "polygons": 1442,
+      "morph_keys": []
+    },
+    {
+      "name": "V25 high gathered individually tapering wavy lock 06 coherent c",
+      "mesh_data": "V25 high gathered individually tapering wavy lock 06 coherent c",
+      "vertices": 1456,
+      "polygons": 1442,
+      "morph_keys": []
+    },
+    {
+      "name": "V25 high gathered individually tapering wavy lock 07 coherent c",
+      "mesh_data": "V25 high gathered individually tapering wavy lock 07 coherent c",
+      "vertices": 1456,
+      "polygons": 1442,
+      "morph_keys": []
+    },
+    {
+      "name": "V25 high gathered individually tapering wavy lock 08 coherent c",
+      "mesh_data": "V25 high gathered individually tapering wavy lock 08 coherent c",
+      "vertices": 1456,
+      "polygons": 1442,
+      "morph_keys": []
+    },
+    {
+      "name": "V25 high gathered individually tapering wavy lock 09 coherent c",
+      "mesh_data": "V25 high gathered individually tapering wavy lock 09 coherent c",
+      "vertices": 1456,
+      "polygons": 1442,
+      "morph_keys": []
+    },
+    {
+      "name": "V25 high gathered individually tapering wavy lock 10 coherent c",
+      "mesh_data": "V25 high gathered individually tapering wavy lock 10 coherent c",
+      "vertices": 1456,
+      "polygons": 1442,
+      "morph_keys": []
+    },
+    {
+      "name": "V25 high gathered individually tapering wavy lock 11 coherent c",
+      "mesh_data": "V25 high gathered individually tapering wavy lock 11 coherent c",
+      "vertices": 1456,
+      "polygons": 1442,
+      "morph_keys": []
+    },
+    {
+      "name": "V25 high gathered individually tapering wavy lock 12 coherent c",
+      "mesh_data": "V25 high gathered individually tapering wavy lock 12 coherent c",
+      "vertices": 1456,
+      "polygons": 1442,
+      "morph_keys": []
+    },
+    {
+      "name": "V25 high gathered individually tapering wavy lock 13 coherent c",
+      "mesh_data": "V25 high gathered individually tapering wavy lock 13 coherent c",
+      "vertices": 1456,
+      "polygons": 1442,
+      "morph_keys": []
+    }
+  ],
+  "actual_glb_byte_count": 1603904,
+  "actual_glb_sha256": "857ecbe7d08e0dd3ce8a1535f802e2a9e74bf97b415e6a8c6d18198a87a8781d",
+  "scope": "affected ponytail native meshes only, full editable curves retained in packed master, not final runtime LOD"
+}
