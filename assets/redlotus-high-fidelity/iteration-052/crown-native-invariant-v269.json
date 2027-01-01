@@ -1,0 +1,711 @@
+{
+  "actual_native_objects_changed_over_1um": 78,
+  "planned_native_objects": 80,
+  "native_shape_keys_preserved_total_hair": 11,
+  "body_47_face_keys_exact": true,
+  "actual_fitted_scalp_cap_exact": true,
+  "metadata_UV_and_topology_exact": true,
+  "all_hair_shape_controls_retained": {
+    "V17 separated swept forehead lock 00 coherent curved volume": [
+      [
+        "Basis",
+        0.0,
+        "Basis"
+      ],
+      [
+        "V233 feathered distal taper",
+        1.0,
+        "Basis"
+      ]
+    ],
+    "V17 separated swept forehead lock 01 coherent curved volume": [
+      [
+        "Basis",
+        0.0,
+        "Basis"
+      ],
+      [
+        "V233 feathered distal taper",
+        1.0,
+        "Basis"
+      ]
+    ],
+    "V17 separated swept forehead lock 02 coherent curved volume": [
+      [
+        "Basis",
+        0.0,
+        "Basis"
+      ],
+      [
+        "V233 feathered distal taper",
+        1.0,
+        "Basis"
+      ]
+    ],
+    "V17 separated swept forehead lock 03 coherent curved volume": [
+      [
+        "Basis",
+        0.0,
+        "Basis"
+      ],
+      [
+        "V233 feathered distal taper",
+        1.0,
+        "Basis"
+      ]
+    ],
+    "V22 independently swept asymmetric wave 00 coherent curved volu": [
+      [
+        "Basis",
+        0.0,
+        "Basis"
+      ],
+      [
+        "V233 feathered distal taper",
+        1.0,
+        "Basis"
+      ]
+    ],
+    "V22 independently swept asymmetric wave 01 coherent curved volu": [
+      [
+        "Basis",
+        0.0,
+        "Basis"
+      ],
+      [
+        "V233 feathered distal taper",
+        1.0,
+        "Basis"
+      ]
+    ],
+    "V22 independently swept asymmetric wave 02 coherent curved volu": [
+      [
+        "Basis",
+        0.0,
+        "Basis"
+      ],
+      [
+        "V233 feathered distal taper",
+        1.0,
+        "Basis"
+      ]
+    ],
+    "V22 independently swept asymmetric wave 03 coherent curved volu": [
+      [
+        "Basis",
+        0.0,
+        "Basis"
+      ],
+      [
+        "V233 feathered distal taper",
+        1.0,
+        "Basis"
+      ]
+    ],
+    "L V151 asymmetric sculpted temple loose lock 0": [
+      [
+        "Basis",
+        0.0,
+        "Basis"
+      ],
+      [
+        "V233 feathered distal taper",
+        1.0,
+        "Basis"
+      ]
+    ],
+    "L V151 asymmetric sculpted temple loose lock 1": [
+      [
+        "Basis",
+        0.0,
+        "Basis"
+      ],
+      [
+        "V233 feathered distal taper",
+        1.0,
+        "Basis"
+      ]
+    ],
+    "R V151 asymmetric sculpted temple loose lock 0": [
+      [
+        "Basis",
+        0.0,
+        "Basis"
+      ],
+      [
+        "V233 feathered distal taper",
+        1.0,
+        "Basis"
+      ]
+    ]
+  },
+  "sampled_signed_clearances": {
+    "body": {
+      "sampled_moved_native_points": 8000,
+      "median_signed_before_mm": 33.876834088005126,
+      "median_signed_after_mm": 29.162687524149078,
+      "new_signed_surface_crossings_gt_0_3mm": 0,
+      "new_crossing_min_after_mm": null,
+      "old_negative_centers": 0,
+      "new_negative_centers": 0
+    },
+    "cap": {
+      "sampled_moved_native_points": 8000,
+      "median_signed_before_mm": 20.610380881407764,
+      "median_signed_after_mm": 14.04318440836505,
+      "new_signed_surface_crossings_gt_0_3mm": 1,
+      "new_crossing_min_after_mm": -0.3367583267390728,
+      "old_negative_centers": 2,
+      "new_negative_centers": 4
+    }
+  },
+  "objects": {
+    "V117 finer actual front flowing strand family 1": {
+      "changed_native_entries_over_1um": 489,
+      "max_world_displacement_mm": 0.7316470146179199,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V117 finer actual front flowing strand family 2": {
+      "changed_native_entries_over_1um": 1752,
+      "max_world_displacement_mm": 1.6109645366668701,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V117 finer actual front flowing strand family 3": {
+      "changed_native_entries_over_1um": 2400,
+      "max_world_displacement_mm": 2.3473501205444336,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V117 finer actual front flowing strand family 4": {
+      "changed_native_entries_over_1um": 2690,
+      "max_world_displacement_mm": 21.037548780441284,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V117 finer actual front flowing strand family 5": {
+      "changed_native_entries_over_1um": 2939,
+      "max_world_displacement_mm": 21.688252687454224,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V117 independently sculpted supported front hair wave 1": {
+      "changed_native_entries_over_1um": 59,
+      "max_world_displacement_mm": 0.7195174694061279,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V117 independently sculpted supported front hair wave 2": {
+      "changed_native_entries_over_1um": 186,
+      "max_world_displacement_mm": 1.552492380142212,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V117 independently sculpted supported front hair wave 3": {
+      "changed_native_entries_over_1um": 263,
+      "max_world_displacement_mm": 2.3520290851593018,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V117 independently sculpted supported front hair wave 4": {
+      "changed_native_entries_over_1um": 294,
+      "max_world_displacement_mm": 21.179169416427612,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V117 independently sculpted supported front hair wave 5": {
+      "changed_native_entries_over_1um": 323,
+      "max_world_displacement_mm": 21.616995334625244,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V169 separate actual swept front contour lock 2": {
+      "changed_native_entries_over_1um": 10,
+      "max_world_displacement_mm": 0.01430511474609375,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V169 separate actual swept front contour lock 2 true fine fiber": {
+      "changed_native_entries_over_1um": 83,
+      "max_world_displacement_mm": 0.03618001937866211,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V169 separate actual swept front contour lock 3": {
+      "changed_native_entries_over_1um": 13,
+      "max_world_displacement_mm": 0.015586614608764648,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V169 separate actual swept front contour lock 3 true fine fiber": {
+      "changed_native_entries_over_1um": 107,
+      "max_world_displacement_mm": 0.0464320182800293,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V17 scalp-bound separate brush flow 17": {
+      "changed_native_entries_over_1um": 275,
+      "max_world_displacement_mm": 0.18072128295898438,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V17 scalp-bound separate brush flow 18": {
+      "changed_native_entries_over_1um": 553,
+      "max_world_displacement_mm": 0.2238750457763672,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V17 scalp-bound separate brush flow 19": {
+      "changed_native_entries_over_1um": 2,
+      "max_world_displacement_mm": 0.0017881393432617188,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V17 separated swept forehead lock 00 coherent curved volume": {
+      "changed_native_entries_over_1um": 1389,
+      "max_world_displacement_mm": 12.269467115402222,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": [
+        [
+          "Basis",
+          0.0,
+          "Basis"
+        ],
+        [
+          "V233 feathered distal taper",
+          1.0,
+          "Basis"
+        ]
+      ]
+    },
+    "V17 separated swept forehead lock 01 coherent curved volume": {
+      "changed_native_entries_over_1um": 1329,
+      "max_world_displacement_mm": 10.306745767593384,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": [
+        [
+          "Basis",
+          0.0,
+          "Basis"
+        ],
+        [
+          "V233 feathered distal taper",
+          1.0,
+          "Basis"
+        ]
+      ]
+    },
+    "V17 separated swept forehead lock 03 coherent curved volume": {
+      "changed_native_entries_over_1um": 720,
+      "max_world_displacement_mm": 7.63896107673645,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": [
+        [
+          "Basis",
+          0.0,
+          "Basis"
+        ],
+        [
+          "V233 feathered distal taper",
+          1.0,
+          "Basis"
+        ]
+      ]
+    },
+    "V185 physically separated swept crown fiber group 00": {
+      "changed_native_entries_over_1um": 235,
+      "max_world_displacement_mm": 0.718921422958374,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V185 physically separated swept crown fiber group 01": {
+      "changed_native_entries_over_1um": 148,
+      "max_world_displacement_mm": 0.5575716495513916,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V185 physically separated swept crown fiber group 02": {
+      "changed_native_entries_over_1um": 3,
+      "max_world_displacement_mm": 0.06842613220214844,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V22 flowing finer asymmetric individual hairs 00": {
+      "changed_native_entries_over_1um": 6103,
+      "max_world_displacement_mm": 20.47821879386902,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V22 flowing finer asymmetric individual hairs 01": {
+      "changed_native_entries_over_1um": 6249,
+      "max_world_displacement_mm": 20.26030421257019,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V22 flowing finer asymmetric individual hairs 02": {
+      "changed_native_entries_over_1um": 1,
+      "max_world_displacement_mm": 0.0020265579223632812,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V22 flowing finer asymmetric individual hairs 03": {
+      "changed_native_entries_over_1um": 4541,
+      "max_world_displacement_mm": 18.297791481018066,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V22 independently swept asymmetric wave 00 coherent curved volu": {
+      "changed_native_entries_over_1um": 1623,
+      "max_world_displacement_mm": 19.38241720199585,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": [
+        [
+          "Basis",
+          0.0,
+          "Basis"
+        ],
+        [
+          "V233 feathered distal taper",
+          1.0,
+          "Basis"
+        ]
+      ]
+    },
+    "V22 independently swept asymmetric wave 01 coherent curved volu": {
+      "changed_native_entries_over_1um": 1634,
+      "max_world_displacement_mm": 19.162088632583618,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": [
+        [
+          "Basis",
+          0.0,
+          "Basis"
+        ],
+        [
+          "V233 feathered distal taper",
+          1.0,
+          "Basis"
+        ]
+      ]
+    },
+    "V22 independently swept asymmetric wave 03 coherent curved volu": {
+      "changed_native_entries_over_1um": 1200,
+      "max_world_displacement_mm": 16.85050129890442,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": [
+        [
+          "Basis",
+          0.0,
+          "Basis"
+        ],
+        [
+          "V233 feathered distal taper",
+          1.0,
+          "Basis"
+        ]
+      ]
+    },
+    "V23 contoured swept root filaments 01": {
+      "changed_native_entries_over_1um": 0,
+      "max_world_displacement_mm": 0,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V23 contoured swept root filaments 02": {
+      "changed_native_entries_over_1um": 152,
+      "max_world_displacement_mm": 0.03352761268615723,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V23 contoured swept root filaments 03": {
+      "changed_native_entries_over_1um": 779,
+      "max_world_displacement_mm": 0.30606985092163086,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V23 contoured swept root filaments 04": {
+      "changed_native_entries_over_1um": 1181,
+      "max_world_displacement_mm": 0.5717575550079346,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V23 contoured swept root filaments 05": {
+      "changed_native_entries_over_1um": 954,
+      "max_world_displacement_mm": 0.46634674072265625,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V23 contoured swept root filaments 06": {
+      "changed_native_entries_over_1um": 50,
+      "max_world_displacement_mm": 0.054776668548583984,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V233 individually feathered 00": {
+      "changed_native_entries_over_1um": 11619,
+      "max_world_displacement_mm": 18.746018409729004,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V233 individually feathered 01": {
+      "changed_native_entries_over_1um": 11240,
+      "max_world_displacement_mm": 16.149699687957764,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V233 individually feathered 03": {
+      "changed_native_entries_over_1um": 6386,
+      "max_world_displacement_mm": 9.090155363082886,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V233 individually feathered 04": {
+      "changed_native_entries_over_1um": 15536,
+      "max_world_displacement_mm": 20.59757709503174,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V233 individually feathered 05": {
+      "changed_native_entries_over_1um": 15785,
+      "max_world_displacement_mm": 20.615875720977783,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V233 individually feathered 07": {
+      "changed_native_entries_over_1um": 11629,
+      "max_world_displacement_mm": 17.621338367462158,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V258 independent surface microbundles V169 separate actual swep": {
+      "changed_native_entries_over_1um": 55,
+      "max_world_displacement_mm": 0.02384185791015625,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V258 independent surface microbundles V22 independently swe": {
+      "changed_native_entries_over_1um": 845,
+      "max_world_displacement_mm": 18.940657377243042,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V258 independent surface microbundles V52 contoured crest ridge": {
+      "changed_native_entries_over_1um": 1712,
+      "max_world_displacement_mm": 18.548971780539365,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V258 independent surface microbundles V67 actual outer crest gl": {
+      "changed_native_entries_over_1um": 996,
+      "max_world_displacement_mm": 23.137927055358887,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V39 distinct fine forelock strands 00": {
+      "changed_native_entries_over_1um": 4192,
+      "max_world_displacement_mm": 20.39438486099243,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V39 distinct fine forelock strands 01": {
+      "changed_native_entries_over_1um": 4080,
+      "max_world_displacement_mm": 18.36732029914856,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V39 distinct fine forelock strands 02": {
+      "changed_native_entries_over_1um": 0,
+      "max_world_displacement_mm": 2.9802322387695312e-05,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V39 distinct fine forelock strands 03": {
+      "changed_native_entries_over_1um": 2290,
+      "max_world_displacement_mm": 10.115206241607666,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V39 distinct fine forelock strands 04": {
+      "changed_native_entries_over_1um": 5499,
+      "max_world_displacement_mm": 23.536384105682373,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V39 distinct fine forelock strands 05": {
+      "changed_native_entries_over_1um": 5294,
+      "max_world_displacement_mm": 22.772639989852905,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V39 distinct fine forelock strands 06": {
+      "changed_native_entries_over_1um": 502,
+      "max_world_displacement_mm": 1.4690756797790527,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V39 distinct fine forelock strands 07": {
+      "changed_native_entries_over_1um": 3897,
+      "max_world_displacement_mm": 21.602660417556763,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V52 continuous crest strand family 00": {
+      "changed_native_entries_over_1um": 7911,
+      "max_world_displacement_mm": 22.81859517097473,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V52 continuous crest strand family 01": {
+      "changed_native_entries_over_1um": 5572,
+      "max_world_displacement_mm": 21.397382020950317,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V52 continuous crest strand family 02": {
+      "changed_native_entries_over_1um": 5823,
+      "max_world_displacement_mm": 21.965444087982178,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V52 continuous crest strand family 03": {
+      "changed_native_entries_over_1um": 4917,
+      "max_world_displacement_mm": 21.218091258577658,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V52 continuous crest strand family 04": {
+      "changed_native_entries_over_1um": 4187,
+      "max_world_displacement_mm": 19.64191270163538,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V52 continuous crest strand family 05": {
+      "changed_native_entries_over_1um": 3629,
+      "max_world_displacement_mm": 18.199086821322506,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V52 continuous crest strand family 06": {
+      "changed_native_entries_over_1um": 3190,
+      "max_world_displacement_mm": 16.128431894443388,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V52 contoured crest ridge 00": {
+      "changed_native_entries_over_1um": 502,
+      "max_world_displacement_mm": 22.731125354766846,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V52 contoured crest ridge 01": {
+      "changed_native_entries_over_1um": 360,
+      "max_world_displacement_mm": 21.335959434509277,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V52 contoured crest ridge 02": {
+      "changed_native_entries_over_1um": 373,
+      "max_world_displacement_mm": 21.90038561820984,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V52 contoured crest ridge 03": {
+      "changed_native_entries_over_1um": 307,
+      "max_world_displacement_mm": 21.180450916290283,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V52 contoured crest ridge 04": {
+      "changed_native_entries_over_1um": 261,
+      "max_world_displacement_mm": 19.618451595306396,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V52 contoured crest ridge 05": {
+      "changed_native_entries_over_1um": 226,
+      "max_world_displacement_mm": 18.176734447479248,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V52 contoured crest ridge 06": {
+      "changed_native_entries_over_1um": 203,
+      "max_world_displacement_mm": 16.097328349405146,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V67 actual outer crest glossy flowing ridge 0": {
+      "changed_native_entries_over_1um": 517,
+      "max_world_displacement_mm": 23.537009954452515,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V67 actual outer crest glossy flowing ridge 1": {
+      "changed_native_entries_over_1um": 527,
+      "max_world_displacement_mm": 23.08797836303711,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V67 actual outer crest glossy flowing ridge 2": {
+      "changed_native_entries_over_1um": 581,
+      "max_world_displacement_mm": 22.97148108482361,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V67 actual outer crest glossy flowing ridge 3": {
+      "changed_native_entries_over_1um": 619,
+      "max_world_displacement_mm": 22.966593503952026,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V67 actual outer crest glossy flowing ridge 4": {
+      "changed_native_entries_over_1um": 640,
+      "max_world_displacement_mm": 22.95348048210144,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V67 actual outer crest glossy flowing ridge 5": {
+      "changed_native_entries_over_1um": 653,
+      "max_world_displacement_mm": 22.94352650642395,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V67 individual front outer crest fiber family 0": {
+      "changed_native_entries_over_1um": 8651,
+      "max_world_displacement_mm": 23.59989285469055,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V67 individual front outer crest fiber family 1": {
+      "changed_native_entries_over_1um": 8814,
+      "max_world_displacement_mm": 23.155927658081055,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V67 individual front outer crest fiber family 2": {
+      "changed_native_entries_over_1um": 9719,
+      "max_world_displacement_mm": 23.037821054458618,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V67 individual front outer crest fiber family 3": {
+      "changed_native_entries_over_1um": 10325,
+      "max_world_displacement_mm": 23.031622171401978,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V67 individual front outer crest fiber family 4": {
+      "changed_native_entries_over_1um": 10674,
+      "max_world_displacement_mm": 23.022711277008057,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    },
+    "V67 individual front outer crest fiber family 5": {
+      "changed_native_entries_over_1um": 10880,
+      "max_world_displacement_mm": 23.01192283630371,
+      "native_metadata_topology_UV_exact": true,
+      "native_shape_keys": []
+    }
+  },
+  "scope": "static sampled signed nearest surface distances for native moved control points; not full evaluated surface or animation collision proof"
+}

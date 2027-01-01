@@ -1,0 +1,206 @@
+{
+  "actual_master": "V269",
+  "actual_exported_independent_crown_meshes": 26,
+  "actual_reimported_independent_crown_meshes": 26,
+  "actual_preserved_mesh_morph_keys": 6,
+  "actual_reimported_mesh_morph_keys": 6,
+  "actual_original_meshes": [
+    {
+      "name": "V117 independently sculpted supported front hair wave 1",
+      "mesh_data": "V117 independently sculpted supported front hair wave 1",
+      "vertices": 594,
+      "polygons": 530,
+      "morph_keys": []
+    },
+    {
+      "name": "V117 independently sculpted supported front hair wave 2",
+      "mesh_data": "V117 independently sculpted supported front hair wave 2",
+      "vertices": 561,
+      "polygons": 500,
+      "morph_keys": []
+    },
+    {
+      "name": "V117 independently sculpted supported front hair wave 3",
+      "mesh_data": "V117 independently sculpted supported front hair wave 3",
+      "vertices": 561,
+      "polygons": 500,
+      "morph_keys": []
+    },
+    {
+      "name": "V117 independently sculpted supported front hair wave 4",
+      "mesh_data": "V117 independently sculpted supported front hair wave 4",
+      "vertices": 671,
+      "polygons": 600,
+      "morph_keys": []
+    },
+    {
+      "name": "V117 independently sculpted supported front hair wave 5",
+      "mesh_data": "V117 independently sculpted supported front hair wave 5",
+      "vertices": 594,
+      "polygons": 530,
+      "morph_keys": []
+    },
+    {
+      "name": "V169 separate actual swept front contour lock 2",
+      "mesh_data": "V169 separate actual swept front contour lock 2",
+      "vertices": 784,
+      "polygons": 772,
+      "morph_keys": []
+    },
+    {
+      "name": "V169 separate actual swept front contour lock 3",
+      "mesh_data": "V169 separate actual swept front contour lock 3",
+      "vertices": 980,
+      "polygons": 968,
+      "morph_keys": []
+    },
+    {
+      "name": "V17 separated swept forehead lock 00 coherent curved volume",
+      "mesh_data": "V17 separated swept forehead lock 00 coherent curved volume",
+      "vertices": 976,
+      "polygons": 962,
+      "morph_keys": [
+        "V233 feathered distal taper"
+      ]
+    },
+    {
+      "name": "V17 separated swept forehead lock 01 coherent curved volume",
+      "mesh_data": "V17 separated swept forehead lock 01 coherent curved volume",
+      "vertices": 816,
+      "polygons": 802,
+      "morph_keys": [
+        "V233 feathered distal taper"
+      ]
+    },
+    {
+      "name": "V17 separated swept forehead lock 03 coherent curved volume",
+      "mesh_data": "V17 separated swept forehead lock 03 coherent curved volume",
+      "vertices": 816,
+      "polygons": 802,
+      "morph_keys": [
+        "V233 feathered distal taper"
+      ]
+    },
+    {
+      "name": "V22 independently swept asymmetric wave 00 coherent curved volu",
+      "mesh_data": "V22 independently swept asymmetric wave 00 coherent curved volu",
+      "vertices": 1136,
+      "polygons": 1122,
+      "morph_keys": [
+        "V233 feathered distal taper"
+      ]
+    },
+    {
+      "name": "V22 independently swept asymmetric wave 01 coherent curved volu",
+      "mesh_data": "V22 independently swept asymmetric wave 01 coherent curved volu",
+      "vertices": 976,
+      "polygons": 962,
+      "morph_keys": [
+        "V233 feathered distal taper"
+      ]
+    },
+    {
+      "name": "V22 independently swept asymmetric wave 03 coherent curved volu",
+      "mesh_data": "V22 independently swept asymmetric wave 03 coherent curved volu",
+      "vertices": 976,
+      "polygons": 962,
+      "morph_keys": [
+        "V233 feathered distal taper"
+      ]
+    },
+    {
+      "name": "V52 contoured crest ridge 00",
+      "mesh_data": "V52 contoured crest ridge 00",
+      "vertices": 781,
+      "polygons": 700,
+      "morph_keys": []
+    },
+    {
+      "name": "V52 contoured crest ridge 01",
+      "mesh_data": "V52 contoured crest ridge 01",
+      "vertices": 440,
+      "polygons": 390,
+      "morph_keys": []
+    },
+    {
+      "name": "V52 contoured crest ridge 02",
+      "mesh_data": "V52 contoured crest ridge 02",
+      "vertices": 418,
+      "polygons": 370,
+      "morph_keys": []
+    },
+    {
+      "name": "V52 contoured crest ridge 03",
+      "mesh_data": "V52 contoured crest ridge 03",
+      "vertices": 319,
+      "polygons": 280,
+      "morph_keys": []
+    },
+    {
+      "name": "V52 contoured crest ridge 04",
+      "mesh_data": "V52 contoured crest ridge 04",
+      "vertices": 275,
+      "polygons": 240,
+      "morph_keys": []
+    },
+    {
+      "name": "V52 contoured crest ridge 05",
+      "mesh_data": "V52 contoured crest ridge 05",
+      "vertices": 242,
+      "polygons": 210,
+      "morph_keys": []
+    },
+    {
+      "name": "V52 contoured crest ridge 06",
+      "mesh_data": "V52 contoured crest ridge 06",
+      "vertices": 220,
+      "polygons": 190,
+      "morph_keys": []
+    },
+    {
+      "name": "V67 actual outer crest glossy flowing ridge 0",
+      "mesh_data": "V67 actual outer crest glossy flowing ridge 0",
+      "vertices": 684,
+      "polygons": 600,
+      "morph_keys": []
+    },
+    {
+      "name": "V67 actual outer crest glossy flowing ridge 1",
+      "mesh_data": "V67 actual outer crest glossy flowing ridge 1",
+      "vertices": 684,
+      "polygons": 600,
+      "morph_keys": []
+    },
+    {
+      "name": "V67 actual outer crest glossy flowing ridge 2",
+      "mesh_data": "V67 actual outer crest glossy flowing ridge 2",
+      "vertices": 684,
+      "polygons": 600,
+      "morph_keys": []
+    },
+    {
+      "name": "V67 actual outer crest glossy flowing ridge 3",
+      "mesh_data": "V67 actual outer crest glossy flowing ridge 3",
+      "vertices": 684,
+      "polygons": 600,
+      "morph_keys": []
+    },
+    {
+      "name": "V67 actual outer crest glossy flowing ridge 4",
+      "mesh_data": "V67 actual outer crest glossy flowing ridge 4",
+      "vertices": 684,
+      "polygons": 600,
+      "morph_keys": []
+    },
+    {
+      "name": "V67 actual outer crest glossy flowing ridge 5",
+      "mesh_data": "V67 actual outer crest glossy flowing ridge 5",
+      "vertices": 684,
+      "polygons": 600,
+      "morph_keys": []
+    }
+  ],
+  "actual_glb_byte_count": 1002868,
+  "actual_glb_sha256": "3fc113b249731d89fb630b2a5dcfb906756a531ba7bc559306d2c472a69a0547",
+  "scope": "affected native crown meshes only, full editable curves retained in packed master, not final runtime LOD"
+}

@@ -1,0 +1,772 @@
+{
+  "baseline": "V268",
+  "candidate": "V269",
+  "actual_support_y_mm": [
+    -145.0,
+    -130.0,
+    -120.0,
+    -110.0,
+    -100.0,
+    -90.0,
+    -80.0,
+    -70.0,
+    -60.0,
+    -50.0,
+    -40.0,
+    -30.0,
+    -20.0,
+    0.0
+  ],
+  "actual_support_z_mm": [
+    240.0,
+    240.0,
+    242.0,
+    251.4,
+    264.29999999999995,
+    274.6,
+    280.3,
+    282.6,
+    282.5,
+    282.1,
+    282.0,
+    283.0,
+    283.4,
+    282.6
+  ],
+  "field_strength": 0.56,
+  "front_gate_m": [
+    -0.088,
+    -0.045
+  ],
+  "actual_mesh_objects_modified": 26,
+  "actual_curve_objects_modified": 54,
+  "actual_changed_objects": [
+    {
+      "object": "V117 finer actual front flowing strand family 1",
+      "type": "CURVE",
+      "changed_coordinate_entries": 526,
+      "max_delta_mm": 0.7316357604162937,
+      "native_control_peak_before_m": 0.2841709554195404,
+      "native_control_peak_after_m": 0.28365383617997375,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V117 finer actual front flowing strand family 2",
+      "type": "CURVE",
+      "changed_coordinate_entries": 1788,
+      "max_delta_mm": 1.610963741194682,
+      "native_control_peak_before_m": 0.28659144043922424,
+      "native_control_peak_after_m": 0.28564641455603607,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V117 finer actual front flowing strand family 3",
+      "type": "CURVE",
+      "changed_coordinate_entries": 2418,
+      "max_delta_mm": 2.3473489288341476,
+      "native_control_peak_before_m": 0.2881808578968048,
+      "native_control_peak_after_m": 0.2864514394992319,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V117 finer actual front flowing strand family 4",
+      "type": "CURVE",
+      "changed_coordinate_entries": 2715,
+      "max_delta_mm": 21.037544457435608,
+      "native_control_peak_before_m": 0.28925561904907227,
+      "native_control_peak_after_m": 0.28754788835304756,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V117 finer actual front flowing strand family 5",
+      "type": "CURVE",
+      "changed_coordinate_entries": 2950,
+      "max_delta_mm": 21.68824559879301,
+      "native_control_peak_before_m": 0.29019036889076233,
+      "native_control_peak_after_m": 0.28779621915857084,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V117 independently sculpted supported front hair wave 1",
+      "type": "MESH",
+      "changed_coordinate_entries": 61,
+      "max_delta_mm": 0.7195140995663873,
+      "native_control_peak_before_m": 0.2842782735824585,
+      "native_control_peak_after_m": 0.28357752593559743,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V117 independently sculpted supported front hair wave 2",
+      "type": "MESH",
+      "changed_coordinate_entries": 192,
+      "max_delta_mm": 1.5524929127408993,
+      "native_control_peak_before_m": 0.28659144043922424,
+      "native_control_peak_after_m": 0.2856925478250508,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V117 independently sculpted supported front hair wave 3",
+      "type": "MESH",
+      "changed_coordinate_entries": 264,
+      "max_delta_mm": 2.352037936632634,
+      "native_control_peak_before_m": 0.2882300019264221,
+      "native_control_peak_after_m": 0.2865188588730531,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V117 independently sculpted supported front hair wave 4",
+      "type": "MESH",
+      "changed_coordinate_entries": 296,
+      "max_delta_mm": 21.179183713912973,
+      "native_control_peak_before_m": 0.2892799973487854,
+      "native_control_peak_after_m": 0.2875966356725525,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V117 independently sculpted supported front hair wave 5",
+      "type": "MESH",
+      "changed_coordinate_entries": 324,
+      "max_delta_mm": 21.616999976158123,
+      "native_control_peak_before_m": 0.29020261764526367,
+      "native_control_peak_after_m": 0.28785786964509863,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V169 separate actual swept front contour lock 2",
+      "type": "MESH",
+      "changed_coordinate_entries": 14,
+      "max_delta_mm": 0.014313183647363115,
+      "native_control_peak_before_m": 0.28003233671188354,
+      "native_control_peak_after_m": 0.28003233671188354,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V169 separate actual swept front contour lock 2 true fine fiber",
+      "type": "CURVE",
+      "changed_coordinate_entries": 105,
+      "max_delta_mm": 0.03617123667737365,
+      "native_control_peak_before_m": 0.2800944149494171,
+      "native_control_peak_after_m": 0.2800944149494171,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V169 separate actual swept front contour lock 3",
+      "type": "MESH",
+      "changed_coordinate_entries": 16,
+      "max_delta_mm": 0.015577179689030274,
+      "native_control_peak_before_m": 0.2722112238407135,
+      "native_control_peak_after_m": 0.2722112238407135,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V169 separate actual swept front contour lock 3 true fine fiber",
+      "type": "CURVE",
+      "changed_coordinate_entries": 134,
+      "max_delta_mm": 0.04642233557944353,
+      "native_control_peak_before_m": 0.27235516905784607,
+      "native_control_peak_after_m": 0.27235516905784607,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V17 scalp-bound separate brush flow 17",
+      "type": "CURVE",
+      "changed_coordinate_entries": 363,
+      "max_delta_mm": 0.18072025394744173,
+      "native_control_peak_before_m": 0.2862146496772766,
+      "native_control_peak_after_m": 0.2862146496772766,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V17 scalp-bound separate brush flow 18",
+      "type": "CURVE",
+      "changed_coordinate_entries": 705,
+      "max_delta_mm": 0.2238892057552233,
+      "native_control_peak_before_m": 0.2861846089363098,
+      "native_control_peak_after_m": 0.2861846089363098,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V17 scalp-bound separate brush flow 19",
+      "type": "CURVE",
+      "changed_coordinate_entries": 15,
+      "max_delta_mm": 0.0017859721238022708,
+      "native_control_peak_before_m": 0.2849650979042053,
+      "native_control_peak_after_m": 0.2849650979042053,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V17 separated swept forehead lock 00 coherent curved volume",
+      "type": "MESH",
+      "changed_coordinate_entries": 933,
+      "max_delta_mm": 12.269474209070207,
+      "native_control_peak_before_m": 0.2905459702014923,
+      "native_control_peak_after_m": 0.2877153096114567,
+      "native_shape_keys_preserved": 1
+    },
+    {
+      "object": "V17 separated swept forehead lock 01 coherent curved volume",
+      "type": "MESH",
+      "changed_coordinate_entries": 896,
+      "max_delta_mm": 10.30674507451057,
+      "native_control_peak_before_m": 0.2911086976528168,
+      "native_control_peak_after_m": 0.28898141521489923,
+      "native_shape_keys_preserved": 1
+    },
+    {
+      "object": "V17 separated swept forehead lock 03 coherent curved volume",
+      "type": "MESH",
+      "changed_coordinate_entries": 480,
+      "max_delta_mm": 7.638973276138272,
+      "native_control_peak_before_m": 0.27219757437705994,
+      "native_control_peak_after_m": 0.27124576174374043,
+      "native_shape_keys_preserved": 1
+    },
+    {
+      "object": "V185 physically separated swept crown fiber group 00",
+      "type": "CURVE",
+      "changed_coordinate_entries": 256,
+      "max_delta_mm": 0.7189284135133978,
+      "native_control_peak_before_m": 0.2836388945579529,
+      "native_control_peak_after_m": 0.2833838615350467,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V185 physically separated swept crown fiber group 01",
+      "type": "CURVE",
+      "changed_coordinate_entries": 195,
+      "max_delta_mm": 0.5575797246192282,
+      "native_control_peak_before_m": 0.2801962196826935,
+      "native_control_peak_after_m": 0.2801962196826935,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V185 physically separated swept crown fiber group 02",
+      "type": "CURVE",
+      "changed_coordinate_entries": 3,
+      "max_delta_mm": 0.06843298916875407,
+      "native_control_peak_before_m": 0.275660902261734,
+      "native_control_peak_after_m": 0.2755980338155703,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V22 flowing finer asymmetric individual hairs 00",
+      "type": "CURVE",
+      "changed_coordinate_entries": 6154,
+      "max_delta_mm": 20.478231088638278,
+      "native_control_peak_before_m": 0.29048407077789307,
+      "native_control_peak_after_m": 0.2877949228917793,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V22 flowing finer asymmetric individual hairs 01",
+      "type": "CURVE",
+      "changed_coordinate_entries": 6348,
+      "max_delta_mm": 20.26030011606217,
+      "native_control_peak_before_m": 0.2926555573940277,
+      "native_control_peak_after_m": 0.28933872909984587,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V22 flowing finer asymmetric individual hairs 02",
+      "type": "CURVE",
+      "changed_coordinate_entries": 1,
+      "max_delta_mm": 0.0020265660373719463,
+      "native_control_peak_before_m": 0.2804034352302551,
+      "native_control_peak_after_m": 0.2804034352302551,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V22 flowing finer asymmetric individual hairs 03",
+      "type": "CURVE",
+      "changed_coordinate_entries": 4549,
+      "max_delta_mm": 18.29779667091369,
+      "native_control_peak_before_m": 0.2897298336029053,
+      "native_control_peak_after_m": 0.2849595916691551,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V22 independently swept asymmetric wave 00 coherent curved volu",
+      "type": "MESH",
+      "changed_coordinate_entries": 1092,
+      "max_delta_mm": 19.382420210361463,
+      "native_control_peak_before_m": 0.2899348735809326,
+      "native_control_peak_after_m": 0.2874506956424315,
+      "native_shape_keys_preserved": 1
+    },
+    {
+      "object": "V22 independently swept asymmetric wave 01 coherent curved volu",
+      "type": "MESH",
+      "changed_coordinate_entries": 1123,
+      "max_delta_mm": 19.162088648796093,
+      "native_control_peak_before_m": 0.29198670387268066,
+      "native_control_peak_after_m": 0.2889067347708533,
+      "native_shape_keys_preserved": 1
+    },
+    {
+      "object": "V22 independently swept asymmetric wave 03 coherent curved volu",
+      "type": "MESH",
+      "changed_coordinate_entries": 800,
+      "max_delta_mm": 16.850508872985838,
+      "native_control_peak_before_m": 0.2892078161239624,
+      "native_control_peak_after_m": 0.28474656241569263,
+      "native_shape_keys_preserved": 1
+    },
+    {
+      "object": "V23 contoured swept root filaments 01",
+      "type": "CURVE",
+      "changed_coordinate_entries": 1,
+      "max_delta_mm": 3.755194433185949e-06,
+      "native_control_peak_before_m": 0.28644782304763794,
+      "native_control_peak_after_m": 0.28644782304763794,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V23 contoured swept root filaments 02",
+      "type": "CURVE",
+      "changed_coordinate_entries": 314,
+      "max_delta_mm": 0.033518236198348816,
+      "native_control_peak_before_m": 0.2857834994792938,
+      "native_control_peak_after_m": 0.2857834994792938,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V23 contoured swept root filaments 03",
+      "type": "CURVE",
+      "changed_coordinate_entries": 986,
+      "max_delta_mm": 0.30607009724137324,
+      "native_control_peak_before_m": 0.28553909063339233,
+      "native_control_peak_after_m": 0.2853251230956558,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V23 contoured swept root filaments 04",
+      "type": "CURVE",
+      "changed_coordinate_entries": 1371,
+      "max_delta_mm": 0.5717446061454523,
+      "native_control_peak_before_m": 0.28569555282592773,
+      "native_control_peak_after_m": 0.28534505830649376,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V23 contoured swept root filaments 05",
+      "type": "CURVE",
+      "changed_coordinate_entries": 1081,
+      "max_delta_mm": 0.4663612339925183,
+      "native_control_peak_before_m": 0.2848314940929413,
+      "native_control_peak_after_m": 0.28461842396850767,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V23 contoured swept root filaments 06",
+      "type": "CURVE",
+      "changed_coordinate_entries": 74,
+      "max_delta_mm": 0.054779233854551634,
+      "native_control_peak_before_m": 0.28323403000831604,
+      "native_control_peak_after_m": 0.2832174928614538,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V233 individually feathered 00",
+      "type": "CURVE",
+      "changed_coordinate_entries": 11756,
+      "max_delta_mm": 18.746007029533384,
+      "native_control_peak_before_m": 0.29129600524902344,
+      "native_control_peak_after_m": 0.28830575256822155,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V233 individually feathered 01",
+      "type": "CURVE",
+      "changed_coordinate_entries": 11407,
+      "max_delta_mm": 16.149695820331544,
+      "native_control_peak_before_m": 0.2919882833957672,
+      "native_control_peak_after_m": 0.289606001031691,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V233 individually feathered 03",
+      "type": "CURVE",
+      "changed_coordinate_entries": 6413,
+      "max_delta_mm": 9.090165869712841,
+      "native_control_peak_before_m": 0.2727268934249878,
+      "native_control_peak_after_m": 0.2716475956453434,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V233 individually feathered 04",
+      "type": "CURVE",
+      "changed_coordinate_entries": 15649,
+      "max_delta_mm": 20.597588960647563,
+      "native_control_peak_before_m": 0.29051104187965393,
+      "native_control_peak_after_m": 0.28783137148899884,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V233 individually feathered 05",
+      "type": "CURVE",
+      "changed_coordinate_entries": 16229,
+      "max_delta_mm": 20.61588911247253,
+      "native_control_peak_before_m": 0.2925037145614624,
+      "native_control_peak_after_m": 0.2892857807007151,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V233 individually feathered 07",
+      "type": "CURVE",
+      "changed_coordinate_entries": 11641,
+      "max_delta_mm": 17.621323577880876,
+      "native_control_peak_before_m": 0.28930312395095825,
+      "native_control_peak_after_m": 0.28491425643817814,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V258 independent surface microbundles V169 separate actual swep",
+      "type": "CURVE",
+      "changed_coordinate_entries": 72,
+      "max_delta_mm": 0.02384163477853196,
+      "native_control_peak_before_m": 0.27203384041786194,
+      "native_control_peak_after_m": 0.27203384041786194,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V258 independent surface microbundles V22 independently swe",
+      "type": "CURVE",
+      "changed_coordinate_entries": 845,
+      "max_delta_mm": 18.9406445784569,
+      "native_control_peak_before_m": 0.28755322098731995,
+      "native_control_peak_after_m": 0.27506599421429634,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V258 independent surface microbundles V52 contoured crest ridge",
+      "type": "CURVE",
+      "changed_coordinate_entries": 1013,
+      "max_delta_mm": 18.61343507003782,
+      "native_control_peak_before_m": 0.2869981527328491,
+      "native_control_peak_after_m": 0.28508364982465484,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V258 independent surface microbundles V67 actual outer crest gl",
+      "type": "CURVE",
+      "changed_coordinate_entries": 998,
+      "max_delta_mm": 23.137916378498048,
+      "native_control_peak_before_m": 0.28832197189331055,
+      "native_control_peak_after_m": 0.2652211020903587,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V39 distinct fine forelock strands 00",
+      "type": "CURVE",
+      "changed_coordinate_entries": 4245,
+      "max_delta_mm": 20.39437644910813,
+      "native_control_peak_before_m": 0.291753351688385,
+      "native_control_peak_after_m": 0.28852675456562954,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V39 distinct fine forelock strands 01",
+      "type": "CURVE",
+      "changed_coordinate_entries": 4148,
+      "max_delta_mm": 18.367316536426536,
+      "native_control_peak_before_m": 0.292508989572525,
+      "native_control_peak_after_m": 0.29002751806102844,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V39 distinct fine forelock strands 02",
+      "type": "CURVE",
+      "changed_coordinate_entries": 1,
+      "max_delta_mm": 2.8800686835417366e-05,
+      "native_control_peak_before_m": 0.2824459671974182,
+      "native_control_peak_after_m": 0.2824459671974182,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V39 distinct fine forelock strands 03",
+      "type": "CURVE",
+      "changed_coordinate_entries": 2299,
+      "max_delta_mm": 10.115194670677175,
+      "native_control_peak_before_m": 0.2727268934249878,
+      "native_control_peak_after_m": 0.2716422660813663,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V39 distinct fine forelock strands 04",
+      "type": "CURVE",
+      "changed_coordinate_entries": 5601,
+      "max_delta_mm": 23.536374346733112,
+      "native_control_peak_before_m": 0.29326072335243225,
+      "native_control_peak_after_m": 0.2897287212987113,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V39 distinct fine forelock strands 05",
+      "type": "CURVE",
+      "changed_coordinate_entries": 5343,
+      "max_delta_mm": 22.77265034151077,
+      "native_control_peak_before_m": 0.29526007175445557,
+      "native_control_peak_after_m": 0.29141141603209725,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V39 distinct fine forelock strands 06",
+      "type": "CURVE",
+      "changed_coordinate_entries": 531,
+      "max_delta_mm": 1.4690760448681228,
+      "native_control_peak_before_m": 0.2852056324481964,
+      "native_control_peak_after_m": 0.2846053129454292,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V39 distinct fine forelock strands 07",
+      "type": "CURVE",
+      "changed_coordinate_entries": 3900,
+      "max_delta_mm": 21.602657691955574,
+      "native_control_peak_before_m": 0.29194286465644836,
+      "native_control_peak_after_m": 0.2865274747527007,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V52 continuous crest strand family 00",
+      "type": "CURVE",
+      "changed_coordinate_entries": 3884,
+      "max_delta_mm": 22.818588559150697,
+      "native_control_peak_before_m": 0.2899169623851776,
+      "native_control_peak_after_m": 0.2872364024206938,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V52 continuous crest strand family 01",
+      "type": "CURVE",
+      "changed_coordinate_entries": 946,
+      "max_delta_mm": 21.39739348125458,
+      "native_control_peak_before_m": 0.2890397608280182,
+      "native_control_peak_after_m": 0.2866790186254061,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V52 continuous crest strand family 02",
+      "type": "CURVE",
+      "changed_coordinate_entries": 1720,
+      "max_delta_mm": 21.96545070838929,
+      "native_control_peak_before_m": 0.29051288962364197,
+      "native_control_peak_after_m": 0.2872763732310658,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V52 continuous crest strand family 03",
+      "type": "CURVE",
+      "changed_coordinate_entries": 1629,
+      "max_delta_mm": 21.22032843065258,
+      "native_control_peak_before_m": 0.28713327646255493,
+      "native_control_peak_after_m": 0.2837132465143804,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V52 continuous crest strand family 04",
+      "type": "CURVE",
+      "changed_coordinate_entries": 1730,
+      "max_delta_mm": 19.65115641784665,
+      "native_control_peak_before_m": 0.2839961349964142,
+      "native_control_peak_after_m": 0.28282144271465054,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V52 continuous crest strand family 05",
+      "type": "CURVE",
+      "changed_coordinate_entries": 1609,
+      "max_delta_mm": 18.21579003763202,
+      "native_control_peak_before_m": 0.28130754828453064,
+      "native_control_peak_after_m": 0.28071413327867173,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V52 continuous crest strand family 06",
+      "type": "CURVE",
+      "changed_coordinate_entries": 1366,
+      "max_delta_mm": 16.395063285350787,
+      "native_control_peak_before_m": 0.2802853584289551,
+      "native_control_peak_after_m": 0.27942654490470886,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V52 contoured crest ridge 00",
+      "type": "MESH",
+      "changed_coordinate_entries": 243,
+      "max_delta_mm": 22.73113270235061,
+      "native_control_peak_before_m": 0.28991737961769104,
+      "native_control_peak_after_m": 0.28427834740818136,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V52 contoured crest ridge 01",
+      "type": "MESH",
+      "changed_coordinate_entries": 75,
+      "max_delta_mm": 21.33596909475327,
+      "native_control_peak_before_m": 0.2890492081642151,
+      "native_control_peak_after_m": 0.28235676884651184,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V52 contoured crest ridge 02",
+      "type": "MESH",
+      "changed_coordinate_entries": 119,
+      "max_delta_mm": 21.90038004350664,
+      "native_control_peak_before_m": 0.29054635763168335,
+      "native_control_peak_after_m": 0.2827084434738159,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V52 contoured crest ridge 03",
+      "type": "MESH",
+      "changed_coordinate_entries": 110,
+      "max_delta_mm": 21.180464868068682,
+      "native_control_peak_before_m": 0.28713327646255493,
+      "native_control_peak_after_m": 0.27922041661906244,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V52 contoured crest ridge 04",
+      "type": "MESH",
+      "changed_coordinate_entries": 111,
+      "max_delta_mm": 19.61844572257998,
+      "native_control_peak_before_m": 0.28398266434669495,
+      "native_control_peak_after_m": 0.2770926356315613,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V52 contoured crest ridge 05",
+      "type": "MESH",
+      "changed_coordinate_entries": 103,
+      "max_delta_mm": 18.176729814529445,
+      "native_control_peak_before_m": 0.28129875659942627,
+      "native_control_peak_after_m": 0.2755472660064697,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V52 contoured crest ridge 06",
+      "type": "MESH",
+      "changed_coordinate_entries": 90,
+      "max_delta_mm": 16.359251050472256,
+      "native_control_peak_before_m": 0.2802669405937195,
+      "native_control_peak_after_m": 0.27540770173072815,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V67 actual outer crest glossy flowing ridge 0",
+      "type": "MESH",
+      "changed_coordinate_entries": 517,
+      "max_delta_mm": 23.537023393630953,
+      "native_control_peak_before_m": 0.2911449670791626,
+      "native_control_peak_after_m": 0.28621775221269163,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V67 actual outer crest glossy flowing ridge 1",
+      "type": "MESH",
+      "changed_coordinate_entries": 530,
+      "max_delta_mm": 23.087975732803358,
+      "native_control_peak_before_m": 0.29202163219451904,
+      "native_control_peak_after_m": 0.2865310553179454,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V67 actual outer crest glossy flowing ridge 2",
+      "type": "MESH",
+      "changed_coordinate_entries": 583,
+      "max_delta_mm": 22.97149209213256,
+      "native_control_peak_before_m": 0.29286348819732666,
+      "native_control_peak_after_m": 0.2866229835930551,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V67 actual outer crest glossy flowing ridge 3",
+      "type": "MESH",
+      "changed_coordinate_entries": 623,
+      "max_delta_mm": 22.966597036838564,
+      "native_control_peak_before_m": 0.2936687469482422,
+      "native_control_peak_after_m": 0.2878138397746765,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V67 actual outer crest glossy flowing ridge 4",
+      "type": "MESH",
+      "changed_coordinate_entries": 642,
+      "max_delta_mm": 22.95348542165754,
+      "native_control_peak_before_m": 0.29443785548210144,
+      "native_control_peak_after_m": 0.28785692672454616,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V67 actual outer crest glossy flowing ridge 5",
+      "type": "MESH",
+      "changed_coordinate_entries": 654,
+      "max_delta_mm": 22.94352699947355,
+      "native_control_peak_before_m": 0.29517853260040283,
+      "native_control_peak_after_m": 0.28943887161929194,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V67 individual front outer crest fiber family 0",
+      "type": "CURVE",
+      "changed_coordinate_entries": 8666,
+      "max_delta_mm": 23.59989916515348,
+      "native_control_peak_before_m": 0.2911449670791626,
+      "native_control_peak_after_m": 0.28617945564754205,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V67 individual front outer crest fiber family 1",
+      "type": "CURVE",
+      "changed_coordinate_entries": 8847,
+      "max_delta_mm": 23.15591303539277,
+      "native_control_peak_before_m": 0.29202163219451904,
+      "native_control_peak_after_m": 0.28648421332657475,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V67 individual front outer crest fiber family 2",
+      "type": "CURVE",
+      "changed_coordinate_entries": 9745,
+      "max_delta_mm": 23.03783348035815,
+      "native_control_peak_before_m": 0.2928600609302521,
+      "native_control_peak_after_m": 0.2865759659441295,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V67 individual front outer crest fiber family 3",
+      "type": "CURVE",
+      "changed_coordinate_entries": 10436,
+      "max_delta_mm": 23.031611041545887,
+      "native_control_peak_before_m": 0.2936687469482422,
+      "native_control_peak_after_m": 0.28780053888130247,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V67 individual front outer crest fiber family 4",
+      "type": "CURVE",
+      "changed_coordinate_entries": 10697,
+      "max_delta_mm": 23.022710971355444,
+      "native_control_peak_before_m": 0.29440122842788696,
+      "native_control_peak_after_m": 0.2878386863014399,
+      "native_shape_keys_preserved": 0
+    },
+    {
+      "object": "V67 individual front outer crest fiber family 5",
+      "type": "CURVE",
+      "changed_coordinate_entries": 10899,
+      "max_delta_mm": 23.011908154010776,
+      "native_control_peak_before_m": 0.29517853260040283,
+      "native_control_peak_after_m": 0.28934765686659275,
+      "native_shape_keys_preserved": 0
+    }
+  ],
+  "changed_coordinate_entries_including_shapes_handles": 218208,
+  "actual_highest_native_hair_control_before_m": 0.29526007175445557,
+  "actual_highest_native_hair_control_after_m": 0.29141141603209725,
+  "actual_peak_reduction_mm": 3.8486557223583184,
+  "actual_z_derivative_min": 0.43999999999968914,
+  "lower_support_cap_and_hardware_not_modified": true,
+  "full_prior_master_retained": true
+}

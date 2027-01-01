@@ -1,0 +1,183 @@
+{
+  "candidate": "V269 B",
+  "actual_ridge_meshes": 7,
+  "actual_fiber_groups": 8,
+  "native_uv_preserved": true,
+  "objects": {
+    "V52 contoured crest ridge 00": {
+      "actual_rings": 71,
+      "native_loop_vertices_per_ring": 11,
+      "old_centerline": {
+        "mean_second_difference_mm": 1.6506896390570456,
+        "p95_second_difference_mm": 5.326391086408561,
+        "max_second_difference_mm": 12.473910908229392
+      },
+      "new_centerline": {
+        "mean_second_difference_mm": 1.2174047661195306,
+        "p95_second_difference_mm": 5.326391086408561,
+        "max_second_difference_mm": 12.473910908229392
+      },
+      "actual_moved_vertices": 363,
+      "maximum_vertex_shift_mm": 5.132935041957076,
+      "max_ring_center_shift_mm": 1.2024727328259135,
+      "minimum_cross_section_scale": 0.86
+    },
+    "V52 contoured crest ridge 01": {
+      "actual_rings": 40,
+      "native_loop_vertices_per_ring": 11,
+      "old_centerline": {
+        "mean_second_difference_mm": 2.6117801562918395,
+        "p95_second_difference_mm": 7.5095386427511,
+        "max_second_difference_mm": 8.020500917761924
+      },
+      "new_centerline": {
+        "mean_second_difference_mm": 1.3619030673865298,
+        "p95_second_difference_mm": 6.615600088911285,
+        "max_second_difference_mm": 7.433050705512494
+      },
+      "actual_moved_vertices": 352,
+      "maximum_vertex_shift_mm": 6.64598109515774,
+      "max_ring_center_shift_mm": 2.177777000632307,
+      "minimum_cross_section_scale": 0.86
+    },
+    "V52 contoured crest ridge 02": {
+      "actual_rings": 38,
+      "native_loop_vertices_per_ring": 11,
+      "old_centerline": {
+        "mean_second_difference_mm": 2.0444455304553517,
+        "p95_second_difference_mm": 6.507539104841689,
+        "max_second_difference_mm": 11.023974482466713
+      },
+      "new_centerline": {
+        "mean_second_difference_mm": 0.9956218251390243,
+        "p95_second_difference_mm": 5.145493318732587,
+        "max_second_difference_mm": 6.629271211181986
+      },
+      "actual_moved_vertices": 341,
+      "maximum_vertex_shift_mm": 5.670543486971607,
+      "max_ring_center_shift_mm": 2.6999094802689605,
+      "minimum_cross_section_scale": 0.86
+    },
+    "V52 contoured crest ridge 03": {
+      "actual_rings": 29,
+      "native_loop_vertices_per_ring": 11,
+      "old_centerline": {
+        "mean_second_difference_mm": 3.6548330827326327,
+        "p95_second_difference_mm": 9.921552032073867,
+        "max_second_difference_mm": 10.06307021628155
+      },
+      "new_centerline": {
+        "mean_second_difference_mm": 1.1504893449095641,
+        "p95_second_difference_mm": 2.9491909621865484,
+        "max_second_difference_mm": 4.6998141538752645
+      },
+      "actual_moved_vertices": 297,
+      "maximum_vertex_shift_mm": 8.833040025452897,
+      "max_ring_center_shift_mm": 3.183547443127017,
+      "minimum_cross_section_scale": 0.86
+    },
+    "V52 contoured crest ridge 04": {
+      "actual_rings": 25,
+      "native_loop_vertices_per_ring": 11,
+      "old_centerline": {
+        "mean_second_difference_mm": 4.046075512442343,
+        "p95_second_difference_mm": 9.209223364607135,
+        "max_second_difference_mm": 10.008572262565398
+      },
+      "new_centerline": {
+        "mean_second_difference_mm": 1.4674574323016287,
+        "p95_second_difference_mm": 5.281331677755027,
+        "max_second_difference_mm": 6.481407583262386
+      },
+      "actual_moved_vertices": 253,
+      "maximum_vertex_shift_mm": 8.889432303326709,
+      "max_ring_center_shift_mm": 3.276897257735708,
+      "minimum_cross_section_scale": 0.86
+    },
+    "V52 contoured crest ridge 05": {
+      "actual_rings": 22,
+      "native_loop_vertices_per_ring": 11,
+      "old_centerline": {
+        "mean_second_difference_mm": 3.442504421328301,
+        "p95_second_difference_mm": 9.450095226767738,
+        "max_second_difference_mm": 11.151030356925336
+      },
+      "new_centerline": {
+        "mean_second_difference_mm": 2.1369260090917233,
+        "p95_second_difference_mm": 5.154919283370458,
+        "max_second_difference_mm": 8.54028498399223
+      },
+      "actual_moved_vertices": 220,
+      "maximum_vertex_shift_mm": 7.566187895404513,
+      "max_ring_center_shift_mm": 4.073437383602381,
+      "minimum_cross_section_scale": 0.86
+    },
+    "V52 contoured crest ridge 06": {
+      "actual_rings": 20,
+      "native_loop_vertices_per_ring": 11,
+      "old_centerline": {
+        "mean_second_difference_mm": 4.9851279469877445,
+        "p95_second_difference_mm": 9.951883951952382,
+        "max_second_difference_mm": 12.074519597184985
+      },
+      "new_centerline": {
+        "mean_second_difference_mm": 2.064106268710815,
+        "p95_second_difference_mm": 4.28162332415523,
+        "max_second_difference_mm": 5.095972974079633
+      },
+      "actual_moved_vertices": 198,
+      "maximum_vertex_shift_mm": 8.042256067567715,
+      "max_ring_center_shift_mm": 5.128876171053965,
+      "minimum_cross_section_scale": 0.86
+    },
+    "V52 continuous crest strand family 00": {
+      "actual_native_control_points_moved": 5641,
+      "moved_within_3mm_of_actual_source_ridge": 5543,
+      "max_world_shift_mm": 5.131970149908679,
+      "native_splines": 170
+    },
+    "V52 continuous crest strand family 01": {
+      "actual_native_control_points_moved": 5458,
+      "moved_within_3mm_of_actual_source_ridge": 5371,
+      "max_world_shift_mm": 6.553337088757829,
+      "native_splines": 170
+    },
+    "V52 continuous crest strand family 02": {
+      "actual_native_control_points_moved": 5393,
+      "moved_within_3mm_of_actual_source_ridge": 5268,
+      "max_world_shift_mm": 5.670543486971607,
+      "native_splines": 170
+    },
+    "V52 continuous crest strand family 03": {
+      "actual_native_control_points_moved": 4860,
+      "moved_within_3mm_of_actual_source_ridge": 4740,
+      "max_world_shift_mm": 8.776016798414604,
+      "native_splines": 170
+    },
+    "V52 continuous crest strand family 04": {
+      "actual_native_control_points_moved": 4143,
+      "moved_within_3mm_of_actual_source_ridge": 4115,
+      "max_world_shift_mm": 8.830688070802053,
+      "native_splines": 170
+    },
+    "V52 continuous crest strand family 05": {
+      "actual_native_control_points_moved": 3588,
+      "moved_within_3mm_of_actual_source_ridge": 3563,
+      "max_world_shift_mm": 5.664127138845167,
+      "native_splines": 170
+    },
+    "V52 continuous crest strand family 06": {
+      "actual_native_control_points_moved": 3150,
+      "moved_within_3mm_of_actual_source_ridge": 3125,
+      "max_world_shift_mm": 7.986616430342609,
+      "native_splines": 170
+    },
+    "V258 independent surface microbundles V52 contoured crest ridge": {
+      "actual_native_control_points_moved": 1666,
+      "moved_within_3mm_of_actual_source_ridge": 1666,
+      "max_world_shift_mm": 6.281530532203902,
+      "native_splines": 96
+    }
+  },
+  "scope": "spatial surface barycentric displacement of real native ridge meshes and nearby independent fiber points; not a final scalp rig or recolor"
+}
