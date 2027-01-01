@@ -1,0 +1,105 @@
+{
+  "V285-gnm-independent-12-editable-heads.blend": {
+    "bytes": 10722739,
+    "sha256": "aee3f0d52bbbf86edb06d7574526ce07090ddff70befc4ce8856ab98425cffab",
+    "parts": [
+      {
+        "file": "V285-gnm-independent-12-editable-heads.blend.part000",
+        "bytes": 983040,
+        "sha256": "c031227177216cc1ca5368e2b7f62c9e9df391729e89f592954b87e9c838f12c"
+      },
+      {
+        "file": "V285-gnm-independent-12-editable-heads.blend.part001",
+        "bytes": 983040,
+        "sha256": "0cd6bb2af78e2f3bb1d319d1dcab032731ecabdedcf3f7516053c95690326c5f"
+      },
+      {
+        "file": "V285-gnm-independent-12-editable-heads.blend.part002",
+        "bytes": 983040,
+        "sha256": "a0d03a0b2707a6a9d0a0bd7dfa0a6342d9332d014c91823a06bab70afdd5314b"
+      },
+      {
+        "file": "V285-gnm-independent-12-editable-heads.blend.part003",
+        "bytes": 983040,
+        "sha256": "63baa91af70cc624eac5783cc5c51fc0cec3007af6d55c185181b0ebd84886c8"
+      },
+      {
+        "file": "V285-gnm-independent-12-editable-heads.blend.part004",
+        "bytes": 983040,
+        "sha256": "c81973f60c91aa4261cf12bcd2ef075c6d32fa39c523fa20c05e697008ad52de"
+      },
+      {
+        "file": "V285-gnm-independent-12-editable-heads.blend.part005",
+        "bytes": 983040,
+        "sha256": "43ad95806aa21cd3d71ef33edc29ddcf0c7d173b2324f0a7705a6b608ed56b73"
+      },
+      {
+        "file": "V285-gnm-independent-12-editable-heads.blend.part006",
+        "bytes": 983040,
+        "sha256": "e1e1a3540e0d128bfc28b663f863a1041121fa2d9651ae7ed6e3400d78a98d93"
+      },
+      {
+        "file": "V285-gnm-independent-12-editable-heads.blend.part007",
+        "bytes": 983040,
+        "sha256": "e299fb311630a30b4e939c1d4eb307057d03540e32d11c44eedc9b980ad737de"
+      },
+      {
+        "file": "V285-gnm-independent-12-editable-heads.blend.part008",
+        "bytes": 983040,
+        "sha256": "2224ff9f57d408dd243a7efe13d84ef745a8043e3691756b8cc037b529c1fc7d"
+      },
+      {
+        "file": "V285-gnm-independent-12-editable-heads.blend.part009",
+        "bytes": 983040,
+        "sha256": "8651acf23de253a0113e2fad8f1641b563aa53e630b28bf5166fa5c86c979c90"
+      },
+      {
+        "file": "V285-gnm-independent-12-editable-heads.blend.part010",
+        "bytes": 892339,
+        "sha256": "664ded95bdea0c1e6c91a9e5b63aeee82c20287111e7eee25a2214706b44c79d"
+      }
+    ]
+  },
+  "V285-gnm-12-neutral-identities.npz": {
+    "bytes": 3203469,
+    "sha256": "bc115f5b1e554a269e1882c6bd444f8612068d5e16ea04d3307191d438eb4626",
+    "parts": [
+      {
+        "file": "V285-gnm-12-neutral-identities.npz.part000",
+        "bytes": 983040,
+        "sha256": "1d124906568ebb9cf09d129e446a52c3379a57cdca4e7a8b06d9b912d7344d62"
+      },
+      {
+        "file": "V285-gnm-12-neutral-identities.npz.part001",
+        "bytes": 983040,
+        "sha256": "8569675ebf88acdff7288f22c99280afc29cc1199948443a280440c67e24219a"
+      },
+      {
+        "file": "V285-gnm-12-neutral-identities.npz.part002",
+        "bytes": 983040,
+        "sha256": "34fe6f6b512f2bd1bf0a7071f8e10270010e3a178d4117dc823d97492a54eab8"
+      },
+      {
+        "file": "V285-gnm-12-neutral-identities.npz.part003",
+        "bytes": 254349,
+        "sha256": "b884f5e1ab727d9aec35a0501d6cc778fbba423de65814e07611ff9981161f6a"
+      }
+    ]
+  },
+  "V285-two-heads-independent-brow-review.blend": {
+    "bytes": 1950225,
+    "sha256": "25218e7ff5583fcb09441889347a4dfcf1d679f61e16ac3c08dded480e4c9360",
+    "parts": [
+      {
+        "file": "V285-two-heads-independent-brow-review.blend.part000",
+        "bytes": 983040,
+        "sha256": "c9299e91b1b091bc149cac8b663f01fd99aa5ca9e0eccb6424b6226801ebcc69"
+      },
+      {
+        "file": "V285-two-heads-independent-brow-review.blend.part001",
+        "bytes": 967185,
+        "sha256": "0a5525cafc966ee0f69d8568b4233e7ce3a707858d320630ba968ddd26f8147d"
+      }
+    ]
+  }
+}

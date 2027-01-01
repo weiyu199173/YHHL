@@ -1,0 +1,106 @@
+{
+  "source": "Google GNM Head official v4, no reference fitting, actual seeded synthetic identities",
+  "vertex_groups": true,
+  "source_licenses": "Apache-2.0",
+  "samples": [
+    {
+      "identity": 1,
+      "vertices": 17821,
+      "quads": 17662,
+      "source_coords_sha256": "cdd9cee758bc124d62f8fe98ea4a174b22f2e93f3d7b009786036ed0671462bf",
+      "transformed_coords_sha256": "baeafcc872602192dd990cd2cbd0ea2bd022e9a30d71499375df0b746c1f44b4",
+      "uv_loops": 70648
+    },
+    {
+      "identity": 2,
+      "vertices": 17821,
+      "quads": 17662,
+      "source_coords_sha256": "9b7e9a6df75b0afce192788380c4bcb1e1fe4e942234927101efe730675bdc7c",
+      "transformed_coords_sha256": "db4284f41617b9f9f998129e06cd9ff9ca66138b4418a32dce7b50eac7c418b2",
+      "uv_loops": 70648
+    },
+    {
+      "identity": 3,
+      "vertices": 17821,
+      "quads": 17662,
+      "source_coords_sha256": "a2c0489214bd4d17929550060657c0ff391f347dbdbfad0a94dae0b49c80d211",
+      "transformed_coords_sha256": "0bfc160a6ec5fef0a752447a1d869e9e3cdc9829b819b8cdadc3f9ec57ded41b",
+      "uv_loops": 70648
+    },
+    {
+      "identity": 4,
+      "vertices": 17821,
+      "quads": 17662,
+      "source_coords_sha256": "a38f47b07f03b8b616ce74af253860b72cd60efdf964ed5c0c3cd25f8bc59be8",
+      "transformed_coords_sha256": "7f2dbe026abbf59eb16c2b8e6d344d428c9922e5dd94f941367bc719cc43926b",
+      "uv_loops": 70648
+    },
+    {
+      "identity": 5,
+      "vertices": 17821,
+      "quads": 17662,
+      "source_coords_sha256": "4e1d910cb51051ec9b7a0750b04960ad894e081358ec4d8f27c70e2d0753b47f",
+      "transformed_coords_sha256": "cdb3ef07489625d74852d5eaac823c7d188b6df0b47bad1dadc3f87b53ea7e89",
+      "uv_loops": 70648
+    },
+    {
+      "identity": 6,
+      "vertices": 17821,
+      "quads": 17662,
+      "source_coords_sha256": "9d8fc8eba0dadb66179e02a8747382198dd10f1e6b16681eab892d808f4086c1",
+      "transformed_coords_sha256": "d7f1967945b93f3dd55554d615fc2d5338f3bf678f4a34268f0aa2e9630aa57e",
+      "uv_loops": 70648
+    },
+    {
+      "identity": 7,
+      "vertices": 17821,
+      "quads": 17662,
+      "source_coords_sha256": "713f39233680baa216b86d2d863df17de262bfd9b82d09efcfaa1c5fa3d71fc7",
+      "transformed_coords_sha256": "aca01557c17097167885c37145d9a05780e4669b2c8d4cf81195f97701fcb430",
+      "uv_loops": 70648
+    },
+    {
+      "identity": 8,
+      "vertices": 17821,
+      "quads": 17662,
+      "source_coords_sha256": "b3bbc13c2de7dc4c0adfb1f06cb6de33a38d0acdb27d4de5f1b7b182bd2e1d23",
+      "transformed_coords_sha256": "e38a2058bdaf3e0ed850223ee61da5ee0d1412f56a07a619b1bd4a43b1d28ad0",
+      "uv_loops": 70648
+    },
+    {
+      "identity": 9,
+      "vertices": 17821,
+      "quads": 17662,
+      "source_coords_sha256": "eab68283b3d056acec51f6793d289ecf648cff5221eb5c9a488482ec3dad0390",
+      "transformed_coords_sha256": "befab2537514f940494b6fda099af27e6d2999204c35169fa272442b7935dd26",
+      "uv_loops": 70648
+    },
+    {
+      "identity": 10,
+      "vertices": 17821,
+      "quads": 17662,
+      "source_coords_sha256": "60168d439ef06b447299ad2c0f15e44e8c3134c23ee1b671bf7e0398bd87d0f8",
+      "transformed_coords_sha256": "d4bf9d06129319f18458cbffb868045e67d2662c0a8153a04b452eeeb4413d33",
+      "uv_loops": 70648
+    },
+    {
+      "identity": 11,
+      "vertices": 17821,
+      "quads": 17662,
+      "source_coords_sha256": "4d9893effcd60fcfd99d1dce5464b99df14624d30d90eb07d79c8f2540c3e99b",
+      "transformed_coords_sha256": "c64c57e18a8f3301d313fb1196eff0b0a6966dc5abdb5e37eb3ee4343d5eda99",
+      "uv_loops": 70648
+    },
+    {
+      "identity": 12,
+      "vertices": 17821,
+      "quads": 17662,
+      "source_coords_sha256": "d7f658d266f8f09aa016c555c45054c1cc703feb7f6ca2448814dc135426a9c1",
+      "transformed_coords_sha256": "99d2420bb0af7a9fc2d4f31529417482d7d2b7056befafbcfbc8d35c6864ff96",
+      "uv_loops": 70648
+    }
+  ],
+  "packed_images": 0,
+  "bytes": 10722739,
+  "sha256": "aee3f0d52bbbf86edb06d7574526ce07090ddff70befc4ce8856ab98425cffab"
+}

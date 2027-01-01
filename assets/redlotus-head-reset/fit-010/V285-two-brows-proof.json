@@ -1,0 +1,23 @@
+{
+  "head_geometry_exact": true,
+  "brow_curves": [
+    {
+      "name": "GNM 04 brow +1",
+      "strands": 330
+    },
+    {
+      "name": "GNM 04 brow -1",
+      "strands": 330
+    },
+    {
+      "name": "GNM 08 brow +1",
+      "strands": 330
+    },
+    {
+      "name": "GNM 08 brow -1",
+      "strands": 330
+    }
+  ],
+  "bytes": 1950225,
+  "sha256": "25218e7ff5583fcb09441889347a4dfcf1d679f61e16ac3c08dded480e4c9360"
+}
