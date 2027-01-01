@@ -1,0 +1,290 @@
+{
+  "A03-t11-d1.5": {
+    "pairs": 43,
+    "orbit": 0,
+    "oral": 43,
+    "other": 0,
+    "min_triangle_area_mm2": 0.048385277154499945,
+    "degenerate": 0,
+    "subdiv2": {
+      "pairs": 0,
+      "orbit": 0,
+      "oral": 0,
+      "other": 0,
+      "min_triangle_area_mm2": 0.001572589622810483,
+      "degenerate": 0
+    }
+  },
+  "A03-t11-d2.5": {
+    "pairs": 43,
+    "orbit": 0,
+    "oral": 43,
+    "other": 0,
+    "min_triangle_area_mm2": 0.051224586539370426,
+    "degenerate": 0,
+    "subdiv2": {
+      "pairs": 0,
+      "orbit": 0,
+      "oral": 0,
+      "other": 0,
+      "min_triangle_area_mm2": 0.0016771157970651984,
+      "degenerate": 0
+    }
+  },
+  "A03-t11-d3.5": {
+    "pairs": 43,
+    "orbit": 0,
+    "oral": 43,
+    "other": 0,
+    "min_triangle_area_mm2": 0.05506745097429098,
+    "degenerate": 0,
+    "subdiv2": {
+      "pairs": 0,
+      "orbit": 0,
+      "oral": 0,
+      "other": 0,
+      "min_triangle_area_mm2": 0.0018179330509155989,
+      "degenerate": 0
+    }
+  },
+  "A03-t12-d1.5": {
+    "pairs": 43,
+    "orbit": 0,
+    "oral": 43,
+    "other": 0,
+    "min_triangle_area_mm2": 0.049226704831572335,
+    "degenerate": 0,
+    "subdiv2": {
+      "pairs": 0,
+      "orbit": 0,
+      "oral": 0,
+      "other": 0,
+      "min_triangle_area_mm2": 0.0015969733940437436,
+      "degenerate": 0
+    }
+  },
+  "A03-t12-d2.5": {
+    "pairs": 43,
+    "orbit": 0,
+    "oral": 43,
+    "other": 0,
+    "min_triangle_area_mm2": 0.05280151596847295,
+    "degenerate": 0,
+    "subdiv2": {
+      "pairs": 0,
+      "orbit": 0,
+      "oral": 0,
+      "other": 0,
+      "min_triangle_area_mm2": 0.0017236482817679644,
+      "degenerate": 0
+    }
+  },
+  "A03-t12-d3.5": {
+    "pairs": 43,
+    "orbit": 0,
+    "oral": 43,
+    "other": 0,
+    "min_triangle_area_mm2": 0.05763055171600351,
+    "degenerate": 0,
+    "subdiv2": {
+      "pairs": 0,
+      "orbit": 0,
+      "oral": 0,
+      "other": 0,
+      "min_triangle_area_mm2": 0.00189383199904114,
+      "degenerate": 0
+    }
+  },
+  "A03-t12.5-d1.5": {
+    "pairs": 43,
+    "orbit": 0,
+    "oral": 43,
+    "other": 0,
+    "min_triangle_area_mm2": 0.052488269745675595,
+    "degenerate": 0,
+    "subdiv2": {
+      "pairs": 0,
+      "orbit": 0,
+      "oral": 0,
+      "other": 0,
+      "min_triangle_area_mm2": 0.0016954544698819518,
+      "degenerate": 0
+    }
+  },
+  "A03-t12.5-d2.5": {
+    "pairs": 43,
+    "orbit": 0,
+    "oral": 43,
+    "other": 0,
+    "min_triangle_area_mm2": 0.057411164298785476,
+    "degenerate": 0,
+    "subdiv2": {
+      "pairs": 0,
+      "orbit": 0,
+      "oral": 0,
+      "other": 0,
+      "min_triangle_area_mm2": 0.0018586155492812395,
+      "degenerate": 0
+    }
+  },
+  "A03-t12.5-d3.5": {
+    "pairs": 43,
+    "orbit": 0,
+    "oral": 43,
+    "other": 0,
+    "min_triangle_area_mm2": 0.06410658436648554,
+    "degenerate": 0,
+    "subdiv2": {
+      "pairs": 0,
+      "orbit": 0,
+      "oral": 0,
+      "other": 0,
+      "min_triangle_area_mm2": 0.0020794165320694447,
+      "degenerate": 0
+    }
+  },
+  "A03-t13-d1.5": {
+    "pairs": 43,
+    "orbit": 0,
+    "oral": 43,
+    "other": 0,
+    "min_triangle_area_mm2": 0.05903502433548217,
+    "degenerate": 0,
+    "subdiv2": {
+      "pairs": 0,
+      "orbit": 0,
+      "oral": 0,
+      "other": 0,
+      "min_triangle_area_mm2": 0.001881987787783146,
+      "degenerate": 0
+    }
+  },
+  "A03-t13-d2.5": {
+    "pairs": 43,
+    "orbit": 0,
+    "oral": 43,
+    "other": 0,
+    "min_triangle_area_mm2": 0.06537672020601784,
+    "degenerate": 0,
+    "subdiv2": {
+      "pairs": 0,
+      "orbit": 0,
+      "oral": 0,
+      "other": 0,
+      "min_triangle_area_mm2": 0.0020867392886430025,
+      "degenerate": 0
+    }
+  },
+  "A03-t13-d3.5": {
+    "pairs": 43,
+    "orbit": 0,
+    "oral": 43,
+    "other": 0,
+    "min_triangle_area_mm2": 0.070355989579629,
+    "degenerate": 0,
+    "subdiv2": {
+      "pairs": 0,
+      "orbit": 0,
+      "oral": 0,
+      "other": 0,
+      "min_triangle_area_mm2": 0.002349827205762267,
+      "degenerate": 0
+    }
+  },
+  "A05-t11-d1.5": {
+    "pairs": 0,
+    "orbit": 0,
+    "oral": 0,
+    "other": 0,
+    "min_triangle_area_mm2": 2.1423185089639212e-07,
+    "degenerate": 0
+  },
+  "A05-t11-d2.5": {
+    "pairs": 0,
+    "orbit": 0,
+    "oral": 0,
+    "other": 0,
+    "min_triangle_area_mm2": 2.1423185089639212e-07,
+    "degenerate": 0
+  },
+  "A05-t11-d3.5": {
+    "pairs": 0,
+    "orbit": 0,
+    "oral": 0,
+    "other": 0,
+    "min_triangle_area_mm2": 2.1423185089639212e-07,
+    "degenerate": 0
+  },
+  "A05-t12-d1.5": {
+    "pairs": 0,
+    "orbit": 0,
+    "oral": 0,
+    "other": 0,
+    "min_triangle_area_mm2": 2.1423185089639212e-07,
+    "degenerate": 0
+  },
+  "A05-t12-d2.5": {
+    "pairs": 0,
+    "orbit": 0,
+    "oral": 0,
+    "other": 0,
+    "min_triangle_area_mm2": 2.1423185089639212e-07,
+    "degenerate": 0
+  },
+  "A05-t12-d3.5": {
+    "pairs": 0,
+    "orbit": 0,
+    "oral": 0,
+    "other": 0,
+    "min_triangle_area_mm2": 2.1423185089639212e-07,
+    "degenerate": 0
+  },
+  "A05-t12.5-d1.5": {
+    "pairs": 0,
+    "orbit": 0,
+    "oral": 0,
+    "other": 0,
+    "min_triangle_area_mm2": 2.1423185089639212e-07,
+    "degenerate": 0
+  },
+  "A05-t12.5-d2.5": {
+    "pairs": 0,
+    "orbit": 0,
+    "oral": 0,
+    "other": 0,
+    "min_triangle_area_mm2": 2.1423185089639212e-07,
+    "degenerate": 0
+  },
+  "A05-t12.5-d3.5": {
+    "pairs": 0,
+    "orbit": 0,
+    "oral": 0,
+    "other": 0,
+    "min_triangle_area_mm2": 2.1423185089639212e-07,
+    "degenerate": 0
+  },
+  "A05-t13-d1.5": {
+    "pairs": 0,
+    "orbit": 0,
+    "oral": 0,
+    "other": 0,
+    "min_triangle_area_mm2": 2.1423185089639212e-07,
+    "degenerate": 0
+  },
+  "A05-t13-d2.5": {
+    "pairs": 0,
+    "orbit": 0,
+    "oral": 0,
+    "other": 0,
+    "min_triangle_area_mm2": 2.1423185089639212e-07,
+    "degenerate": 0
+  },
+  "A05-t13-d3.5": {
+    "pairs": 0,
+    "orbit": 0,
+    "oral": 0,
+    "other": 0,
+    "min_triangle_area_mm2": 2.1423185089639212e-07,
+    "degenerate": 0
+  }
+}

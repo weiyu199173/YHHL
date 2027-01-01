@@ -1,0 +1,162 @@
+{
+  "purpose": "read-only disjoint actual source intersection region analysis; no repair performed",
+  "results": [
+    {
+      "label": "A03_base",
+      "vertices": 3706,
+      "triangles": 7342,
+      "pairs": 108,
+      "regions": {
+        "oral": {
+          "pairs": 43,
+          "affected_vertices_n": 38,
+          "bbox_mm": [
+            [
+              -22.397221997380257,
+              -21.871922227243584,
+              -72.70816713571548
+            ],
+            [
+              22.157934494316578,
+              -16.65406736234824,
+              -71.2749573091666
+            ]
+          ],
+          "centroid_distance_median_mm": 1.1926092477264945,
+          "triangle_normal_dot_median": -0.7736472330945836,
+          "opposite_normal_dot_lt_neg05": 36
+        },
+        "L_posterior_orbit": {
+          "pairs": 36,
+          "affected_vertices_n": 43,
+          "bbox_mm": [
+            [
+              27.77234713236491,
+              13.973691345502933,
+              -2.865731716156006
+            ],
+            [
+              32.68253803253174,
+              15.198322168240944,
+              4.003763198852539
+            ]
+          ],
+          "centroid_distance_median_mm": 0.5487998070302266,
+          "triangle_normal_dot_median": -0.9958097272789629,
+          "opposite_normal_dot_lt_neg05": 34
+        },
+        "R_posterior_orbit": {
+          "pairs": 29,
+          "affected_vertices_n": 41,
+          "bbox_mm": [
+            [
+              -32.739222049713135,
+              13.864731571326653,
+              -2.660771210988363
+            ],
+            [
+              -27.711153030395508,
+              15.19774024685224,
+              3.9956370989481607
+            ]
+          ],
+          "centroid_distance_median_mm": 0.5390226694526209,
+          "triangle_normal_dot_median": -0.9952768593018759,
+          "opposite_normal_dot_lt_neg05": 28
+        }
+      }
+    },
+    {
+      "label": "A03_subdiv2",
+      "vertices": 58953,
+      "triangles": 117632,
+      "pairs": 203,
+      "regions": {
+        "L_posterior_orbit": {
+          "pairs": 101,
+          "affected_vertices_n": 112,
+          "bbox_mm": [
+            [
+              28.095869657893974,
+              14.182339422404766,
+              -2.321822685189545
+            ],
+            [
+              32.384476313988365,
+              15.205659593145052,
+              3.7338368128985167
+            ]
+          ],
+          "centroid_distance_median_mm": 0.08156545160194459,
+          "triangle_normal_dot_median": -0.9994920947467375,
+          "opposite_normal_dot_lt_neg05": 101
+        },
+        "R_posterior_orbit": {
+          "pairs": 102,
+          "affected_vertices_n": 113,
+          "bbox_mm": [
+            [
+              -32.42398053407669,
+              14.234442263841629,
+              -2.1604744639868536
+            ],
+            [
+              -28.269562870264053,
+              15.203768542657295,
+              3.729897279602786
+            ]
+          ],
+          "centroid_distance_median_mm": 0.08048454348256055,
+          "triangle_normal_dot_median": -0.9995538245707224,
+          "opposite_normal_dot_lt_neg05": 102
+        }
+      }
+    },
+    {
+      "label": "A05_actual_dense_sculpt",
+      "vertices": 231278,
+      "triangles": 462038,
+      "pairs": 424,
+      "regions": {
+        "L_posterior_orbit": {
+          "pairs": 212,
+          "affected_vertices_n": 220,
+          "bbox_mm": [
+            [
+              28.162254641453426,
+              14.194549216578404,
+              -2.253095037303865
+            ],
+            [
+              32.34880665938059,
+              15.206676131735245,
+              3.7155050861959658
+            ]
+          ],
+          "centroid_distance_median_mm": 0.04333270097688456,
+          "triangle_normal_dot_median": -0.9996487502861758,
+          "opposite_normal_dot_lt_neg05": 212
+        },
+        "R_posterior_orbit": {
+          "pairs": 212,
+          "affected_vertices_n": 224,
+          "bbox_mm": [
+            [
+              -32.39030701418718,
+              14.204477270444235,
+              -2.2246665709341564
+            ],
+            [
+              -28.278713735441368,
+              15.205467585474253,
+              3.7150755524635315
+            ]
+          ],
+          "centroid_distance_median_mm": 0.04189757700343008,
+          "triangle_normal_dot_median": -0.9996876396090574,
+          "opposite_normal_dot_lt_neg05": 212
+        }
+      }
+    }
+  ]
+}

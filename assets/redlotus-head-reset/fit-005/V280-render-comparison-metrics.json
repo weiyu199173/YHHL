@@ -1,0 +1,8 @@
+{
+  "mean_absolute_8bit_difference": 0.0,
+  "max_8bit_difference": 0,
+  "fraction_pixels_any_diff": 0.0,
+  "same_camera_lights_materials": true,
+  "source_file": "V280-source-105mm.png",
+  "repair_file": "V280-repaired-105mm.png"
+}

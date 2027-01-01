@@ -1,0 +1,65 @@
+{
+  "source_sha256": "aec82ef8fb5097d4c722936bb60dbc1031f545ef405bd4504143f75d8c6972c3",
+  "method": "harmonic disk with preserved boundary; no topology deletion",
+  "source_reversible": true,
+  "results": {
+    "A03": {
+      "vertices": 3706,
+      "polygons": 3681,
+      "triangles": 7342,
+      "UV_SHA256": "1614a1fd18326d2731828e4773cf7978102631d519d4c1f05edb596e94f45837",
+      "unchanged_outside_patch_n": 3529,
+      "moved_vertices_n": 177,
+      "max_displacement_mm": 3.552996873855591,
+      "min_posterior_eye_clearance_bound_mm": {
+        "L": 1.069778561592102,
+        "R": 0.8650524616241455
+      },
+      "original_coords_SHA256": "3d990f6d1f64ddf3345b23b785006a0548df4334bf0ffa6e1b73943dd528adc9",
+      "target_coords_SHA256": "b819949fe347b0fe7f4e879de7c72652b8e271c7b7a625ed0d75e3653f94f3d6",
+      "actual_coords_SHA256": "3a17bfe3fe054ce62190653d4c789060dcb02c224a1aa161efb47472e28e3821",
+      "source_pairs": 108,
+      "repaired_pairs": 43,
+      "new_pairs_fixed_source_triangulation": 0,
+      "actual_evaluated_triangulation_exact": true,
+      "eye_SHA256": {
+        "L": "ed8d21ff246e8a6101c502cecbbc4e7d4c8f377cbfad3a72d7289f22697eea78",
+        "R": "e2ff6c0ccb401b6da061a66cd7a1f169395ec0d4173aa648953d3e43b6822527"
+      },
+      "source_key_and_repair_separable": true,
+      "subdiv2_pairs": 0,
+      "subdiv3_pairs": 0
+    },
+    "A05": {
+      "vertices": 231278,
+      "polygons": 231019,
+      "triangles": 462038,
+      "UV_SHA256": "62a938e6440dde6157eb7e0c511579a4265c5e3e3628bd00daa8503cdb19a6ca",
+      "unchanged_outside_patch_n": 217962,
+      "moved_vertices_n": 13316,
+      "max_displacement_mm": 3.0510120391845703,
+      "min_posterior_eye_clearance_bound_mm": {
+        "L": 0.9728390574455261,
+        "R": 0.7684165835380554
+      },
+      "original_coords_SHA256": "0de21e66ce998f7f25ad15ed3185679d0ecf7f16375a8fc2a39bdc2b030fb798",
+      "target_coords_SHA256": "1c9a20442cb285522fa3aa9cb4da338865bc7adcb8cfa967c8ffef40f7e609ea",
+      "actual_coords_SHA256": "9ff2b90ab3eda0aa5658b5b3fbd5e858ca89ca4105c4bde731a7a6d9865dbc01",
+      "source_pairs": 424,
+      "repaired_pairs": 0,
+      "new_pairs_fixed_source_triangulation": 0,
+      "actual_evaluated_triangulation_exact": false,
+      "eye_SHA256": {
+        "L": "ed8d21ff246e8a6101c502cecbbc4e7d4c8f377cbfad3a72d7289f22697eea78",
+        "R": "e2ff6c0ccb401b6da061a66cd7a1f169395ec0d4173aa648953d3e43b6822527"
+      },
+      "source_key_and_repair_separable": true,
+      "neck_ring_edges": 516,
+      "neck_nonmanifold_other": 0,
+      "neck_exact": true
+    }
+  },
+  "file": "V280-orbital-wall-repair-editable.blend",
+  "bytes": 18580791,
+  "SHA256": "c24e97429a24e3f4914d252d8b247445817cb5da53dae5751d919bc51bc5cd7a"
+}

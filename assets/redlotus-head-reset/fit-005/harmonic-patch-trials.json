@@ -1,0 +1,678 @@
+{
+  "A03": {
+    "A03-t11-d1.5": [
+      {
+        "side": 1,
+        "interior": 104,
+        "boundary": 21,
+        "faces": 227,
+        "projected_orientation_inconsistent": 0,
+        "min_area_mm2": 0.048385277154499945,
+        "max_displacement_mm": 3.4246899690250787,
+        "new_y_range": [
+          11.664946430051991,
+          13.884363919822114
+        ]
+      },
+      {
+        "side": -1,
+        "interior": 104,
+        "boundary": 21,
+        "faces": 227,
+        "projected_orientation_inconsistent": 0,
+        "min_area_mm2": 0.082821984672164,
+        "max_displacement_mm": 3.0298995241424604,
+        "new_y_range": [
+          11.728593725451075,
+          13.896575937408215
+        ]
+      }
+    ],
+    "A03-t11-d2.5": [
+      {
+        "side": 1,
+        "interior": 104,
+        "boundary": 21,
+        "faces": 227,
+        "projected_orientation_inconsistent": 0,
+        "min_area_mm2": 0.051224586539370426,
+        "max_displacement_mm": 3.469421651851152,
+        "new_y_range": [
+          11.727118242878005,
+          14.8781405315943
+        ]
+      },
+      {
+        "side": -1,
+        "interior": 104,
+        "boundary": 21,
+        "faces": 227,
+        "projected_orientation_inconsistent": 0,
+        "min_area_mm2": 0.08726902302642353,
+        "max_displacement_mm": 3.090378264758907,
+        "new_y_range": [
+          11.811956191818723,
+          14.88592568212743
+        ]
+      }
+    ],
+    "A03-t11-d3.5": [
+      {
+        "side": 1,
+        "interior": 104,
+        "boundary": 21,
+        "faces": 227,
+        "projected_orientation_inconsistent": 0,
+        "min_area_mm2": 0.05506745097429098,
+        "max_displacement_mm": 3.716463248336105,
+        "new_y_range": [
+          11.78929005570402,
+          15.874879562758478
+        ]
+      },
+      {
+        "side": -1,
+        "interior": 104,
+        "boundary": 21,
+        "faces": 227,
+        "projected_orientation_inconsistent": 0,
+        "min_area_mm2": 0.09352720339246212,
+        "max_displacement_mm": 3.2877759519834826,
+        "new_y_range": [
+          11.89531865818637,
+          15.875275426846645
+        ]
+      }
+    ],
+    "A03-t12-d1.5": [
+      {
+        "side": 1,
+        "interior": 95,
+        "boundary": 21,
+        "faces": 209,
+        "projected_orientation_inconsistent": 0,
+        "min_area_mm2": 0.049226704831572335,
+        "max_displacement_mm": 3.398689038294717,
+        "new_y_range": [
+          12.788261983512289,
+          14.406646496877192
+        ]
+      },
+      {
+        "side": -1,
+        "interior": 95,
+        "boundary": 21,
+        "faces": 209,
+        "projected_orientation_inconsistent": 0,
+        "min_area_mm2": 0.08435463774857618,
+        "max_displacement_mm": 2.9300873823102953,
+        "new_y_range": [
+          12.808233648557339,
+          14.402152428062276
+        ]
+      }
+    ],
+    "A03-t12-d2.5": [
+      {
+        "side": 1,
+        "interior": 95,
+        "boundary": 21,
+        "faces": 209,
+        "projected_orientation_inconsistent": 0,
+        "min_area_mm2": 0.05280151596847295,
+        "max_displacement_mm": 3.5091747182557063,
+        "new_y_range": [
+          12.885032148272597,
+          15.396030967437078
+        ]
+      },
+      {
+        "side": -1,
+        "interior": 95,
+        "boundary": 21,
+        "faces": 209,
+        "projected_orientation_inconsistent": 0,
+        "min_area_mm2": 0.09019756924289783,
+        "max_displacement_mm": 3.025472357225912,
+        "new_y_range": [
+          12.884199533574574,
+          15.401955748700612
+        ]
+      }
+    ],
+    "A03-t12-d3.5": [
+      {
+        "side": 1,
+        "interior": 95,
+        "boundary": 21,
+        "faces": 209,
+        "projected_orientation_inconsistent": 0,
+        "min_area_mm2": 0.05763055171600351,
+        "max_displacement_mm": 3.7467593546490736,
+        "new_y_range": [
+          12.948011788964576,
+          16.38765860311011
+        ]
+      },
+      {
+        "side": -1,
+        "interior": 95,
+        "boundary": 21,
+        "faces": 209,
+        "projected_orientation_inconsistent": 0,
+        "min_area_mm2": 0.09824958757374841,
+        "max_displacement_mm": 3.19971149718733,
+        "new_y_range": [
+          12.960165418591808,
+          16.40175906933895
+        ]
+      }
+    ],
+    "A03-t12.5-d1.5": [
+      {
+        "side": 1,
+        "interior": 89,
+        "boundary": 23,
+        "faces": 199,
+        "projected_orientation_inconsistent": 0,
+        "min_area_mm2": 0.052488269745675595,
+        "max_displacement_mm": 3.4136392348346245,
+        "new_y_range": [
+          12.914466410902277,
+          14.927818930121427
+        ]
+      },
+      {
+        "side": -1,
+        "interior": 88,
+        "boundary": 24,
+        "faces": 198,
+        "projected_orientation_inconsistent": 0,
+        "min_area_mm2": 0.08804010649365139,
+        "max_displacement_mm": 2.9358000287790342,
+        "new_y_range": [
+          12.920209385994049,
+          14.921028208413084
+        ]
+      }
+    ],
+    "A03-t12.5-d2.5": [
+      {
+        "side": 1,
+        "interior": 89,
+        "boundary": 23,
+        "faces": 199,
+        "projected_orientation_inconsistent": 0,
+        "min_area_mm2": 0.057411164298785476,
+        "max_displacement_mm": 3.55299638808438,
+        "new_y_range": [
+          12.95924410594551,
+          15.920082385455075
+        ]
+      },
+      {
+        "side": -1,
+        "interior": 88,
+        "boundary": 24,
+        "faces": 198,
+        "projected_orientation_inconsistent": 0,
+        "min_area_mm2": 0.09591480931579034,
+        "max_displacement_mm": 3.0541437892329846,
+        "new_y_range": [
+          12.976859369538914,
+          15.919883038291422
+        ]
+      }
+    ],
+    "A03-t12.5-d3.5": [
+      {
+        "side": 1,
+        "interior": 89,
+        "boundary": 23,
+        "faces": 199,
+        "projected_orientation_inconsistent": 0,
+        "min_area_mm2": 0.06410658436648554,
+        "max_displacement_mm": 3.7920857616622192,
+        "new_y_range": [
+          13.004021800988742,
+          16.91234584078872
+        ]
+      },
+      {
+        "side": -1,
+        "interior": 88,
+        "boundary": 24,
+        "faces": 198,
+        "projected_orientation_inconsistent": 0,
+        "min_area_mm2": 0.1067010659507424,
+        "max_displacement_mm": 3.2318064073879924,
+        "new_y_range": [
+          13.03350935308378,
+          16.918737868169764
+        ]
+      }
+    ],
+    "A03-t13-d1.5": [
+      {
+        "side": 1,
+        "interior": 77,
+        "boundary": 23,
+        "faces": 175,
+        "projected_orientation_inconsistent": 0,
+        "min_area_mm2": 0.05903502433548217,
+        "max_displacement_mm": 3.172884418918796,
+        "new_y_range": [
+          13.559813686975293,
+          15.437462664883066
+        ]
+      },
+      {
+        "side": -1,
+        "interior": 77,
+        "boundary": 23,
+        "faces": 175,
+        "projected_orientation_inconsistent": 0,
+        "min_area_mm2": 0.0865453070128958,
+        "max_displacement_mm": 2.8687140216552702,
+        "new_y_range": [
+          13.555387980632114,
+          15.411555424697978
+        ]
+      }
+    ],
+    "A03-t13-d2.5": [
+      {
+        "side": 1,
+        "interior": 77,
+        "boundary": 23,
+        "faces": 175,
+        "projected_orientation_inconsistent": 0,
+        "min_area_mm2": 0.06537672020601784,
+        "max_displacement_mm": 3.3453343305858625,
+        "new_y_range": [
+          13.596095003337824,
+          16.41841159248738
+        ]
+      },
+      {
+        "side": -1,
+        "interior": 77,
+        "boundary": 23,
+        "faces": 175,
+        "projected_orientation_inconsistent": 0,
+        "min_area_mm2": 0.09604975045211825,
+        "max_displacement_mm": 3.011657600029891,
+        "new_y_range": [
+          13.60110886511364,
+          16.391853171421747
+        ]
+      }
+    ],
+    "A03-t13-d3.5": [
+      {
+        "side": 1,
+        "interior": 77,
+        "boundary": 23,
+        "faces": 175,
+        "projected_orientation_inconsistent": 0,
+        "min_area_mm2": 0.070355989579629,
+        "max_displacement_mm": 3.5884407719063285,
+        "new_y_range": [
+          13.632376319700354,
+          17.399360520091697
+        ]
+      },
+      {
+        "side": -1,
+        "interior": 77,
+        "boundary": 23,
+        "faces": 175,
+        "projected_orientation_inconsistent": 0,
+        "min_area_mm2": 0.10838080262964771,
+        "max_displacement_mm": 3.193726307206614,
+        "new_y_range": [
+          13.646829749595163,
+          17.376039517253695
+        ]
+      }
+    ]
+  },
+  "A05": {
+    "A05-t11-d1.5": [
+      {
+        "side": 1,
+        "interior": 7733,
+        "boundary": 171,
+        "faces": 15635,
+        "projected_orientation_inconsistent": 0,
+        "min_area_mm2": 9.846009215586253e-06,
+        "max_displacement_mm": 3.52021210981384,
+        "new_y_range": [
+          11.05303554760684,
+          12.683052851376434
+        ]
+      },
+      {
+        "side": -1,
+        "interior": 7728,
+        "boundary": 173,
+        "faces": 15627,
+        "projected_orientation_inconsistent": 0,
+        "min_area_mm2": 1.7716193046524747e-05,
+        "max_displacement_mm": 3.121760922796685,
+        "new_y_range": [
+          11.050563834104423,
+          12.69135524866521
+        ]
+      }
+    ],
+    "A05-t11-d2.5": [
+      {
+        "side": 1,
+        "interior": 7733,
+        "boundary": 171,
+        "faces": 15635,
+        "projected_orientation_inconsistent": 0,
+        "min_area_mm2": 1.0256789289423748e-05,
+        "max_displacement_mm": 3.303071903529619,
+        "new_y_range": [
+          11.053930329421018,
+          13.683027356931774
+        ]
+      },
+      {
+        "side": -1,
+        "interior": 7728,
+        "boundary": 173,
+        "faces": 15627,
+        "projected_orientation_inconsistent": 0,
+        "min_area_mm2": 1.8423639275156855e-05,
+        "max_displacement_mm": 2.916629805794317,
+        "new_y_range": [
+          11.051323183870998,
+          13.691291528694606
+        ]
+      }
+    ],
+    "A05-t11-d3.5": [
+      {
+        "side": 1,
+        "interior": 7733,
+        "boundary": 171,
+        "faces": 15635,
+        "projected_orientation_inconsistent": 0,
+        "min_area_mm2": 1.084124417062196e-05,
+        "max_displacement_mm": 3.3367182104993662,
+        "new_y_range": [
+          11.054719817554679,
+          14.68300186248711
+        ]
+      },
+      {
+        "side": -1,
+        "interior": 7728,
+        "boundary": 173,
+        "faces": 15627,
+        "projected_orientation_inconsistent": 0,
+        "min_area_mm2": 1.94328896056108e-05,
+        "max_displacement_mm": 2.8892982569255556,
+        "new_y_range": [
+          11.051883991176489,
+          14.691227808724001
+        ]
+      }
+    ],
+    "A05-t12-d1.5": [
+      {
+        "side": 1,
+        "interior": 7074,
+        "boundary": 174,
+        "faces": 14320,
+        "projected_orientation_inconsistent": 0,
+        "min_area_mm2": 1.0546660299535764e-05,
+        "max_displacement_mm": 3.072916540979364,
+        "new_y_range": [
+          12.045057479703976,
+          13.651892774128248
+        ]
+      },
+      {
+        "side": -1,
+        "interior": 7066,
+        "boundary": 175,
+        "faces": 14305,
+        "projected_orientation_inconsistent": 0,
+        "min_area_mm2": 1.8462444098790962e-05,
+        "max_displacement_mm": 2.690107674929146,
+        "new_y_range": [
+          12.050776870545524,
+          13.660356166168661
+        ]
+      }
+    ],
+    "A05-t12-d2.5": [
+      {
+        "side": 1,
+        "interior": 7074,
+        "boundary": 174,
+        "faces": 14320,
+        "projected_orientation_inconsistent": 0,
+        "min_area_mm2": 1.1191103912187249e-05,
+        "max_displacement_mm": 3.041920502903741,
+        "new_y_range": [
+          12.046576788240285,
+          14.651740092780171
+        ]
+      },
+      {
+        "side": -1,
+        "interior": 7066,
+        "boundary": 175,
+        "faces": 14305,
+        "projected_orientation_inconsistent": 0,
+        "min_area_mm2": 1.9547910783788247e-05,
+        "max_displacement_mm": 2.6855056779025945,
+        "new_y_range": [
+          12.052177504942257,
+          14.660060700612247
+        ]
+      }
+    ],
+    "A05-t12-d3.5": [
+      {
+        "side": 1,
+        "interior": 7074,
+        "boundary": 174,
+        "faces": 14320,
+        "projected_orientation_inconsistent": 0,
+        "min_area_mm2": 1.2089475258821934e-05,
+        "max_displacement_mm": 3.2155573890179774,
+        "new_y_range": [
+          12.048096096776597,
+          15.651708992567022
+        ]
+      },
+      {
+        "side": -1,
+        "interior": 7066,
+        "boundary": 175,
+        "faces": 14305,
+        "projected_orientation_inconsistent": 0,
+        "min_area_mm2": 2.1066618765243854e-05,
+        "max_displacement_mm": 2.8031287651683745,
+        "new_y_range": [
+          12.053437205388011,
+          15.659947225033525
+        ]
+      }
+    ],
+    "A05-t12.5-d1.5": [
+      {
+        "side": 1,
+        "interior": 6662,
+        "boundary": 176,
+        "faces": 13498,
+        "projected_orientation_inconsistent": 0,
+        "min_area_mm2": 1.0929878160513404e-05,
+        "max_displacement_mm": 2.9870487627444278,
+        "new_y_range": [
+          12.553365782998139,
+          14.13629144590049
+        ]
+      },
+      {
+        "side": -1,
+        "interior": 6654,
+        "boundary": 181,
+        "faces": 13487,
+        "projected_orientation_inconsistent": 0,
+        "min_area_mm2": 1.899150339683021e-05,
+        "max_displacement_mm": 2.5874253046195563,
+        "new_y_range": [
+          12.557257576722778,
+          14.140575205174802
+        ]
+      }
+    ],
+    "A05-t12.5-d2.5": [
+      {
+        "side": 1,
+        "interior": 6662,
+        "boundary": 176,
+        "faces": 13498,
+        "projected_orientation_inconsistent": 0,
+        "min_area_mm2": 1.174964925385135e-05,
+        "max_displacement_mm": 3.0510116105052716,
+        "new_y_range": [
+          12.554808816414662,
+          15.136088453993082
+        ]
+      },
+      {
+        "side": -1,
+        "interior": 6654,
+        "boundary": 181,
+        "faces": 13487,
+        "projected_orientation_inconsistent": 0,
+        "min_area_mm2": 2.0367426917243266e-05,
+        "max_displacement_mm": 2.643207857385399,
+        "new_y_range": [
+          12.55854015047382,
+          15.140387452562035
+        ]
+      }
+    ],
+    "A05-t12.5-d3.5": [
+      {
+        "side": 1,
+        "interior": 6662,
+        "boundary": 176,
+        "faces": 13498,
+        "projected_orientation_inconsistent": 0,
+        "min_area_mm2": 1.287877643215514e-05,
+        "max_displacement_mm": 3.286462032704127,
+        "new_y_range": [
+          12.556251849831183,
+          16.135885462085675
+        ]
+      },
+      {
+        "side": -1,
+        "interior": 6654,
+        "boundary": 181,
+        "faces": 13487,
+        "projected_orientation_inconsistent": 0,
+        "min_area_mm2": 2.2264743403835614e-05,
+        "max_displacement_mm": 2.789702783491463,
+        "new_y_range": [
+          12.559822724224864,
+          16.140205671439464
+        ]
+      }
+    ],
+    "A05-t13-d1.5": [
+      {
+        "side": 1,
+        "interior": 6171,
+        "boundary": 178,
+        "faces": 12518,
+        "projected_orientation_inconsistent": 0,
+        "min_area_mm2": 1.1472740967801188e-05,
+        "max_displacement_mm": 2.89772406732197,
+        "new_y_range": [
+          13.028359647152886,
+          14.610987771488354
+        ]
+      },
+      {
+        "side": -1,
+        "interior": 6161,
+        "boundary": 181,
+        "faces": 12501,
+        "projected_orientation_inconsistent": 0,
+        "min_area_mm2": 1.91607895898028e-05,
+        "max_displacement_mm": 2.4830847113215504,
+        "new_y_range": [
+          13.019605897184237,
+          14.615681584435213
+        ]
+      }
+    ],
+    "A05-t13-d2.5": [
+      {
+        "side": 1,
+        "interior": 6171,
+        "boundary": 178,
+        "faces": 12518,
+        "projected_orientation_inconsistent": 0,
+        "min_area_mm2": 1.2523651852555044e-05,
+        "max_displacement_mm": 3.0347659961814952,
+        "new_y_range": [
+          13.02975025224944,
+          15.610975326031543
+        ]
+      },
+      {
+        "side": -1,
+        "interior": 6161,
+        "boundary": 181,
+        "faces": 12501,
+        "projected_orientation_inconsistent": 0,
+        "min_area_mm2": 2.09063701607079e-05,
+        "max_displacement_mm": 2.582161114277759,
+        "new_y_range": [
+          13.0209665043857,
+          15.615628572773353
+        ]
+      }
+    ],
+    "A05-t13-d3.5": [
+      {
+        "side": 1,
+        "interior": 6171,
+        "boundary": 178,
+        "faces": 12518,
+        "projected_orientation_inconsistent": 0,
+        "min_area_mm2": 1.3948615726061738e-05,
+        "max_displacement_mm": 3.3076858922311065,
+        "new_y_range": [
+          13.031140857345997,
+          16.61096288057473
+        ]
+      },
+      {
+        "side": -1,
+        "interior": 6161,
+        "boundary": 181,
+        "faces": 12501,
+        "projected_orientation_inconsistent": 0,
+        "min_area_mm2": 2.327277836005064e-05,
+        "max_displacement_mm": 2.7449664525085398,
+        "new_y_range": [
+          13.022327111587165,
+          16.61557556111149
+        ]
+      }
+    ]
+  }
+}

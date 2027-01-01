@@ -1,0 +1,41 @@
+{
+  "file": "V280-orbital-wall-repair-editable.blend",
+  "SHA256": "c24e97429a24e3f4914d252d8b247445817cb5da53dae5751d919bc51bc5cd7a",
+  "no_private_embeds": true,
+  "reopen_pass": true,
+  "result": {
+    "A03": {
+      "reopened_source_and_repaired_exact": true,
+      "source_nonadjacent_BVH_pairs": 108,
+      "repaired_nonadjacent_BVH_pairs": 43,
+      "minimum_triangle_area_mm2_before_after": [
+        0.02493024803698063,
+        0.057411033660173416
+      ],
+      "degenerate_triangles_before_after": [
+        0,
+        0
+      ],
+      "unchanged_outside_patch": 3529,
+      "UV_and_eyes_exact": true,
+      "subdiv2_repair_pairs": 0,
+      "subdiv3_repair_pairs": 0
+    },
+    "A05": {
+      "reopened_source_and_repaired_exact": true,
+      "source_nonadjacent_BVH_pairs": 424,
+      "repaired_nonadjacent_BVH_pairs": 0,
+      "minimum_triangle_area_mm2_before_after": [
+        2.1423186069569056e-07,
+        2.1423186069569056e-07
+      ],
+      "degenerate_triangles_before_after": [
+        0,
+        0
+      ],
+      "unchanged_outside_patch": 217962,
+      "UV_and_eyes_exact": true,
+      "neck_exact": true
+    }
+  }
+}
