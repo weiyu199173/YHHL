@@ -1,0 +1,454 @@
+{
+  "actual_native_geometry_equal": 34,
+  "actual_new_uv_hashes_match_authored": 34,
+  "original_materials_still_used_unchanged": [
+    "V17 natural dark auburn hair volume core"
+  ],
+  "original_materials_exclusively_targeted_and_unused_after_save": [
+    "V165 dark burgundy surface tress core",
+    "V25 long wine locks inner shadow",
+    "V52 soft sculpted wine brown crest root",
+    "V67 natural swept warm auburn ridge volume",
+    "V91 actual rear-root auburn hair cap"
+  ],
+  "original_material_definitions_from_V263": {
+    "V165 dark burgundy surface tress core": {
+      "name": "V165 dark burgundy surface tress core",
+      "users": 5,
+      "color": [
+        0.03200000151991844,
+        0.007000000216066837,
+        0.01600000075995922,
+        1.0
+      ],
+      "roughness": 0.4650000035762787,
+      "specular": 0.30000001192092896,
+      "anisotropic": 0.699999988079071,
+      "rotation": 0.0,
+      "coat": 0.02500000037252903,
+      "nodes": [
+        [
+          "Principled BSDF",
+          "BSDF_PRINCIPLED"
+        ],
+        [
+          "Material Output",
+          "OUTPUT_MATERIAL"
+        ]
+      ],
+      "links": [
+        [
+          "Principled BSDF",
+          "BSDF",
+          "Material Output",
+          "Surface"
+        ]
+      ]
+    },
+    "V17 natural dark auburn hair volume core": {
+      "name": "V17 natural dark auburn hair volume core",
+      "users": 20,
+      "color": [
+        0.02405376173555851,
+        0.004889472387731075,
+        0.00986327975988388,
+        1.0
+      ],
+      "roughness": 0.49000000953674316,
+      "specular": 0.25999999046325684,
+      "anisotropic": 0.7200000286102295,
+      "rotation": 0.0,
+      "coat": 0.0,
+      "nodes": [
+        [
+          "Principled BSDF",
+          "BSDF_PRINCIPLED"
+        ],
+        [
+          "Material Output",
+          "OUTPUT_MATERIAL"
+        ]
+      ],
+      "links": [
+        [
+          "Principled BSDF",
+          "BSDF",
+          "Material Output",
+          "Surface"
+        ]
+      ]
+    },
+    "V25 long wine locks inner shadow": {
+      "name": "V25 long wine locks inner shadow",
+      "users": 14,
+      "color": [
+        0.027561601251363754,
+        0.005456999875605106,
+        0.010639999993145466,
+        1.0
+      ],
+      "roughness": 0.4699999988079071,
+      "specular": 0.4000000059604645,
+      "anisotropic": 0.7200000286102295,
+      "rotation": 0.0,
+      "coat": 0.0,
+      "nodes": [
+        [
+          "Principled BSDF",
+          "BSDF_PRINCIPLED"
+        ],
+        [
+          "Material Output",
+          "OUTPUT_MATERIAL"
+        ]
+      ],
+      "links": [
+        [
+          "Principled BSDF",
+          "BSDF",
+          "Material Output",
+          "Surface"
+        ]
+      ]
+    },
+    "V52 soft sculpted wine brown crest root": {
+      "name": "V52 soft sculpted wine brown crest root",
+      "users": 7,
+      "color": [
+        0.02879999950528145,
+        0.006719999946653843,
+        0.010300000198185444,
+        1.0
+      ],
+      "roughness": 0.4300000071525574,
+      "specular": 0.3799999952316284,
+      "anisotropic": 0.75,
+      "rotation": 0.0,
+      "coat": 0.0,
+      "nodes": [
+        [
+          "Principled BSDF",
+          "BSDF_PRINCIPLED"
+        ],
+        [
+          "Material Output",
+          "OUTPUT_MATERIAL"
+        ]
+      ],
+      "links": [
+        [
+          "Principled BSDF",
+          "BSDF",
+          "Material Output",
+          "Surface"
+        ]
+      ]
+    },
+    "V67 natural swept warm auburn ridge volume": {
+      "name": "V67 natural swept warm auburn ridge volume",
+      "users": 6,
+      "color": [
+        0.03360000252723694,
+        0.007840000092983246,
+        0.012360000051558018,
+        1.0
+      ],
+      "roughness": 0.36000001430511475,
+      "specular": 0.4300000071525574,
+      "anisotropic": 0.7799999713897705,
+      "rotation": 0.0,
+      "coat": 0.0,
+      "nodes": [
+        [
+          "Principled BSDF",
+          "BSDF_PRINCIPLED"
+        ],
+        [
+          "Material Output",
+          "OUTPUT_MATERIAL"
+        ]
+      ],
+      "links": [
+        [
+          "Principled BSDF",
+          "BSDF",
+          "Material Output",
+          "Surface"
+        ]
+      ]
+    },
+    "V91 actual rear-root auburn hair cap": {
+      "name": "V91 actual rear-root auburn hair cap",
+      "users": 1,
+      "color": [
+        0.017999999225139618,
+        0.004800000227987766,
+        0.008999999612569809,
+        1.0
+      ],
+      "roughness": 0.5199999809265137,
+      "specular": 0.3400000035762787,
+      "anisotropic": 0.7400000095367432,
+      "rotation": 0.0,
+      "coat": 0.0,
+      "nodes": [
+        [
+          "Principled BSDF",
+          "BSDF_PRINCIPLED"
+        ],
+        [
+          "Material Output",
+          "OUTPUT_MATERIAL"
+        ]
+      ],
+      "links": [
+        [
+          "Principled BSDF",
+          "BSDF",
+          "Material Output",
+          "Surface"
+        ]
+      ]
+    }
+  },
+  "records": [
+    {
+      "object": "V165 independent rear flowing supported burgundy lock 1",
+      "actual_native_geometry_hashes_equal": true,
+      "actual_uv_sha256": "af2c1417ff8c0d7a0915edb17ed645815923c553325956a52c28869e00918821",
+      "old_original_material": "V165 dark burgundy surface tress core",
+      "new_material": "V264 groom aligned | V165 dark burgundy surface tress core"
+    },
+    {
+      "object": "V165 independent rear flowing supported burgundy lock 2",
+      "actual_native_geometry_hashes_equal": true,
+      "actual_uv_sha256": "e3053f67cea0bd9a5672ac1270cc0a6c8cdf8ef4035e534adf106a7209b61aed",
+      "old_original_material": "V165 dark burgundy surface tress core",
+      "new_material": "V264 groom aligned | V165 dark burgundy surface tress core"
+    },
+    {
+      "object": "V165 independent rear flowing supported burgundy lock 3",
+      "actual_native_geometry_hashes_equal": true,
+      "actual_uv_sha256": "c6bf80780cabbc76cee28a0b8626686111fd5c2c7f833f14a29fae754036550c",
+      "old_original_material": "V165 dark burgundy surface tress core",
+      "new_material": "V264 groom aligned | V165 dark burgundy surface tress core"
+    },
+    {
+      "object": "V165 independent rear flowing supported burgundy lock 4",
+      "actual_native_geometry_hashes_equal": true,
+      "actual_uv_sha256": "ebc6527e15d4e54223b0f123ddb7f15469f982e019c3f0552434f5ab46385710",
+      "old_original_material": "V165 dark burgundy surface tress core",
+      "new_material": "V264 groom aligned | V165 dark burgundy surface tress core"
+    },
+    {
+      "object": "V165 independent rear flowing supported burgundy lock 5",
+      "actual_native_geometry_hashes_equal": true,
+      "actual_uv_sha256": "a1bfe5948870cf7e5fd3034585693d25f914f10f4162c32b00432f073c973854",
+      "old_original_material": "V165 dark burgundy surface tress core",
+      "new_material": "V264 groom aligned | V165 dark burgundy surface tress core"
+    },
+    {
+      "object": "V17 true fitted continuous hair base cap",
+      "actual_native_geometry_hashes_equal": true,
+      "actual_uv_sha256": "53397bb28741a6afeaad16ea02d4622f03541c77c1d8700c1cf251ac7eb25c57",
+      "old_original_material": "V17 natural dark auburn hair volume core",
+      "new_material": "V264 groom aligned | V17 natural dark auburn hair volume core"
+    },
+    {
+      "object": "V25 high gathered individually tapering wavy lock 00 coherent c",
+      "actual_native_geometry_hashes_equal": true,
+      "actual_uv_sha256": "8e7b5515d2005887dd73b2bdad9a7f08099e5481684284fa78bfee29059a96dc",
+      "old_original_material": "V25 long wine locks inner shadow",
+      "new_material": "V264 groom aligned | V25 long wine locks inner shadow"
+    },
+    {
+      "object": "V25 high gathered individually tapering wavy lock 01 coherent c",
+      "actual_native_geometry_hashes_equal": true,
+      "actual_uv_sha256": "3fb1f6362fe8332361b4648a038f98e02a2aa7924e0b7ee8955443d198f70d9f",
+      "old_original_material": "V25 long wine locks inner shadow",
+      "new_material": "V264 groom aligned | V25 long wine locks inner shadow"
+    },
+    {
+      "object": "V25 high gathered individually tapering wavy lock 02 coherent c",
+      "actual_native_geometry_hashes_equal": true,
+      "actual_uv_sha256": "33088bee23f1a7f187019f697e8924eda3bea579a41f3a3cc4aa2b2cd1c0be52",
+      "old_original_material": "V25 long wine locks inner shadow",
+      "new_material": "V264 groom aligned | V25 long wine locks inner shadow"
+    },
+    {
+      "object": "V25 high gathered individually tapering wavy lock 03 coherent c",
+      "actual_native_geometry_hashes_equal": true,
+      "actual_uv_sha256": "2671cb6e213501bc06c37e3e87ee23732a71c8dc4868aeab152e1649f0e10e7a",
+      "old_original_material": "V25 long wine locks inner shadow",
+      "new_material": "V264 groom aligned | V25 long wine locks inner shadow"
+    },
+    {
+      "object": "V25 high gathered individually tapering wavy lock 04 coherent c",
+      "actual_native_geometry_hashes_equal": true,
+      "actual_uv_sha256": "b7fa8ad6c64df1e0c2f10e91760d9ca1a66d71c4909836636bb76f3aba2ea7d6",
+      "old_original_material": "V25 long wine locks inner shadow",
+      "new_material": "V264 groom aligned | V25 long wine locks inner shadow"
+    },
+    {
+      "object": "V25 high gathered individually tapering wavy lock 05 coherent c",
+      "actual_native_geometry_hashes_equal": true,
+      "actual_uv_sha256": "79ae87484eedc344db70988a74b8acefa5820eb24cfc547b4c2883de88b1face",
+      "old_original_material": "V25 long wine locks inner shadow",
+      "new_material": "V264 groom aligned | V25 long wine locks inner shadow"
+    },
+    {
+      "object": "V25 high gathered individually tapering wavy lock 06 coherent c",
+      "actual_native_geometry_hashes_equal": true,
+      "actual_uv_sha256": "01cfedc3c5b84c9949d238104d743547fa68583cf36844b3847d23b8e387f5eb",
+      "old_original_material": "V25 long wine locks inner shadow",
+      "new_material": "V264 groom aligned | V25 long wine locks inner shadow"
+    },
+    {
+      "object": "V25 high gathered individually tapering wavy lock 07 coherent c",
+      "actual_native_geometry_hashes_equal": true,
+      "actual_uv_sha256": "84bbf101a937243deb7d946e3e87a09714d742b4041d7b996b450f34db04755c",
+      "old_original_material": "V25 long wine locks inner shadow",
+      "new_material": "V264 groom aligned | V25 long wine locks inner shadow"
+    },
+    {
+      "object": "V25 high gathered individually tapering wavy lock 08 coherent c",
+      "actual_native_geometry_hashes_equal": true,
+      "actual_uv_sha256": "73da5d243a17a3490471bcd173f021f1bcf410f5255fa4a1a98beacbfecd97e4",
+      "old_original_material": "V25 long wine locks inner shadow",
+      "new_material": "V264 groom aligned | V25 long wine locks inner shadow"
+    },
+    {
+      "object": "V25 high gathered individually tapering wavy lock 09 coherent c",
+      "actual_native_geometry_hashes_equal": true,
+      "actual_uv_sha256": "42f0ebbda734a6e0cd08555f77f02f5e04db7de245e820d60706fa3754e75029",
+      "old_original_material": "V25 long wine locks inner shadow",
+      "new_material": "V264 groom aligned | V25 long wine locks inner shadow"
+    },
+    {
+      "object": "V25 high gathered individually tapering wavy lock 10 coherent c",
+      "actual_native_geometry_hashes_equal": true,
+      "actual_uv_sha256": "3cd9c6996569d73eafe836c7d23ad817ccd457384cd3ccb72c52b91a5c18a427",
+      "old_original_material": "V25 long wine locks inner shadow",
+      "new_material": "V264 groom aligned | V25 long wine locks inner shadow"
+    },
+    {
+      "object": "V25 high gathered individually tapering wavy lock 11 coherent c",
+      "actual_native_geometry_hashes_equal": true,
+      "actual_uv_sha256": "990f8d1d6c7babc845491ecdfcd74b7936cce5ff8ba0001e7b1abab3465fed69",
+      "old_original_material": "V25 long wine locks inner shadow",
+      "new_material": "V264 groom aligned | V25 long wine locks inner shadow"
+    },
+    {
+      "object": "V25 high gathered individually tapering wavy lock 12 coherent c",
+      "actual_native_geometry_hashes_equal": true,
+      "actual_uv_sha256": "886ecadc15bc542b01a0a60a446dd25b6d88dfe8393da43da94a66c65b02f476",
+      "old_original_material": "V25 long wine locks inner shadow",
+      "new_material": "V264 groom aligned | V25 long wine locks inner shadow"
+    },
+    {
+      "object": "V25 high gathered individually tapering wavy lock 13 coherent c",
+      "actual_native_geometry_hashes_equal": true,
+      "actual_uv_sha256": "c8e9b46a9cafe16a02cab3df48af48fc8f888a9019c93cf90e2b8667223b5648",
+      "old_original_material": "V25 long wine locks inner shadow",
+      "new_material": "V264 groom aligned | V25 long wine locks inner shadow"
+    },
+    {
+      "object": "V52 contoured crest ridge 00",
+      "actual_native_geometry_hashes_equal": true,
+      "actual_uv_sha256": "53f368f090d4cd6e1ce36ee1eeb38b23d5a12004df12b49701615061cbea272d",
+      "old_original_material": "V52 soft sculpted wine brown crest root",
+      "new_material": "V264 groom aligned | V52 soft sculpted wine brown crest root"
+    },
+    {
+      "object": "V52 contoured crest ridge 01",
+      "actual_native_geometry_hashes_equal": true,
+      "actual_uv_sha256": "a0d7efa233a9e8f3d4c6d557287419210bdaf9719459d70f03d4f01a30508029",
+      "old_original_material": "V52 soft sculpted wine brown crest root",
+      "new_material": "V264 groom aligned | V52 soft sculpted wine brown crest root"
+    },
+    {
+      "object": "V52 contoured crest ridge 02",
+      "actual_native_geometry_hashes_equal": true,
+      "actual_uv_sha256": "122c239975fb30423fa3173c45c208e1166549e0a7ed98f860fc1cb372f51aa2",
+      "old_original_material": "V52 soft sculpted wine brown crest root",
+      "new_material": "V264 groom aligned | V52 soft sculpted wine brown crest root"
+    },
+    {
+      "object": "V52 contoured crest ridge 03",
+      "actual_native_geometry_hashes_equal": true,
+      "actual_uv_sha256": "d779ad4fc2f6b02652aa6c9efc327b50ac6e4169263378c3c97e55552cbca3df",
+      "old_original_material": "V52 soft sculpted wine brown crest root",
+      "new_material": "V264 groom aligned | V52 soft sculpted wine brown crest root"
+    },
+    {
+      "object": "V52 contoured crest ridge 04",
+      "actual_native_geometry_hashes_equal": true,
+      "actual_uv_sha256": "c12077e278255abb2c8c9324b6d6a999a8e61e24a953bf31d138a218eb313a7a",
+      "old_original_material": "V52 soft sculpted wine brown crest root",
+      "new_material": "V264 groom aligned | V52 soft sculpted wine brown crest root"
+    },
+    {
+      "object": "V52 contoured crest ridge 05",
+      "actual_native_geometry_hashes_equal": true,
+      "actual_uv_sha256": "39624d8ab4986627b732f63796143551971b3100001ffd7be79c569d0d4ac4a2",
+      "old_original_material": "V52 soft sculpted wine brown crest root",
+      "new_material": "V264 groom aligned | V52 soft sculpted wine brown crest root"
+    },
+    {
+      "object": "V52 contoured crest ridge 06",
+      "actual_native_geometry_hashes_equal": true,
+      "actual_uv_sha256": "44710061e348011996f0556c035df48fed4991f78a5e4cf3e866c39fc0185e0e",
+      "old_original_material": "V52 soft sculpted wine brown crest root",
+      "new_material": "V264 groom aligned | V52 soft sculpted wine brown crest root"
+    },
+    {
+      "object": "V67 actual outer crest glossy flowing ridge 0",
+      "actual_native_geometry_hashes_equal": true,
+      "actual_uv_sha256": "c3f95dc8c8cd7ee852f2add349e65df77eae120dd053edf84c3ca886c66723d8",
+      "old_original_material": "V67 natural swept warm auburn ridge volume",
+      "new_material": "V264 groom aligned | V67 natural swept warm auburn ridge volume"
+    },
+    {
+      "object": "V67 actual outer crest glossy flowing ridge 1",
+      "actual_native_geometry_hashes_equal": true,
+      "actual_uv_sha256": "9469aceab96b1872688d5dfdb4ea09ac214c6ad70a377856d2694080a18ede57",
+      "old_original_material": "V67 natural swept warm auburn ridge volume",
+      "new_material": "V264 groom aligned | V67 natural swept warm auburn ridge volume"
+    },
+    {
+      "object": "V67 actual outer crest glossy flowing ridge 2",
+      "actual_native_geometry_hashes_equal": true,
+      "actual_uv_sha256": "2b2bad2a7b3c742329bffba30e608a00b33aa352d32a5e72e7ac8cac7c830f8a",
+      "old_original_material": "V67 natural swept warm auburn ridge volume",
+      "new_material": "V264 groom aligned | V67 natural swept warm auburn ridge volume"
+    },
+    {
+      "object": "V67 actual outer crest glossy flowing ridge 3",
+      "actual_native_geometry_hashes_equal": true,
+      "actual_uv_sha256": "eebf124bef1922c04079cc8705ff64085b54caf14d79cb9366150101a2a59f80",
+      "old_original_material": "V67 natural swept warm auburn ridge volume",
+      "new_material": "V264 groom aligned | V67 natural swept warm auburn ridge volume"
+    },
+    {
+      "object": "V67 actual outer crest glossy flowing ridge 4",
+      "actual_native_geometry_hashes_equal": true,
+      "actual_uv_sha256": "86a12f70f885b990786e381607d5f6e71d94a69839a9917b856fe2786d7b5570",
+      "old_original_material": "V67 natural swept warm auburn ridge volume",
+      "new_material": "V264 groom aligned | V67 natural swept warm auburn ridge volume"
+    },
+    {
+      "object": "V67 actual outer crest glossy flowing ridge 5",
+      "actual_native_geometry_hashes_equal": true,
+      "actual_uv_sha256": "a7e471ee0ac81e95c7158e1cd212ae82a122ace05adc2b59e503008e34d19255",
+      "old_original_material": "V67 natural swept warm auburn ridge volume",
+      "new_material": "V264 groom aligned | V67 natural swept warm auburn ridge volume"
+    },
+    {
+      "object": "V91 anatomically fitted rear side hair envelope",
+      "actual_native_geometry_hashes_equal": true,
+      "actual_uv_sha256": "2158f78a84905910447b47a39d9ca2bd8b8f323d6bafe476b02a2c89dc50075b",
+      "old_original_material": "V91 actual rear-root auburn hair cap",
+      "new_material": "V264 groom aligned | V91 actual rear-root auburn hair cap"
+    }
+  ]
+}

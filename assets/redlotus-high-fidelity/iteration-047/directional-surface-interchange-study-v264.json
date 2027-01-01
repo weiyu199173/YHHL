@@ -1,0 +1,17 @@
+{
+  "export_only_ngons_triangulated": 39,
+  "export_only_meshes_with_triangulation": 20,
+  "actual_exported_meshes": 34,
+  "actual_reimported_meshes": 34,
+  "real_glb_uv_and_tangent_primitives": 34,
+  "actual_glb_materials": 6,
+  "actual_glb_embedded_images": 8,
+  "material_base_color_normal_present": true,
+  "extensions_used": [
+    "KHR_materials_specular",
+    "KHR_materials_anisotropy"
+  ],
+  "actual_glb_byte_count": 3939856,
+  "actual_glb_sha256": "0f2d5ce5c76ed9e664abf27a7479aac20d401273d53df9cc490b5451aff4e5c7",
+  "scope": "native meshes, UV, PBR original albedo/normal maps, tangent attribute; separate existing curve fibers remain in Blender master"
+}

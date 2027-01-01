@@ -1,0 +1,254 @@
+{
+  "source": "original deterministic mathematical surface generator; no input images",
+  "generator": "generate_directional_maps_v264.py",
+  "normal_maps": {
+    "cap": {
+      "file": "v264-cap-directional-normal.png",
+      "sha256": "a72d7fef414ec76b74ee36dbb26f893cc2438860da7d1564ab9a49317a8e673a",
+      "bytes": 578059,
+      "dimensions": [
+        2048,
+        1024
+      ]
+    },
+    "lock": {
+      "file": "v264-lock-directional-normal.png",
+      "sha256": "c5231e2ae839d8bea9dbf620884aa1a8dbe06fcb32d337c5b7f1b3093bd66a8f",
+      "bytes": 158346,
+      "dimensions": [
+        1024,
+        1024
+      ]
+    }
+  },
+  "families": {
+    "V165 dark burgundy surface tress core": {
+      "source_material": {
+        "name": "V165 dark burgundy surface tress core",
+        "users": 5,
+        "color": [
+          0.03200000151991844,
+          0.007000000216066837,
+          0.01600000075995922,
+          1.0
+        ],
+        "roughness": 0.4650000035762787,
+        "anisotropic": 0.699999988079071,
+        "spec": 0.30000001192092896,
+        "coat": 0.02500000037252903,
+        "kind": "lock"
+      },
+      "albedo": {
+        "file": "v264-00-lock-albedo.png",
+        "sha256": "b2e9ff854dff9f109774b1615061bcb9ab241ab9dfc5994c42b64837de1a6c09",
+        "bytes": 27648,
+        "dimensions": [
+          1024,
+          1024
+        ]
+      },
+      "normal": {
+        "file": "v264-lock-directional-normal.png",
+        "sha256": "c5231e2ae839d8bea9dbf620884aa1a8dbe06fcb32d337c5b7f1b3093bd66a8f",
+        "bytes": 158346,
+        "dimensions": [
+          1024,
+          1024
+        ]
+      },
+      "target_roughness": 0.5550000035762787,
+      "target_specular": 0.228000009059906,
+      "normal_strength": 0.48
+    },
+    "V17 natural dark auburn hair volume core": {
+      "source_material": {
+        "name": "V17 natural dark auburn hair volume core",
+        "users": 20,
+        "color": [
+          0.02405376173555851,
+          0.004889472387731075,
+          0.00986327975988388,
+          1.0
+        ],
+        "roughness": 0.49000000953674316,
+        "anisotropic": 0.7200000286102295,
+        "spec": 0.25999999046325684,
+        "coat": 0.0,
+        "kind": "cap"
+      },
+      "albedo": {
+        "file": "v264-01-cap-albedo.png",
+        "sha256": "525922cb8839d39aeb8e11f9bad56e0bee0cdee162876008c83098e2da5ebf1a",
+        "bytes": 103297,
+        "dimensions": [
+          2048,
+          1024
+        ]
+      },
+      "normal": {
+        "file": "v264-cap-directional-normal.png",
+        "sha256": "a72d7fef414ec76b74ee36dbb26f893cc2438860da7d1564ab9a49317a8e673a",
+        "bytes": 578059,
+        "dimensions": [
+          2048,
+          1024
+        ]
+      },
+      "target_roughness": 0.5800000095367431,
+      "target_specular": 0.1975999927520752,
+      "normal_strength": 0.62
+    },
+    "V25 long wine locks inner shadow": {
+      "source_material": {
+        "name": "V25 long wine locks inner shadow",
+        "users": 14,
+        "color": [
+          0.027561601251363754,
+          0.005456999875605106,
+          0.010639999993145466,
+          1.0
+        ],
+        "roughness": 0.4699999988079071,
+        "anisotropic": 0.7200000286102295,
+        "spec": 0.4000000059604645,
+        "coat": 0.0,
+        "kind": "lock"
+      },
+      "albedo": {
+        "file": "v264-02-lock-albedo.png",
+        "sha256": "0e84cb021a1319451c5b5d0bd30cbd5430e007b7f24c763c5c64b6115cb7bf9c",
+        "bytes": 25496,
+        "dimensions": [
+          1024,
+          1024
+        ]
+      },
+      "normal": {
+        "file": "v264-lock-directional-normal.png",
+        "sha256": "c5231e2ae839d8bea9dbf620884aa1a8dbe06fcb32d337c5b7f1b3093bd66a8f",
+        "bytes": 158346,
+        "dimensions": [
+          1024,
+          1024
+        ]
+      },
+      "target_roughness": 0.5599999988079071,
+      "target_specular": 0.304000004529953,
+      "normal_strength": 0.48
+    },
+    "V52 soft sculpted wine brown crest root": {
+      "source_material": {
+        "name": "V52 soft sculpted wine brown crest root",
+        "users": 7,
+        "color": [
+          0.02879999950528145,
+          0.006719999946653843,
+          0.010300000198185444,
+          1.0
+        ],
+        "roughness": 0.4300000071525574,
+        "anisotropic": 0.75,
+        "spec": 0.3799999952316284,
+        "coat": 0.0,
+        "kind": "lock"
+      },
+      "albedo": {
+        "file": "v264-03-lock-albedo.png",
+        "sha256": "ec0312205843688e4a64539a9b0853f1c15bb09a9c290fdbc5e873a516b37b11",
+        "bytes": 25950,
+        "dimensions": [
+          1024,
+          1024
+        ]
+      },
+      "normal": {
+        "file": "v264-lock-directional-normal.png",
+        "sha256": "c5231e2ae839d8bea9dbf620884aa1a8dbe06fcb32d337c5b7f1b3093bd66a8f",
+        "bytes": 158346,
+        "dimensions": [
+          1024,
+          1024
+        ]
+      },
+      "target_roughness": 0.5200000071525573,
+      "target_specular": 0.2887999963760376,
+      "normal_strength": 0.48
+    },
+    "V67 natural swept warm auburn ridge volume": {
+      "source_material": {
+        "name": "V67 natural swept warm auburn ridge volume",
+        "users": 6,
+        "color": [
+          0.03360000252723694,
+          0.007840000092983246,
+          0.012360000051558018,
+          1.0
+        ],
+        "roughness": 0.36000001430511475,
+        "anisotropic": 0.7799999713897705,
+        "spec": 0.4300000071525574,
+        "coat": 0.0,
+        "kind": "lock"
+      },
+      "albedo": {
+        "file": "v264-04-lock-albedo.png",
+        "sha256": "70e504d73fe87264f9d0bc5a01bbe5c5528388ce4b55a3167182b7f73b536033",
+        "bytes": 27377,
+        "dimensions": [
+          1024,
+          1024
+        ]
+      },
+      "normal": {
+        "file": "v264-lock-directional-normal.png",
+        "sha256": "c5231e2ae839d8bea9dbf620884aa1a8dbe06fcb32d337c5b7f1b3093bd66a8f",
+        "bytes": 158346,
+        "dimensions": [
+          1024,
+          1024
+        ]
+      },
+      "target_roughness": 0.47,
+      "target_specular": 0.3268000054359436,
+      "normal_strength": 0.48
+    },
+    "V91 actual rear-root auburn hair cap": {
+      "source_material": {
+        "name": "V91 actual rear-root auburn hair cap",
+        "users": 1,
+        "color": [
+          0.017999999225139618,
+          0.004800000227987766,
+          0.008999999612569809,
+          1.0
+        ],
+        "roughness": 0.5199999809265137,
+        "anisotropic": 0.7400000095367432,
+        "spec": 0.3400000035762787,
+        "coat": 0.0,
+        "kind": "cap"
+      },
+      "albedo": {
+        "file": "v264-05-cap-albedo.png",
+        "sha256": "56e49124092398ca45f430421f9e4cbe4a2cb44a43005d4ea462717f6dde5f7f",
+        "bytes": 98543,
+        "dimensions": [
+          2048,
+          1024
+        ]
+      },
+      "normal": {
+        "file": "v264-cap-directional-normal.png",
+        "sha256": "a72d7fef414ec76b74ee36dbb26f893cc2438860da7d1564ab9a49317a8e673a",
+        "bytes": 578059,
+        "dimensions": [
+          2048,
+          1024
+        ]
+      },
+      "target_roughness": 0.6099999809265136,
+      "target_specular": 0.2584000027179718,
+      "normal_strength": 0.62
+    }
+  }
+}
