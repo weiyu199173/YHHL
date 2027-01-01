@@ -1,0 +1,11 @@
+# V263 — shaped actual native ponytail lock cross-sections
+
+Baseline V262, commit 85ae76d1a8c3d3f2fa6645c33ed5ee53c44de89e. Actual reference inspected privately; no reference pixels in this stage. This is an incremental editable modeling study, not a final accepted asset.
+
+The true rear camera ray grid located 435 samples on ten V165/V25 native lock meshes and their associated 15 physical fiber groups. Their actual ordered 16-vertex rings supply per-section principal axes via SVD; reshape cross-section widths/depths and add a subdued 3D irregularity to the original surfaces while holding centerlines, anchors and ends. Matching individual fibers use the same ring frames but only 40% of core narrowing, preserving coverage. The source material and lighting remain unchanged, not a paintover.
+
+The actual reloaded candidate changes 221,644 native coordinates >1 micrometre, maximum 3.628 mm. 31,292 root coordinate entries remain within 10 micrometres. Native topology, UV, material and curve structures match for all 25 objects; all other 1,499 independent objects and 46 facial shapes are unchanged. 15,824 moved mesh vertices tested against actual body surface: zero new penetration >0.5mm where formerly clear >1mm; neutral static test only, not dynamic armor collision proof. Ten reshaped native meshes independently exported and reimported as GLB; the 15 fiber curve groups remain editable in the full native master.
+
+Same fixed rear 85mm camera, 24 samples: actual target core hits 187 -> 136, fiber-group hits 248 -> 247. 200 matched target rays median movement 0.491 mm; tail region MAE 5.308, 28,165 pixels with maximum channel delta >16. Same side 85mm 16spp, face region pixel MAE exactly zero. Three orthographic 20spp views. Broad left-side glossy strips visibly recede; right strip and crown still too smooth, and hair is not a final match. Next consider a separate, ring-aligned UV/tangent and longitudinal physical optical study on actual exposed cap/core surfaces with exact comparison, preserving actual geometry.
+
+Packed master 76,156,501 bytes SHA256 d4f1ab4374adf561b6382dfffda301f462d389e633d1c5b38458ce2b6a8ac454. Restore via python restore_master.py; independently reshape-only mesh interchange via python restore_locks_glb.py. Five original packed CC0 images unchanged, no private reference images, text or linked libraries.

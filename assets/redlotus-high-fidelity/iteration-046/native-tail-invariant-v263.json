@@ -1,0 +1,159 @@
+{
+  "actual_matched_topology_uv_materials_curve_structure": 25,
+  "loaded_native_changed_over_1um": 221644,
+  "max_loaded_displacement_mm": 3.6280975540797273,
+  "tested_anchor_coordinates": 31292,
+  "anchor_displacements_over_10um": 0,
+  "details": [
+    {
+      "name": "V165 independent rear flowing supported burgundy lock 1",
+      "native_coordinates": 1984,
+      "loaded_changed_over_1um": 1696,
+      "max_mm": 2.103175652336619
+    },
+    {
+      "name": "V165 independent rear flowing supported burgundy lock 1 genuine",
+      "native_coordinates": 12400,
+      "loaded_changed_over_1um": 10562,
+      "max_mm": 0.8441373137796636
+    },
+    {
+      "name": "V165 independent rear flowing supported burgundy lock 2",
+      "native_coordinates": 2272,
+      "loaded_changed_over_1um": 1952,
+      "max_mm": 2.034257896132757
+    },
+    {
+      "name": "V165 independent rear flowing supported burgundy lock 2 genuine",
+      "native_coordinates": 14200,
+      "loaded_changed_over_1um": 12125,
+      "max_mm": 0.851549431232863
+    },
+    {
+      "name": "V165 independent rear flowing supported burgundy lock 3",
+      "native_coordinates": 2272,
+      "loaded_changed_over_1um": 1952,
+      "max_mm": 2.127510620632864
+    },
+    {
+      "name": "V165 independent rear flowing supported burgundy lock 3 genuine",
+      "native_coordinates": 14200,
+      "loaded_changed_over_1um": 12100,
+      "max_mm": 0.8666240667095694
+    },
+    {
+      "name": "V165 independent rear flowing supported burgundy lock 4",
+      "native_coordinates": 2128,
+      "loaded_changed_over_1um": 1824,
+      "max_mm": 2.3278293206865865
+    },
+    {
+      "name": "V165 independent rear flowing supported burgundy lock 4 genuine",
+      "native_coordinates": 13300,
+      "loaded_changed_over_1um": 11336,
+      "max_mm": 0.9620352130170681
+    },
+    {
+      "name": "V165 independent rear flowing supported burgundy lock 5",
+      "native_coordinates": 2240,
+      "loaded_changed_over_1um": 1920,
+      "max_mm": 1.7617503557749223
+    },
+    {
+      "name": "V165 independent rear flowing supported burgundy lock 5 genuine",
+      "native_coordinates": 14000,
+      "loaded_changed_over_1um": 11901,
+      "max_mm": 0.7382484497654194
+    },
+    {
+      "name": "V25 high gathered individually tapering wavy lock 02 coherent c",
+      "native_coordinates": 1456,
+      "loaded_changed_over_1um": 1248,
+      "max_mm": 1.7632417311880557
+    },
+    {
+      "name": "V25 high gathered individually tapering wavy lock 02 real filam",
+      "native_coordinates": 25480,
+      "loaded_changed_over_1um": 21840,
+      "max_mm": 1.7891131307561714
+    },
+    {
+      "name": "V25 loose long individual strand wave 02",
+      "native_coordinates": 9100,
+      "loaded_changed_over_1um": 7800,
+      "max_mm": 2.791075747873656
+    },
+    {
+      "name": "V25 high gathered individually tapering wavy lock 03 coherent c",
+      "native_coordinates": 1456,
+      "loaded_changed_over_1um": 1244,
+      "max_mm": 0.9162951304275869
+    },
+    {
+      "name": "V25 high gathered individually tapering wavy lock 03 real filam",
+      "native_coordinates": 25480,
+      "loaded_changed_over_1um": 21799,
+      "max_mm": 0.8391637529421546
+    },
+    {
+      "name": "V25 loose long individual strand wave 03",
+      "native_coordinates": 9100,
+      "loaded_changed_over_1um": 7799,
+      "max_mm": 2.9857167102741333
+    },
+    {
+      "name": "V25 high gathered individually tapering wavy lock 09 coherent c",
+      "native_coordinates": 1456,
+      "loaded_changed_over_1um": 1242,
+      "max_mm": 0.9876037848133647
+    },
+    {
+      "name": "V25 high gathered individually tapering wavy lock 09 real filam",
+      "native_coordinates": 25480,
+      "loaded_changed_over_1um": 21786,
+      "max_mm": 0.9934226551225304
+    },
+    {
+      "name": "V25 loose long individual strand wave 09",
+      "native_coordinates": 9100,
+      "loaded_changed_over_1um": 7750,
+      "max_mm": 3.6280975540797273
+    },
+    {
+      "name": "V25 high gathered individually tapering wavy lock 10 coherent c",
+      "native_coordinates": 1456,
+      "loaded_changed_over_1um": 1246,
+      "max_mm": 1.168963777569369
+    },
+    {
+      "name": "V25 high gathered individually tapering wavy lock 10 real filam",
+      "native_coordinates": 25480,
+      "loaded_changed_over_1um": 21834,
+      "max_mm": 1.1413196714350728
+    },
+    {
+      "name": "V25 loose long individual strand wave 10",
+      "native_coordinates": 9100,
+      "loaded_changed_over_1um": 7800,
+      "max_mm": 3.1740373568200346
+    },
+    {
+      "name": "V25 high gathered individually tapering wavy lock 11 coherent c",
+      "native_coordinates": 1456,
+      "loaded_changed_over_1um": 1248,
+      "max_mm": 1.6431170460932465
+    },
+    {
+      "name": "V25 high gathered individually tapering wavy lock 11 real filam",
+      "native_coordinates": 25480,
+      "loaded_changed_over_1um": 21840,
+      "max_mm": 1.3908225271218118
+    },
+    {
+      "name": "V25 loose long individual strand wave 11",
+      "native_coordinates": 9100,
+      "loaded_changed_over_1um": 7800,
+      "max_mm": 3.1937995280125273
+    }
+  ]
+}

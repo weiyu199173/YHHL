@@ -1,0 +1,317 @@
+{
+  "baseline": "V262",
+  "candidate": "V263",
+  "actual_baseline_target_ray_hits": 435,
+  "actual_baseline_target_ray_counts": {
+    "V25 high gathered individually tapering wavy lock 03 real filam": 32,
+    "V25 high gathered individually tapering wavy lock 11 real filam": 47,
+    "V25 high gathered individually tapering wavy lock 02 real filam": 44,
+    "V25 loose long individual strand wave 03": 6,
+    "V25 loose long individual strand wave 11": 11,
+    "V165 independent rear flowing supported burgundy lock 1 genuine": 10,
+    "V25 high gathered individually tapering wavy lock 11 coherent c": 21,
+    "V25 high gathered individually tapering wavy lock 03 coherent c": 16,
+    "V25 high gathered individually tapering wavy lock 10 real filam": 29,
+    "V165 independent rear flowing supported burgundy lock 2": 28,
+    "V165 independent rear flowing supported burgundy lock 3": 16,
+    "V25 high gathered individually tapering wavy lock 10 coherent c": 8,
+    "V165 independent rear flowing supported burgundy lock 3 genuine": 3,
+    "V25 loose long individual strand wave 10": 3,
+    "V165 independent rear flowing supported burgundy lock 4": 27,
+    "V165 independent rear flowing supported burgundy lock 4 genuine": 8,
+    "V165 independent rear flowing supported burgundy lock 2 genuine": 12,
+    "V25 high gathered individually tapering wavy lock 02 coherent c": 39,
+    "V25 loose long individual strand wave 09": 3,
+    "V25 high gathered individually tapering wavy lock 09 real filam": 20,
+    "V165 independent rear flowing supported burgundy lock 5 genuine": 5,
+    "V165 independent rear flowing supported burgundy lock 5": 17,
+    "V25 loose long individual strand wave 02": 15,
+    "V25 high gathered individually tapering wavy lock 09 coherent c": 5,
+    "V165 independent rear flowing supported burgundy lock 1": 10
+  },
+  "actual_changed_objects": [
+    {
+      "object": "V165 independent rear flowing supported burgundy lock 1",
+      "type": "MESH",
+      "changed_native_coordinates": 1728,
+      "max_displacement_mm": 2.1031750153333477
+    },
+    {
+      "object": "V165 independent rear flowing supported burgundy lock 1 genuine",
+      "type": "CURVE",
+      "changed_native_coordinates": 10700,
+      "max_displacement_mm": 0.8441350503318449
+    },
+    {
+      "object": "V165 independent rear flowing supported burgundy lock 2",
+      "type": "MESH",
+      "changed_native_coordinates": 1968,
+      "max_displacement_mm": 2.0342566537579323
+    },
+    {
+      "object": "V165 independent rear flowing supported burgundy lock 2 genuine",
+      "type": "CURVE",
+      "changed_native_coordinates": 12295,
+      "max_displacement_mm": 0.8515500363958937
+    },
+    {
+      "object": "V165 independent rear flowing supported burgundy lock 3",
+      "type": "MESH",
+      "changed_native_coordinates": 1968,
+      "max_displacement_mm": 2.1275144818090337
+    },
+    {
+      "object": "V165 independent rear flowing supported burgundy lock 3 genuine",
+      "type": "CURVE",
+      "changed_native_coordinates": 12279,
+      "max_displacement_mm": 0.866622475014615
+    },
+    {
+      "object": "V165 independent rear flowing supported burgundy lock 4",
+      "type": "MESH",
+      "changed_native_coordinates": 1856,
+      "max_displacement_mm": 2.327828056656433
+    },
+    {
+      "object": "V165 independent rear flowing supported burgundy lock 4 genuine",
+      "type": "CURVE",
+      "changed_native_coordinates": 11500,
+      "max_displacement_mm": 0.9620341261826272
+    },
+    {
+      "object": "V165 independent rear flowing supported burgundy lock 5",
+      "type": "MESH",
+      "changed_native_coordinates": 1952,
+      "max_displacement_mm": 1.7617525805195737
+    },
+    {
+      "object": "V165 independent rear flowing supported burgundy lock 5 genuine",
+      "type": "CURVE",
+      "changed_native_coordinates": 12177,
+      "max_displacement_mm": 0.7382494461216627
+    },
+    {
+      "object": "V25 high gathered individually tapering wavy lock 02 coherent c",
+      "type": "MESH",
+      "changed_native_coordinates": 1260,
+      "max_displacement_mm": 1.7632414491956632
+    },
+    {
+      "object": "V25 high gathered individually tapering wavy lock 02 real filam",
+      "type": "CURVE",
+      "changed_native_coordinates": 22106,
+      "max_displacement_mm": 1.7891133625040192
+    },
+    {
+      "object": "V25 loose long individual strand wave 02",
+      "type": "CURVE",
+      "changed_native_coordinates": 7838,
+      "max_displacement_mm": 2.7910764690455494
+    },
+    {
+      "object": "V25 high gathered individually tapering wavy lock 03 coherent c",
+      "type": "MESH",
+      "changed_native_coordinates": 1248,
+      "max_displacement_mm": 0.9162928656657422
+    },
+    {
+      "object": "V25 high gathered individually tapering wavy lock 03 real filam",
+      "type": "CURVE",
+      "changed_native_coordinates": 21840,
+      "max_displacement_mm": 0.8391641837120374
+    },
+    {
+      "object": "V25 loose long individual strand wave 03",
+      "type": "CURVE",
+      "changed_native_coordinates": 7803,
+      "max_displacement_mm": 2.985711178244295
+    },
+    {
+      "object": "V25 high gathered individually tapering wavy lock 09 coherent c",
+      "type": "MESH",
+      "changed_native_coordinates": 1248,
+      "max_displacement_mm": 0.9876018908452739
+    },
+    {
+      "object": "V25 high gathered individually tapering wavy lock 09 real filam",
+      "type": "CURVE",
+      "changed_native_coordinates": 21840,
+      "max_displacement_mm": 0.9934238082960418
+    },
+    {
+      "object": "V25 loose long individual strand wave 09",
+      "type": "CURVE",
+      "changed_native_coordinates": 7800,
+      "max_displacement_mm": 3.6280976016682587
+    },
+    {
+      "object": "V25 high gathered individually tapering wavy lock 10 coherent c",
+      "type": "MESH",
+      "changed_native_coordinates": 1248,
+      "max_displacement_mm": 1.168962310582836
+    },
+    {
+      "object": "V25 high gathered individually tapering wavy lock 10 real filam",
+      "type": "CURVE",
+      "changed_native_coordinates": 21840,
+      "max_displacement_mm": 1.1413188901503049
+    },
+    {
+      "object": "V25 loose long individual strand wave 10",
+      "type": "CURVE",
+      "changed_native_coordinates": 7800,
+      "max_displacement_mm": 3.1740395298742277
+    },
+    {
+      "object": "V25 high gathered individually tapering wavy lock 11 coherent c",
+      "type": "MESH",
+      "changed_native_coordinates": 1261,
+      "max_displacement_mm": 1.6431158710014824
+    },
+    {
+      "object": "V25 high gathered individually tapering wavy lock 11 real filam",
+      "type": "CURVE",
+      "changed_native_coordinates": 22104,
+      "max_displacement_mm": 1.3908205946454555
+    },
+    {
+      "object": "V25 loose long individual strand wave 11",
+      "type": "CURVE",
+      "changed_native_coordinates": 7899,
+      "max_displacement_mm": 3.193796375115263
+    }
+  ],
+  "actual_changed_coordinate_entries": 223558,
+  "native_meshes_changed": 10,
+  "native_curve_groups_changed": 15,
+  "max_actual_displacement_mm": 3.6280976016682587,
+  "section_reports": [
+    {
+      "object": "V165 independent rear flowing supported burgundy lock 1",
+      "source_rings": 124,
+      "points_per_ring": 16,
+      "source_width_mm_max": 9.935043213886251,
+      "source_depth_mm_max": 4.285512465810208,
+      "median_major_scale_interior": 0.61,
+      "median_minor_scale_interior": 0.5700000000000001,
+      "actual_centroid_drift_mm": 5.721958498152797e-14,
+      "geometry_profile": "actual SVD ring axes / common ring-local transform"
+    },
+    {
+      "object": "V165 independent rear flowing supported burgundy lock 2",
+      "source_rings": 142,
+      "points_per_ring": 16,
+      "source_width_mm_max": 9.838880768324758,
+      "source_depth_mm_max": 5.25745630962918,
+      "median_major_scale_interior": 0.61,
+      "median_minor_scale_interior": 0.5700000000000001,
+      "actual_centroid_drift_mm": 6.206335383118183e-14,
+      "geometry_profile": "actual SVD ring axes / common ring-local transform"
+    },
+    {
+      "object": "V165 independent rear flowing supported burgundy lock 3",
+      "source_rings": 142,
+      "points_per_ring": 16,
+      "source_width_mm_max": 10.356143881519037,
+      "source_depth_mm_max": 4.2410484919975975,
+      "median_major_scale_interior": 0.61,
+      "median_minor_scale_interior": 0.5700000000000001,
+      "actual_centroid_drift_mm": 5.551157474611588e-14,
+      "geometry_profile": "actual SVD ring axes / common ring-local transform"
+    },
+    {
+      "object": "V165 independent rear flowing supported burgundy lock 4",
+      "source_rings": 133,
+      "points_per_ring": 16,
+      "source_width_mm_max": 12.812916300086627,
+      "source_depth_mm_max": 5.0403523316461305,
+      "median_major_scale_interior": 0.6100000001544869,
+      "median_minor_scale_interior": 0.5700000001703316,
+      "actual_centroid_drift_mm": 6.206335383118183e-14,
+      "geometry_profile": "actual SVD ring axes / common ring-local transform"
+    },
+    {
+      "object": "V165 independent rear flowing supported burgundy lock 5",
+      "source_rings": 140,
+      "points_per_ring": 16,
+      "source_width_mm_max": 11.351184821200745,
+      "source_depth_mm_max": 4.069349679863387,
+      "median_major_scale_interior": 0.6110826124018683,
+      "median_minor_scale_interior": 0.5711936495712907,
+      "actual_centroid_drift_mm": 3.98609107286759e-14,
+      "geometry_profile": "actual SVD ring axes / common ring-local transform"
+    },
+    {
+      "object": "V25 high gathered individually tapering wavy lock 02 coherent c",
+      "source_rings": 91,
+      "points_per_ring": 16,
+      "source_width_mm_max": 18.858291391013676,
+      "source_depth_mm_max": 3.5104084535316074,
+      "median_major_scale_interior": 0.7502669141854185,
+      "median_minor_scale_interior": 0.6803416501573356,
+      "actual_centroid_drift_mm": 5.724587470723463e-14,
+      "geometry_profile": "actual SVD ring axes / common ring-local transform"
+    },
+    {
+      "object": "V25 high gathered individually tapering wavy lock 03 coherent c",
+      "source_rings": 91,
+      "points_per_ring": 16,
+      "source_width_mm_max": 6.158033936906031,
+      "source_depth_mm_max": 2.1973421503893427,
+      "median_major_scale_interior": 0.75,
+      "median_minor_scale_interior": 0.6799999999999999,
+      "actual_centroid_drift_mm": 5.5619465775679635e-14,
+      "geometry_profile": "actual SVD ring axes / common ring-local transform"
+    },
+    {
+      "object": "V25 high gathered individually tapering wavy lock 09 coherent c",
+      "source_rings": 91,
+      "points_per_ring": 16,
+      "source_width_mm_max": 7.343672764982741,
+      "source_depth_mm_max": 2.2653101497554182,
+      "median_major_scale_interior": 0.75,
+      "median_minor_scale_interior": 0.6799999999999999,
+      "actual_centroid_drift_mm": 5.724587470723463e-14,
+      "geometry_profile": "actual SVD ring axes / common ring-local transform"
+    },
+    {
+      "object": "V25 high gathered individually tapering wavy lock 10 coherent c",
+      "source_rings": 91,
+      "points_per_ring": 16,
+      "source_width_mm_max": 13.455834749833837,
+      "source_depth_mm_max": 2.8299797505933184,
+      "median_major_scale_interior": 0.7546093935635492,
+      "median_minor_scale_interior": 0.6859000237613428,
+      "actual_centroid_drift_mm": 5.5619465775679635e-14,
+      "geometry_profile": "actual SVD ring axes / common ring-local transform"
+    },
+    {
+      "object": "V25 high gathered individually tapering wavy lock 11 coherent c",
+      "source_rings": 91,
+      "points_per_ring": 16,
+      "source_width_mm_max": 15.963799749187032,
+      "source_depth_mm_max": 3.4224018883987335,
+      "median_major_scale_interior": 0.7526814378757617,
+      "median_minor_scale_interior": 0.683432240480975,
+      "actual_centroid_drift_mm": 5.732467154385378e-14,
+      "geometry_profile": "actual SVD ring axes / common ring-local transform"
+    }
+  ],
+  "mesh_vertices_actual_body_tested": 15824,
+  "new_body_penetrations_gt_0_5mm_from_previously_clear": 0,
+  "body_signed_clearance_mm_before_percentiles": [
+    2.142003349490551,
+    30.177956269471906,
+    57.966265332652256,
+    103.23262304882518,
+    120.49590595051995
+  ],
+  "body_signed_clearance_mm_after_percentiles": [
+    2.1421166657091817,
+    30.17752275336534,
+    57.88046048837714,
+    103.15713430754839,
+    120.20726181799546
+  ],
+  "scope": "local native swept ring cross section and existing paired physical fibers; static neutral body clearance but no rig collision approval"
+}

@@ -1,0 +1,82 @@
+{
+  "actual_master": "V263",
+  "actual_exported_independent_ponytail_meshes": 10,
+  "actual_reimported_independent_ponytail_meshes": 10,
+  "actual_preserved_mesh_morph_keys": 0,
+  "actual_reimported_mesh_morph_keys": 0,
+  "actual_original_meshes": [
+    {
+      "name": "V165 independent rear flowing supported burgundy lock 1",
+      "mesh_data": "V165 independent rear flowing supported burgundy lock 1",
+      "vertices": 1984,
+      "polygons": 1970,
+      "morph_keys": []
+    },
+    {
+      "name": "V165 independent rear flowing supported burgundy lock 2",
+      "mesh_data": "V165 independent rear flowing supported burgundy lock 2",
+      "vertices": 2272,
+      "polygons": 2258,
+      "morph_keys": []
+    },
+    {
+      "name": "V165 independent rear flowing supported burgundy lock 3",
+      "mesh_data": "V165 independent rear flowing supported burgundy lock 3",
+      "vertices": 2272,
+      "polygons": 2258,
+      "morph_keys": []
+    },
+    {
+      "name": "V165 independent rear flowing supported burgundy lock 4",
+      "mesh_data": "V165 independent rear flowing supported burgundy lock 4",
+      "vertices": 2128,
+      "polygons": 2114,
+      "morph_keys": []
+    },
+    {
+      "name": "V165 independent rear flowing supported burgundy lock 5",
+      "mesh_data": "V165 independent rear flowing supported burgundy lock 5",
+      "vertices": 2240,
+      "polygons": 2226,
+      "morph_keys": []
+    },
+    {
+      "name": "V25 high gathered individually tapering wavy lock 02 coherent c",
+      "mesh_data": "V25 high gathered individually tapering wavy lock 02 coherent c",
+      "vertices": 1456,
+      "polygons": 1442,
+      "morph_keys": []
+    },
+    {
+      "name": "V25 high gathered individually tapering wavy lock 03 coherent c",
+      "mesh_data": "V25 high gathered individually tapering wavy lock 03 coherent c",
+      "vertices": 1456,
+      "polygons": 1442,
+      "morph_keys": []
+    },
+    {
+      "name": "V25 high gathered individually tapering wavy lock 09 coherent c",
+      "mesh_data": "V25 high gathered individually tapering wavy lock 09 coherent c",
+      "vertices": 1456,
+      "polygons": 1442,
+      "morph_keys": []
+    },
+    {
+      "name": "V25 high gathered individually tapering wavy lock 10 coherent c",
+      "mesh_data": "V25 high gathered individually tapering wavy lock 10 coherent c",
+      "vertices": 1456,
+      "polygons": 1442,
+      "morph_keys": []
+    },
+    {
+      "name": "V25 high gathered individually tapering wavy lock 11 coherent c",
+      "mesh_data": "V25 high gathered individually tapering wavy lock 11 coherent c",
+      "vertices": 1456,
+      "polygons": 1442,
+      "morph_keys": []
+    }
+  ],
+  "actual_glb_byte_count": 627848,
+  "actual_glb_sha256": "08293e602d8919b79b4894e61a98b9426f0996bb9c01dc15eba5aa7c3013d9cc",
+  "scope": "affected ponytail native meshes only, full editable curves retained in packed master, not final runtime LOD"
+}

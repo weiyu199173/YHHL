@@ -1,0 +1,96 @@
+{
+  "actual_baseline_target_ray_hits": 435,
+  "actual_candidate_target_ray_hits": 383,
+  "matching_target_ray_samples": 200,
+  "matched_world_hit_movement_mm_percentiles": [
+    0.0,
+    0.2926440338280073,
+    0.4905051380174541,
+    1.017444295294499,
+    8.11160858819495
+  ],
+  "same_24spp_85mm_back_pixel_comparison": {
+    "tail": {
+      "mae": 5.3082504703036815,
+      "pixels_max_channel_delta_gt_16": 28165,
+      "bounds_px": [
+        240,
+        130,
+        545,
+        740
+      ]
+    },
+    "upper_tail": {
+      "mae": 8.46800748836268,
+      "pixels_max_channel_delta_gt_16": 15745,
+      "bounds_px": [
+        268,
+        180,
+        512,
+        450
+      ]
+    },
+    "lower_tail": {
+      "mae": 5.035644906257059,
+      "pixels_max_channel_delta_gt_16": 6793,
+      "bounds_px": [
+        300,
+        500,
+        490,
+        733
+      ]
+    },
+    "earcup_control": {
+      "mae": 0.031429475873920316,
+      "pixels_max_channel_delta_gt_16": 2,
+      "bounds_px": [
+        167,
+        218,
+        230,
+        335
+      ]
+    },
+    "shoulder_control": {
+      "mae": 0.028831168831168832,
+      "pixels_max_channel_delta_gt_16": 3,
+      "bounds_px": [
+        40,
+        560,
+        150,
+        665
+      ]
+    }
+  },
+  "same_16spp_85mm_side_pixel_comparison": {
+    "tail": {
+      "mae": 2.1874281863872818,
+      "pixels_max_channel_delta_gt_16": 7838,
+      "bounds_px": [
+        25,
+        173,
+        258,
+        742
+      ]
+    },
+    "face_control": {
+      "mae": 0.0,
+      "pixels_max_channel_delta_gt_16": 0,
+      "bounds_px": [
+        492,
+        302,
+        570,
+        545
+      ]
+    },
+    "earcup_control": {
+      "mae": 0.0013994107744107745,
+      "pixels_max_channel_delta_gt_16": 0,
+      "bounds_px": [
+        280,
+        245,
+        456,
+        425
+      ]
+    }
+  }
+}

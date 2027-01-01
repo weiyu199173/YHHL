@@ -1,0 +1,64 @@
+{
+  "target_core_mesh_hits_before": 187,
+  "target_core_mesh_hits_after": 136,
+  "target_fiber_group_hits_before": 248,
+  "target_fiber_group_hits_after": 247,
+  "new_upper_body_samples": [],
+  "same_view_pixel_brightness_approximation": {
+    "left_strip": {
+      "bounds_px": [
+        326,
+        425,
+        379,
+        560
+      ],
+      "before": {
+        "mean_rgb": 42.48250640577685,
+        "p95_rgb": 97.4333333333331,
+        "pixels_mean_gt_70_of_255": 1374
+      },
+      "after": {
+        "mean_rgb": 39.72140694153272,
+        "p95_rgb": 94.0,
+        "pixels_mean_gt_70_of_255": 1093
+      }
+    },
+    "right_strip": {
+      "bounds_px": [
+        447,
+        435,
+        520,
+        550
+      ],
+      "before": {
+        "mean_rgb": 41.81167361524717,
+        "p95_rgb": 103.76666666666642,
+        "pixels_mean_gt_70_of_255": 1387
+      },
+      "after": {
+        "mean_rgb": 40.508239031169346,
+        "p95_rgb": 102.33333333333333,
+        "pixels_mean_gt_70_of_255": 1275
+      }
+    },
+    "center_strip": {
+      "bounds_px": [
+        370,
+        425,
+        455,
+        560
+      ],
+      "before": {
+        "mean_rgb": 32.29696441539579,
+        "p95_rgb": 86.33333333333333,
+        "pixels_mean_gt_70_of_255": 1292
+      },
+      "after": {
+        "mean_rgb": 30.817952069716775,
+        "p95_rgb": 83.76666666666642,
+        "pixels_mean_gt_70_of_255": 1063
+      }
+    }
+  },
+  "note": "sampling grid, not physical specular pass; bright-pixel counts are RGB thresholds in measured regions, including incidental occlusion, not a hair-quality guarantee"
+}
