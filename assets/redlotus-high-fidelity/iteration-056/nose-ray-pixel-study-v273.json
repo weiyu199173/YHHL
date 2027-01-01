@@ -1,0 +1,295 @@
+{
+  "front": {
+    "tip_alar": {
+      "A_common_skin_ray_world_difference_median_mm": 0.10894093294979851,
+      "A_common_skin_ray_world_difference_max_mm": 4.7174115682713555,
+      "A_common_skin_ray_count": 946,
+      "baseline_skin_hits": 946,
+      "A_skin_hits": 946,
+      "B_skin_hits": 946,
+      "same_first_object": 946,
+      "first_object_sample_count": 946,
+      "B_common_skin_ray_world_difference_median_mm": 0.16502963181236313,
+      "B_common_skin_ray_world_difference_max_mm": 6.660423262815837
+    },
+    "bridge": {
+      "A_common_skin_ray_world_difference_median_mm": 0.3147624761904355,
+      "A_common_skin_ray_world_difference_max_mm": 4.294389421259429,
+      "A_common_skin_ray_count": 744,
+      "baseline_skin_hits": 744,
+      "A_skin_hits": 744,
+      "B_skin_hits": 744,
+      "same_first_object": 744,
+      "first_object_sample_count": 744,
+      "B_common_skin_ray_world_difference_median_mm": 0.41392318710214104,
+      "B_common_skin_ray_world_difference_max_mm": 5.680892182948033
+    },
+    "lip_control": {
+      "A_common_skin_ray_world_difference_median_mm": 0.0,
+      "A_common_skin_ray_world_difference_max_mm": 0.000238912831914782,
+      "A_common_skin_ray_count": 893,
+      "baseline_skin_hits": 893,
+      "A_skin_hits": 893,
+      "B_skin_hits": 893,
+      "same_first_object": 893,
+      "first_object_sample_count": 893,
+      "B_common_skin_ray_world_difference_median_mm": 0.0,
+      "B_common_skin_ray_world_difference_max_mm": 0.000119456415957391
+    },
+    "eye_control": {
+      "A_common_skin_ray_world_difference_median_mm": 0.0,
+      "A_common_skin_ray_world_difference_max_mm": 0.003695503496128636,
+      "A_common_skin_ray_count": 1067,
+      "baseline_skin_hits": 1067,
+      "A_skin_hits": 1067,
+      "B_skin_hits": 1067,
+      "same_first_object": 1921,
+      "first_object_sample_count": 1921,
+      "B_common_skin_ray_world_difference_median_mm": 0.0,
+      "B_common_skin_ray_world_difference_max_mm": 0.0048876008360591
+    }
+  },
+  "side": {
+    "nose_silhouette": {
+      "A_common_skin_ray_world_difference_median_mm": 0.04756845459775338,
+      "A_common_skin_ray_world_difference_max_mm": 7.098293179355892,
+      "A_common_skin_ray_count": 2338,
+      "baseline_skin_hits": 2388,
+      "A_skin_hits": 2338,
+      "B_skin_hits": 2317,
+      "same_first_object": 2337,
+      "first_object_sample_count": 2408,
+      "B_common_skin_ray_world_difference_median_mm": 0.0556753108860901,
+      "B_common_skin_ray_world_difference_max_mm": 7.737068477654571
+    },
+    "lip_control": {
+      "A_common_skin_ray_world_difference_median_mm": 0.0,
+      "A_common_skin_ray_world_difference_max_mm": 0.0015497924027023954,
+      "A_common_skin_ray_count": 75,
+      "baseline_skin_hits": 75,
+      "A_skin_hits": 75,
+      "B_skin_hits": 75,
+      "same_first_object": 75,
+      "first_object_sample_count": 75,
+      "B_common_skin_ray_world_difference_median_mm": 0.0,
+      "B_common_skin_ray_world_difference_max_mm": 0.0023843720482551586
+    },
+    "eye_control": {
+      "A_common_skin_ray_world_difference_median_mm": 0.0,
+      "A_common_skin_ray_world_difference_max_mm": 0.15233205794194898,
+      "A_common_skin_ray_count": 93,
+      "baseline_skin_hits": 93,
+      "A_skin_hits": 93,
+      "B_skin_hits": 93,
+      "same_first_object": 143,
+      "first_object_sample_count": 143,
+      "B_common_skin_ray_world_difference_median_mm": 0.0,
+      "B_common_skin_ray_world_difference_max_mm": 0.2006443059005467
+    }
+  },
+  "side_actual_nasal_skin_silhouette": [
+    {
+      "row_y": 369,
+      "baseline_right_x": 564,
+      "A_right_x": 564,
+      "B_right_x": 564,
+      "baseline_world_y_mm": -116.5817379951477,
+      "A_world_y_mm": -116.58196896314621,
+      "B_world_y_mm": -116.58204346895218
+    },
+    {
+      "row_y": 373,
+      "baseline_right_x": 565,
+      "A_right_x": 565,
+      "B_right_x": 565,
+      "baseline_world_y_mm": -117.16493219137192,
+      "A_world_y_mm": -117.16537177562714,
+      "B_world_y_mm": -117.16550588607788
+    },
+    {
+      "row_y": 377,
+      "baseline_right_x": 566,
+      "A_right_x": 566,
+      "B_right_x": 566,
+      "baseline_world_y_mm": -117.74557828903198,
+      "A_world_y_mm": -117.74590611457825,
+      "B_world_y_mm": -117.746002972126
+    },
+    {
+      "row_y": 381,
+      "baseline_right_x": 568,
+      "A_right_x": 567,
+      "B_right_x": 567,
+      "baseline_world_y_mm": -118.90103667974472,
+      "A_world_y_mm": -118.3255985379219,
+      "B_world_y_mm": -118.32559108734131
+    },
+    {
+      "row_y": 385,
+      "baseline_right_x": 568,
+      "A_right_x": 568,
+      "B_right_x": 568,
+      "baseline_world_y_mm": -118.905209004879,
+      "A_world_y_mm": -118.90503764152527,
+      "B_world_y_mm": -118.90490353107452
+    },
+    {
+      "row_y": 389,
+      "baseline_right_x": 569,
+      "A_right_x": 568,
+      "B_right_x": 568,
+      "baseline_world_y_mm": -119.4852888584137,
+      "A_world_y_mm": -118.90814453363419,
+      "B_world_y_mm": -118.90778690576553
+    },
+    {
+      "row_y": 393,
+      "baseline_right_x": 570,
+      "A_right_x": 569,
+      "B_right_x": 568,
+      "baseline_world_y_mm": -120.06562203168869,
+      "A_world_y_mm": -119.48763579130173,
+      "B_world_y_mm": -118.91065537929535
+    },
+    {
+      "row_y": 397,
+      "baseline_right_x": 571,
+      "A_right_x": 569,
+      "B_right_x": 568,
+      "baseline_world_y_mm": -120.64607441425323,
+      "A_world_y_mm": -119.49111521244049,
+      "B_world_y_mm": -118.91426146030426
+    },
+    {
+      "row_y": 401,
+      "baseline_right_x": 572,
+      "A_right_x": 570,
+      "B_right_x": 569,
+      "baseline_world_y_mm": -121.22729420661926,
+      "A_world_y_mm": -120.07128447294235,
+      "B_world_y_mm": -119.49317157268524
+    },
+    {
+      "row_y": 405,
+      "baseline_right_x": 572,
+      "A_right_x": 569,
+      "B_right_x": 568,
+      "baseline_world_y_mm": -121.2301254272461,
+      "A_world_y_mm": -119.49697136878967,
+      "B_world_y_mm": -118.92049759626389
+    },
+    {
+      "row_y": 409,
+      "baseline_right_x": 571,
+      "A_right_x": 569,
+      "B_right_x": 568,
+      "baseline_world_y_mm": -120.65484374761581,
+      "A_world_y_mm": -119.4990873336792,
+      "B_world_y_mm": -118.92212927341461
+    },
+    {
+      "row_y": 413,
+      "baseline_right_x": 569,
+      "A_right_x": 568,
+      "B_right_x": 567,
+      "baseline_world_y_mm": -119.50184404850006,
+      "A_world_y_mm": -118.92423778772354,
+      "B_world_y_mm": -118.3483749628067
+    },
+    {
+      "row_y": 417,
+      "baseline_right_x": 566,
+      "A_right_x": 566,
+      "B_right_x": 566,
+      "baseline_world_y_mm": -117.77174472808838,
+      "A_world_y_mm": -117.77123063802719,
+      "B_world_y_mm": -117.770716547966
+    },
+    {
+      "row_y": 421,
+      "baseline_right_x": 562,
+      "A_right_x": 562,
+      "B_right_x": 562,
+      "baseline_world_y_mm": -115.46098440885544,
+      "A_world_y_mm": -115.46099185943604,
+      "B_world_y_mm": -115.46096950769424
+    },
+    {
+      "row_y": 425,
+      "baseline_right_x": 554,
+      "A_right_x": 554,
+      "B_right_x": 554,
+      "baseline_world_y_mm": -110.83173006772995,
+      "A_world_y_mm": -110.83173006772995,
+      "B_world_y_mm": -110.83173006772995
+    },
+    {
+      "row_y": 429,
+      "baseline_right_x": 551,
+      "A_right_x": 551,
+      "B_right_x": 551,
+      "baseline_world_y_mm": -109.11242663860321,
+      "A_world_y_mm": -109.11242663860321,
+      "B_world_y_mm": -109.11242663860321
+    },
+    {
+      "row_y": 433,
+      "baseline_right_x": 550,
+      "A_right_x": 550,
+      "B_right_x": 550,
+      "baseline_world_y_mm": -108.55478793382645,
+      "A_world_y_mm": -108.55479538440704,
+      "B_world_y_mm": -108.55479538440704
+    }
+  ],
+  "actual_selected_variant": "V273 A",
+  "actual_same_camera_pixel_diagnostics": {
+    "front": {
+      "tip_alar": {
+        "baseline_to_A_MAE": 4.262019157409668,
+        "baseline_to_B_MAE": 5.754046440124512,
+        "A_to_B_MAE": 2.339543342590332,
+        "baseline_to_B_pixels_gt16": 1097
+      },
+      "bridge": {
+        "baseline_to_A_MAE": 3.63529896736145,
+        "baseline_to_B_MAE": 4.677552700042725,
+        "A_to_B_MAE": 1.759273648262024,
+        "baseline_to_B_pixels_gt16": 788
+      },
+      "lip_control": {
+        "baseline_to_A_MAE": 0.008676694706082344,
+        "baseline_to_B_MAE": 0.01037715282291174,
+        "A_to_B_MAE": 0.005886200349777937,
+        "baseline_to_B_pixels_gt16": 0
+      },
+      "eye_control": {
+        "baseline_to_A_MAE": 0.024896349757909775,
+        "baseline_to_B_MAE": 0.029002133756875992,
+        "A_to_B_MAE": 0.010183955542743206,
+        "baseline_to_B_pixels_gt16": 0
+      }
+    },
+    "side": {
+      "nose_silhouette": {
+        "baseline_to_A_MAE": 4.070602893829346,
+        "baseline_to_B_MAE": 5.7204766273498535,
+        "A_to_B_MAE": 2.2750089168548584,
+        "baseline_to_B_pixels_gt16": 289
+      },
+      "lip_control": {
+        "baseline_to_A_MAE": 0.007516339886933565,
+        "baseline_to_B_MAE": 0.01666666753590107,
+        "A_to_B_MAE": 0.014379085041582584,
+        "baseline_to_B_pixels_gt16": 0
+      },
+      "eye_control": {
+        "baseline_to_A_MAE": 0.06672297418117523,
+        "baseline_to_B_MAE": 0.07094594836235046,
+        "A_to_B_MAE": 0.03012387454509735,
+        "baseline_to_B_pixels_gt16": 1
+      }
+    }
+  },
+  "scope": "real sampled skin first-hit and visible silhouette; ray depth change at occlusions must not be confused with actual native point displacement; fixed physical camera and lighting"
+}
