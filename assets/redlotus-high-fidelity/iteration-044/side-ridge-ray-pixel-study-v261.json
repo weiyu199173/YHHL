@@ -1,0 +1,164 @@
+{
+  "baseline": "V260",
+  "candidate": "V261",
+  "actual_ray_result": {
+    "actual_same_ridge_ray_hits_matched": 153,
+    "actual_changed_world_hit_positions_mm": [
+      0.0,
+      1.0211451631222372,
+      6.260089829725389
+    ],
+    "before_ridge_hits": {
+      "V52 contoured crest ridge 02": 28,
+      "V52 contoured crest ridge 04": 37,
+      "V52 contoured crest ridge 03": 21,
+      "V52 contoured crest ridge 05": 42,
+      "V52 contoured crest ridge 06": 120,
+      "V52 contoured crest ridge 00": 15,
+      "V52 contoured crest ridge 01": 11
+    },
+    "after_ridge_hits": {
+      "V52 contoured crest ridge 02": 26,
+      "V52 contoured crest ridge 03": 35,
+      "V52 contoured crest ridge 01": 7,
+      "V52 contoured crest ridge 04": 43,
+      "V52 contoured crest ridge 05": 63,
+      "V52 contoured crest ridge 00": 4,
+      "V52 contoured crest ridge 06": 141
+    },
+    "same_grid_and_camera": true
+  },
+  "actual_render_pixel_difference": {
+    "profile": {
+      "full_rgb_mae": 0.1598397435897436,
+      "rois": {
+        "side_ridge": {
+          "roi_xyxy": [
+            415,
+            110,
+            580,
+            244
+          ],
+          "mae_rgb": 5.403452434795718,
+          "pixels_max_channel_diff_gt16": 2983
+        },
+        "block_stripes": {
+          "roi_xyxy": [
+            458,
+            137,
+            558,
+            208
+          ],
+          "mae_rgb": 11.19281690140845,
+          "pixels_max_channel_diff_gt16": 2037
+        },
+        "earcup": {
+          "roi_xyxy": [
+            275,
+            245,
+            489,
+            409
+          ],
+          "mae_rgb": 0.0001614618949927817,
+          "pixels_max_channel_diff_gt16": 0
+        },
+        "face": {
+          "roi_xyxy": [
+            518,
+            340,
+            579,
+            516
+          ],
+          "mae_rgb": 0.0,
+          "pixels_max_channel_diff_gt16": 0
+        },
+        "nape": {
+          "roi_xyxy": [
+            275,
+            407,
+            445,
+            500
+          ],
+          "mae_rgb": 0.0,
+          "pixels_max_channel_diff_gt16": 0
+        }
+      }
+    },
+    "front": {
+      "full_rgb_mae": 0.0013287145459276607,
+      "rois": {
+        "head": {
+          "roi_xyxy": [
+            360,
+            82,
+            480,
+            256
+          ],
+          "mae_rgb": 0.06507024265644955,
+          "pixels_max_channel_diff_gt16": 25
+        },
+        "torso": {
+          "roi_xyxy": [
+            320,
+            290,
+            530,
+            530
+          ],
+          "mae_rgb": 0.0,
+          "pixels_max_channel_diff_gt16": 0
+        }
+      }
+    },
+    "side": {
+      "full_rgb_mae": 0.0001092896174863388,
+      "rois": {
+        "head": {
+          "roi_xyxy": [
+            320,
+            85,
+            550,
+            270
+          ],
+          "mae_rgb": 0.0026321974148061106,
+          "pixels_max_channel_diff_gt16": 1
+        },
+        "torso": {
+          "roi_xyxy": [
+            335,
+            291,
+            480,
+            526
+          ],
+          "mae_rgb": 0.0,
+          "pixels_max_channel_diff_gt16": 0
+        }
+      }
+    },
+    "back": {
+      "full_rgb_mae": 0.0007224173822534478,
+      "rois": {
+        "head": {
+          "roi_xyxy": [
+            325,
+            90,
+            514,
+            270
+          ],
+          "mae_rgb": 0.021761708798745834,
+          "pixels_max_channel_diff_gt16": 15
+        },
+        "torso": {
+          "roi_xyxy": [
+            294,
+            288,
+            545,
+            552
+          ],
+          "mae_rgb": 0.0,
+          "pixels_max_channel_diff_gt16": 0
+        }
+      }
+    }
+  },
+  "not_aesthetic_score": true
+}

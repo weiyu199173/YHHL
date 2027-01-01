@@ -1,0 +1,264 @@
+{
+  "baseline": "V260",
+  "candidate": "V261",
+  "actual_source_ray_mesh_hits": {
+    "V52 contoured crest ridge 02": 28,
+    "V52 contoured crest ridge 04": 37,
+    "V52 contoured crest ridge 03": 21,
+    "V52 contoured crest ridge 05": 42,
+    "V52 contoured crest ridge 06": 120,
+    "V52 contoured crest ridge 00": 15,
+    "V52 contoured crest ridge 01": 11
+  },
+  "actual_support_mesh": "V17 true fitted continuous hair base cap",
+  "actual_changed_objects": [
+    {
+      "object": "V258 independent surface microbundles V52 contoured crest ridge",
+      "type": "CURVE",
+      "changed_native_coordinates": 1317,
+      "max_displacement_mm": 0.8927504243635054,
+      "nearest_cap_distance_before_mm": [
+        22.204801440238953,
+        25.4872627556324,
+        29.276465997099876
+      ],
+      "predicted_same_support_distance_after_mm": [
+        21.322204435136562,
+        25.434702816034886,
+        29.268942126586037
+      ]
+    },
+    {
+      "object": "V52 continuous crest strand family 00",
+      "type": "CURVE",
+      "changed_native_coordinates": 5259,
+      "max_displacement_mm": 5.6,
+      "nearest_cap_distance_before_mm": [
+        0.8503019926138222,
+        22.418463602662086,
+        29.089732095599174
+      ],
+      "predicted_same_support_distance_after_mm": [
+        0.8500845579318702,
+        21.762026402138964,
+        29.0856322545419
+      ]
+    },
+    {
+      "object": "V52 continuous crest strand family 01",
+      "type": "CURVE",
+      "changed_native_coordinates": 5054,
+      "max_displacement_mm": 5.6,
+      "nearest_cap_distance_before_mm": [
+        0.8514908840879798,
+        2.9855240136384964,
+        32.33255818486214
+      ],
+      "predicted_same_support_distance_after_mm": [
+        0.8504174475446343,
+        2.3170698140595096,
+        32.25742590356421
+      ]
+    },
+    {
+      "object": "V52 continuous crest strand family 02",
+      "type": "CURVE",
+      "changed_native_coordinates": 4920,
+      "max_displacement_mm": 5.6,
+      "nearest_cap_distance_before_mm": [
+        0.8514553774148226,
+        2.9286962235346437,
+        33.07461366057396
+      ],
+      "predicted_same_support_distance_after_mm": [
+        0.8504075056761503,
+        2.0482352571435563,
+        32.97187398252958
+      ]
+    },
+    {
+      "object": "V52 continuous crest strand family 03",
+      "type": "CURVE",
+      "changed_native_coordinates": 4492,
+      "max_displacement_mm": 5.6,
+      "nearest_cap_distance_before_mm": [
+        0.8531692437827587,
+        24.12514016032219,
+        33.27729180455208
+      ],
+      "predicted_same_support_distance_after_mm": [
+        0.8508873882591723,
+        22.603595578520306,
+        33.141018209998556
+      ]
+    },
+    {
+      "object": "V52 continuous crest strand family 04",
+      "type": "CURVE",
+      "changed_native_coordinates": 3929,
+      "max_displacement_mm": 5.6,
+      "nearest_cap_distance_before_mm": [
+        0.8506557787768543,
+        25.865277275443077,
+        32.910045236349106
+      ],
+      "predicted_same_support_distance_after_mm": [
+        0.8501836180575192,
+        23.784860830707288,
+        32.50510143143942
+      ]
+    },
+    {
+      "object": "V52 continuous crest strand family 05",
+      "type": "CURVE",
+      "changed_native_coordinates": 3310,
+      "max_displacement_mm": 5.6,
+      "nearest_cap_distance_before_mm": [
+        0.8505011792294681,
+        26.156670413911343,
+        32.239388674497604
+      ],
+      "predicted_same_support_distance_after_mm": [
+        0.8501403301842511,
+        23.20767591461351,
+        31.570025830589447
+      ]
+    },
+    {
+      "object": "V52 continuous crest strand family 06",
+      "type": "CURVE",
+      "changed_native_coordinates": 2894,
+      "max_displacement_mm": 5.6,
+      "nearest_cap_distance_before_mm": [
+        0.8504181751050055,
+        25.767315179109573,
+        31.428426504135132
+      ],
+      "predicted_same_support_distance_after_mm": [
+        0.8501170890294015,
+        22.65906126298816,
+        30.4044321245646
+      ]
+    },
+    {
+      "object": "V52 contoured crest ridge 00",
+      "type": "MESH",
+      "changed_native_coordinates": 340,
+      "max_displacement_mm": 1.5485412417028743,
+      "nearest_cap_distance_before_mm": [
+        0.8623372414149344,
+        23.5227569937706,
+        29.015563428401947
+      ],
+      "predicted_same_support_distance_after_mm": [
+        0.8534544275961816,
+        23.388098317389534,
+        29.010967146484894
+      ]
+    },
+    {
+      "object": "V52 contoured crest ridge 01",
+      "type": "MESH",
+      "changed_native_coordinates": 321,
+      "max_displacement_mm": 1.3010678852304591,
+      "nearest_cap_distance_before_mm": [
+        0.8955099037848413,
+        2.829731209203601,
+        32.26292505860329
+      ],
+      "predicted_same_support_distance_after_mm": [
+        0.8627427730597556,
+        2.2657811745056713,
+        32.171298591237026
+      ]
+    },
+    {
+      "object": "V52 contoured crest ridge 02",
+      "type": "MESH",
+      "changed_native_coordinates": 311,
+      "max_displacement_mm": 1.2777659849387795,
+      "nearest_cap_distance_before_mm": [
+        0.8578209090046585,
+        2.743551041930914,
+        32.984260469675064
+      ],
+      "predicted_same_support_distance_after_mm": [
+        0.8521898545213044,
+        2.029853876165845,
+        32.88891322711794
+      ]
+    },
+    {
+      "object": "V52 contoured crest ridge 03",
+      "type": "MESH",
+      "changed_native_coordinates": 274,
+      "max_displacement_mm": 4.250615575225019,
+      "nearest_cap_distance_before_mm": [
+        0.8521656272932887,
+        25.31637903302908,
+        33.22603553533554
+      ],
+      "predicted_same_support_distance_after_mm": [
+        0.8506133646276242,
+        25.199430939062957,
+        33.087004729277766
+      ]
+    },
+    {
+      "object": "V52 contoured crest ridge 04",
+      "type": "MESH",
+      "changed_native_coordinates": 242,
+      "max_displacement_mm": 4.636215752571291,
+      "nearest_cap_distance_before_mm": [
+        0.8577638654969633,
+        25.899458676576614,
+        32.89885073900223
+      ],
+      "predicted_same_support_distance_after_mm": [
+        0.8521738823391497,
+        25.213339433452465,
+        32.4775234438754
+      ]
+    },
+    {
+      "object": "V52 contoured crest ridge 05",
+      "type": "MESH",
+      "changed_native_coordinates": 198,
+      "max_displacement_mm": 5.090379462205266,
+      "nearest_cap_distance_before_mm": [
+        0.8620531298220158,
+        26.231293566524982,
+        32.21501782536507
+      ],
+      "predicted_same_support_distance_after_mm": [
+        0.8533748763501644,
+        24.82326591677415,
+        31.527093500844394
+      ]
+    },
+    {
+      "object": "V52 contoured crest ridge 06",
+      "type": "MESH",
+      "changed_native_coordinates": 157,
+      "max_displacement_mm": 4.982949186570871,
+      "nearest_cap_distance_before_mm": [
+        0.8712784037925303,
+        26.19888074696064,
+        31.397007405757904
+      ],
+      "predicted_same_support_distance_after_mm": [
+        0.8559579530619085,
+        23.28864757028699,
+        30.356875136722156
+      ]
+    }
+  ],
+  "actual_changed_coordinate_entries": 33018,
+  "native_meshes_changed": 7,
+  "native_curve_groups_changed": 8,
+  "max_actual_displacement_mm": 5.6,
+  "min_predicted_retained_support_distance_mm": 0.8500845579318702,
+  "fixed_anterior_hairline_y_le_m": -0.123,
+  "fixed_upper_crown_z_ge_m": 0.296,
+  "old_source_preserved": true
+}

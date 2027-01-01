@@ -1,0 +1,244 @@
+{
+  "baseline": "V260",
+  "candidate": "V261",
+  "actual_loaded_native_changed_coordinates": 32582,
+  "actual_nearest_cap_distance_before_mm": [
+    0.8514044457115233,
+    23.702120408415794,
+    33.27729180455208
+  ],
+  "actual_nearest_cap_distance_after_mm": [
+    0.8503903518430889,
+    22.133872844278812,
+    33.14101696014404
+  ],
+  "actual_changed_negative_signed_after": 0,
+  "per_object": [
+    {
+      "object": "V258 independent surface microbundles V52 contoured crest ridge",
+      "actual_changed_coordinates": 1284,
+      "actual_nearest_distance_before_mm": [
+        22.204801440238953,
+        25.442708283662796,
+        29.276465997099876
+      ],
+      "actual_nearest_distance_after_mm": [
+        21.322207525372505,
+        25.382415391504765,
+        29.268935322761536
+      ],
+      "negative_signed_after": 0
+    },
+    {
+      "object": "V52 continuous crest strand family 00",
+      "actual_changed_coordinates": 5155,
+      "actual_nearest_distance_before_mm": [
+        0.8523756405338645,
+        21.8791663646698,
+        29.089732095599174
+      ],
+      "actual_nearest_distance_after_mm": [
+        0.8506540325470269,
+        20.92698961496353,
+        29.085634276270866
+      ],
+      "negative_signed_after": 0
+    },
+    {
+      "object": "V52 continuous crest strand family 01",
+      "actual_changed_coordinates": 4983,
+      "actual_nearest_distance_before_mm": [
+        0.8514908840879798,
+        2.9793651774525642,
+        32.33255818486214
+      ],
+      "actual_nearest_distance_after_mm": [
+        0.850411772262305,
+        2.3007886484265327,
+        32.257433980703354
+      ],
+      "negative_signed_after": 0
+    },
+    {
+      "object": "V52 continuous crest strand family 02",
+      "actual_changed_coordinates": 4824,
+      "actual_nearest_distance_before_mm": [
+        0.8514553774148226,
+        2.8970582643523812,
+        33.07461366057396
+      ],
+      "actual_nearest_distance_after_mm": [
+        0.8504049619659781,
+        2.016035025008023,
+        32.97186642885208
+      ],
+      "negative_signed_after": 0
+    },
+    {
+      "object": "V52 continuous crest strand family 03",
+      "actual_changed_coordinates": 4437,
+      "actual_nearest_distance_before_mm": [
+        0.8531692437827587,
+        23.747099563479424,
+        33.27729180455208
+      ],
+      "actual_nearest_distance_after_mm": [
+        0.8508807513862848,
+        22.219218313694,
+        33.14101696014404
+      ],
+      "negative_signed_after": 0
+    },
+    {
+      "object": "V52 continuous crest strand family 04",
+      "actual_changed_coordinates": 3876,
+      "actual_nearest_distance_before_mm": [
+        0.8515877998434007,
+        25.83474852144718,
+        32.910045236349106
+      ],
+      "actual_nearest_distance_after_mm": [
+        0.8504432626068592,
+        23.542171344161034,
+        32.5050950050354
+      ],
+      "negative_signed_after": 0
+    },
+    {
+      "object": "V52 continuous crest strand family 05",
+      "actual_changed_coordinates": 3307,
+      "actual_nearest_distance_before_mm": [
+        0.8523666183464229,
+        26.15838684141636,
+        32.239388674497604
+      ],
+      "actual_nearest_distance_after_mm": [
+        0.850667420309037,
+        23.218031972646713,
+        31.570032238960266
+      ],
+      "negative_signed_after": 0
+    },
+    {
+      "object": "V52 continuous crest strand family 06",
+      "actual_changed_coordinates": 2891,
+      "actual_nearest_distance_before_mm": [
+        0.8514044457115233,
+        25.775546208024025,
+        31.428426504135132
+      ],
+      "actual_nearest_distance_after_mm": [
+        0.8503903518430889,
+        22.66046218574047,
+        30.404437333345413
+      ],
+      "negative_signed_after": 0
+    },
+    {
+      "object": "V52 contoured crest ridge 00",
+      "actual_changed_coordinates": 334,
+      "actual_nearest_distance_before_mm": [
+        0.8623372414149344,
+        23.471527732908726,
+        29.015563428401947
+      ],
+      "actual_nearest_distance_after_mm": [
+        0.8534477092325687,
+        23.344721645116806,
+        29.010964557528496
+      ],
+      "negative_signed_after": 0
+    },
+    {
+      "object": "V52 contoured crest ridge 01",
+      "actual_changed_coordinates": 317,
+      "actual_nearest_distance_before_mm": [
+        0.8955099037848413,
+        2.820834284648299,
+        32.26292505860329
+      ],
+      "actual_nearest_distance_after_mm": [
+        0.8627473725937307,
+        2.255956642329693,
+        32.17130899429321
+      ],
+      "negative_signed_after": 0
+    },
+    {
+      "object": "V52 contoured crest ridge 02",
+      "actual_changed_coordinates": 305,
+      "actual_nearest_distance_before_mm": [
+        0.8578209090046585,
+        2.7357458602637053,
+        32.984260469675064
+      ],
+      "actual_nearest_distance_after_mm": [
+        0.8521815179847181,
+        1.9802250899374485,
+        32.88891911506653
+      ],
+      "negative_signed_after": 0
+    },
+    {
+      "object": "V52 contoured crest ridge 03",
+      "actual_changed_coordinates": 272,
+      "actual_nearest_distance_before_mm": [
+        0.8521656272932887,
+        25.297917425632477,
+        33.22603553533554
+      ],
+      "actual_nearest_distance_after_mm": [
+        0.8506089798174798,
+        25.15227161347866,
+        33.08700770139694
+      ],
+      "negative_signed_after": 0
+    },
+    {
+      "object": "V52 contoured crest ridge 04",
+      "actual_changed_coordinates": 242,
+      "actual_nearest_distance_before_mm": [
+        0.8577638654969633,
+        25.899458676576614,
+        32.89885073900223
+      ],
+      "actual_nearest_distance_after_mm": [
+        0.8521631825715303,
+        25.21333284676075,
+        32.47751668095589
+      ],
+      "negative_signed_after": 0
+    },
+    {
+      "object": "V52 contoured crest ridge 05",
+      "actual_changed_coordinates": 198,
+      "actual_nearest_distance_before_mm": [
+        0.8620531298220158,
+        26.231293566524982,
+        32.21501782536507
+      ],
+      "actual_nearest_distance_after_mm": [
+        0.8533740183338523,
+        24.82326701283455,
+        31.527094542980194
+      ],
+      "negative_signed_after": 0
+    },
+    {
+      "object": "V52 contoured crest ridge 06",
+      "actual_changed_coordinates": 157,
+      "actual_nearest_distance_before_mm": [
+        0.8712784037925303,
+        26.19888074696064,
+        31.397007405757904
+      ],
+      "actual_nearest_distance_after_mm": [
+        0.8559524430893362,
+        23.288652300834656,
+        30.356865376234055
+      ],
+      "negative_signed_after": 0
+    }
+  ],
+  "note": "nearest support diagnostic for moved native control points; not full evaluated collision or rig test"
+}

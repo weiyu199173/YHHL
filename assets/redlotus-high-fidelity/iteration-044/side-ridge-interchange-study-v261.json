@@ -1,0 +1,61 @@
+{
+  "actual_master": "V261",
+  "actual_exported_independent_crown_meshes": 7,
+  "actual_reimported_independent_crown_meshes": 7,
+  "actual_preserved_mesh_morph_keys": 0,
+  "actual_reimported_mesh_morph_keys": 0,
+  "actual_original_meshes": [
+    {
+      "name": "V52 contoured crest ridge 00",
+      "mesh_data": "V52 contoured crest ridge 00",
+      "vertices": 781,
+      "polygons": 700,
+      "morph_keys": []
+    },
+    {
+      "name": "V52 contoured crest ridge 01",
+      "mesh_data": "V52 contoured crest ridge 01",
+      "vertices": 440,
+      "polygons": 390,
+      "morph_keys": []
+    },
+    {
+      "name": "V52 contoured crest ridge 02",
+      "mesh_data": "V52 contoured crest ridge 02",
+      "vertices": 418,
+      "polygons": 370,
+      "morph_keys": []
+    },
+    {
+      "name": "V52 contoured crest ridge 03",
+      "mesh_data": "V52 contoured crest ridge 03",
+      "vertices": 319,
+      "polygons": 280,
+      "morph_keys": []
+    },
+    {
+      "name": "V52 contoured crest ridge 04",
+      "mesh_data": "V52 contoured crest ridge 04",
+      "vertices": 275,
+      "polygons": 240,
+      "morph_keys": []
+    },
+    {
+      "name": "V52 contoured crest ridge 05",
+      "mesh_data": "V52 contoured crest ridge 05",
+      "vertices": 242,
+      "polygons": 210,
+      "morph_keys": []
+    },
+    {
+      "name": "V52 contoured crest ridge 06",
+      "mesh_data": "V52 contoured crest ridge 06",
+      "vertices": 220,
+      "polygons": 190,
+      "morph_keys": []
+    }
+  ],
+  "actual_glb_byte_count": 98848,
+  "actual_glb_sha256": "328576807eeadc6fde1fac739f0a7aba95d694df3ab57c92c7708727c16136a4",
+  "scope": "affected V52 side ridge native meshes only, full editable curves retained in packed master, not final runtime LOD"
+}

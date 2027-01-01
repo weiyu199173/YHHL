@@ -1,0 +1,24 @@
+{
+  "baseline": "V260",
+  "candidate": "V261",
+  "actual_independent_identical_fingerprints": 1509,
+  "actual_changed_independent_hair_objects": [
+    "V258 independent surface microbundles V52 contoured crest ridge",
+    "V52 continuous crest strand family 00",
+    "V52 continuous crest strand family 01",
+    "V52 continuous crest strand family 02",
+    "V52 continuous crest strand family 03",
+    "V52 continuous crest strand family 04",
+    "V52 continuous crest strand family 05",
+    "V52 continuous crest strand family 06",
+    "V52 contoured crest ridge 00",
+    "V52 contoured crest ridge 01",
+    "V52 contoured crest ridge 02",
+    "V52 contoured crest ridge 03",
+    "V52 contoured crest ridge 04",
+    "V52 contoured crest ridge 05",
+    "V52 contoured crest ridge 06"
+  ],
+  "changed_objects_match_authored_field": true,
+  "actual_face_shape_keys": 46
+}
