@@ -1,0 +1,159 @@
+{
+  "baseline": "V256",
+  "candidate": "V257",
+  "same_physical_camera_and_samples": true,
+  "full_images_rendered_by_blender": true,
+  "not_aesthetic_score": true,
+  "views": {
+    "macro": {
+      "full_rgb_mae": 0.9199010416666666,
+      "rois": {
+        "left_cheek": {
+          "roi_xyxy": [
+            95,
+            407,
+            300,
+            679
+          ],
+          "mae_rgb": 5.5685975609756095,
+          "pixels_max_channel_diff_gt16": 7068
+        },
+        "right_cheek": {
+          "roi_xyxy": [
+            492,
+            410,
+            704,
+            679
+          ],
+          "mae_rgb": 5.603399499660985,
+          "pixels_max_channel_diff_gt16": 7390
+        },
+        "jaw": {
+          "roi_xyxy": [
+            177,
+            595,
+            626,
+            788
+          ],
+          "mae_rgb": 2.1446007439291304,
+          "pixels_max_channel_diff_gt16": 4299
+        },
+        "eyes": {
+          "roi_xyxy": [
+            187,
+            285,
+            641,
+            399
+          ],
+          "mae_rgb": 0.01168302547852745,
+          "pixels_max_channel_diff_gt16": 4
+        },
+        "lip": {
+          "roi_xyxy": [
+            307,
+            616,
+            481,
+            690
+          ],
+          "mae_rgb": 0.10070415242829035,
+          "pixels_max_channel_diff_gt16": 5
+        },
+        "forehead": {
+          "roi_xyxy": [
+            330,
+            177,
+            547,
+            281
+          ],
+          "mae_rgb": 2.9540352120997282e-05,
+          "pixels_max_channel_diff_gt16": 0
+        },
+        "collar": {
+          "roi_xyxy": [
+            294,
+            832,
+            508,
+            938
+          ],
+          "mae_rgb": 0.013548462940104625,
+          "pixels_max_channel_diff_gt16": 1
+        }
+      }
+    },
+    "front": {
+      "full_rgb_mae": 0.0213927920895134,
+      "rois": {
+        "head": {
+          "roi_xyxy": [
+            372,
+            165,
+            469,
+            259
+          ],
+          "mae_rgb": 2.155991811069679,
+          "pixels_max_channel_diff_gt16": 448
+        },
+        "torso": {
+          "roi_xyxy": [
+            320,
+            290,
+            530,
+            530
+          ],
+          "mae_rgb": 0.020343915343915345,
+          "pixels_max_channel_diff_gt16": 3
+        }
+      }
+    },
+    "side": {
+      "full_rgb_mae": 0.01175416341399948,
+      "rois": {
+        "face": {
+          "roi_xyxy": [
+            343,
+            168,
+            385,
+            251
+          ],
+          "mae_rgb": 1.96089118378275,
+          "pixels_max_channel_diff_gt16": 109
+        },
+        "torso": {
+          "roi_xyxy": [
+            335,
+            291,
+            480,
+            526
+          ],
+          "mae_rgb": 0.0037662020053802884,
+          "pixels_max_channel_diff_gt16": 1
+        }
+      }
+    },
+    "back": {
+      "full_rgb_mae": 0.0010613453031485818,
+      "rois": {
+        "head": {
+          "roi_xyxy": [
+            325,
+            90,
+            514,
+            270
+          ],
+          "mae_rgb": 0.000832843425436018,
+          "pixels_max_channel_diff_gt16": 0
+        },
+        "torso": {
+          "roi_xyxy": [
+            294,
+            288,
+            545,
+            552
+          ],
+          "mae_rgb": 0.00010563805384522516,
+          "pixels_max_channel_diff_gt16": 0
+        }
+      }
+    }
+  }
+}
