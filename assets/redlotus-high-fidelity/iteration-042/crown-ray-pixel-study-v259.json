@@ -1,0 +1,646 @@
+{
+  "baseline": "V258",
+  "candidate": "V259",
+  "same_actual_camera_and_render_settings": true,
+  "before_ray_stats": {
+    "hair_surface_ray_hits": 567,
+    "topmost_hair_pixel_y": 63,
+    "max_world_hit_height_mm": 308.2330822944641,
+    "highest_hair_hits": [
+      {
+        "pixel": [
+          421,
+          63
+        ],
+        "object": "V67 actual outer crest glossy flowing ridge 5",
+        "world_hit": [
+          0.01811969466507435,
+          -0.09019649028778076,
+          0.3082330822944641
+        ],
+        "normal": [
+          0.6811863780021667,
+          -0.6152306199073792,
+          0.3968331217765808
+        ],
+        "poly": 810
+      },
+      {
+        "pixel": [
+          415,
+          63
+        ],
+        "object": "V67 actual outer crest glossy flowing ridge 5",
+        "world_hit": [
+          0.014916340820491314,
+          -0.0953902006149292,
+          0.3073725700378418
+        ],
+        "normal": [
+          0.7990486025810242,
+          -0.5980462431907654,
+          -0.062146320939064026
+        ],
+        "poly": 820
+      },
+      {
+        "pixel": [
+          409,
+          63
+        ],
+        "object": "V67 actual outer crest glossy flowing ridge 5",
+        "world_hit": [
+          0.011721285060048103,
+          -0.09885573387145996,
+          0.3068019449710846
+        ],
+        "normal": [
+          0.8163622617721558,
+          -0.5586187839508057,
+          -0.14662113785743713
+        ],
+        "poly": 837
+      },
+      {
+        "pixel": [
+          403,
+          63
+        ],
+        "object": "V67 actual outer crest glossy flowing ridge 4",
+        "world_hit": [
+          0.008537383750081062,
+          -0.10181736946105957,
+          0.30631572008132935
+        ],
+        "normal": [
+          0.45454391837120056,
+          -0.6229302287101746,
+          0.6366692781448364
+        ],
+        "poly": 834
+      },
+      {
+        "pixel": [
+          433,
+          69
+        ],
+        "object": "V67 actual outer crest glossy flowing ridge 5",
+        "world_hit": [
+          0.024609392508864403,
+          -0.08224797248840332,
+          0.3062865138053894
+        ],
+        "normal": [
+          0.4574407637119293,
+          -0.2767873704433441,
+          -0.8450660705566406
+        ],
+        "poly": 778
+      },
+      {
+        "pixel": [
+          397,
+          63
+        ],
+        "object": "V67 actual outer crest glossy flowing ridge 5",
+        "world_hit": [
+          0.005361413583159447,
+          -0.10432219505310059,
+          0.30590611696243286
+        ],
+        "normal": [
+          -0.15712851285934448,
+          -0.5871050357818604,
+          0.7941148281097412
+        ],
+        "poly": 868
+      },
+      {
+        "pixel": [
+          391,
+          63
+        ],
+        "object": "V67 actual outer crest glossy flowing ridge 5",
+        "world_hit": [
+          0.00218961201608181,
+          -0.10636258125305176,
+          0.30557429790496826
+        ],
+        "normal": [
+          0.45230236649513245,
+          -0.5423779487609863,
+          0.7079892158508301
+        ],
+        "poly": 875
+      },
+      {
+        "pixel": [
+          427,
+          69
+        ],
+        "object": "V67 actual outer crest glossy flowing ridge 4",
+        "world_hit": [
+          0.021389052271842957,
+          -0.0978919267654419,
+          0.30371496081352234
+        ],
+        "normal": [
+          0.31639596819877625,
+          -0.22207139432430267,
+          0.9222677946090698
+        ],
+        "poly": 771
+      },
+      {
+        "pixel": [
+          421,
+          69
+        ],
+        "object": "V67 actual outer crest glossy flowing ridge 4",
+        "world_hit": [
+          0.01819145865738392,
+          -0.10290014743804932,
+          0.3028985857963562
+        ],
+        "normal": [
+          0.22761233150959015,
+          -0.2332184761762619,
+          0.945410966873169
+        ],
+        "poly": 790
+      },
+      {
+        "pixel": [
+          403,
+          69
+        ],
+        "object": "V67 actual outer crest glossy flowing ridge 3",
+        "world_hit": [
+          0.008561486378312111,
+          -0.10357892513275146,
+          0.30281752347946167
+        ],
+        "normal": [
+          -0.006210272666066885,
+          -0.26167362928390503,
+          0.9651364684104919
+        ],
+        "poly": 813
+      }
+    ],
+    "hit_counts": {
+      "V67 actual outer crest glossy flowing ridge 5": 19,
+      "V67 actual outer crest glossy flowing ridge 4": 14,
+      "V67 actual outer crest glossy flowing ridge 2": 13,
+      "V67 actual outer crest glossy flowing ridge 3": 12,
+      "V67 actual outer crest glossy flowing ridge 1": 18,
+      "V67 actual outer crest glossy flowing ridge 0": 23,
+      "V39 distinct fine forelock strands 05": 7,
+      "V39 distinct fine forelock strands 04": 10,
+      "V52 contoured crest ridge 00": 19,
+      "V117 independently sculpted supported front hair wave 5": 14,
+      "V22 flowing finer asymmetric individual hairs 01": 12,
+      "V233 individually feathered 05": 16,
+      "V233 individually feathered 04": 48,
+      "V22 independently swept asymmetric wave 00 coherent curved volu": 3,
+      "V39 distinct fine forelock strands 01": 5,
+      "V233 individually feathered 01": 8,
+      "V22 flowing finer asymmetric individual hairs 00": 5,
+      "V39 distinct fine forelock strands 07": 18,
+      "V117 independently sculpted supported front hair wave 4": 7,
+      "V117 independently sculpted supported front hair wave 3": 7,
+      "V39 distinct fine forelock strands 00": 1,
+      "V258 independent surface microbundles V22 independently swe": 2,
+      "V117 independently sculpted supported front hair wave 2": 10,
+      "V258 independent surface microbundles V67 actual outer crest gl": 5,
+      "V23 contoured swept root filaments 03": 1,
+      "V17 scalp-bound separate brush flow 17": 6,
+      "V23 contoured swept root filaments 04": 14,
+      "V23 contoured swept root filaments 05": 11,
+      "V23 contoured swept root filaments 06": 7,
+      "V117 independently sculpted supported front hair wave 1": 8,
+      "V185 physically separated swept crown fiber group 00": 1,
+      "V39 distinct fine forelock strands 02": 4,
+      "V39 distinct fine forelock strands 06": 13,
+      "V52 contoured crest ridge 03": 1,
+      "V169 separate actual swept front contour lock 2 true fine fiber": 7,
+      "V117 independently sculpted supported front hair wave 0": 11,
+      "V67 individual front outer crest fiber family 2": 1,
+      "V233 individually feathered 06": 28,
+      "V52 contoured crest ridge 04": 2,
+      "V233 individually feathered 03": 1,
+      "V169 separate actual swept front contour lock 2": 9,
+      "V185 physically separated swept crown fiber group 01": 6,
+      "V17 true fitted continuous hair base cap": 37,
+      "V23 contoured swept root filaments 07": 4,
+      "V17 scalp-bound separate brush flow 19": 1,
+      "V22 flowing finer asymmetric individual hairs 02": 8,
+      "V52 contoured crest ridge 05": 1,
+      "V258 independent surface microbundles V169 separate actual swep": 6,
+      "V169 separate actual swept front contour lock 3": 11,
+      "V185 physically separated swept crown fiber group 02": 9,
+      "V169 separate actual swept front contour lock 3 true fine fiber": 8,
+      "V52 contoured crest ridge 06": 2,
+      "V258 independent surface microbundles V52 contoured crest ridge": 3,
+      "V233 individually feathered 07": 7,
+      "V22 flowing finer asymmetric individual hairs 03": 7,
+      "V258 independent surface microbundles V17 true fitted continuou": 9,
+      "V17 scalp-bound separate brush flow 20": 2,
+      "V23 contoured swept root filaments 08": 2,
+      "V22 independently swept asymmetric wave 02 coherent curved volu": 6,
+      "V233 individually feathered 02": 11,
+      "V22 independently swept asymmetric wave 01 coherent curved volu": 2,
+      "V17 scalp-bound separate brush flow 16": 1,
+      "V258 independent surface microbundles V22 independently swept a": 1,
+      "V22 independently swept asymmetric wave 03 coherent curved volu": 1,
+      "V39 distinct fine forelock strands 03": 1
+    }
+  },
+  "after_ray_stats": {
+    "hair_surface_ray_hits": 501,
+    "topmost_hair_pixel_y": 87,
+    "max_world_hit_height_mm": 293.3576703071594,
+    "highest_hair_hits": [
+      {
+        "pixel": [
+          397,
+          87
+        ],
+        "object": "V67 actual outer crest glossy flowing ridge 4",
+        "world_hit": [
+          0.005335666239261627,
+          -0.10268771648406982,
+          0.2933576703071594
+        ],
+        "normal": [
+          0.6193259358406067,
+          -0.7306050658226013,
+          0.2874920666217804
+        ],
+        "poly": 852
+      },
+      {
+        "pixel": [
+          391,
+          87
+        ],
+        "object": "V67 actual outer crest glossy flowing ridge 3",
+        "world_hit": [
+          0.002183835953474045,
+          -0.1060481071472168,
+          0.2928391396999359
+        ],
+        "normal": [
+          0.6284862160682678,
+          -0.5207781195640564,
+          0.5777502059936523
+        ],
+        "poly": 843
+      },
+      {
+        "pixel": [
+          385,
+          87
+        ],
+        "object": "V67 actual outer crest glossy flowing ridge 2",
+        "world_hit": [
+          -0.0009571798145771027,
+          -0.1091008186340332,
+          0.29236900806427
+        ],
+        "normal": [
+          0.4735179841518402,
+          -0.7337427735328674,
+          -0.48723939061164856
+        ],
+        "poly": 843
+      },
+      {
+        "pixel": [
+          367,
+          87
+        ],
+        "object": "V67 actual outer crest glossy flowing ridge 5",
+        "world_hit": [
+          -0.010525176301598549,
+          -0.1100931167602539,
+          0.2922424077987671
+        ],
+        "normal": [
+          -0.044398121535778046,
+          -0.17631079256534576,
+          0.9833327531814575
+        ],
+        "poly": 921
+      },
+      {
+        "pixel": [
+          379,
+          87
+        ],
+        "object": "V67 actual outer crest glossy flowing ridge 2",
+        "world_hit": [
+          -0.004105089232325554,
+          -0.11121070384979248,
+          0.29204708337783813
+        ],
+        "normal": [
+          0.08150368928909302,
+          -0.647081196308136,
+          0.7580521702766418
+        ],
+        "poly": 859
+      },
+      {
+        "pixel": [
+          409,
+          87
+        ],
+        "object": "V67 actual outer crest glossy flowing ridge 2",
+        "world_hit": [
+          0.011854778975248337,
+          -0.11097538471221924,
+          0.2920353412628174
+        ],
+        "normal": [
+          0.039485085755586624,
+          -0.4982242286205292,
+          0.8661487698554993
+        ],
+        "poly": 780
+      },
+      {
+        "pixel": [
+          403,
+          87
+        ],
+        "object": "V67 actual outer crest glossy flowing ridge 2",
+        "world_hit": [
+          0.008664162829518318,
+          -0.11111128330230713,
+          0.2920236587524414
+        ],
+        "normal": [
+          -0.1411687284708023,
+          -0.3498058617115021,
+          0.9261248707771301
+        ],
+        "poly": 797
+      },
+      {
+        "pixel": [
+          373,
+          87
+        ],
+        "object": "V67 actual outer crest glossy flowing ridge 4",
+        "world_hit": [
+          -0.007291795685887337,
+          -0.11146414279937744,
+          0.29201704263687134
+        ],
+        "normal": [
+          0.038294121623039246,
+          -0.7323732376098633,
+          0.6798257231712341
+        ],
+        "poly": 900
+      },
+      {
+        "pixel": [
+          445,
+          93
+        ],
+        "object": "V67 actual outer crest glossy flowing ridge 4",
+        "world_hit": [
+          0.031084826216101646,
+          -0.09466230869293213,
+          0.2913140058517456
+        ],
+        "normal": [
+          0.5615853071212769,
+          -0.7033282518386841,
+          0.4358341693878174
+        ],
+        "poly": 722
+      },
+      {
+        "pixel": [
+          457,
+          99
+        ],
+        "object": "V67 actual outer crest glossy flowing ridge 5",
+        "world_hit": [
+          0.03770723193883896,
+          -0.07957327365875244,
+          0.2903597056865692
+        ],
+        "normal": [
+          0.014695640653371811,
+          -0.0895666554570198,
+          -0.995872437953949
+        ],
+        "poly": 699
+      }
+    ],
+    "hit_counts": {
+      "V67 actual outer crest glossy flowing ridge 5": 4,
+      "V67 actual outer crest glossy flowing ridge 4": 9,
+      "V67 actual outer crest glossy flowing ridge 2": 8,
+      "V67 actual outer crest glossy flowing ridge 3": 4,
+      "V39 distinct fine forelock strands 05": 7,
+      "V67 actual outer crest glossy flowing ridge 0": 15,
+      "V39 distinct fine forelock strands 04": 9,
+      "V52 contoured crest ridge 00": 15,
+      "V67 actual outer crest glossy flowing ridge 1": 10,
+      "V117 independently sculpted supported front hair wave 5": 15,
+      "V22 flowing finer asymmetric individual hairs 01": 12,
+      "V233 individually feathered 05": 16,
+      "V233 individually feathered 04": 41,
+      "V22 independently swept asymmetric wave 00 coherent curved volu": 3,
+      "V233 individually feathered 01": 7,
+      "V39 distinct fine forelock strands 07": 18,
+      "V117 independently sculpted supported front hair wave 4": 10,
+      "V39 distinct fine forelock strands 00": 1,
+      "V258 independent surface microbundles V22 independently swe": 2,
+      "V117 independently sculpted supported front hair wave 2": 10,
+      "V117 independently sculpted supported front hair wave 3": 4,
+      "V258 independent surface microbundles V67 actual outer crest gl": 5,
+      "V23 contoured swept root filaments 03": 1,
+      "V17 scalp-bound separate brush flow 17": 6,
+      "V23 contoured swept root filaments 04": 14,
+      "V23 contoured swept root filaments 05": 11,
+      "V23 contoured swept root filaments 06": 7,
+      "V117 independently sculpted supported front hair wave 1": 8,
+      "V185 physically separated swept crown fiber group 00": 1,
+      "V39 distinct fine forelock strands 02": 4,
+      "V39 distinct fine forelock strands 06": 13,
+      "V39 distinct fine forelock strands 01": 4,
+      "V52 contoured crest ridge 03": 1,
+      "V169 separate actual swept front contour lock 2 true fine fiber": 7,
+      "V117 independently sculpted supported front hair wave 0": 11,
+      "V67 individual front outer crest fiber family 2": 1,
+      "V233 individually feathered 06": 28,
+      "V52 contoured crest ridge 04": 2,
+      "V233 individually feathered 03": 1,
+      "V169 separate actual swept front contour lock 2": 9,
+      "V185 physically separated swept crown fiber group 01": 6,
+      "V17 true fitted continuous hair base cap": 37,
+      "V23 contoured swept root filaments 07": 4,
+      "V17 scalp-bound separate brush flow 19": 1,
+      "V22 flowing finer asymmetric individual hairs 02": 8,
+      "V52 contoured crest ridge 05": 1,
+      "V22 flowing finer asymmetric individual hairs 00": 1,
+      "V258 independent surface microbundles V169 separate actual swep": 6,
+      "V169 separate actual swept front contour lock 3": 11,
+      "V185 physically separated swept crown fiber group 02": 9,
+      "V169 separate actual swept front contour lock 3 true fine fiber": 8,
+      "V52 contoured crest ridge 06": 2,
+      "V258 independent surface microbundles V52 contoured crest ridge": 3,
+      "V233 individually feathered 07": 7,
+      "V22 flowing finer asymmetric individual hairs 03": 7,
+      "V258 independent surface microbundles V17 true fitted continuou": 9,
+      "V17 scalp-bound separate brush flow 20": 2,
+      "V23 contoured swept root filaments 08": 2,
+      "V22 independently swept asymmetric wave 02 coherent curved volu": 6,
+      "V233 individually feathered 02": 11,
+      "V22 independently swept asymmetric wave 01 coherent curved volu": 2,
+      "V17 scalp-bound separate brush flow 16": 1,
+      "V258 independent surface microbundles V22 independently swept a": 1,
+      "V22 independently swept asymmetric wave 03 coherent curved volu": 1,
+      "V39 distinct fine forelock strands 03": 1
+    }
+  },
+  "actual_render_pixel_difference": {
+    "portrait": {
+      "full_rgb_mae": 0.40368901353276354,
+      "rois": {
+        "crown_apex": {
+          "roi_xyxy": [
+            240,
+            48,
+            540,
+            190
+          ],
+          "mae_rgb": 5.8991627543036,
+          "pixels_max_channel_diff_gt16": 5006
+        },
+        "hairline": {
+          "roi_xyxy": [
+            240,
+            165,
+            540,
+            260
+          ],
+          "mae_rgb": 1.1509239766081871,
+          "pixels_max_channel_diff_gt16": 740
+        },
+        "eyes_control": {
+          "roi_xyxy": [
+            285,
+            285,
+            497,
+            366
+          ],
+          "mae_rgb": 0.10191008618681574,
+          "pixels_max_channel_diff_gt16": 40
+        },
+        "mouth_control": {
+          "roi_xyxy": [
+            333,
+            410,
+            449,
+            482
+          ],
+          "mae_rgb": 0.00011973180076628352,
+          "pixels_max_channel_diff_gt16": 0
+        },
+        "collar_control": {
+          "roi_xyxy": [
+            265,
+            552,
+            513,
+            739
+          ],
+          "mae_rgb": 0.0002084411477200851,
+          "pixels_max_channel_diff_gt16": 0
+        }
+      }
+    },
+    "front": {
+      "full_rgb_mae": 0.03489103564923237,
+      "rois": {
+        "head": {
+          "roi_xyxy": [
+            360,
+            82,
+            480,
+            256
+          ],
+          "mae_rgb": 1.7099297573435503,
+          "pixels_max_channel_diff_gt16": 542
+        },
+        "torso": {
+          "roi_xyxy": [
+            320,
+            290,
+            530,
+            530
+          ],
+          "mae_rgb": 0.0002447089947089947,
+          "pixels_max_channel_diff_gt16": 0
+        }
+      }
+    },
+    "side": {
+      "full_rgb_mae": 0.018564272703616966,
+      "rois": {
+        "head": {
+          "roi_xyxy": [
+            320,
+            85,
+            550,
+            270
+          ],
+          "mae_rgb": 0.4469956913435174,
+          "pixels_max_channel_diff_gt16": 414
+        },
+        "torso": {
+          "roi_xyxy": [
+            335,
+            291,
+            480,
+            526
+          ],
+          "mae_rgb": 2.9347028613352897e-05,
+          "pixels_max_channel_diff_gt16": 0
+        }
+      }
+    },
+    "back": {
+      "full_rgb_mae": 0.0154247983346344,
+      "rois": {
+        "head": {
+          "roi_xyxy": [
+            325,
+            90,
+            514,
+            270
+          ],
+          "mae_rgb": 0.46255144032921813,
+          "pixels_max_channel_diff_gt16": 314
+        },
+        "torso": {
+          "roi_xyxy": [
+            294,
+            288,
+            545,
+            552
+          ],
+          "mae_rgb": 0.0,
+          "pixels_max_channel_diff_gt16": 0
+        }
+      }
+    }
+  },
+  "not_aesthetic_score": true
+}

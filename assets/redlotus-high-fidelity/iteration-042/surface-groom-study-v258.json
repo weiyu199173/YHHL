@@ -1,0 +1,144 @@
+{
+  "baseline": "V257",
+  "candidate": "V258",
+  "ray_camera": "actual V257 103mm",
+  "sources": [
+    {
+      "source": "V17 true fitted continuous hair base cap",
+      "actual_prior_camera_hits": 44,
+      "source_evaluated_vertices": 6720,
+      "source_polygons": 6602,
+      "topology_ring_width": null,
+      "new_curve_object": "V258 independent surface microbundles V17 true fitted continuou",
+      "independent_splines": 253,
+      "actual_control_points": 5121,
+      "failed_short_seeds": 55,
+      "fiber_length_mm": [
+        5.473947381076219,
+        23.987638372641708,
+        40.03127016047191
+      ],
+      "center_surface_lift_mm": [
+        0.04699255556734336,
+        0.14300778035156148
+      ],
+      "actual_nominal_diameter_mm": 0.094
+    },
+    {
+      "source": "V52 contoured crest ridge 00",
+      "actual_prior_camera_hits": 17,
+      "source_evaluated_vertices": 1562,
+      "source_polygons": 1560,
+      "topology_ring_width": 11,
+      "new_curve_object": "V258 independent surface microbundles V52 contoured crest ridge",
+      "independent_splines": 96,
+      "actual_control_points": 1751,
+      "failed_short_seeds": 6,
+      "fiber_length_mm": [
+        8.59954769780598,
+        21.50436915828222,
+        40.00620587281414
+      ],
+      "center_surface_lift_mm": [
+        0.0470014495820034,
+        0.14297717123147236
+      ],
+      "actual_nominal_diameter_mm": 0.094
+    },
+    {
+      "source": "V169 separate actual swept front contour lock 3",
+      "actual_prior_camera_hits": 14,
+      "source_evaluated_vertices": 980,
+      "source_polygons": 968,
+      "topology_ring_width": 14,
+      "new_curve_object": "V258 independent surface microbundles V169 separate actual swep",
+      "independent_splines": 84,
+      "actual_control_points": 1868,
+      "failed_short_seeds": 0,
+      "fiber_length_mm": [
+        15.010578613071424,
+        26.576676135322113,
+        40.05325151933707
+      ],
+      "center_surface_lift_mm": [
+        0.04703383611693379,
+        0.14299644896571678
+      ],
+      "actual_nominal_diameter_mm": 0.094
+    },
+    {
+      "source": "V67 actual outer crest glossy flowing ridge 0",
+      "actual_prior_camera_hits": 12,
+      "source_evaluated_vertices": 1368,
+      "source_polygons": 1366,
+      "topology_ring_width": 9,
+      "new_curve_object": "V258 independent surface microbundles V67 actual outer crest gl",
+      "independent_splines": 67,
+      "actual_control_points": 1166,
+      "failed_short_seeds": 5,
+      "fiber_length_mm": [
+        8.717332075644398,
+        20.42113677396917,
+        37.14969714975291
+      ],
+      "center_surface_lift_mm": [
+        0.04700189129333764,
+        0.14295762918036528
+      ],
+      "actual_nominal_diameter_mm": 0.094
+    },
+    {
+      "source": "V22 independently swept asymmetric wave 02 coherent curved volu",
+      "actual_prior_camera_hits": 12,
+      "source_evaluated_vertices": 816,
+      "source_polygons": 802,
+      "topology_ring_width": 16,
+      "new_curve_object": "V258 independent surface microbundles V22 independently swept a",
+      "independent_splines": 60,
+      "actual_control_points": 1432,
+      "failed_short_seeds": 0,
+      "fiber_length_mm": [
+        16.25702729178873,
+        28.602392966466287,
+        40.022537185906195
+      ],
+      "center_surface_lift_mm": [
+        0.04709779391195548,
+        0.14295679276911372
+      ],
+      "actual_nominal_diameter_mm": 0.094
+    },
+    {
+      "source": "V22 independently swept asymmetric wave 00 coherent curved volu",
+      "actual_prior_camera_hits": 10,
+      "source_evaluated_vertices": 1136,
+      "source_polygons": 1122,
+      "topology_ring_width": 16,
+      "new_curve_object": "V258 independent surface microbundles V22 independently swe",
+      "independent_splines": 50,
+      "actual_control_points": 1188,
+      "failed_short_seeds": 0,
+      "fiber_length_mm": [
+        12.4775672843345,
+        28.456514171371477,
+        39.99751333993195
+      ],
+      "center_surface_lift_mm": [
+        0.04701895512118532,
+        0.14289389957359608
+      ],
+      "actual_nominal_diameter_mm": 0.094
+    }
+  ],
+  "actual_new_curve_objects": 6,
+  "actual_independent_splines": 610,
+  "actual_control_points": 12526,
+  "old_objects_preserved": true,
+  "original_skin_and_hair_surface_unchanged": true,
+  "new_materials": [
+    "V258 original microbundle auburn 0",
+    "V258 original microbundle auburn 1",
+    "V258 original microbundle auburn 2",
+    "V258 original microbundle auburn 3"
+  ]
+}

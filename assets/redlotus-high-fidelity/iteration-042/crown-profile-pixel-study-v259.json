@@ -1,0 +1,61 @@
+{
+  "source_versions": [
+    "V258",
+    "V259"
+  ],
+  "same_camera_lights_samples": 16,
+  "full_rgb_mae": 0.2803547898860399,
+  "rois": {
+    "crown_volume": {
+      "roi_xyxy": [
+        413,
+        80,
+        586,
+        232
+      ],
+      "mae_rgb": 6.519343879931042,
+      "pixels_max_channel_diff_gt16": 3045
+    },
+    "earcup_control": {
+      "roi_xyxy": [
+        275,
+        240,
+        489,
+        438
+      ],
+      "mae_rgb": 0.007198149721514208,
+      "pixels_max_channel_diff_gt16": 4
+    },
+    "face_control": {
+      "roi_xyxy": [
+        518,
+        340,
+        579,
+        516
+      ],
+      "mae_rgb": 0.1115561351217089,
+      "pixels_max_channel_diff_gt16": 29
+    },
+    "ponytail_control": {
+      "roi_xyxy": [
+        50,
+        240,
+        255,
+        600
+      ],
+      "mae_rgb": 9.48509485094851e-05,
+      "pixels_max_channel_diff_gt16": 0
+    },
+    "shoulder_control": {
+      "roi_xyxy": [
+        170,
+        624,
+        480,
+        820
+      ],
+      "mae_rgb": 0.0017994294491990345,
+      "pixels_max_channel_diff_gt16": 2
+    }
+  },
+  "not_aesthetic_score": true
+}

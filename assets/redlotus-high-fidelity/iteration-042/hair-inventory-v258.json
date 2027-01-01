@@ -1,0 +1,7018 @@
+[
+  {
+    "name": "L V151 asymmetric sculpted temple loose lock 0",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.08971124142408371,
+        -0.09216427803039551,
+        0.07159513235092163
+      ],
+      [
+        -0.07364141196012497,
+        -0.06099449098110199,
+        0.2341601550579071
+      ]
+    ],
+    "materials": [
+      "V151 red-brown asymmetric front loose hair volume"
+    ],
+    "verts": 1648,
+    "polys": 1634,
+    "keys": [
+      "Basis",
+      "V233 feathered distal taper"
+    ]
+  },
+  {
+    "name": "L V151 asymmetric sculpted temple loose lock 1",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.10370761901140213,
+        -0.09115985035896301,
+        0.05359546095132828
+      ],
+      [
+        -0.08358888328075409,
+        -0.04499641805887222,
+        0.22415465116500854
+      ]
+    ],
+    "materials": [
+      "V151 red-brown asymmetric front loose hair volume"
+    ],
+    "verts": 1648,
+    "polys": 1634,
+    "keys": [
+      "Basis",
+      "V233 feathered distal taper"
+    ]
+  },
+  {
+    "name": "L natural shorter nape wave 0",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.07720673829317093,
+        0.05326911434531212,
+        -0.04458903148770332
+      ],
+      [
+        -0.03735383227467537,
+        0.11114884912967682,
+        0.24302458763122559
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 190,
+    "depth": 3.199999991920777e-05,
+    "resolution": 1
+  },
+  {
+    "name": "L natural shorter nape wave 1",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.08190473914146423,
+        0.05312322452664375,
+        -0.05219624191522598
+      ],
+      [
+        -0.0416155681014061,
+        0.11274641752243042,
+        0.24300916492938995
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 190,
+    "depth": 3.199999991920777e-05,
+    "resolution": 1
+  },
+  {
+    "name": "L natural shorter nape wave 2",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.08669635653495789,
+        0.05294405668973923,
+        -0.059743236750364304
+      ],
+      [
+        -0.04580039903521538,
+        0.11379295587539673,
+        0.24293072521686554
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 190,
+    "depth": 3.199999991920777e-05,
+    "resolution": 1
+  },
+  {
+    "name": "L natural shorter nape wave 3",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.09107334911823273,
+        0.05279538035392761,
+        -0.06717607378959656
+      ],
+      [
+        -0.04987513646483421,
+        0.11434892565011978,
+        0.24290905892848969
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 190,
+    "depth": 3.199999991920777e-05,
+    "resolution": 1
+  },
+  {
+    "name": "L separate delicate curved loose flyaway 0",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.07744412869215012,
+        -0.10834307968616486,
+        0.12699702382087708
+      ],
+      [
+        -0.06097779795527458,
+        -0.06697787344455719,
+        0.24001440405845642
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 45,
+    "depth": 2.499999936844688e-05,
+    "resolution": 1
+  },
+  {
+    "name": "L separate delicate curved loose flyaway 1",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.07743328809738159,
+        -0.10832829028367996,
+        0.1389961987733841
+      ],
+      [
+        -0.060977753251791,
+        -0.06697773933410645,
+        0.24001434445381165
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 45,
+    "depth": 2.499999936844688e-05,
+    "resolution": 1
+  },
+  {
+    "name": "L separate delicate curved loose flyaway 2",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.07755764573812485,
+        -0.10809436440467834,
+        0.15099412202835083
+      ],
+      [
+        -0.06097801774740219,
+        -0.06697798520326614,
+        0.24001453816890717
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 45,
+    "depth": 2.499999936844688e-05,
+    "resolution": 1
+  },
+  {
+    "name": "R V151 asymmetric sculpted temple loose lock 0",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.07754570990800858,
+        -0.08452580869197845,
+        0.07759540528059006
+      ],
+      [
+        0.10170866549015045,
+        -0.044995829463005066,
+        0.22418276965618134
+      ]
+    ],
+    "materials": [
+      "V151 red-brown asymmetric front loose hair volume"
+    ],
+    "verts": 1376,
+    "polys": 1362,
+    "keys": [
+      "Basis",
+      "V233 feathered distal taper"
+    ]
+  },
+  {
+    "name": "R natural shorter nape wave 0",
+    "type": "CURVE",
+    "bbox": [
+      [
+        0.037800177931785583,
+        0.05525205656886101,
+        -0.042526330798864365
+      ],
+      [
+        0.0839308574795723,
+        0.11788605153560638,
+        0.24349072575569153
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 190,
+    "depth": 3.199999991920777e-05,
+    "resolution": 1
+  },
+  {
+    "name": "R natural shorter nape wave 1",
+    "type": "CURVE",
+    "bbox": [
+      [
+        0.04116179794073105,
+        0.05520316958427429,
+        -0.04982830584049225
+      ],
+      [
+        0.08761992305517197,
+        0.1183413565158844,
+        0.24343378841876984
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 190,
+    "depth": 3.199999991920777e-05,
+    "resolution": 1
+  },
+  {
+    "name": "R natural shorter nape wave 2",
+    "type": "CURVE",
+    "bbox": [
+      [
+        0.0444515235722065,
+        0.05513269454240799,
+        -0.05707087367773056
+      ],
+      [
+        0.09134320169687271,
+        0.11876507103443146,
+        0.2434810996055603
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 190,
+    "depth": 3.199999991920777e-05,
+    "resolution": 1
+  },
+  {
+    "name": "R natural shorter nape wave 3",
+    "type": "CURVE",
+    "bbox": [
+      [
+        0.04772648960351944,
+        0.05506744608283043,
+        -0.06429515033960342
+      ],
+      [
+        0.09479577094316483,
+        0.11906065046787262,
+        0.24345417320728302
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 190,
+    "depth": 3.199999991920777e-05,
+    "resolution": 1
+  },
+  {
+    "name": "R separate delicate curved loose flyaway 0",
+    "type": "CURVE",
+    "bbox": [
+      [
+        0.06097792834043503,
+        -0.10824858397245407,
+        0.12699714303016663
+      ],
+      [
+        0.07714647054672241,
+        -0.06697797775268555,
+        0.24001426994800568
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 45,
+    "depth": 2.499999936844688e-05,
+    "resolution": 1
+  },
+  {
+    "name": "R separate delicate curved loose flyaway 1",
+    "type": "CURVE",
+    "bbox": [
+      [
+        0.060978349298238754,
+        -0.10836552083492279,
+        0.13899600505828857
+      ],
+      [
+        0.07720629125833511,
+        -0.06697792559862137,
+        0.24001444876194
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 45,
+    "depth": 2.499999936844688e-05,
+    "resolution": 1
+  },
+  {
+    "name": "R separate delicate curved loose flyaway 2",
+    "type": "CURVE",
+    "bbox": [
+      [
+        0.06097780540585518,
+        -0.10839585959911346,
+        0.15099410712718964
+      ],
+      [
+        0.0771436095237732,
+        -0.06697791814804077,
+        0.24001438915729523
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 45,
+    "depth": 2.499999936844688e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V113 natural separate rear red-brown fiber family 0",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.02920830249786377,
+        0.08403836190700531,
+        0.09954346716403961
+      ],
+      [
+        -0.006369213107973337,
+        0.17275799810886383,
+        0.24437788128852844
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 33",
+      "V234 physical keratin blend 34",
+      "V234 physical keratin blend 35",
+      "V234 physical keratin blend 36"
+    ],
+    "splines": 90,
+    "depth": 3.199999991920777e-05,
+    "resolution": 0
+  },
+  {
+    "name": "V113 natural separate rear red-brown fiber family 1",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.01483793742954731,
+        0.06683303415775299,
+        0.1286349892616272
+      ],
+      [
+        -0.0016021914780139923,
+        0.12396121770143509,
+        0.24428707361221313
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 33",
+      "V234 physical keratin blend 34",
+      "V234 physical keratin blend 35",
+      "V234 physical keratin blend 36"
+    ],
+    "splines": 90,
+    "depth": 3.199999991920777e-05,
+    "resolution": 0
+  },
+  {
+    "name": "V113 natural separate rear red-brown fiber family 2",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.008311149664223194,
+        0.057946037501096725,
+        0.04137710854411125
+      ],
+      [
+        0.01998797245323658,
+        0.15086430311203003,
+        0.24449549615383148
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 33",
+      "V234 physical keratin blend 34",
+      "V234 physical keratin blend 35",
+      "V234 physical keratin blend 36"
+    ],
+    "splines": 90,
+    "depth": 3.199999991920777e-05,
+    "resolution": 0
+  },
+  {
+    "name": "V113 natural separate rear red-brown fiber family 3",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.0002613244578242302,
+        0.12267982214689255,
+        -0.14571541547775269
+      ],
+      [
+        0.025013618171215057,
+        0.17264610528945923,
+        0.008726540021598339
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 33",
+      "V234 physical keratin blend 34",
+      "V234 physical keratin blend 35",
+      "V234 physical keratin blend 36"
+    ],
+    "splines": 90,
+    "depth": 3.199999991920777e-05,
+    "resolution": 0
+  },
+  {
+    "name": "V113 natural separate rear red-brown fiber family 4",
+    "type": "CURVE",
+    "bbox": [
+      [
+        0.019812466576695442,
+        0.10349264740943909,
+        -0.04557164013385773
+      ],
+      [
+        0.03807453066110611,
+        0.1648961454629898,
+        0.12139362096786499
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 33",
+      "V234 physical keratin blend 34",
+      "V234 physical keratin blend 35",
+      "V234 physical keratin blend 36"
+    ],
+    "splines": 90,
+    "depth": 3.199999991920777e-05,
+    "resolution": 0
+  },
+  {
+    "name": "V113 physical rear burgundy flowing sculpted ridge 0",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.02920447662472725,
+        0.0830436572432518,
+        0.09935826063156128
+      ],
+      [
+        -0.006322917062789202,
+        0.17321926355361938,
+        0.24439550936222076
+      ]
+    ],
+    "materials": [
+      "V113 warm burgundy sculpted rear ribbon lock"
+    ],
+    "verts": 451,
+    "polys": 400,
+    "keys": []
+  },
+  {
+    "name": "V113 physical rear burgundy flowing sculpted ridge 1",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.01493046060204506,
+        0.06642396748065948,
+        0.12852878868579865
+      ],
+      [
+        -0.0015360420802608132,
+        0.12359979748725891,
+        0.24426573514938354
+      ]
+    ],
+    "materials": [
+      "V113 warm burgundy sculpted rear ribbon lock"
+    ],
+    "verts": 363,
+    "polys": 320,
+    "keys": []
+  },
+  {
+    "name": "V113 physical rear burgundy flowing sculpted ridge 2",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.008281484246253967,
+        0.05718525871634483,
+        0.0411333329975605
+      ],
+      [
+        0.0199839286506176,
+        0.15045152604579926,
+        0.24450235068798065
+      ]
+    ],
+    "materials": [
+      "V113 warm burgundy sculpted rear ribbon lock"
+    ],
+    "verts": 627,
+    "polys": 560,
+    "keys": []
+  },
+  {
+    "name": "V113 physical rear burgundy flowing sculpted ridge 3",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.0005346540710888803,
+        0.12220761179924011,
+        -0.1461121290922165
+      ],
+      [
+        0.024986285716295242,
+        0.17226718366146088,
+        0.008999401703476906
+      ]
+    ],
+    "materials": [
+      "V113 warm burgundy sculpted rear ribbon lock"
+    ],
+    "verts": 506,
+    "polys": 450,
+    "keys": []
+  },
+  {
+    "name": "V113 physical rear burgundy flowing sculpted ridge 4",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.01961016282439232,
+        0.10226669907569885,
+        -0.04580922797322273
+      ],
+      [
+        0.03857921063899994,
+        0.16451077163219452,
+        0.12176381051540375
+      ]
+    ],
+    "materials": [
+      "V113 warm burgundy sculpted rear ribbon lock"
+    ],
+    "verts": 517,
+    "polys": 460,
+    "keys": []
+  },
+  {
+    "name": "V117 finer actual front flowing strand family 0",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.042025044560432434,
+        -0.12585900723934174,
+        0.23313568532466888
+      ],
+      [
+        0.03803630173206329,
+        -0.06355281919240952,
+        0.2811591923236847
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 37",
+      "V234 physical keratin blend 38",
+      "V234 physical keratin blend 39",
+      "V234 physical keratin blend 40"
+    ],
+    "splines": 100,
+    "depth": 3.199999991920777e-05,
+    "resolution": 0
+  },
+  {
+    "name": "V117 finer actual front flowing strand family 1",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.04136413335800171,
+        -0.12243875116109848,
+        0.23213626444339752
+      ],
+      [
+        0.04014533385634422,
+        -0.06399604678153992,
+        0.2842206656932831
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 37",
+      "V234 physical keratin blend 38",
+      "V234 physical keratin blend 39",
+      "V234 physical keratin blend 40"
+    ],
+    "splines": 100,
+    "depth": 3.199999991920777e-05,
+    "resolution": 0
+  },
+  {
+    "name": "V117 finer actual front flowing strand family 2",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.03417620435357094,
+        -0.1049291342496872,
+        0.24124954640865326
+      ],
+      [
+        0.04228956997394562,
+        -0.06390098482370377,
+        0.28715455532073975
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 37",
+      "V234 physical keratin blend 38",
+      "V234 physical keratin blend 39",
+      "V234 physical keratin blend 40"
+    ],
+    "splines": 100,
+    "depth": 3.199999991920777e-05,
+    "resolution": 0
+  },
+  {
+    "name": "V117 finer actual front flowing strand family 3",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.030892929062247276,
+        -0.10540534555912018,
+        0.24408210813999176
+      ],
+      [
+        0.04442746937274933,
+        -0.059848107397556305,
+        0.28981345891952515
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 37",
+      "V234 physical keratin blend 38",
+      "V234 physical keratin blend 39",
+      "V234 physical keratin blend 40"
+    ],
+    "splines": 100,
+    "depth": 3.199999991920777e-05,
+    "resolution": 0
+  },
+  {
+    "name": "V117 finer actual front flowing strand family 4",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.04258044436573982,
+        -0.11468903720378876,
+        0.22542572021484375
+      ],
+      [
+        0.046567194163799286,
+        -0.05879586935043335,
+        0.29253891110420227
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 37",
+      "V234 physical keratin blend 38",
+      "V234 physical keratin blend 39",
+      "V234 physical keratin blend 40"
+    ],
+    "splines": 100,
+    "depth": 3.199999991920777e-05,
+    "resolution": 0
+  },
+  {
+    "name": "V117 finer actual front flowing strand family 5",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.029358945786952972,
+        -0.11540420353412628,
+        0.24378259479999542
+      ],
+      [
+        0.0487147718667984,
+        -0.0635576918721199,
+        0.2952151298522949
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 37",
+      "V234 physical keratin blend 38",
+      "V234 physical keratin blend 39",
+      "V234 physical keratin blend 40"
+    ],
+    "splines": 100,
+    "depth": 3.199999991920777e-05,
+    "resolution": 0
+  },
+  {
+    "name": "V117 independently sculpted supported front hair wave 0",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.04220884293317795,
+        -0.12621557712554932,
+        0.23286357522010803
+      ],
+      [
+        0.03847043588757515,
+        -0.06320469826459885,
+        0.2815796434879303
+      ]
+    ],
+    "materials": [
+      "V117 sculpted natural swept auburn lock"
+    ],
+    "verts": 572,
+    "polys": 510,
+    "keys": []
+  },
+  {
+    "name": "V117 independently sculpted supported front hair wave 1",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.0414486788213253,
+        -0.12453401833772659,
+        0.2318943589925766
+      ],
+      [
+        0.040233202278614044,
+        -0.0635329931974411,
+        0.28458377718925476
+      ]
+    ],
+    "materials": [
+      "V117 sculpted natural swept auburn lock"
+    ],
+    "verts": 594,
+    "polys": 530,
+    "keys": []
+  },
+  {
+    "name": "V117 independently sculpted supported front hair wave 2",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.03448554128408432,
+        -0.10506083816289902,
+        0.24121566116809845
+      ],
+      [
+        0.04229801893234253,
+        -0.06359784305095673,
+        0.28750622272491455
+      ]
+    ],
+    "materials": [
+      "V117 sculpted natural swept auburn lock"
+    ],
+    "verts": 561,
+    "polys": 500,
+    "keys": []
+  },
+  {
+    "name": "V117 independently sculpted supported front hair wave 3",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.031203696504235268,
+        -0.10562115162611008,
+        0.24381187558174133
+      ],
+      [
+        0.04441119357943535,
+        -0.05954630672931671,
+        0.28994089365005493
+      ]
+    ],
+    "materials": [
+      "V117 sculpted natural swept auburn lock"
+    ],
+    "verts": 561,
+    "polys": 500,
+    "keys": []
+  },
+  {
+    "name": "V117 independently sculpted supported front hair wave 4",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.04265885055065155,
+        -0.1149844378232956,
+        0.22522829473018646
+      ],
+      [
+        0.04673321917653084,
+        -0.05837538465857506,
+        0.29258570075035095
+      ]
+    ],
+    "materials": [
+      "V117 sculpted natural swept auburn lock"
+    ],
+    "verts": 671,
+    "polys": 600,
+    "keys": []
+  },
+  {
+    "name": "V117 independently sculpted supported front hair wave 5",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.029637519270181656,
+        -0.11550407856702805,
+        0.24366740882396698
+      ],
+      [
+        0.04893745854496956,
+        -0.06315363943576813,
+        0.2953077256679535
+      ]
+    ],
+    "materials": [
+      "V117 sculpted natural swept auburn lock"
+    ],
+    "verts": 594,
+    "polys": 530,
+    "keys": []
+  },
+  {
+    "name": "V165 independent rear flowing supported burgundy lock 1",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.04612947627902031,
+        0.07278310507535934,
+        -0.12737825512886047
+      ],
+      [
+        0.005089626647531986,
+        0.1889902502298355,
+        0.24199120700359344
+      ]
+    ],
+    "materials": [
+      "V165 dark burgundy surface tress core"
+    ],
+    "verts": 1984,
+    "polys": 1970,
+    "keys": []
+  },
+  {
+    "name": "V165 independent rear flowing supported burgundy lock 1 genuine",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.04624534770846367,
+        0.07267487049102783,
+        -0.12738072872161865
+      ],
+      [
+        0.005525806453078985,
+        0.18927618861198425,
+        0.24203892052173615
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 41",
+      "V234 physical keratin blend 42",
+      "V234 physical keratin blend 43",
+      "V234 physical keratin blend 44"
+    ],
+    "splines": 100,
+    "depth": 3.400000059627928e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V165 independent rear flowing supported burgundy lock 2",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.02902505174279213,
+        0.05817306041717529,
+        -0.18901512026786804
+      ],
+      [
+        0.007419955916702747,
+        0.18982255458831787,
+        0.24707309901714325
+      ]
+    ],
+    "materials": [
+      "V165 dark burgundy surface tress core"
+    ],
+    "verts": 2272,
+    "polys": 2258,
+    "keys": []
+  },
+  {
+    "name": "V165 independent rear flowing supported burgundy lock 2 genuine",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.029636560007929802,
+        0.05810735747218132,
+        -0.18901774287223816
+      ],
+      [
+        0.007881243713200092,
+        0.19010207056999207,
+        0.24710014462471008
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 41",
+      "V234 physical keratin blend 42",
+      "V234 physical keratin blend 43",
+      "V234 physical keratin blend 44"
+    ],
+    "splines": 100,
+    "depth": 3.400000059627928e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V165 independent rear flowing supported burgundy lock 3",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.00710910651832819,
+        0.05899638682603836,
+        -0.16705304384231567
+      ],
+      [
+        0.03488689661026001,
+        0.1749083548784256,
+        0.2455354928970337
+      ]
+    ],
+    "materials": [
+      "V165 dark burgundy surface tress core"
+    ],
+    "verts": 2272,
+    "polys": 2258,
+    "keys": []
+  },
+  {
+    "name": "V165 independent rear flowing supported burgundy lock 3 genuine",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.007378526031970978,
+        0.058934807777404785,
+        -0.16706295311450958
+      ],
+      [
+        0.035250332206487656,
+        0.1750330626964569,
+        0.2455793023109436
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 41",
+      "V234 physical keratin blend 42",
+      "V234 physical keratin blend 43",
+      "V234 physical keratin blend 44"
+    ],
+    "splines": 100,
+    "depth": 3.400000059627928e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V165 independent rear flowing supported burgundy lock 4",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.00614557508379221,
+        0.09566174447536469,
+        -0.15449488162994385
+      ],
+      [
+        0.04935985058546066,
+        0.16913120448589325,
+        0.23526157438755035
+      ]
+    ],
+    "materials": [
+      "V165 dark burgundy surface tress core"
+    ],
+    "verts": 2128,
+    "polys": 2114,
+    "keys": []
+  },
+  {
+    "name": "V165 independent rear flowing supported burgundy lock 4 genuine",
+    "type": "CURVE",
+    "bbox": [
+      [
+        0.005890540778636932,
+        0.09554251283407211,
+        -0.15450294315814972
+      ],
+      [
+        0.04986409842967987,
+        0.1692880392074585,
+        0.23530586063861847
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 41",
+      "V234 physical keratin blend 42",
+      "V234 physical keratin blend 43",
+      "V234 physical keratin blend 44"
+    ],
+    "splines": 100,
+    "depth": 3.400000059627928e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V165 independent rear flowing supported burgundy lock 5",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.01341631356626749,
+        0.07444232702255249,
+        -0.13392947614192963
+      ],
+      [
+        0.05886020511388779,
+        0.1700592190027237,
+        0.22106154263019562
+      ]
+    ],
+    "materials": [
+      "V165 dark burgundy surface tress core"
+    ],
+    "verts": 2240,
+    "polys": 2226,
+    "keys": []
+  },
+  {
+    "name": "V165 independent rear flowing supported burgundy lock 5 genuine",
+    "type": "CURVE",
+    "bbox": [
+      [
+        0.013229049742221832,
+        0.07438034564256668,
+        -0.1339358538389206
+      ],
+      [
+        0.05894649028778076,
+        0.17027749121189117,
+        0.22107373178005219
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 41",
+      "V234 physical keratin blend 42",
+      "V234 physical keratin blend 43",
+      "V234 physical keratin blend 44"
+    ],
+    "splines": 100,
+    "depth": 3.400000059627928e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V169 separate actual swept front contour lock 2",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.04603426530957222,
+        -0.10240121930837631,
+        0.22997571527957916
+      ],
+      [
+        0.021286750212311745,
+        -0.06461666524410248,
+        0.28003233671188354
+      ]
+    ],
+    "materials": [
+      "V169 dark burgundy swept front tress"
+    ],
+    "verts": 784,
+    "polys": 772,
+    "keys": []
+  },
+  {
+    "name": "V169 separate actual swept front contour lock 2 true fine fiber",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.04604073986411095,
+        -0.10250421613454819,
+        0.2299717366695404
+      ],
+      [
+        0.021358491852879524,
+        -0.0646025538444519,
+        0.2801229953765869
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 45",
+      "V234 physical keratin blend 46",
+      "V234 physical keratin blend 47",
+      "V234 physical keratin blend 48"
+    ],
+    "splines": 85,
+    "depth": 3.300000025774352e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V169 separate actual swept front contour lock 3",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.04157017171382904,
+        -0.10825056582689285,
+        0.22319550812244415
+      ],
+      [
+        0.029215510934591293,
+        -0.0799868032336235,
+        0.2722112238407135
+      ]
+    ],
+    "materials": [
+      "V169 dark burgundy swept front tress"
+    ],
+    "verts": 980,
+    "polys": 968,
+    "keys": []
+  },
+  {
+    "name": "V169 separate actual swept front contour lock 3 true fine fiber",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.041576556861400604,
+        -0.10834483057260513,
+        0.22319024801254272
+      ],
+      [
+        0.029269639402627945,
+        -0.07995036244392395,
+        0.2723841369152069
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 45",
+      "V234 physical keratin blend 46",
+      "V234 physical keratin blend 47",
+      "V234 physical keratin blend 48"
+    ],
+    "splines": 85,
+    "depth": 3.300000025774352e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V169 separate actual swept front contour lock 4",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.028026340529322624,
+        0.029156237840652466,
+        0.21396729350090027
+      ],
+      [
+        0.030966436490416527,
+        0.07557475566864014,
+        0.267005056142807
+      ]
+    ],
+    "materials": [
+      "V169 dark burgundy swept front tress"
+    ],
+    "verts": 966,
+    "polys": 954,
+    "keys": []
+  },
+  {
+    "name": "V169 separate actual swept front contour lock 4 true fine fiber",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.028031792491674423,
+        0.029124530032277107,
+        0.21396231651306152
+      ],
+      [
+        0.03103283792734146,
+        0.07564029097557068,
+        0.2670966684818268
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 45",
+      "V234 physical keratin blend 46",
+      "V234 physical keratin blend 47",
+      "V234 physical keratin blend 48"
+    ],
+    "splines": 85,
+    "depth": 3.300000025774352e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V17 scalp-bound separate brush flow 00",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -9.338859854324255e-07,
+        -0.01172085665166378,
+        0.19162672758102417
+      ],
+      [
+        0.08426016569137573,
+        0.06016964465379715,
+        0.2562926709651947
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 190,
+    "depth": 2.700000004551839e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V17 scalp-bound separate brush flow 01",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -2.505675638531102e-06,
+        0.009382459335029125,
+        0.17884324491024017
+      ],
+      [
+        0.08171180635690689,
+        0.06592053920030594,
+        0.2560393512248993
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 190,
+    "depth": 2.700000004551839e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V17 scalp-bound separate brush flow 02",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -4.002560217486462e-06,
+        0.03200700879096985,
+        0.16785505414009094
+      ],
+      [
+        0.07722625136375427,
+        0.07319805771112442,
+        0.2560398280620575
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 190,
+    "depth": 2.700000004551839e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V17 scalp-bound separate brush flow 03",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -5.214395059738308e-06,
+        0.053904563188552856,
+        0.1598360538482666
+      ],
+      [
+        0.06704864650964737,
+        0.08134745061397552,
+        0.25602543354034424
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 190,
+    "depth": 2.700000004551839e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V17 scalp-bound separate brush flow 04",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -5.526566837943392e-06,
+        0.05692918598651886,
+        0.15678967535495758
+      ],
+      [
+        0.04836101457476616,
+        0.08762116730213165,
+        0.2560393810272217
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 190,
+    "depth": 2.700000004551839e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V17 scalp-bound separate brush flow 05",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -6.479943294834811e-06,
+        0.056925393640995026,
+        0.15668922662734985
+      ],
+      [
+        0.02516501396894455,
+        0.09042030572891235,
+        0.25603702664375305
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 190,
+    "depth": 2.700000004551839e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V17 scalp-bound separate brush flow 06",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.02516106888651848,
+        0.05694412440061569,
+        0.15780958533287048
+      ],
+      [
+        6.4799742176546715e-06,
+        0.09059147536754608,
+        0.2560368478298187
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 190,
+    "depth": 2.700000004551839e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V17 scalp-bound separate brush flow 07",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.049238432198762894,
+        0.056956831365823746,
+        0.16301214694976807
+      ],
+      [
+        5.758953648182796e-06,
+        0.08746424317359924,
+        0.2560352683067322
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 190,
+    "depth": 2.700000004551839e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V17 scalp-bound separate brush flow 08",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.067625492811203,
+        0.05563023313879967,
+        0.16929125785827637
+      ],
+      [
+        5.07472941535525e-06,
+        0.08004751056432724,
+        0.2560262084007263
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 190,
+    "depth": 2.700000004551839e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V17 scalp-bound separate brush flow 09",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.07675443589687347,
+        0.03143644332885742,
+        0.17744538187980652
+      ],
+      [
+        3.6261228615330765e-06,
+        0.07146565616130829,
+        0.2560308873653412
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 190,
+    "depth": 2.700000004551839e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V17 scalp-bound separate brush flow 10",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.08123345673084259,
+        0.009110604412853718,
+        0.18699052929878235
+      ],
+      [
+        2.1271380319376476e-06,
+        0.06450485438108444,
+        0.2560296952724457
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 190,
+    "depth": 2.700000004551839e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V17 scalp-bound separate brush flow 11",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.08320224285125732,
+        -0.011936061084270477,
+        0.19522027671337128
+      ],
+      [
+        8.32789339710871e-07,
+        0.05963693559169769,
+        0.2562800645828247
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 190,
+    "depth": 2.700000004551839e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V17 scalp-bound separate brush flow 12",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.08301981538534164,
+        -0.03313885256648064,
+        0.2037878930568695
+      ],
+      [
+        2.0057782421645243e-06,
+        0.05889241024851799,
+        0.2602640390396118
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 190,
+    "depth": 2.700000004551839e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V17 scalp-bound separate brush flow 13",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.08138913661241531,
+        -0.054377827793359756,
+        0.2093336135149002
+      ],
+      [
+        3.274591563240392e-06,
+        0.05888330563902855,
+        0.26635488867759705
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 190,
+    "depth": 2.700000004551839e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V17 scalp-bound separate brush flow 14",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.075779989361763,
+        -0.07628082484006882,
+        0.21129463613033295
+      ],
+      [
+        4.476411959331017e-06,
+        0.05888564512133598,
+        0.2734256386756897
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 190,
+    "depth": 2.700000004551839e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V17 scalp-bound separate brush flow 15",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.06600367277860641,
+        -0.09650081396102905,
+        0.213632732629776
+      ],
+      [
+        5.399019755714107e-06,
+        0.05889980494976044,
+        0.280052125453949
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 190,
+    "depth": 2.700000004551839e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V17 scalp-bound separate brush flow 16",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.05005962774157524,
+        -0.10943999141454697,
+        0.22026574611663818
+      ],
+      [
+        5.974820396659197e-06,
+        0.05889848619699478,
+        0.2849150598049164
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 190,
+    "depth": 2.700000004551839e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V17 scalp-bound separate brush flow 17",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.02501295693218708,
+        -0.11031977087259293,
+        0.2368735522031784
+      ],
+      [
+        0.0001435554149793461,
+        0.05887104198336601,
+        0.2865932583808899
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 190,
+    "depth": 2.700000004551839e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V17 scalp-bound separate brush flow 18",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.00036589629598893225,
+        -0.10592646151781082,
+        0.25209125876426697
+      ],
+      [
+        0.019279297441244125,
+        0.058878619223833084,
+        0.2865380048751831
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 190,
+    "depth": 2.700000004551839e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V17 scalp-bound separate brush flow 19",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -6.215109351614956e-06,
+        -0.0923762321472168,
+        0.25434237718582153
+      ],
+      [
+        0.03739362955093384,
+        0.05889638513326645,
+        0.2850717008113861
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 190,
+    "depth": 2.700000004551839e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V17 scalp-bound separate brush flow 20",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -5.351443178369664e-06,
+        -0.07927042245864868,
+        0.2543434500694275
+      ],
+      [
+        0.05504965782165527,
+        0.05888093635439873,
+        0.28109264373779297
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 190,
+    "depth": 2.700000004551839e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V17 scalp-bound separate brush flow 21",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -4.211542545817792e-06,
+        -0.06706120818853378,
+        0.2368573248386383
+      ],
+      [
+        0.0698297992348671,
+        0.05888232961297035,
+        0.2751934230327606
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 190,
+    "depth": 2.700000004551839e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V17 scalp-bound separate brush flow 22",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -3.4822228371922392e-06,
+        -0.05144179239869118,
+        0.21943794190883636
+      ],
+      [
+        0.0811433494091034,
+        0.05890195816755295,
+        0.2679097056388855
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 190,
+    "depth": 2.700000004551839e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V17 scalp-bound separate brush flow 23",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -2.1531948277697666e-06,
+        -0.033471979200839996,
+        0.20440411567687988
+      ],
+      [
+        0.08431345224380493,
+        0.05890220031142235,
+        0.2609045207500458
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 190,
+    "depth": 2.700000004551839e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V17 separated swept forehead lock 00 coherent curved volume",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.07160203903913498,
+        -0.11470916867256165,
+        0.1697789579629898
+      ],
+      [
+        0.030402248725295067,
+        -0.05496441572904587,
+        0.29620274901390076
+      ]
+    ],
+    "materials": [
+      "V17 natural dark auburn hair volume core"
+    ],
+    "verts": 976,
+    "polys": 962,
+    "keys": [
+      "Basis",
+      "V233 feathered distal taper"
+    ]
+  },
+  {
+    "name": "V17 separated swept forehead lock 01 coherent curved volume",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.07652997970581055,
+        -0.1103740707039833,
+        0.19090893864631653
+      ],
+      [
+        0.026525912806391716,
+        -0.041551511734724045,
+        0.29781052470207214
+      ]
+    ],
+    "materials": [
+      "V17 natural dark auburn hair volume core"
+    ],
+    "verts": 816,
+    "polys": 802,
+    "keys": [
+      "Basis",
+      "V233 feathered distal taper"
+    ]
+  },
+  {
+    "name": "V17 separated swept forehead lock 02 coherent curved volume",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.038279902189970016,
+        -0.0826566144824028,
+        0.17774899303913116
+      ],
+      [
+        0.07080024480819702,
+        -0.05366584658622742,
+        0.2799156606197357
+      ]
+    ],
+    "materials": [
+      "V17 natural dark auburn hair volume core"
+    ],
+    "verts": 656,
+    "polys": 642,
+    "keys": [
+      "Basis",
+      "V233 feathered distal taper"
+    ]
+  },
+  {
+    "name": "V17 separated swept forehead lock 03 coherent curved volume",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.06970775872468948,
+        -0.11799344420433044,
+        0.15505450963974
+      ],
+      [
+        -0.017611773684620857,
+        -0.08181557059288025,
+        0.27219757437705994
+      ]
+    ],
+    "materials": [
+      "V17 natural dark auburn hair volume core"
+    ],
+    "verts": 816,
+    "polys": 802,
+    "keys": [
+      "Basis",
+      "V233 feathered distal taper"
+    ]
+  },
+  {
+    "name": "V17 separately sculpted long wavy ponytail lock 00 coherent cur",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.0953454077243805,
+        0.05080706253647804,
+        -0.1783379167318344
+      ],
+      [
+        -0.004449830390512943,
+        0.1362566351890564,
+        0.25592872500419617
+      ]
+    ],
+    "materials": [
+      "V17 natural dark auburn hair volume core"
+    ],
+    "verts": 1136,
+    "polys": 1122,
+    "keys": []
+  },
+  {
+    "name": "V17 separately sculpted long wavy ponytail lock 00 real filamen",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.10496785491704941,
+        0.05003538727760315,
+        -0.17864960432052612
+      ],
+      [
+        -0.0018130044918507338,
+        0.13691113889217377,
+        0.2564224898815155
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 260,
+    "depth": 3.400000059627928e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V17 separately sculpted long wavy ponytail lock 01 coherent cur",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.09220422059297562,
+        0.05082166939973831,
+        -0.20920628309249878
+      ],
+      [
+        -0.00102597801014781,
+        0.1319427490234375,
+        0.25588348507881165
+      ]
+    ],
+    "materials": [
+      "V17 natural dark auburn hair volume core"
+    ],
+    "verts": 1136,
+    "polys": 1122,
+    "keys": []
+  },
+  {
+    "name": "V17 separately sculpted long wavy ponytail lock 01 real filamen",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.1039927527308464,
+        0.04998410865664482,
+        -0.2094457745552063
+      ],
+      [
+        0.002262294525280595,
+        0.13485001027584076,
+        0.25633299350738525
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 260,
+    "depth": 3.400000059627928e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V17 separately sculpted long wavy ponytail lock 02 coherent cur",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.08242256939411163,
+        0.05091201886534691,
+        -0.2351972460746765
+      ],
+      [
+        0.00038568960735574365,
+        0.12825323641300201,
+        0.25586336851119995
+      ]
+    ],
+    "materials": [
+      "V17 natural dark auburn hair volume core"
+    ],
+    "verts": 1136,
+    "polys": 1122,
+    "keys": []
+  },
+  {
+    "name": "V17 separately sculpted long wavy ponytail lock 02 real filamen",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.09764543175697327,
+        0.05015668645501137,
+        -0.23542824387550354
+      ],
+      [
+        0.006758124567568302,
+        0.13403701782226562,
+        0.2563495635986328
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 260,
+    "depth": 3.400000059627928e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V17 separately sculpted long wavy ponytail lock 03 coherent cur",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.0432882122695446,
+        0.050890181213617325,
+        -0.1690671741962433
+      ],
+      [
+        -0.00015467475168406963,
+        0.1251855045557022,
+        0.25584110617637634
+      ]
+    ],
+    "materials": [
+      "V17 natural dark auburn hair volume core"
+    ],
+    "verts": 1136,
+    "polys": 1122,
+    "keys": []
+  },
+  {
+    "name": "V17 separately sculpted long wavy ponytail lock 03 real filamen",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.057514503598213196,
+        0.04994523897767067,
+        -0.16920292377471924
+      ],
+      [
+        0.009038861840963364,
+        0.12968239188194275,
+        0.256277471780777
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 260,
+    "depth": 3.400000059627928e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V17 separately sculpted long wavy ponytail lock 04 coherent cur",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.019325144588947296,
+        0.05098605155944824,
+        -0.20904281735420227
+      ],
+      [
+        0.021129842847585678,
+        0.13059361279010773,
+        0.2558521330356598
+      ]
+    ],
+    "materials": [
+      "V17 natural dark auburn hair volume core"
+    ],
+    "verts": 1136,
+    "polys": 1122,
+    "keys": []
+  },
+  {
+    "name": "V17 separately sculpted long wavy ponytail lock 04 real filamen",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.030939878895878792,
+        0.050147928297519684,
+        -0.20927363634109497
+      ],
+      [
+        0.03602785989642143,
+        0.13488154113292694,
+        0.25640013813972473
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 260,
+    "depth": 3.400000059627928e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V17 separately sculpted long wavy ponytail lock 05 coherent cur",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.013910522684454918,
+        0.05100156366825104,
+        -0.23886756598949432
+      ],
+      [
+        0.03970187529921532,
+        0.13153061270713806,
+        0.255821168422699
+      ]
+    ],
+    "materials": [
+      "V17 natural dark auburn hair volume core"
+    ],
+    "verts": 1136,
+    "polys": 1122,
+    "keys": []
+  },
+  {
+    "name": "V17 separately sculpted long wavy ponytail lock 05 real filamen",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.020124759525060654,
+        0.050088636577129364,
+        -0.23917360603809357
+      ],
+      [
+        0.05271340534090996,
+        0.13701970875263214,
+        0.2563118040561676
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 260,
+    "depth": 3.400000059627928e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V17 separately sculpted long wavy ponytail lock 06 coherent cur",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.02357577718794346,
+        0.05109284818172455,
+        -0.1602896749973297
+      ],
+      [
+        0.037807315587997437,
+        0.12440961599349976,
+        0.2557373642921448
+      ]
+    ],
+    "materials": [
+      "V17 natural dark auburn hair volume core"
+    ],
+    "verts": 1136,
+    "polys": 1122,
+    "keys": []
+  },
+  {
+    "name": "V17 separately sculpted long wavy ponytail lock 06 real filamen",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.030763300135731697,
+        0.050298240035772324,
+        -0.16051186621189117
+      ],
+      [
+        0.047489650547504425,
+        0.12454237043857574,
+        0.2559179663658142
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 260,
+    "depth": 3.400000059627928e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V17 separately sculpted long wavy ponytail lock 07 coherent cur",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.015548749826848507,
+        0.0511145144701004,
+        -0.20134195685386658
+      ],
+      [
+        0.041150450706481934,
+        0.12487984448671341,
+        0.25585484504699707
+      ]
+    ],
+    "materials": [
+      "V17 natural dark auburn hair volume core"
+    ],
+    "verts": 1136,
+    "polys": 1122,
+    "keys": []
+  },
+  {
+    "name": "V17 separately sculpted long wavy ponytail lock 07 real filamen",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.026526426896452904,
+        0.050261348485946655,
+        -0.20164646208286285
+      ],
+      [
+        0.053326576948165894,
+        0.12494316697120667,
+        0.25644880533218384
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 260,
+    "depth": 3.400000059627928e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V17 separately sculpted long wavy ponytail lock 08 coherent cur",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.004732929170131683,
+        0.05103239789605141,
+        -0.22514668107032776
+      ],
+      [
+        0.03872250020503998,
+        0.1274036020040512,
+        0.25585678219795227
+      ]
+    ],
+    "materials": [
+      "V17 natural dark auburn hair volume core"
+    ],
+    "verts": 1136,
+    "polys": 1122,
+    "keys": []
+  },
+  {
+    "name": "V17 separately sculpted long wavy ponytail lock 08 real filamen",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.020020876079797745,
+        0.04982103407382965,
+        -0.22566159069538116
+      ],
+      [
+        0.051514074206352234,
+        0.1289227157831192,
+        0.2564416229724884
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 260,
+    "depth": 3.400000059627928e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V17 separately sculpted long wavy ponytail lock 09 coherent cur",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.005321730859577656,
+        0.05107623338699341,
+        -0.1550256311893463
+      ],
+      [
+        0.048219017684459686,
+        0.1334434449672699,
+        0.25588563084602356
+      ]
+    ],
+    "materials": [
+      "V17 natural dark auburn hair volume core"
+    ],
+    "verts": 1136,
+    "polys": 1122,
+    "keys": []
+  },
+  {
+    "name": "V17 separately sculpted long wavy ponytail lock 09 real filamen",
+    "type": "CURVE",
+    "bbox": [
+      [
+        0.004391190595924854,
+        0.049849919974803925,
+        -0.15568894147872925
+      ],
+      [
+        0.05690876767039299,
+        0.13644260168075562,
+        0.2564926743507385
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 260,
+    "depth": 3.400000059627928e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V17 separately sculpted long wavy ponytail lock 10 coherent cur",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.006428360939025879,
+        0.05128376558423042,
+        -0.19276021420955658
+      ],
+      [
+        0.07610279321670532,
+        0.14229364693164825,
+        0.25597065687179565
+      ]
+    ],
+    "materials": [
+      "V17 natural dark auburn hair volume core"
+    ],
+    "verts": 1136,
+    "polys": 1122,
+    "keys": []
+  },
+  {
+    "name": "V17 separately sculpted long wavy ponytail lock 10 real filamen",
+    "type": "CURVE",
+    "bbox": [
+      [
+        0.005205525550991297,
+        0.05049809440970421,
+        -0.19329701364040375
+      ],
+      [
+        0.085723377764225,
+        0.14360293745994568,
+        0.25685223937034607
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 260,
+    "depth": 3.400000059627928e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V17 true fitted continuous hair base cap",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.08164635300636292,
+        -0.10904883593320847,
+        0.15718774497509003
+      ],
+      [
+        0.08291108161211014,
+        0.08777318894863129,
+        0.2833772599697113
+      ]
+    ],
+    "materials": [
+      "V17 natural dark auburn hair volume core"
+    ],
+    "verts": 3360,
+    "polys": 3241,
+    "keys": []
+  },
+  {
+    "name": "V185 physically separated swept crown fiber group 00",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.03489110618829727,
+        -0.09004330635070801,
+        0.2560729682445526
+      ],
+      [
+        0.030319441109895706,
+        -0.06562376767396927,
+        0.2836759090423584
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 49",
+      "V234 physical keratin blend 50",
+      "V234 physical keratin blend 51",
+      "V234 physical keratin blend 52"
+    ],
+    "splines": 36,
+    "depth": 4.8000001697801054e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V185 physically separated swept crown fiber group 01",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.03906296193599701,
+        -0.1154877319931984,
+        0.23935852944850922
+      ],
+      [
+        0.037274789065122604,
+        -0.06829099357128143,
+        0.2802225351333618
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 49",
+      "V234 physical keratin blend 50",
+      "V234 physical keratin blend 51",
+      "V234 physical keratin blend 52"
+    ],
+    "splines": 36,
+    "depth": 4.8000001697801054e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V185 physically separated swept crown fiber group 02",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.043594446033239365,
+        -0.10912583023309708,
+        0.22160618007183075
+      ],
+      [
+        0.0398690402507782,
+        -0.07413144409656525,
+        0.27566421031951904
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 49",
+      "V234 physical keratin blend 50",
+      "V234 physical keratin blend 51",
+      "V234 physical keratin blend 52"
+    ],
+    "splines": 36,
+    "depth": 4.8000001697801054e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V185 physically separated swept crown fiber group 03",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.037305187433958054,
+        0.028538286685943604,
+        0.20600630342960358
+      ],
+      [
+        0.033359307795763016,
+        0.07610372453927994,
+        0.266300767660141
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 49",
+      "V234 physical keratin blend 50",
+      "V234 physical keratin blend 51",
+      "V234 physical keratin blend 52"
+    ],
+    "splines": 36,
+    "depth": 4.8000001697801054e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V185 physically separated swept crown fiber group 04",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.022256404161453247,
+        0.027255114167928696,
+        0.20904742181301117
+      ],
+      [
+        0.03926213085651398,
+        0.0799819603562355,
+        0.2640697658061981
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 49",
+      "V234 physical keratin blend 50",
+      "V234 physical keratin blend 51",
+      "V234 physical keratin blend 52"
+    ],
+    "splines": 36,
+    "depth": 4.8000001697801054e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V19 extra individual hair strands 00",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.09442237764596939,
+        0.05666293948888779,
+        -0.16813555359840393
+      ],
+      [
+        -0.0048342542722821236,
+        0.13129577040672302,
+        0.2562863826751709
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 150,
+    "depth": 2.8000000384054147e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V19 extra individual hair strands 01",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.09113655984401703,
+        0.05650554224848747,
+        -0.20010274648666382
+      ],
+      [
+        0.0017453947803005576,
+        0.12735994160175323,
+        0.2563643753528595
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 150,
+    "depth": 2.8000000384054147e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V19 extra individual hair strands 02",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.08337529748678207,
+        0.056654997169971466,
+        -0.22623726725578308
+      ],
+      [
+        0.00484456168487668,
+        0.12325378507375717,
+        0.2563486397266388
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 150,
+    "depth": 2.8000000384054147e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V19 extra individual hair strands 03",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.04892728850245476,
+        0.05586788430809975,
+        -0.15943944454193115
+      ],
+      [
+        0.017473280429840088,
+        0.12352626025676727,
+        0.256212443113327
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 150,
+    "depth": 2.8000000384054147e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V19 extra individual hair strands 04",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.04172102361917496,
+        0.05639282986521721,
+        -0.20032094419002533
+      ],
+      [
+        0.03625834733247757,
+        0.1274586319923401,
+        0.25633424520492554
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 150,
+    "depth": 2.8000000384054147e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V19 extra individual hair strands 05",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.035653844475746155,
+        0.05627276748418808,
+        -0.23023287951946259
+      ],
+      [
+        0.04762938246130943,
+        0.13018709421157837,
+        0.2563871443271637
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 150,
+    "depth": 2.8000000384054147e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V19 extra individual hair strands 06",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.02567017264664173,
+        0.05639112740755081,
+        -0.1511124223470688
+      ],
+      [
+        0.04141063988208771,
+        0.11560600996017456,
+        0.255938321352005
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 150,
+    "depth": 2.8000000384054147e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V19 extra individual hair strands 07",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.021702593192458153,
+        0.05647265538573265,
+        -0.19207534193992615
+      ],
+      [
+        0.04916897416114807,
+        0.11565082520246506,
+        0.2565632164478302
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 150,
+    "depth": 2.8000000384054147e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V19 extra individual hair strands 08",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.01393856666982174,
+        0.05578286200761795,
+        -0.2166675329208374
+      ],
+      [
+        0.060283251106739044,
+        0.12316272407770157,
+        0.2564089894294739
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 150,
+    "depth": 2.8000000384054147e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V19 extra individual hair strands 09",
+    "type": "CURVE",
+    "bbox": [
+      [
+        0.006176757160574198,
+        0.055438511073589325,
+        -0.14583776891231537
+      ],
+      [
+        0.06131165474653244,
+        0.12738841772079468,
+        0.2564636170864105
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 150,
+    "depth": 2.8000000384054147e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V19 extra individual hair strands 10",
+    "type": "CURVE",
+    "bbox": [
+      [
+        0.008092696778476238,
+        0.05587773397564888,
+        -0.1825767457485199
+      ],
+      [
+        0.06827986985445023,
+        0.13363991677761078,
+        0.2568943500518799
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 150,
+    "depth": 2.8000000384054147e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V194 actual continuous gathered crown-tail lock 00",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.02128642611205578,
+        0.020771076902747154,
+        0.2395252138376236
+      ],
+      [
+        -0.009594950824975967,
+        0.09944147616624832,
+        0.2778664529323578
+      ]
+    ],
+    "materials": [
+      "V194 deep auburn sculpted gathered root transition"
+    ],
+    "verts": 1212,
+    "polys": 1202,
+    "keys": []
+  },
+  {
+    "name": "V194 actual continuous gathered crown-tail lock 00 true fine fi",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.021374091506004333,
+        0.020764185115695,
+        0.23951715230941772
+      ],
+      [
+        -0.009548511356115341,
+        0.0994618684053421,
+        0.27791962027549744
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 53",
+      "V234 physical keratin blend 54",
+      "V234 physical keratin blend 55"
+    ],
+    "splines": 44,
+    "depth": 4.099999932805076e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V194 actual continuous gathered crown-tail lock 01",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.013214985840022564,
+        0.02086677961051464,
+        0.23534677922725677
+      ],
+      [
+        -0.0038734872359782457,
+        0.0994805246591568,
+        0.2792645990848541
+      ]
+    ],
+    "materials": [
+      "V194 deep auburn sculpted gathered root transition"
+    ],
+    "verts": 1212,
+    "polys": 1202,
+    "keys": []
+  },
+  {
+    "name": "V194 actual continuous gathered crown-tail lock 01 true fine fi",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.01330563984811306,
+        0.020862439647316933,
+        0.23534095287322998
+      ],
+      [
+        -0.0038121088873595,
+        0.09950608760118484,
+        0.27932628989219666
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 53",
+      "V234 physical keratin blend 54",
+      "V234 physical keratin blend 55"
+    ],
+    "splines": 44,
+    "depth": 4.099999932805076e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V194 actual continuous gathered crown-tail lock 02",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.00419999985024333,
+        0.020968513563275337,
+        0.2242414653301239
+      ],
+      [
+        0.00419999985024333,
+        0.09954770654439926,
+        0.28078100085258484
+      ]
+    ],
+    "materials": [
+      "V194 deep auburn sculpted gathered root transition"
+    ],
+    "verts": 1212,
+    "polys": 1202,
+    "keys": []
+  },
+  {
+    "name": "V194 actual continuous gathered crown-tail lock 02 true fine fi",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.004287144169211388,
+        0.02096647024154663,
+        0.22423557937145233
+      ],
+      [
+        0.004287471529096365,
+        0.09955552965402603,
+        0.2808432877063751
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 53",
+      "V234 physical keratin blend 54",
+      "V234 physical keratin blend 55"
+    ],
+    "splines": 44,
+    "depth": 4.099999932805076e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V194 actual continuous gathered crown-tail lock 03",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.0038734872359782457,
+        0.02086779475212097,
+        0.25017762184143066
+      ],
+      [
+        0.013238035142421722,
+        0.09930676221847534,
+        0.27924850583076477
+      ]
+    ],
+    "materials": [
+      "V194 deep auburn sculpted gathered root transition"
+    ],
+    "verts": 1212,
+    "polys": 1202,
+    "keys": []
+  },
+  {
+    "name": "V194 actual continuous gathered crown-tail lock 03 true fine fi",
+    "type": "CURVE",
+    "bbox": [
+      [
+        0.0038098895456641912,
+        0.020863426849246025,
+        0.25016796588897705
+      ],
+      [
+        0.013324921019375324,
+        0.09932079911231995,
+        0.2793101668357849
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 53",
+      "V234 physical keratin blend 54",
+      "V234 physical keratin blend 55"
+    ],
+    "splines": 44,
+    "depth": 4.099999932805076e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V194 actual continuous gathered crown-tail lock 04",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.009594950824975967,
+        0.02077019214630127,
+        0.2484242022037506
+      ],
+      [
+        0.021284427493810654,
+        0.09933768212795258,
+        0.2779082655906677
+      ]
+    ],
+    "materials": [
+      "V194 deep auburn sculpted gathered root transition"
+    ],
+    "verts": 1212,
+    "polys": 1202,
+    "keys": []
+  },
+  {
+    "name": "V194 actual continuous gathered crown-tail lock 04 true fine fi",
+    "type": "CURVE",
+    "bbox": [
+      [
+        0.009544513188302517,
+        0.020763415843248367,
+        0.24841496348381042
+      ],
+      [
+        0.021371254697442055,
+        0.09934736788272858,
+        0.27793726325035095
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 53",
+      "V234 physical keratin blend 54",
+      "V234 physical keratin blend 55"
+    ],
+    "splines": 44,
+    "depth": 4.099999932805076e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V22 flowing finer asymmetric individual hairs 00",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.08789775520563126,
+        -0.12211327999830246,
+        0.15098623931407928
+      ],
+      [
+        0.04429014399647713,
+        -0.046265553683042526,
+        0.29605385661125183
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 180,
+    "depth": 3.199999991920777e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V22 flowing finer asymmetric individual hairs 01",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.08366899937391281,
+        -0.11753962188959122,
+        0.16451910138130188
+      ],
+      [
+        0.03830115124583244,
+        -0.04618840292096138,
+        0.30225759744644165
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 180,
+    "depth": 3.199999991920777e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V22 flowing finer asymmetric individual hairs 02",
+    "type": "CURVE",
+    "bbox": [
+      [
+        0.03954731673002243,
+        -0.09516696631908417,
+        0.14591100811958313
+      ],
+      [
+        0.08057475835084915,
+        -0.04529428482055664,
+        0.2804308533668518
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 180,
+    "depth": 3.199999991920777e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V22 flowing finer asymmetric individual hairs 03",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.06989508122205734,
+        -0.13059380650520325,
+        0.14144007861614227
+      ],
+      [
+        0.020480439066886902,
+        -0.08371227234601974,
+        0.2938978970050812
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 180,
+    "depth": 3.199999991920777e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V22 independently swept asymmetric wave 00 coherent curved volu",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.0796114057302475,
+        -0.12081333249807358,
+        0.1524958312511444
+      ],
+      [
+        0.0420757532119751,
+        -0.0458044707775116,
+        0.29445680975914
+      ]
+    ],
+    "materials": [
+      "V17 natural dark auburn hair volume core"
+    ],
+    "verts": 1136,
+    "polys": 1122,
+    "keys": [
+      "Basis",
+      "V233 feathered distal taper"
+    ]
+  },
+  {
+    "name": "V22 independently swept asymmetric wave 01 coherent curved volu",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.07725706696510315,
+        -0.1173323467373848,
+        0.16570667922496796
+      ],
+      [
+        0.0357736274600029,
+        -0.045589737594127655,
+        0.3003191351890564
+      ]
+    ],
+    "materials": [
+      "V17 natural dark auburn hair volume core"
+    ],
+    "verts": 976,
+    "polys": 962,
+    "keys": [
+      "Basis",
+      "V233 feathered distal taper"
+    ]
+  },
+  {
+    "name": "V22 independently swept asymmetric wave 02 coherent curved volu",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.04339564964175224,
+        -0.09269855916500092,
+        0.14758442342281342
+      ],
+      [
+        0.07345250993967056,
+        -0.04518119618296623,
+        0.2777337431907654
+      ]
+    ],
+    "materials": [
+      "V17 natural dark auburn hair volume core"
+    ],
+    "verts": 816,
+    "polys": 802,
+    "keys": [
+      "Basis",
+      "V233 feathered distal taper"
+    ]
+  },
+  {
+    "name": "V22 independently swept asymmetric wave 03 coherent curved volu",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.06066054478287697,
+        -0.1274895817041397,
+        0.14187555015087128
+      ],
+      [
+        0.017357463017106056,
+        -0.08335578441619873,
+        0.2923794686794281
+      ]
+    ],
+    "materials": [
+      "V17 natural dark auburn hair volume core"
+    ],
+    "verts": 976,
+    "polys": 962,
+    "keys": [
+      "Basis",
+      "V233 feathered distal taper"
+    ]
+  },
+  {
+    "name": "V23 contoured swept root filaments 00",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.08392951637506485,
+        -0.03611753135919571,
+        0.2038162797689438
+      ],
+      [
+        0.030503660440444946,
+        -0.011987602338194847,
+        0.2875173091888428
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 180,
+    "depth": 3.7999998312443495e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V23 contoured swept root filaments 01",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.08124013990163803,
+        -0.05791228264570236,
+        0.20920430123806
+      ],
+      [
+        0.03047269396483898,
+        -0.01856354810297489,
+        0.28694769740104675
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 180,
+    "depth": 3.7999998312443495e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V23 contoured swept root filaments 02",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.07590750604867935,
+        -0.07921286672353745,
+        0.21136251091957092
+      ],
+      [
+        0.030505206435918808,
+        -0.01856469362974167,
+        0.2860693633556366
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 180,
+    "depth": 3.7999998312443495e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V23 contoured swept root filaments 03",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.06471116840839386,
+        -0.09755122661590576,
+        0.2136002629995346
+      ],
+      [
+        0.030506256967782974,
+        -0.018567828461527824,
+        0.28577184677124023
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 180,
+    "depth": 3.7999998312443495e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V23 contoured swept root filaments 04",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.049126770347356796,
+        -0.10704172402620316,
+        0.21969875693321228
+      ],
+      [
+        0.030471980571746826,
+        -0.018571339547634125,
+        0.2859652638435364
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 180,
+    "depth": 3.7999998312443495e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V23 contoured swept root filaments 05",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.02563982829451561,
+        -0.10800410062074661,
+        0.23388619720935822
+      ],
+      [
+        0.030495919287204742,
+        -0.018576253205537796,
+        0.2849418520927429
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 180,
+    "depth": 3.7999998312443495e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V23 contoured swept root filaments 06",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.0013070350978523493,
+        -0.1032455563545227,
+        0.25012513995170593
+      ],
+      [
+        0.030497806146740913,
+        -0.018574343994259834,
+        0.2832638919353485
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 180,
+    "depth": 3.7999998312443495e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V23 contoured swept root filaments 07",
+    "type": "CURVE",
+    "bbox": [
+      [
+        0.01735019125044346,
+        -0.0921882763504982,
+        0.2646530568599701
+      ],
+      [
+        0.03642803058028221,
+        -0.01857122778892517,
+        0.28107261657714844
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 180,
+    "depth": 3.7999998312443495e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V23 contoured swept root filaments 08",
+    "type": "CURVE",
+    "bbox": [
+      [
+        0.029444696381688118,
+        -0.0793101042509079,
+        0.2540450990200043
+      ],
+      [
+        0.05361625924706459,
+        -0.01858394779264927,
+        0.2806456387042999
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 180,
+    "depth": 3.7999998312443495e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V23 contoured swept root filaments 09",
+    "type": "CURVE",
+    "bbox": [
+      [
+        0.02938651479780674,
+        -0.06759891659021378,
+        0.23647540807724
+      ],
+      [
+        0.06937513500452042,
+        -0.01856829598546028,
+        0.2806023061275482
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 180,
+    "depth": 3.7999998312443495e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V23 contoured swept root filaments 10",
+    "type": "CURVE",
+    "bbox": [
+      [
+        0.029427040368318558,
+        -0.051961664110422134,
+        0.2194950431585312
+      ],
+      [
+        0.08096764236688614,
+        -0.018574083223938942,
+        0.2804194688796997
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 180,
+    "depth": 3.7999998312443495e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V23 contoured swept root filaments 11",
+    "type": "CURVE",
+    "bbox": [
+      [
+        0.029384374618530273,
+        -0.033345866948366165,
+        0.20405931770801544
+      ],
+      [
+        0.08492429554462433,
+        -0.012031500227749348,
+        0.2805236279964447
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 180,
+    "depth": 3.7999998312443495e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V233 individually feathered 00",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.07973767817020416,
+        -0.1195371150970459,
+        0.1691349744796753
+      ],
+      [
+        0.033408571034669876,
+        -0.0535043440759182,
+        0.2983769178390503
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 420,
+    "depth": 3.199999991920777e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V233 individually feathered 01",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.08073731511831284,
+        -0.1150909960269928,
+        0.19031013548374176
+      ],
+      [
+        0.02827288769185543,
+        -0.040113240480422974,
+        0.30035361647605896
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 420,
+    "depth": 3.199999991920777e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V233 individually feathered 02",
+    "type": "CURVE",
+    "bbox": [
+      [
+        0.03589180111885071,
+        -0.08922693133354187,
+        0.17710763216018677
+      ],
+      [
+        0.0771784707903862,
+        -0.052663303911685944,
+        0.2818039357662201
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 420,
+    "depth": 3.199999991920777e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V233 individually feathered 03",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.07634849846363068,
+        -0.11975420266389847,
+        0.15469835698604584
+      ],
+      [
+        -0.01673263870179653,
+        -0.08194000273942947,
+        0.27275440096855164
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 420,
+    "depth": 3.199999991920777e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V233 individually feathered 04",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.08789190649986267,
+        -0.12463688105344772,
+        0.15182924270629883
+      ],
+      [
+        0.04405846819281578,
+        -0.04534212872385979,
+        0.2961333692073822
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 460,
+    "depth": 3.199999991920777e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V233 individually feathered 05",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.08351850509643555,
+        -0.11904390156269073,
+        0.16517530381679535
+      ],
+      [
+        0.036731015890836716,
+        -0.044946178793907166,
+        0.30182570219039917
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 460,
+    "depth": 3.199999991920777e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V233 individually feathered 06",
+    "type": "CURVE",
+    "bbox": [
+      [
+        0.040692102164030075,
+        -0.09413189440965652,
+        0.14709097146987915
+      ],
+      [
+        0.07928042858839035,
+        -0.04513789340853691,
+        0.27895042300224304
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 460,
+    "depth": 3.199999991920777e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V233 individually feathered 07",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.06662043184041977,
+        -0.12871424853801727,
+        0.14257416129112244
+      ],
+      [
+        0.017876023426651955,
+        -0.0828976109623909,
+        0.2926793396472931
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 00",
+      "V234 physical keratin blend 01",
+      "V234 physical keratin blend 02",
+      "V234 physical keratin blend 03",
+      "V234 physical keratin blend 04",
+      "V234 physical keratin blend 05"
+    ],
+    "splines": 460,
+    "depth": 3.199999991920777e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V233 individually feathered 08",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.09085001051425934,
+        -0.09238303452730179,
+        0.07116192579269409
+      ],
+      [
+        -0.07253660261631012,
+        -0.06072850525379181,
+        0.23418812453746796
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 56",
+      "V234 physical keratin blend 57",
+      "V234 physical keratin blend 58",
+      "V234 physical keratin blend 59"
+    ],
+    "splines": 95,
+    "depth": 2.8000000384054147e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V233 individually feathered 09",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.10516922175884247,
+        -0.09129752963781357,
+        0.053168997168540955
+      ],
+      [
+        -0.08352992683649063,
+        -0.044723715633153915,
+        0.22418515384197235
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 56",
+      "V234 physical keratin blend 57",
+      "V234 physical keratin blend 58",
+      "V234 physical keratin blend 59"
+    ],
+    "splines": 95,
+    "depth": 2.8000000384054147e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V233 individually feathered 10",
+    "type": "CURVE",
+    "bbox": [
+      [
+        0.07748416811227798,
+        -0.08467671275138855,
+        0.07718753814697266
+      ],
+      [
+        0.10237590968608856,
+        -0.04471614584326744,
+        0.22422190010547638
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 56",
+      "V234 physical keratin blend 57",
+      "V234 physical keratin blend 58",
+      "V234 physical keratin blend 59"
+    ],
+    "splines": 95,
+    "depth": 2.8000000384054147e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V25 high gathered individually tapering wavy lock 00 coherent c",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.09325937181711197,
+        0.06073591858148575,
+        -0.12662582099437714
+      ],
+      [
+        -0.006614213343709707,
+        0.1498255878686905,
+        0.26723170280456543
+      ]
+    ],
+    "materials": [
+      "V25 long wine locks inner shadow"
+    ],
+    "verts": 1456,
+    "polys": 1442,
+    "keys": []
+  },
+  {
+    "name": "V25 high gathered individually tapering wavy lock 00 real filam",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.09814399480819702,
+        0.06024240702390671,
+        -0.1269015371799469
+      ],
+      [
+        -0.005764119792729616,
+        0.15057016909122467,
+        0.267656147480011
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 06",
+      "V234 physical keratin blend 07",
+      "V234 physical keratin blend 08",
+      "V234 physical keratin blend 09",
+      "V234 physical keratin blend 10",
+      "V234 physical keratin blend 11"
+    ],
+    "splines": 280,
+    "depth": 3.199999991920777e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V25 high gathered individually tapering wavy lock 01 coherent c",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.09207046777009964,
+        0.06420457363128662,
+        -0.16503432393074036
+      ],
+      [
+        -0.0018472098745405674,
+        0.1483069360256195,
+        0.2675990164279938
+      ]
+    ],
+    "materials": [
+      "V25 long wine locks inner shadow"
+    ],
+    "verts": 1456,
+    "polys": 1442,
+    "keys": []
+  },
+  {
+    "name": "V25 high gathered individually tapering wavy lock 01 real filam",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.09875235706567764,
+        0.0635872408747673,
+        -0.16530084609985352
+      ],
+      [
+        -0.0013135990593582392,
+        0.15018922090530396,
+        0.26797011494636536
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 06",
+      "V234 physical keratin blend 07",
+      "V234 physical keratin blend 08",
+      "V234 physical keratin blend 09",
+      "V234 physical keratin blend 10",
+      "V234 physical keratin blend 11"
+    ],
+    "splines": 280,
+    "depth": 3.199999991920777e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V25 high gathered individually tapering wavy lock 02 coherent c",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.06910325586795807,
+        0.0679018571972847,
+        -0.1752161681652069
+      ],
+      [
+        0.003907483071088791,
+        0.15959374606609344,
+        0.2668986916542053
+      ]
+    ],
+    "materials": [
+      "V25 long wine locks inner shadow"
+    ],
+    "verts": 1456,
+    "polys": 1442,
+    "keys": []
+  },
+  {
+    "name": "V25 high gathered individually tapering wavy lock 02 real filam",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.0790051594376564,
+        0.06714055687189102,
+        -0.17530183494091034
+      ],
+      [
+        0.004537236411124468,
+        0.1624409258365631,
+        0.2674548327922821
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 06",
+      "V234 physical keratin blend 07",
+      "V234 physical keratin blend 08",
+      "V234 physical keratin blend 09",
+      "V234 physical keratin blend 10",
+      "V234 physical keratin blend 11"
+    ],
+    "splines": 280,
+    "depth": 3.199999991920777e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V25 high gathered individually tapering wavy lock 03 coherent c",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.038882847875356674,
+        0.07189030945301056,
+        -0.12101265043020248
+      ],
+      [
+        0.006000888999551535,
+        0.1886175572872162,
+        0.2648024559020996
+      ]
+    ],
+    "materials": [
+      "V25 long wine locks inner shadow"
+    ],
+    "verts": 1456,
+    "polys": 1442,
+    "keys": []
+  },
+  {
+    "name": "V25 high gathered individually tapering wavy lock 03 real filam",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.041552331298589706,
+        0.07096873223781586,
+        -0.12123483419418335
+      ],
+      [
+        0.006552229635417461,
+        0.19070883095264435,
+        0.2650908827781677
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 06",
+      "V234 physical keratin blend 07",
+      "V234 physical keratin blend 08",
+      "V234 physical keratin blend 09",
+      "V234 physical keratin blend 10",
+      "V234 physical keratin blend 11"
+    ],
+    "splines": 280,
+    "depth": 3.199999991920777e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V25 high gathered individually tapering wavy lock 04 coherent c",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.041402220726013184,
+        0.06056870520114899,
+        -0.11168468743562698
+      ],
+      [
+        -0.0005240925238467753,
+        0.14852598309516907,
+        0.26567384600639343
+      ]
+    ],
+    "materials": [
+      "V25 long wine locks inner shadow"
+    ],
+    "verts": 1456,
+    "polys": 1442,
+    "keys": []
+  },
+  {
+    "name": "V25 high gathered individually tapering wavy lock 04 real filam",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.044512297958135605,
+        0.05993422493338585,
+        -0.11173112690448761
+      ],
+      [
+        0.0033830557949841022,
+        0.1512950211763382,
+        0.266196608543396
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 06",
+      "V234 physical keratin blend 07",
+      "V234 physical keratin blend 08",
+      "V234 physical keratin blend 09",
+      "V234 physical keratin blend 10",
+      "V234 physical keratin blend 11"
+    ],
+    "splines": 280,
+    "depth": 3.199999991920777e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V25 high gathered individually tapering wavy lock 05 coherent c",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.044534485787153244,
+        0.0641227513551712,
+        -0.12862128019332886
+      ],
+      [
+        0.010157525539398193,
+        0.15138863027095795,
+        0.264293372631073
+      ]
+    ],
+    "materials": [
+      "V25 long wine locks inner shadow"
+    ],
+    "verts": 1456,
+    "polys": 1442,
+    "keys": []
+  },
+  {
+    "name": "V25 high gathered individually tapering wavy lock 05 real filam",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.04935463145375252,
+        0.06337665766477585,
+        -0.12899859249591827
+      ],
+      [
+        0.015524989925324917,
+        0.15474934875965118,
+        0.2645590901374817
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 06",
+      "V234 physical keratin blend 07",
+      "V234 physical keratin blend 08",
+      "V234 physical keratin blend 09",
+      "V234 physical keratin blend 10",
+      "V234 physical keratin blend 11"
+    ],
+    "splines": 280,
+    "depth": 3.199999991920777e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V25 high gathered individually tapering wavy lock 06 coherent c",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.03882789611816406,
+        0.0680500790476799,
+        -0.13730905950069427
+      ],
+      [
+        0.011367850005626678,
+        0.15477828681468964,
+        0.2645038962364197
+      ]
+    ],
+    "materials": [
+      "V25 long wine locks inner shadow"
+    ],
+    "verts": 1456,
+    "polys": 1442,
+    "keys": []
+  },
+  {
+    "name": "V25 high gathered individually tapering wavy lock 06 real filam",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.04481131583452225,
+        0.0675395131111145,
+        -0.13749560713768005
+      ],
+      [
+        0.014856821857392788,
+        0.1569378674030304,
+        0.2647171914577484
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 06",
+      "V234 physical keratin blend 07",
+      "V234 physical keratin blend 08",
+      "V234 physical keratin blend 09",
+      "V234 physical keratin blend 10",
+      "V234 physical keratin blend 11"
+    ],
+    "splines": 280,
+    "depth": 3.199999991920777e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V25 high gathered individually tapering wavy lock 07 coherent c",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.02554394118487835,
+        0.07190913707017899,
+        -0.16920322179794312
+      ],
+      [
+        0.017981765791773796,
+        0.16957111656665802,
+        0.26552242040634155
+      ]
+    ],
+    "materials": [
+      "V25 long wine locks inner shadow"
+    ],
+    "verts": 1456,
+    "polys": 1442,
+    "keys": []
+  },
+  {
+    "name": "V25 high gathered individually tapering wavy lock 07 real filam",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.03302156180143356,
+        0.07112786173820496,
+        -0.1692849099636078
+      ],
+      [
+        0.022223275154829025,
+        0.17237138748168945,
+        0.2658402919769287
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 06",
+      "V234 physical keratin blend 07",
+      "V234 physical keratin blend 08",
+      "V234 physical keratin blend 09",
+      "V234 physical keratin blend 10",
+      "V234 physical keratin blend 11"
+    ],
+    "splines": 280,
+    "depth": 3.199999991920777e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V25 high gathered individually tapering wavy lock 08 coherent c",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.0078854039311409,
+        0.06044194847345352,
+        -0.16549459099769592
+      ],
+      [
+        0.046864692121744156,
+        0.14926031231880188,
+        0.26837655901908875
+      ]
+    ],
+    "materials": [
+      "V25 long wine locks inner shadow"
+    ],
+    "verts": 1456,
+    "polys": 1442,
+    "keys": []
+  },
+  {
+    "name": "V25 high gathered individually tapering wavy lock 08 real filam",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.012085039168596268,
+        0.059740643948316574,
+        -0.1657872200012207
+      ],
+      [
+        0.0532558411359787,
+        0.15166763961315155,
+        0.26859766244888306
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 06",
+      "V234 physical keratin blend 07",
+      "V234 physical keratin blend 08",
+      "V234 physical keratin blend 09",
+      "V234 physical keratin blend 10",
+      "V234 physical keratin blend 11"
+    ],
+    "splines": 280,
+    "depth": 3.199999991920777e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V25 high gathered individually tapering wavy lock 09 coherent c",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.004387448541820049,
+        0.06417001783847809,
+        -0.1244460791349411
+      ],
+      [
+        0.05758499726653099,
+        0.14948894083499908,
+        0.26639324426651
+      ]
+    ],
+    "materials": [
+      "V25 long wine locks inner shadow"
+    ],
+    "verts": 1456,
+    "polys": 1442,
+    "keys": []
+  },
+  {
+    "name": "V25 high gathered individually tapering wavy lock 09 real filam",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.006942070089280605,
+        0.06363536417484283,
+        -0.12480740249156952
+      ],
+      [
+        0.062057338654994965,
+        0.15254417061805725,
+        0.26645728945732117
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 06",
+      "V234 physical keratin blend 07",
+      "V234 physical keratin blend 08",
+      "V234 physical keratin blend 09",
+      "V234 physical keratin blend 10",
+      "V234 physical keratin blend 11"
+    ],
+    "splines": 280,
+    "depth": 3.199999991920777e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V25 high gathered individually tapering wavy lock 10 coherent c",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.008286595344543457,
+        0.06802162528038025,
+        -0.12920483946800232
+      ],
+      [
+        0.0577598474919796,
+        0.16331130266189575,
+        0.26425546407699585
+      ]
+    ],
+    "materials": [
+      "V25 long wine locks inner shadow"
+    ],
+    "verts": 1456,
+    "polys": 1442,
+    "keys": []
+  },
+  {
+    "name": "V25 high gathered individually tapering wavy lock 10 real filam",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.012641741894185543,
+        0.06735638529062271,
+        -0.12952254712581635
+      ],
+      [
+        0.06663212925195694,
+        0.1662866324186325,
+        0.2645087242126465
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 06",
+      "V234 physical keratin blend 07",
+      "V234 physical keratin blend 08",
+      "V234 physical keratin blend 09",
+      "V234 physical keratin blend 10",
+      "V234 physical keratin blend 11"
+    ],
+    "splines": 280,
+    "depth": 3.199999991920777e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V25 high gathered individually tapering wavy lock 11 coherent c",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.0009343894198536873,
+        0.07192786782979965,
+        -0.154039204120636
+      ],
+      [
+        0.05209754407405853,
+        0.1665520966053009,
+        0.26322275400161743
+      ]
+    ],
+    "materials": [
+      "V25 long wine locks inner shadow"
+    ],
+    "verts": 1456,
+    "polys": 1442,
+    "keys": []
+  },
+  {
+    "name": "V25 high gathered individually tapering wavy lock 11 real filam",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.0060473959892988205,
+        0.07082542777061462,
+        -0.15468893945217133
+      ],
+      [
+        0.06264651566743851,
+        0.16977913677692413,
+        0.26361382007598877
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 06",
+      "V234 physical keratin blend 07",
+      "V234 physical keratin blend 08",
+      "V234 physical keratin blend 09",
+      "V234 physical keratin blend 10",
+      "V234 physical keratin blend 11"
+    ],
+    "splines": 280,
+    "depth": 3.199999991920777e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V25 high gathered individually tapering wavy lock 12 coherent c",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.005547124892473221,
+        0.06048879772424698,
+        -0.15677417814731598
+      ],
+      [
+        0.057974960654973984,
+        0.15137672424316406,
+        0.26620161533355713
+      ]
+    ],
+    "materials": [
+      "V25 long wine locks inner shadow"
+    ],
+    "verts": 1456,
+    "polys": 1442,
+    "keys": []
+  },
+  {
+    "name": "V25 high gathered individually tapering wavy lock 12 real filam",
+    "type": "CURVE",
+    "bbox": [
+      [
+        0.005005827639251947,
+        0.059642501175403595,
+        -0.15709447860717773
+      ],
+      [
+        0.06104305386543274,
+        0.15240643918514252,
+        0.2665805220603943
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 06",
+      "V234 physical keratin blend 07",
+      "V234 physical keratin blend 08",
+      "V234 physical keratin blend 09",
+      "V234 physical keratin blend 10",
+      "V234 physical keratin blend 11"
+    ],
+    "splines": 280,
+    "depth": 3.199999991920777e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V25 high gathered individually tapering wavy lock 13 coherent c",
+    "type": "MESH",
+    "bbox": [
+      [
+        0.006645551882684231,
+        0.06396558880805969,
+        -0.17117716372013092
+      ],
+      [
+        0.09096390008926392,
+        0.1584807187318802,
+        0.26706764101982117
+      ]
+    ],
+    "materials": [
+      "V25 long wine locks inner shadow"
+    ],
+    "verts": 1456,
+    "polys": 1442,
+    "keys": []
+  },
+  {
+    "name": "V25 high gathered individually tapering wavy lock 13 real filam",
+    "type": "CURVE",
+    "bbox": [
+      [
+        0.00594994006678462,
+        0.06287536770105362,
+        -0.17153862118721008
+      ],
+      [
+        0.09450583904981613,
+        0.1600707322359085,
+        0.2675173878669739
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 06",
+      "V234 physical keratin blend 07",
+      "V234 physical keratin blend 08",
+      "V234 physical keratin blend 09",
+      "V234 physical keratin blend 10",
+      "V234 physical keratin blend 11"
+    ],
+    "splines": 280,
+    "depth": 3.199999991920777e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V25 loose long individual strand wave 00",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.07399777323007584,
+        0.06181701645255089,
+        -0.13266190886497498
+      ],
+      [
+        -0.006296483334153891,
+        0.1428283154964447,
+        0.2655988037586212
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 06",
+      "V234 physical keratin blend 07",
+      "V234 physical keratin blend 08",
+      "V234 physical keratin blend 09",
+      "V234 physical keratin blend 10",
+      "V234 physical keratin blend 11"
+    ],
+    "splines": 100,
+    "depth": 3.400000059627928e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V25 loose long individual strand wave 01",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.07103943079710007,
+        0.06567418575286865,
+        -0.163764089345932
+      ],
+      [
+        -0.0018248569685965776,
+        0.1419018805027008,
+        0.26665422320365906
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 06",
+      "V234 physical keratin blend 07",
+      "V234 physical keratin blend 08",
+      "V234 physical keratin blend 09",
+      "V234 physical keratin blend 10",
+      "V234 physical keratin blend 11"
+    ],
+    "splines": 100,
+    "depth": 3.400000059627928e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V25 loose long individual strand wave 02",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.05562649294734001,
+        0.06960108876228333,
+        -0.17055007815361023
+      ],
+      [
+        0.0029374496079981327,
+        0.16100847721099854,
+        0.2664914131164551
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 06",
+      "V234 physical keratin blend 07",
+      "V234 physical keratin blend 08",
+      "V234 physical keratin blend 09",
+      "V234 physical keratin blend 10",
+      "V234 physical keratin blend 11"
+    ],
+    "splines": 100,
+    "depth": 3.400000059627928e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V25 loose long individual strand wave 03",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.029930919408798218,
+        0.07360217720270157,
+        -0.12750864028930664
+      ],
+      [
+        0.0021050150971859694,
+        0.1760786473751068,
+        0.26509255170822144
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 06",
+      "V234 physical keratin blend 07",
+      "V234 physical keratin blend 08",
+      "V234 physical keratin blend 09",
+      "V234 physical keratin blend 10",
+      "V234 physical keratin blend 11"
+    ],
+    "splines": 100,
+    "depth": 3.400000059627928e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V25 loose long individual strand wave 04",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.02790147066116333,
+        0.061816174536943436,
+        -0.11861736327409744
+      ],
+      [
+        0.006288109812885523,
+        0.13710658252239227,
+        0.2640249729156494
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 06",
+      "V234 physical keratin blend 07",
+      "V234 physical keratin blend 08",
+      "V234 physical keratin blend 09",
+      "V234 physical keratin blend 10",
+      "V234 physical keratin blend 11"
+    ],
+    "splines": 100,
+    "depth": 3.400000059627928e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V25 loose long individual strand wave 05",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.033605094999074936,
+        0.06567292660474777,
+        -0.1361711472272873
+      ],
+      [
+        0.011393892578780651,
+        0.14016705751419067,
+        0.2630753815174103
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 06",
+      "V234 physical keratin blend 07",
+      "V234 physical keratin blend 08",
+      "V234 physical keratin blend 09",
+      "V234 physical keratin blend 10",
+      "V234 physical keratin blend 11"
+    ],
+    "splines": 100,
+    "depth": 3.400000059627928e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V25 loose long individual strand wave 06",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.03356968238949776,
+        0.06962120532989502,
+        -0.14276321232318878
+      ],
+      [
+        0.010850034654140472,
+        0.1458793431520462,
+        0.264127254486084
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 06",
+      "V234 physical keratin blend 07",
+      "V234 physical keratin blend 08",
+      "V234 physical keratin blend 09",
+      "V234 physical keratin blend 10",
+      "V234 physical keratin blend 11"
+    ],
+    "splines": 100,
+    "depth": 3.400000059627928e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V25 loose long individual strand wave 07",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.02600540965795517,
+        0.07364159822463989,
+        -0.16673873364925385
+      ],
+      [
+        0.021025706082582474,
+        0.1669168472290039,
+        0.2660906910896301
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 06",
+      "V234 physical keratin blend 07",
+      "V234 physical keratin blend 08",
+      "V234 physical keratin blend 09",
+      "V234 physical keratin blend 10",
+      "V234 physical keratin blend 11"
+    ],
+    "splines": 100,
+    "depth": 3.400000059627928e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V25 loose long individual strand wave 08",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.01154364924877882,
+        0.06183847412467003,
+        -0.1631506085395813
+      ],
+      [
+        0.039101626724004745,
+        0.1395263969898224,
+        0.2675617039203644
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 06",
+      "V234 physical keratin blend 07",
+      "V234 physical keratin blend 08",
+      "V234 physical keratin blend 09",
+      "V234 physical keratin blend 10",
+      "V234 physical keratin blend 11"
+    ],
+    "splines": 100,
+    "depth": 3.400000059627928e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V25 loose long individual strand wave 09",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.0008226329809986055,
+        0.06567683815956116,
+        -0.1179034635424614
+      ],
+      [
+        0.05401688814163208,
+        0.1521487981081009,
+        0.2658126652240753
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 06",
+      "V234 physical keratin blend 07",
+      "V234 physical keratin blend 08",
+      "V234 physical keratin blend 09",
+      "V234 physical keratin blend 10",
+      "V234 physical keratin blend 11"
+    ],
+    "splines": 100,
+    "depth": 3.400000059627928e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V25 loose long individual strand wave 10",
+    "type": "CURVE",
+    "bbox": [
+      [
+        0.0005495399236679077,
+        0.06964584439992905,
+        -0.11738837510347366
+      ],
+      [
+        0.056890249252319336,
+        0.15886463224887848,
+        0.2636105418205261
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 06",
+      "V234 physical keratin blend 07",
+      "V234 physical keratin blend 08",
+      "V234 physical keratin blend 09",
+      "V234 physical keratin blend 10",
+      "V234 physical keratin blend 11"
+    ],
+    "splines": 100,
+    "depth": 3.400000059627928e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V25 loose long individual strand wave 11",
+    "type": "CURVE",
+    "bbox": [
+      [
+        0.004091495648026466,
+        0.07362141460180283,
+        -0.14458850026130676
+      ],
+      [
+        0.052920151501894,
+        0.15946583449840546,
+        0.26277509331703186
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 06",
+      "V234 physical keratin blend 07",
+      "V234 physical keratin blend 08",
+      "V234 physical keratin blend 09",
+      "V234 physical keratin blend 10",
+      "V234 physical keratin blend 11"
+    ],
+    "splines": 100,
+    "depth": 3.400000059627928e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V25 loose long individual strand wave 12",
+    "type": "CURVE",
+    "bbox": [
+      [
+        0.0051855663768947124,
+        0.061824072152376175,
+        -0.1514972597360611
+      ],
+      [
+        0.0477188415825367,
+        0.14305424690246582,
+        0.2645355463027954
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 06",
+      "V234 physical keratin blend 07",
+      "V234 physical keratin blend 08",
+      "V234 physical keratin blend 09",
+      "V234 physical keratin blend 10",
+      "V234 physical keratin blend 11"
+    ],
+    "splines": 100,
+    "depth": 3.400000059627928e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V25 loose long individual strand wave 13",
+    "type": "CURVE",
+    "bbox": [
+      [
+        0.004443485755473375,
+        0.06567290425300598,
+        -0.16619887948036194
+      ],
+      [
+        0.06927740573883057,
+        0.1479932963848114,
+        0.26571524143218994
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 06",
+      "V234 physical keratin blend 07",
+      "V234 physical keratin blend 08",
+      "V234 physical keratin blend 09",
+      "V234 physical keratin blend 10",
+      "V234 physical keratin blend 11"
+    ],
+    "splines": 100,
+    "depth": 3.400000059627928e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V39 distinct fine forelock strands 00",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.07988942414522171,
+        -0.12075334042310715,
+        0.16990827023983002
+      ],
+      [
+        0.033244501799345016,
+        -0.05362723767757416,
+        0.29967203736305237
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 12",
+      "V234 physical keratin blend 13",
+      "V234 physical keratin blend 14",
+      "V234 physical keratin blend 15",
+      "V234 physical keratin blend 16",
+      "V234 physical keratin blend 17"
+    ],
+    "splines": 150,
+    "depth": 2.499999936844688e-05,
+    "resolution": 0
+  },
+  {
+    "name": "V39 distinct fine forelock strands 01",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.07848256081342697,
+        -0.11584749072790146,
+        0.19111964106559753
+      ],
+      [
+        0.02833380177617073,
+        -0.040133748203516006,
+        0.30183717608451843
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 12",
+      "V234 physical keratin blend 13",
+      "V234 physical keratin blend 14",
+      "V234 physical keratin blend 15",
+      "V234 physical keratin blend 16",
+      "V234 physical keratin blend 17"
+    ],
+    "splines": 150,
+    "depth": 2.499999936844688e-05,
+    "resolution": 0
+  },
+  {
+    "name": "V39 distinct fine forelock strands 02",
+    "type": "CURVE",
+    "bbox": [
+      [
+        0.03565283864736557,
+        -0.09100341796875,
+        0.17792227864265442
+      ],
+      [
+        0.07901642471551895,
+        -0.052686337381601334,
+        0.28246164321899414
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 12",
+      "V234 physical keratin blend 13",
+      "V234 physical keratin blend 14",
+      "V234 physical keratin blend 15",
+      "V234 physical keratin blend 16",
+      "V234 physical keratin blend 17"
+    ],
+    "splines": 150,
+    "depth": 2.499999936844688e-05,
+    "resolution": 0
+  },
+  {
+    "name": "V39 distinct fine forelock strands 03",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.07655461132526398,
+        -0.1218196302652359,
+        0.1554969996213913
+      ],
+      [
+        -0.016751950606703758,
+        -0.08222506940364838,
+        0.27273795008659363
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 12",
+      "V234 physical keratin blend 13",
+      "V234 physical keratin blend 14",
+      "V234 physical keratin blend 15",
+      "V234 physical keratin blend 16",
+      "V234 physical keratin blend 17"
+    ],
+    "splines": 150,
+    "depth": 2.499999936844688e-05,
+    "resolution": 0
+  },
+  {
+    "name": "V39 distinct fine forelock strands 04",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.08647754043340683,
+        -0.12676571309566498,
+        0.1526067852973938
+      ],
+      [
+        0.0440039224922657,
+        -0.044997476041316986,
+        0.30397915840148926
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 12",
+      "V234 physical keratin blend 13",
+      "V234 physical keratin blend 14",
+      "V234 physical keratin blend 15",
+      "V234 physical keratin blend 16",
+      "V234 physical keratin blend 17"
+    ],
+    "splines": 150,
+    "depth": 2.499999936844688e-05,
+    "resolution": 0
+  },
+  {
+    "name": "V39 distinct fine forelock strands 05",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.08238189667463303,
+        -0.12075614184141159,
+        0.1659831553697586
+      ],
+      [
+        0.03678630664944649,
+        -0.04465576261281967,
+        0.30969706177711487
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 12",
+      "V234 physical keratin blend 13",
+      "V234 physical keratin blend 14",
+      "V234 physical keratin blend 15",
+      "V234 physical keratin blend 16",
+      "V234 physical keratin blend 17"
+    ],
+    "splines": 150,
+    "depth": 2.499999936844688e-05,
+    "resolution": 0
+  },
+  {
+    "name": "V39 distinct fine forelock strands 06",
+    "type": "CURVE",
+    "bbox": [
+      [
+        0.03811705484986305,
+        -0.09688585251569748,
+        0.14787410199642181
+      ],
+      [
+        0.08057627826929092,
+        -0.0449085459113121,
+        0.28536456823349
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 12",
+      "V234 physical keratin blend 13",
+      "V234 physical keratin blend 14",
+      "V234 physical keratin blend 15",
+      "V234 physical keratin blend 16",
+      "V234 physical keratin blend 17"
+    ],
+    "splines": 150,
+    "depth": 2.499999936844688e-05,
+    "resolution": 0
+  },
+  {
+    "name": "V39 distinct fine forelock strands 07",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.06863263249397278,
+        -0.13174450397491455,
+        0.14338761568069458
+      ],
+      [
+        0.01825467124581337,
+        -0.08362015336751938,
+        0.3002023994922638
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 12",
+      "V234 physical keratin blend 13",
+      "V234 physical keratin blend 14",
+      "V234 physical keratin blend 15",
+      "V234 physical keratin blend 16",
+      "V234 physical keratin blend 17"
+    ],
+    "splines": 150,
+    "depth": 2.499999936844688e-05,
+    "resolution": 0
+  },
+  {
+    "name": "V39 independent rear wave fibers family 00",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.12477712333202362,
+        0.06108595430850983,
+        -0.1837487518787384
+      ],
+      [
+        -0.004975001327693462,
+        0.163072407245636,
+        0.27399420738220215
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 12",
+      "V234 physical keratin blend 13",
+      "V234 physical keratin blend 14",
+      "V234 physical keratin blend 15",
+      "V234 physical keratin blend 16",
+      "V234 physical keratin blend 17"
+    ],
+    "splines": 235,
+    "depth": 2.750000021478627e-05,
+    "resolution": 0
+  },
+  {
+    "name": "V39 independent rear wave fibers family 01",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.11858164519071579,
+        0.06099477410316467,
+        -0.1952565610408783
+      ],
+      [
+        -0.00434909900650382,
+        0.16770191490650177,
+        0.2739817798137665
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 12",
+      "V234 physical keratin blend 13",
+      "V234 physical keratin blend 14",
+      "V234 physical keratin blend 15",
+      "V234 physical keratin blend 16",
+      "V234 physical keratin blend 17"
+    ],
+    "splines": 235,
+    "depth": 2.750000021478627e-05,
+    "resolution": 0
+  },
+  {
+    "name": "V39 independent rear wave fibers family 02",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.11462356150150299,
+        0.0611768402159214,
+        -0.20063570141792297
+      ],
+      [
+        -0.002820234512910247,
+        0.16625970602035522,
+        0.27284666895866394
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 12",
+      "V234 physical keratin blend 13",
+      "V234 physical keratin blend 14",
+      "V234 physical keratin blend 15",
+      "V234 physical keratin blend 16",
+      "V234 physical keratin blend 17"
+    ],
+    "splines": 235,
+    "depth": 2.750000021478627e-05,
+    "resolution": 0
+  },
+  {
+    "name": "V39 independent rear wave fibers family 03",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.11009018123149872,
+        0.06098615378141403,
+        -0.20278356969356537
+      ],
+      [
+        -0.0017845872789621353,
+        0.16863757371902466,
+        0.2731296122074127
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 12",
+      "V234 physical keratin blend 13",
+      "V234 physical keratin blend 14",
+      "V234 physical keratin blend 15",
+      "V234 physical keratin blend 16",
+      "V234 physical keratin blend 17"
+    ],
+    "splines": 235,
+    "depth": 2.750000021478627e-05,
+    "resolution": 0
+  },
+  {
+    "name": "V39 independent rear wave fibers family 04",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.08931335061788559,
+        0.06108549237251282,
+        -0.19597691297531128
+      ],
+      [
+        -0.001110363518819213,
+        0.1715889573097229,
+        0.27328431606292725
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 12",
+      "V234 physical keratin blend 13",
+      "V234 physical keratin blend 14",
+      "V234 physical keratin blend 15",
+      "V234 physical keratin blend 16",
+      "V234 physical keratin blend 17"
+    ],
+    "splines": 235,
+    "depth": 2.750000021478627e-05,
+    "resolution": 0
+  },
+  {
+    "name": "V39 independent rear wave fibers family 05",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.08147236704826355,
+        0.06100486218929291,
+        -0.18438422679901123
+      ],
+      [
+        0.006419228855520487,
+        0.17309139668941498,
+        0.2735621929168701
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 12",
+      "V234 physical keratin blend 13",
+      "V234 physical keratin blend 14",
+      "V234 physical keratin blend 15",
+      "V234 physical keratin blend 16",
+      "V234 physical keratin blend 17"
+    ],
+    "splines": 235,
+    "depth": 2.750000021478627e-05,
+    "resolution": 0
+  },
+  {
+    "name": "V39 independent rear wave fibers family 06",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.056964654475450516,
+        0.0609014555811882,
+        -0.17324070632457733
+      ],
+      [
+        0.020000522956252098,
+        0.17476223409175873,
+        0.27323073148727417
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 12",
+      "V234 physical keratin blend 13",
+      "V234 physical keratin blend 14",
+      "V234 physical keratin blend 15",
+      "V234 physical keratin blend 16",
+      "V234 physical keratin blend 17"
+    ],
+    "splines": 235,
+    "depth": 2.750000021478627e-05,
+    "resolution": 0
+  },
+  {
+    "name": "V39 independent rear wave fibers family 07",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.058028098195791245,
+        0.06112047657370567,
+        -0.1584630161523819
+      ],
+      [
+        0.020042622461915016,
+        0.17142395675182343,
+        0.27256596088409424
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 12",
+      "V234 physical keratin blend 13",
+      "V234 physical keratin blend 14",
+      "V234 physical keratin blend 15",
+      "V234 physical keratin blend 16",
+      "V234 physical keratin blend 17"
+    ],
+    "splines": 235,
+    "depth": 2.750000021478627e-05,
+    "resolution": 0
+  },
+  {
+    "name": "V39 independent rear wave fibers family 08",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.05773605778813362,
+        0.060882993042469025,
+        -0.16428303718566895
+      ],
+      [
+        0.018785404041409492,
+        0.16733986139297485,
+        0.2729579508304596
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 12",
+      "V234 physical keratin blend 13",
+      "V234 physical keratin blend 14",
+      "V234 physical keratin blend 15",
+      "V234 physical keratin blend 16",
+      "V234 physical keratin blend 17"
+    ],
+    "splines": 235,
+    "depth": 2.750000021478627e-05,
+    "resolution": 0
+  },
+  {
+    "name": "V39 independent rear wave fibers family 09",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.06207594275474548,
+        0.061074353754520416,
+        -0.16933701932430267
+      ],
+      [
+        0.02028586156666279,
+        0.15860630571842194,
+        0.27297815680503845
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 12",
+      "V234 physical keratin blend 13",
+      "V234 physical keratin blend 14",
+      "V234 physical keratin blend 15",
+      "V234 physical keratin blend 16",
+      "V234 physical keratin blend 17"
+    ],
+    "splines": 235,
+    "depth": 2.750000021478627e-05,
+    "resolution": 0
+  },
+  {
+    "name": "V39 independent rear wave fibers family 10",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.06057540699839592,
+        0.0609072744846344,
+        -0.18492069840431213
+      ],
+      [
+        0.020898621529340744,
+        0.15807005763053894,
+        0.27309510111808777
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 12",
+      "V234 physical keratin blend 13",
+      "V234 physical keratin blend 14",
+      "V234 physical keratin blend 15",
+      "V234 physical keratin blend 16",
+      "V234 physical keratin blend 17"
+    ],
+    "splines": 235,
+    "depth": 2.750000021478627e-05,
+    "resolution": 0
+  },
+  {
+    "name": "V39 independent rear wave fibers family 11",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.05256837233901024,
+        0.060963988304138184,
+        -0.19559220969676971
+      ],
+      [
+        0.02224728837609291,
+        0.15800204873085022,
+        0.27277353405952454
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 12",
+      "V234 physical keratin blend 13",
+      "V234 physical keratin blend 14",
+      "V234 physical keratin blend 15",
+      "V234 physical keratin blend 16",
+      "V234 physical keratin blend 17"
+    ],
+    "splines": 235,
+    "depth": 2.750000021478627e-05,
+    "resolution": 0
+  },
+  {
+    "name": "V39 independent rear wave fibers family 12",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.047834813594818115,
+        0.06099379062652588,
+        -0.20192183554172516
+      ],
+      [
+        0.03264831379055977,
+        0.1677735149860382,
+        0.27341148257255554
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 12",
+      "V234 physical keratin blend 13",
+      "V234 physical keratin blend 14",
+      "V234 physical keratin blend 15",
+      "V234 physical keratin blend 16",
+      "V234 physical keratin blend 17"
+    ],
+    "splines": 235,
+    "depth": 2.750000021478627e-05,
+    "resolution": 0
+  },
+  {
+    "name": "V39 independent rear wave fibers family 13",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.03691689670085907,
+        0.06089075654745102,
+        -0.20297423005104065
+      ],
+      [
+        0.046201519668102264,
+        0.16881585121154785,
+        0.2729349732398987
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 12",
+      "V234 physical keratin blend 13",
+      "V234 physical keratin blend 14",
+      "V234 physical keratin blend 15",
+      "V234 physical keratin blend 16",
+      "V234 physical keratin blend 17"
+    ],
+    "splines": 235,
+    "depth": 2.750000021478627e-05,
+    "resolution": 0
+  },
+  {
+    "name": "V39 independent rear wave fibers family 14",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.024883830919861794,
+        0.06085693836212158,
+        -0.19333228468894958
+      ],
+      [
+        0.05844938009977341,
+        0.16841019690036774,
+        0.2728814482688904
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 12",
+      "V234 physical keratin blend 13",
+      "V234 physical keratin blend 14",
+      "V234 physical keratin blend 15",
+      "V234 physical keratin blend 16",
+      "V234 physical keratin blend 17"
+    ],
+    "splines": 235,
+    "depth": 2.750000021478627e-05,
+    "resolution": 0
+  },
+  {
+    "name": "V39 independent rear wave fibers family 15",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.013926717452704906,
+        0.0609230101108551,
+        -0.18508294224739075
+      ],
+      [
+        0.06528226286172867,
+        0.16535086929798126,
+        0.2724348306655884
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 12",
+      "V234 physical keratin blend 13",
+      "V234 physical keratin blend 14",
+      "V234 physical keratin blend 15",
+      "V234 physical keratin blend 16",
+      "V234 physical keratin blend 17"
+    ],
+    "splines": 235,
+    "depth": 2.750000021478627e-05,
+    "resolution": 0
+  },
+  {
+    "name": "V39 independent rear wave fibers family 16",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.01298149861395359,
+        0.06091149151325226,
+        -0.17463020980358124
+      ],
+      [
+        0.07225795090198517,
+        0.16270874440670013,
+        0.2727462351322174
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 12",
+      "V234 physical keratin blend 13",
+      "V234 physical keratin blend 14",
+      "V234 physical keratin blend 15",
+      "V234 physical keratin blend 16",
+      "V234 physical keratin blend 17"
+    ],
+    "splines": 235,
+    "depth": 2.750000021478627e-05,
+    "resolution": 0
+  },
+  {
+    "name": "V39 independent rear wave fibers family 17",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.017098771408200264,
+        0.06093909963965416,
+        -0.16702908277511597
+      ],
+      [
+        0.08101991564035416,
+        0.15816311538219452,
+        0.2734411954879761
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 12",
+      "V234 physical keratin blend 13",
+      "V234 physical keratin blend 14",
+      "V234 physical keratin blend 15",
+      "V234 physical keratin blend 16",
+      "V234 physical keratin blend 17"
+    ],
+    "splines": 235,
+    "depth": 2.750000021478627e-05,
+    "resolution": 0
+  },
+  {
+    "name": "V39 independent rear wave fibers family 18",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.010628137737512589,
+        0.06093945354223251,
+        -0.17046502232551575
+      ],
+      [
+        0.08454755693674088,
+        0.15724338591098785,
+        0.27294644713401794
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 12",
+      "V234 physical keratin blend 13",
+      "V234 physical keratin blend 14",
+      "V234 physical keratin blend 15",
+      "V234 physical keratin blend 16",
+      "V234 physical keratin blend 17"
+    ],
+    "splines": 235,
+    "depth": 2.750000021478627e-05,
+    "resolution": 0
+  },
+  {
+    "name": "V39 independent rear wave fibers family 19",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.011171301826834679,
+        0.06099459528923035,
+        -0.17453725636005402
+      ],
+      [
+        0.0849272608757019,
+        0.15522940456867218,
+        0.273559033870697
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 12",
+      "V234 physical keratin blend 13",
+      "V234 physical keratin blend 14",
+      "V234 physical keratin blend 15",
+      "V234 physical keratin blend 16",
+      "V234 physical keratin blend 17"
+    ],
+    "splines": 235,
+    "depth": 2.750000021478627e-05,
+    "resolution": 0
+  },
+  {
+    "name": "V39 independent rear wave fibers family 20",
+    "type": "CURVE",
+    "bbox": [
+      [
+        0.0027830980252474546,
+        0.06121290475130081,
+        -0.1902865320444107
+      ],
+      [
+        0.08092765510082245,
+        0.1623908281326294,
+        0.2730790078639984
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 12",
+      "V234 physical keratin blend 13",
+      "V234 physical keratin blend 14",
+      "V234 physical keratin blend 15",
+      "V234 physical keratin blend 16",
+      "V234 physical keratin blend 17"
+    ],
+    "splines": 235,
+    "depth": 2.750000021478627e-05,
+    "resolution": 0
+  },
+  {
+    "name": "V39 independent rear wave fibers family 21",
+    "type": "CURVE",
+    "bbox": [
+      [
+        0.0034788772463798523,
+        0.06115781143307686,
+        -0.198866069316864
+      ],
+      [
+        0.08362337201833725,
+        0.16636556386947632,
+        0.27338746190071106
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 12",
+      "V234 physical keratin blend 13",
+      "V234 physical keratin blend 14",
+      "V234 physical keratin blend 15",
+      "V234 physical keratin blend 16",
+      "V234 physical keratin blend 17"
+    ],
+    "splines": 235,
+    "depth": 2.750000021478627e-05,
+    "resolution": 0
+  },
+  {
+    "name": "V39 independent rear wave fibers family 22",
+    "type": "CURVE",
+    "bbox": [
+      [
+        0.00422965781763196,
+        0.06122459098696709,
+        -0.2017979621887207
+      ],
+      [
+        0.09178684651851654,
+        0.1694643795490265,
+        0.2736222743988037
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 12",
+      "V234 physical keratin blend 13",
+      "V234 physical keratin blend 14",
+      "V234 physical keratin blend 15",
+      "V234 physical keratin blend 16",
+      "V234 physical keratin blend 17"
+    ],
+    "splines": 235,
+    "depth": 2.750000021478627e-05,
+    "resolution": 0
+  },
+  {
+    "name": "V39 independent rear wave fibers family 23",
+    "type": "CURVE",
+    "bbox": [
+      [
+        0.005026514641940594,
+        0.06110580265522003,
+        -0.20463800430297852
+      ],
+      [
+        0.11189715564250946,
+        0.1663811355829239,
+        0.2731172442436218
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 12",
+      "V234 physical keratin blend 13",
+      "V234 physical keratin blend 14",
+      "V234 physical keratin blend 15",
+      "V234 physical keratin blend 16",
+      "V234 physical keratin blend 17"
+    ],
+    "splines": 235,
+    "depth": 2.750000021478627e-05,
+    "resolution": 0
+  },
+  {
+    "name": "V52 continuous crest strand family 00",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.0612935796380043,
+        -0.1236201599240303,
+        0.21927939355373383
+      ],
+      [
+        0.036724500358104706,
+        -0.042255669832229614,
+        0.29443180561065674
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 18",
+      "V234 physical keratin blend 19",
+      "V234 physical keratin blend 20",
+      "V234 physical keratin blend 21",
+      "V234 physical keratin blend 22"
+    ],
+    "splines": 170,
+    "depth": 3.099999958067201e-05,
+    "resolution": 0
+  },
+  {
+    "name": "V52 continuous crest strand family 01",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.06064093858003616,
+        -0.12356489151716232,
+        0.22145512700080872
+      ],
+      [
+        -0.00838424637913704,
+        -0.025921232998371124,
+        0.29192623496055603
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 18",
+      "V234 physical keratin blend 19",
+      "V234 physical keratin blend 20",
+      "V234 physical keratin blend 21",
+      "V234 physical keratin blend 22"
+    ],
+    "splines": 170,
+    "depth": 3.099999958067201e-05,
+    "resolution": 0
+  },
+  {
+    "name": "V52 continuous crest strand family 02",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.05996011570096016,
+        -0.12337273359298706,
+        0.2236386239528656
+      ],
+      [
+        -0.009051639586687088,
+        -0.028256047517061234,
+        0.296133428812027
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 18",
+      "V234 physical keratin blend 19",
+      "V234 physical keratin blend 20",
+      "V234 physical keratin blend 21",
+      "V234 physical keratin blend 22"
+    ],
+    "splines": 170,
+    "depth": 3.099999958067201e-05,
+    "resolution": 0
+  },
+  {
+    "name": "V52 continuous crest strand family 03",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.059343691915273666,
+        -0.12321271002292633,
+        0.2258204221725464
+      ],
+      [
+        -0.022068675607442856,
+        -0.047188859432935715,
+        0.28895366191864014
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 18",
+      "V234 physical keratin blend 19",
+      "V234 physical keratin blend 20",
+      "V234 physical keratin blend 21",
+      "V234 physical keratin blend 22"
+    ],
+    "splines": 170,
+    "depth": 3.099999958067201e-05,
+    "resolution": 0
+  },
+  {
+    "name": "V52 continuous crest strand family 04",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.05867663398385048,
+        -0.12299079447984695,
+        0.22799241542816162
+      ],
+      [
+        -0.028108298778533936,
+        -0.02718324214220047,
+        0.2858283519744873
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 18",
+      "V234 physical keratin blend 19",
+      "V234 physical keratin blend 20",
+      "V234 physical keratin blend 21",
+      "V234 physical keratin blend 22"
+    ],
+    "splines": 170,
+    "depth": 3.099999958067201e-05,
+    "resolution": 0
+  },
+  {
+    "name": "V52 continuous crest strand family 05",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.05804164707660675,
+        -0.12277998775243759,
+        0.23009224236011505
+      ],
+      [
+        -0.03129282221198082,
+        -0.02747596800327301,
+        0.2837855815887451
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 18",
+      "V234 physical keratin blend 19",
+      "V234 physical keratin blend 20",
+      "V234 physical keratin blend 21",
+      "V234 physical keratin blend 22"
+    ],
+    "splines": 170,
+    "depth": 3.099999958067201e-05,
+    "resolution": 0
+  },
+  {
+    "name": "V52 continuous crest strand family 06",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.05736402049660683,
+        -0.12250874191522598,
+        0.23212438821792603
+      ],
+      [
+        -0.03226934000849724,
+        -0.016358530148863792,
+        0.28299176692962646
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 18",
+      "V234 physical keratin blend 19",
+      "V234 physical keratin blend 20",
+      "V234 physical keratin blend 21",
+      "V234 physical keratin blend 22"
+    ],
+    "splines": 170,
+    "depth": 3.099999958067201e-05,
+    "resolution": 0
+  },
+  {
+    "name": "V52 contoured crest ridge 00",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.06162752956151962,
+        -0.12388939410448074,
+        0.21897368133068085
+      ],
+      [
+        0.037072859704494476,
+        -0.04200416058301926,
+        0.2949241101741791
+      ]
+    ],
+    "materials": [
+      "V52 soft sculpted wine brown crest root"
+    ],
+    "verts": 781,
+    "polys": 700,
+    "keys": []
+  },
+  {
+    "name": "V52 contoured crest ridge 01",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.06099278852343559,
+        -0.12378552556037903,
+        0.22117434442043304
+      ],
+      [
+        -0.00830365065485239,
+        -0.025521835312247276,
+        0.2919263243675232
+      ]
+    ],
+    "materials": [
+      "V52 soft sculpted wine brown crest root"
+    ],
+    "verts": 440,
+    "polys": 390,
+    "keys": []
+  },
+  {
+    "name": "V52 contoured crest ridge 02",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.06035241857171059,
+        -0.1236325204372406,
+        0.22339369356632233
+      ],
+      [
+        -0.009050678461790085,
+        -0.027906913310289383,
+        0.2966999113559723
+      ]
+    ],
+    "materials": [
+      "V52 soft sculpted wine brown crest root"
+    ],
+    "verts": 418,
+    "polys": 370,
+    "keys": []
+  },
+  {
+    "name": "V52 contoured crest ridge 03",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.059691525995731354,
+        -0.12345310300588608,
+        0.22562259435653687
+      ],
+      [
+        -0.021772285923361778,
+        -0.04472455382347107,
+        0.28940311074256897
+      ]
+    ],
+    "materials": [
+      "V52 soft sculpted wine brown crest root"
+    ],
+    "verts": 319,
+    "polys": 280,
+    "keys": []
+  },
+  {
+    "name": "V52 contoured crest ridge 04",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.05909212306141853,
+        -0.1232622042298317,
+        0.2278165966272354
+      ],
+      [
+        -0.027839936316013336,
+        -0.026316851377487183,
+        0.2861791253089905
+      ]
+    ],
+    "materials": [
+      "V52 soft sculpted wine brown crest root"
+    ],
+    "verts": 275,
+    "polys": 240,
+    "keys": []
+  },
+  {
+    "name": "V52 contoured crest ridge 05",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.05826142430305481,
+        -0.12307317554950714,
+        0.2297615110874176
+      ],
+      [
+        -0.03138403594493866,
+        -0.027241786941885948,
+        0.2841120660305023
+      ]
+    ],
+    "materials": [
+      "V52 soft sculpted wine brown crest root"
+    ],
+    "verts": 242,
+    "polys": 210,
+    "keys": []
+  },
+  {
+    "name": "V52 contoured crest ridge 06",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.05786459520459175,
+        -0.12284515798091888,
+        0.2320881336927414
+      ],
+      [
+        -0.0323493629693985,
+        -0.013915141113102436,
+        0.2833225429058075
+      ]
+    ],
+    "materials": [
+      "V52 soft sculpted wine brown crest root"
+    ],
+    "verts": 220,
+    "polys": 190,
+    "keys": []
+  },
+  {
+    "name": "V67 actual outer crest glossy flowing ridge 0",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.06204630061984062,
+        -0.12634217739105225,
+        0.23126190900802612
+      ],
+      [
+        0.03714582696557045,
+        -0.06913751363754272,
+        0.2983819246292114
+      ]
+    ],
+    "materials": [
+      "V67 natural swept warm auburn ridge volume"
+    ],
+    "verts": 684,
+    "polys": 600,
+    "keys": []
+  },
+  {
+    "name": "V67 actual outer crest glossy flowing ridge 1",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.061428140848875046,
+        -0.12605629861354828,
+        0.2326260656118393
+      ],
+      [
+        0.03935430571436882,
+        -0.06447179615497589,
+        0.30081361532211304
+      ]
+    ],
+    "materials": [
+      "V67 natural swept warm auburn ridge volume"
+    ],
+    "verts": 684,
+    "polys": 600,
+    "keys": []
+  },
+  {
+    "name": "V67 actual outer crest glossy flowing ridge 2",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.06055453419685364,
+        -0.1259138286113739,
+        0.23393353819847107
+      ],
+      [
+        0.04170168191194534,
+        -0.05877839773893356,
+        0.30319517850875854
+      ]
+    ],
+    "materials": [
+      "V67 natural swept warm auburn ridge volume"
+    ],
+    "verts": 684,
+    "polys": 600,
+    "keys": []
+  },
+  {
+    "name": "V67 actual outer crest glossy flowing ridge 3",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.05982593446969986,
+        -0.12537352740764618,
+        0.23527760803699493
+      ],
+      [
+        0.044181887060403824,
+        -0.05239083617925644,
+        0.3055241107940674
+      ]
+    ],
+    "materials": [
+      "V67 natural swept warm auburn ridge volume"
+    ],
+    "verts": 684,
+    "polys": 600,
+    "keys": []
+  },
+  {
+    "name": "V67 actual outer crest glossy flowing ridge 4",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.058979276567697525,
+        -0.12504245340824127,
+        0.23659946024417877
+      ],
+      [
+        0.04667278379201889,
+        -0.05174668878316879,
+        0.30778059363365173
+      ]
+    ],
+    "materials": [
+      "V67 natural swept warm auburn ridge volume"
+    ],
+    "verts": 684,
+    "polys": 600,
+    "keys": []
+  },
+  {
+    "name": "V67 actual outer crest glossy flowing ridge 5",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.05841527134180069,
+        -0.12447436898946762,
+        0.23790757358074188
+      ],
+      [
+        0.0492783859372139,
+        -0.05437197908759117,
+        0.3099130690097809
+      ]
+    ],
+    "materials": [
+      "V67 natural swept warm auburn ridge volume"
+    ],
+    "verts": 684,
+    "polys": 600,
+    "keys": []
+  },
+  {
+    "name": "V67 individual front outer crest fiber family 0",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.06192915886640549,
+        -0.12609465420246124,
+        0.23126672208309174
+      ],
+      [
+        0.036854226142168045,
+        -0.06944355368614197,
+        0.2979409098625183
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 23",
+      "V234 physical keratin blend 24",
+      "V234 physical keratin blend 25",
+      "V234 physical keratin blend 26",
+      "V234 physical keratin blend 27"
+    ],
+    "splines": 150,
+    "depth": 3.5000000934815034e-05,
+    "resolution": 0
+  },
+  {
+    "name": "V67 individual front outer crest fiber family 1",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.061164021492004395,
+        -0.12574084103107452,
+        0.2326134294271469
+      ],
+      [
+        0.039378710091114044,
+        -0.06476843357086182,
+        0.3004436194896698
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 23",
+      "V234 physical keratin blend 24",
+      "V234 physical keratin blend 25",
+      "V234 physical keratin blend 26",
+      "V234 physical keratin blend 27"
+    ],
+    "splines": 150,
+    "depth": 3.5000000934815034e-05,
+    "resolution": 0
+  },
+  {
+    "name": "V67 individual front outer crest fiber family 2",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.060400161892175674,
+        -0.1256900578737259,
+        0.23392347991466522
+      ],
+      [
+        0.04172893241047859,
+        -0.059049658477306366,
+        0.3028397858142853
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 23",
+      "V234 physical keratin blend 24",
+      "V234 physical keratin blend 25",
+      "V234 physical keratin blend 26",
+      "V234 physical keratin blend 27"
+    ],
+    "splines": 150,
+    "depth": 3.5000000934815034e-05,
+    "resolution": 0
+  },
+  {
+    "name": "V67 individual front outer crest fiber family 3",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.059637174010276794,
+        -0.12504127621650696,
+        0.23526747524738312
+      ],
+      [
+        0.04421178996562958,
+        -0.05265069752931595,
+        0.3051546812057495
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 23",
+      "V234 physical keratin blend 24",
+      "V234 physical keratin blend 25",
+      "V234 physical keratin blend 26",
+      "V234 physical keratin blend 27"
+    ],
+    "splines": 150,
+    "depth": 3.5000000934815034e-05,
+    "resolution": 0
+  },
+  {
+    "name": "V67 individual front outer crest fiber family 4",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.05887579545378685,
+        -0.12472102791070938,
+        0.2365940809249878
+      ],
+      [
+        0.046697311103343964,
+        -0.05200112238526344,
+        0.3072487413883209
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 23",
+      "V234 physical keratin blend 24",
+      "V234 physical keratin blend 25",
+      "V234 physical keratin blend 26",
+      "V234 physical keratin blend 27"
+    ],
+    "splines": 150,
+    "depth": 3.5000000934815034e-05,
+    "resolution": 0
+  },
+  {
+    "name": "V67 individual front outer crest fiber family 5",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.058110736310482025,
+        -0.12413202971220016,
+        0.23790106177330017
+      ],
+      [
+        0.049168869853019714,
+        -0.05462019890546799,
+        0.30946531891822815
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 23",
+      "V234 physical keratin blend 24",
+      "V234 physical keratin blend 25",
+      "V234 physical keratin blend 26",
+      "V234 physical keratin blend 27"
+    ],
+    "splines": 150,
+    "depth": 3.5000000934815034e-05,
+    "resolution": 0
+  },
+  {
+    "name": "V91 anatomically fitted rear side hair envelope",
+    "type": "MESH",
+    "bbox": [
+      [
+        -0.0948915034532547,
+        -0.008819987997412682,
+        0.10646139085292816
+      ],
+      [
+        0.09498466551303864,
+        0.08750787377357483,
+        0.23822899162769318
+      ]
+    ],
+    "materials": [
+      "V91 actual rear-root auburn hair cap"
+    ],
+    "verts": 4545,
+    "polys": 4400,
+    "keys": []
+  },
+  {
+    "name": "V91 rear combed individual fiber family 00",
+    "type": "CURVE",
+    "bbox": [
+      [
+        0.03911569342017174,
+        -0.006817169021815062,
+        0.14128708839416504
+      ],
+      [
+        0.09652823954820633,
+        0.05655043199658394,
+        0.2523863911628723
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 28",
+      "V234 physical keratin blend 29",
+      "V234 physical keratin blend 30",
+      "V234 physical keratin blend 31",
+      "V234 physical keratin blend 32"
+    ],
+    "splines": 105,
+    "depth": 3.400000059627928e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V91 rear combed individual fiber family 01",
+    "type": "CURVE",
+    "bbox": [
+      [
+        0.03224620968103409,
+        0.012440185993909836,
+        0.12906134128570557
+      ],
+      [
+        0.07782530039548874,
+        0.06493224203586578,
+        0.2521536648273468
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 28",
+      "V234 physical keratin blend 29",
+      "V234 physical keratin blend 30",
+      "V234 physical keratin blend 31",
+      "V234 physical keratin blend 32"
+    ],
+    "splines": 105,
+    "depth": 3.400000059627928e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V91 rear combed individual fiber family 02",
+    "type": "CURVE",
+    "bbox": [
+      [
+        0.02489938586950302,
+        0.02679312974214554,
+        0.1204364076256752
+      ],
+      [
+        0.06876448541879654,
+        0.074623703956604,
+        0.2521253526210785
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 28",
+      "V234 physical keratin blend 29",
+      "V234 physical keratin blend 30",
+      "V234 physical keratin blend 31",
+      "V234 physical keratin blend 32"
+    ],
+    "splines": 105,
+    "depth": 3.400000059627928e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V91 rear combed individual fiber family 03",
+    "type": "CURVE",
+    "bbox": [
+      [
+        0.017131101340055466,
+        0.03844438120722771,
+        0.11268214136362076
+      ],
+      [
+        0.054883625358343124,
+        0.08204352855682373,
+        0.2518617808818817
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 28",
+      "V234 physical keratin blend 29",
+      "V234 physical keratin blend 30",
+      "V234 physical keratin blend 31",
+      "V234 physical keratin blend 32"
+    ],
+    "splines": 105,
+    "depth": 3.400000059627928e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V91 rear combed individual fiber family 04",
+    "type": "CURVE",
+    "bbox": [
+      [
+        0.008451973088085651,
+        0.04665454104542732,
+        0.10772417485713959
+      ],
+      [
+        0.03848883509635925,
+        0.08609702438116074,
+        0.25189208984375
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 28",
+      "V234 physical keratin blend 29",
+      "V234 physical keratin blend 30",
+      "V234 physical keratin blend 31",
+      "V234 physical keratin blend 32"
+    ],
+    "splines": 105,
+    "depth": 3.400000059627928e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V91 rear combed individual fiber family 05",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.0010755060939118266,
+        0.051139313727617264,
+        0.10506583005189896
+      ],
+      [
+        0.01971839927136898,
+        0.08818837255239487,
+        0.25208407640457153
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 28",
+      "V234 physical keratin blend 29",
+      "V234 physical keratin blend 30",
+      "V234 physical keratin blend 31",
+      "V234 physical keratin blend 32"
+    ],
+    "splines": 105,
+    "depth": 3.400000059627928e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V91 rear combed individual fiber family 06",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.01911865547299385,
+        0.05082952603697777,
+        0.10523714870214462
+      ],
+      [
+        0.0015827898168936372,
+        0.0883292630314827,
+        0.2517226040363312
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 28",
+      "V234 physical keratin blend 29",
+      "V234 physical keratin blend 30",
+      "V234 physical keratin blend 31",
+      "V234 physical keratin blend 32"
+    ],
+    "splines": 105,
+    "depth": 3.400000059627928e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V91 rear combed individual fiber family 07",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.03909101337194443,
+        0.04619746282696724,
+        0.107573963701725
+      ],
+      [
+        -0.00864347442984581,
+        0.0860811099410057,
+        0.25183814764022827
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 28",
+      "V234 physical keratin blend 29",
+      "V234 physical keratin blend 30",
+      "V234 physical keratin blend 31",
+      "V234 physical keratin blend 32"
+    ],
+    "splines": 105,
+    "depth": 3.400000059627928e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V91 rear combed individual fiber family 08",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.055480826646089554,
+        0.038376808166503906,
+        0.1127549260854721
+      ],
+      [
+        -0.01662362553179264,
+        0.08168964087963104,
+        0.2522440552711487
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 28",
+      "V234 physical keratin blend 29",
+      "V234 physical keratin blend 30",
+      "V234 physical keratin blend 31",
+      "V234 physical keratin blend 32"
+    ],
+    "splines": 105,
+    "depth": 3.400000059627928e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V91 rear combed individual fiber family 09",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.06914959847927094,
+        0.027375465258955956,
+        0.12058649212121964
+      ],
+      [
+        -0.02443476766347885,
+        0.07483974099159241,
+        0.25226137042045593
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 28",
+      "V234 physical keratin blend 29",
+      "V234 physical keratin blend 30",
+      "V234 physical keratin blend 31",
+      "V234 physical keratin blend 32"
+    ],
+    "splines": 105,
+    "depth": 3.400000059627928e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V91 rear combed individual fiber family 10",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.07745974510908127,
+        0.011872152797877789,
+        0.12960104644298553
+      ],
+      [
+        -0.03204243630170822,
+        0.06575659662485123,
+        0.252072274684906
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 28",
+      "V234 physical keratin blend 29",
+      "V234 physical keratin blend 30",
+      "V234 physical keratin blend 31",
+      "V234 physical keratin blend 32"
+    ],
+    "splines": 105,
+    "depth": 3.400000059627928e-05,
+    "resolution": 1
+  },
+  {
+    "name": "V91 rear combed individual fiber family 11",
+    "type": "CURVE",
+    "bbox": [
+      [
+        -0.09637918323278427,
+        -0.006696275435388088,
+        0.14094679057598114
+      ],
+      [
+        -0.03872555494308472,
+        0.05771472677588463,
+        0.25209513306617737
+      ]
+    ],
+    "materials": [
+      "V234 physical keratin blend 28",
+      "V234 physical keratin blend 29",
+      "V234 physical keratin blend 30",
+      "V234 physical keratin blend 31",
+      "V234 physical keratin blend 32"
+    ],
+    "splines": 105,
+    "depth": 3.400000059627928e-05,
+    "resolution": 1
+  }
+]
