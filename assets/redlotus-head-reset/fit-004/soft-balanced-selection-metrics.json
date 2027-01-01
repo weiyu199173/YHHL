@@ -1,0 +1,23 @@
+{
+  "name": "soft_balanced",
+  "base": "direct high-density soft anatomy",
+  "second": "corrected continuous neutral seam",
+  "blend_alpha": 0.55,
+  "triangle_count": 470528,
+  "vertices": 235537,
+  "affected_vertices_over_.015mm": 24925,
+  "max_displacement_mm": 0.822972837403887,
+  "normal_dot_min": 0.8124283263384112,
+  "negative_or_zero_normal_dot": 0,
+  "degenerate_triangles": 0,
+  "edge_stretch_percentiles": {
+    "0": 0.8608626904976008,
+    "1": 0.988415593914054,
+    "5": 0.9993372969971255,
+    "50": 1.0,
+    "95": 1.0016031968920158,
+    "99": 1.0226614337304525,
+    "100": 1.3515043090095324
+  },
+  "neck_exact": true
+}

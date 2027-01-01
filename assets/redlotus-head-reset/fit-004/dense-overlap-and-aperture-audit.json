@@ -1,0 +1,299 @@
+{
+  "source_evaluated_triangle_count": 470528,
+  "source_nonadjacent_pairs": 424,
+  "source_scan": {
+    "mouth_slit_area_mm2": 30.48,
+    "mid_gap_median_mm": 0.8999999999999999,
+    "max_gap_mm": 1.05,
+    "eye_areas": [
+      {
+        "side": "L",
+        "aperture_visible_mm2": 192.96,
+        "aperture_width_mm": 24.600000000000346,
+        "aperture_height_mm": 10.199999999999964,
+        "contact_shell_count": 3017,
+        "max_abs_radial_source_delta_mm": 0.0
+      },
+      {
+        "side": "R",
+        "aperture_visible_mm2": 195.28,
+        "aperture_width_mm": 24.400000000000343,
+        "aperture_height_mm": 10.199999999999964,
+        "contact_shell_count": 3129,
+        "max_abs_radial_source_delta_mm": 0.0
+      }
+    ]
+  },
+  "trials": [
+    {
+      "name": "subtle",
+      "nonadjacent_overlap_pairs": 424,
+      "new_pairs": 0,
+      "removed_pairs": 0,
+      "new_regions": {},
+      "scan": {
+        "mouth_slit_area_mm2": 30.48,
+        "mid_gap_median_mm": 0.8999999999999999,
+        "max_gap_mm": 1.05,
+        "eye_areas": [
+          {
+            "side": "L",
+            "aperture_visible_mm2": 192.96,
+            "aperture_width_mm": 24.600000000000346,
+            "aperture_height_mm": 10.199999999999964,
+            "contact_shell_count": 3017,
+            "max_abs_radial_source_delta_mm": 0.0
+          },
+          {
+            "side": "R",
+            "aperture_visible_mm2": 195.28,
+            "aperture_width_mm": 24.400000000000343,
+            "aperture_height_mm": 10.199999999999964,
+            "contact_shell_count": 3129,
+            "max_abs_radial_source_delta_mm": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "defined",
+      "nonadjacent_overlap_pairs": 424,
+      "new_pairs": 0,
+      "removed_pairs": 0,
+      "new_regions": {},
+      "scan": {
+        "mouth_slit_area_mm2": 30.48,
+        "mid_gap_median_mm": 0.8999999999999999,
+        "max_gap_mm": 1.05,
+        "eye_areas": [
+          {
+            "side": "L",
+            "aperture_visible_mm2": 192.96,
+            "aperture_width_mm": 24.600000000000346,
+            "aperture_height_mm": 10.199999999999964,
+            "contact_shell_count": 3017,
+            "max_abs_radial_source_delta_mm": 0.0
+          },
+          {
+            "side": "R",
+            "aperture_visible_mm2": 195.28,
+            "aperture_width_mm": 24.400000000000343,
+            "aperture_height_mm": 10.199999999999964,
+            "contact_shell_count": 3129,
+            "max_abs_radial_source_delta_mm": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "strong",
+      "nonadjacent_overlap_pairs": 424,
+      "new_pairs": 0,
+      "removed_pairs": 0,
+      "new_regions": {},
+      "scan": {
+        "mouth_slit_area_mm2": 30.48,
+        "mid_gap_median_mm": 0.8999999999999999,
+        "max_gap_mm": 1.05,
+        "eye_areas": [
+          {
+            "side": "L",
+            "aperture_visible_mm2": 192.96,
+            "aperture_width_mm": 24.600000000000346,
+            "aperture_height_mm": 10.199999999999964,
+            "contact_shell_count": 3017,
+            "max_abs_radial_source_delta_mm": 0.0
+          },
+          {
+            "side": "R",
+            "aperture_visible_mm2": 195.28,
+            "aperture_width_mm": 24.400000000000343,
+            "aperture_height_mm": 10.199999999999964,
+            "contact_shell_count": 3129,
+            "max_abs_radial_source_delta_mm": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "defined_neutral_seam",
+      "nonadjacent_overlap_pairs": 424,
+      "new_pairs": 0,
+      "removed_pairs": 0,
+      "new_regions": {},
+      "scan": {
+        "mouth_slit_area_mm2": 30.33,
+        "mid_gap_median_mm": 0.825,
+        "max_gap_mm": 1.05,
+        "eye_areas": [
+          {
+            "side": "L",
+            "aperture_visible_mm2": 192.96,
+            "aperture_width_mm": 24.600000000000346,
+            "aperture_height_mm": 10.199999999999964,
+            "contact_shell_count": 3017,
+            "max_abs_radial_source_delta_mm": 0.0
+          },
+          {
+            "side": "R",
+            "aperture_visible_mm2": 195.28,
+            "aperture_width_mm": 24.400000000000343,
+            "aperture_height_mm": 10.199999999999964,
+            "contact_shell_count": 3129,
+            "max_abs_radial_source_delta_mm": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "defined_reference_curve",
+      "nonadjacent_overlap_pairs": 424,
+      "new_pairs": 0,
+      "removed_pairs": 0,
+      "new_regions": {},
+      "scan": {
+        "mouth_slit_area_mm2": 30.54,
+        "mid_gap_median_mm": 0.8999999999999999,
+        "max_gap_mm": 1.05,
+        "eye_areas": [
+          {
+            "side": "L",
+            "aperture_visible_mm2": 192.96,
+            "aperture_width_mm": 24.600000000000346,
+            "aperture_height_mm": 10.199999999999964,
+            "contact_shell_count": 3017,
+            "max_abs_radial_source_delta_mm": 0.0
+          },
+          {
+            "side": "R",
+            "aperture_visible_mm2": 195.28,
+            "aperture_width_mm": 24.400000000000343,
+            "aperture_height_mm": 10.199999999999964,
+            "contact_shell_count": 3129,
+            "max_abs_radial_source_delta_mm": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "soft_anatomy",
+      "nonadjacent_overlap_pairs": 424,
+      "new_pairs": 0,
+      "removed_pairs": 0,
+      "new_regions": {},
+      "scan": {
+        "mouth_slit_area_mm2": 30.48,
+        "mid_gap_median_mm": 0.8999999999999999,
+        "max_gap_mm": 1.05,
+        "eye_areas": [
+          {
+            "side": "L",
+            "aperture_visible_mm2": 192.96,
+            "aperture_width_mm": 24.600000000000346,
+            "aperture_height_mm": 10.199999999999964,
+            "contact_shell_count": 3017,
+            "max_abs_radial_source_delta_mm": 0.0
+          },
+          {
+            "side": "R",
+            "aperture_visible_mm2": 195.28,
+            "aperture_width_mm": 24.400000000000343,
+            "aperture_height_mm": 10.199999999999964,
+            "contact_shell_count": 3129,
+            "max_abs_radial_source_delta_mm": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "soft_neutral_seam",
+      "nonadjacent_overlap_pairs": 424,
+      "new_pairs": 0,
+      "removed_pairs": 0,
+      "new_regions": {},
+      "scan": {
+        "mouth_slit_area_mm2": 30.33,
+        "mid_gap_median_mm": 0.825,
+        "max_gap_mm": 1.05,
+        "eye_areas": [
+          {
+            "side": "L",
+            "aperture_visible_mm2": 192.96,
+            "aperture_width_mm": 24.600000000000346,
+            "aperture_height_mm": 10.199999999999964,
+            "contact_shell_count": 3017,
+            "max_abs_radial_source_delta_mm": 0.0
+          },
+          {
+            "side": "R",
+            "aperture_visible_mm2": 195.28,
+            "aperture_width_mm": 24.400000000000343,
+            "aperture_height_mm": 10.199999999999964,
+            "contact_shell_count": 3129,
+            "max_abs_radial_source_delta_mm": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "soft_reference_curve",
+      "nonadjacent_overlap_pairs": 424,
+      "new_pairs": 0,
+      "removed_pairs": 0,
+      "new_regions": {},
+      "scan": {
+        "mouth_slit_area_mm2": 30.54,
+        "mid_gap_median_mm": 0.8999999999999999,
+        "max_gap_mm": 1.05,
+        "eye_areas": [
+          {
+            "side": "L",
+            "aperture_visible_mm2": 192.96,
+            "aperture_width_mm": 24.600000000000346,
+            "aperture_height_mm": 10.199999999999964,
+            "contact_shell_count": 3017,
+            "max_abs_radial_source_delta_mm": 0.0
+          },
+          {
+            "side": "R",
+            "aperture_visible_mm2": 195.28,
+            "aperture_width_mm": 24.400000000000343,
+            "aperture_height_mm": 10.199999999999964,
+            "contact_shell_count": 3129,
+            "max_abs_radial_source_delta_mm": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "soft_balanced",
+      "nonadjacent_overlap_pairs": 424,
+      "new_pairs": 0,
+      "removed_pairs": 0,
+      "new_regions": {},
+      "scan": {
+        "mouth_slit_area_mm2": 29.91,
+        "mid_gap_median_mm": 0.8999999999999999,
+        "max_gap_mm": 1.05,
+        "eye_areas": [
+          {
+            "side": "L",
+            "aperture_visible_mm2": 192.96,
+            "aperture_width_mm": 24.600000000000346,
+            "aperture_height_mm": 10.199999999999964,
+            "contact_shell_count": 3017,
+            "max_abs_radial_source_delta_mm": 0.0
+          },
+          {
+            "side": "R",
+            "aperture_visible_mm2": 195.28,
+            "aperture_width_mm": 24.400000000000343,
+            "aperture_height_mm": 10.199999999999964,
+            "contact_shell_count": 3129,
+            "max_abs_radial_source_delta_mm": 0.0
+          }
+        ]
+      }
+    }
+  ]
+}

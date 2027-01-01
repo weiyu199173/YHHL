@@ -1,0 +1,92 @@
+{
+  "filename": "V279-dense-sculpt-editable.blend",
+  "bytes": 15998321,
+  "sha256": "aec82ef8fb5097d4c722936bb60dbc1031f545ef405bd4504143f75d8c6972c3",
+  "parts": [
+    {
+      "name": "V279-dense-sculpt-editable.blend.part000",
+      "bytes": 983040,
+      "sha256": "4743d80552c61fba2da7d1bd90533eda0735b51477075f5b4ae813aa25c23642"
+    },
+    {
+      "name": "V279-dense-sculpt-editable.blend.part001",
+      "bytes": 983040,
+      "sha256": "8c7d30985827a71685f2d4039b532e8bc22b5013aa9c98bdbb52d043bb69ce0e"
+    },
+    {
+      "name": "V279-dense-sculpt-editable.blend.part002",
+      "bytes": 983040,
+      "sha256": "dd086a29513831162d7c642df91a8cd6fbb82cdc422ea5ff8dc72deda9f8855f"
+    },
+    {
+      "name": "V279-dense-sculpt-editable.blend.part003",
+      "bytes": 983040,
+      "sha256": "aae21cfed63e1242ac395eec9322af11f0588409a8b64f90a157fc7d337b8b03"
+    },
+    {
+      "name": "V279-dense-sculpt-editable.blend.part004",
+      "bytes": 983040,
+      "sha256": "591725933666ede127f4318c01742b397785c239eba8b67d70b374602a88cbe1"
+    },
+    {
+      "name": "V279-dense-sculpt-editable.blend.part005",
+      "bytes": 983040,
+      "sha256": "8e597aea8b47cd184434d2231f1daad679959dcc74da32ace2e94c34ba9b9f67"
+    },
+    {
+      "name": "V279-dense-sculpt-editable.blend.part006",
+      "bytes": 983040,
+      "sha256": "bea3099aa1a8ff13a313e7e0736908595edb6dc968a2afdadf12fc4d7c2c2d15"
+    },
+    {
+      "name": "V279-dense-sculpt-editable.blend.part007",
+      "bytes": 983040,
+      "sha256": "a0e84e27ac6abada2315d51299623953fce8c6e2a1bd58cc684f9e044afa26ce"
+    },
+    {
+      "name": "V279-dense-sculpt-editable.blend.part008",
+      "bytes": 983040,
+      "sha256": "ac0a6f3d76b552eedf77ca56bb825781f8bc54b8b4022a6ba97cac28e5a9a5b0"
+    },
+    {
+      "name": "V279-dense-sculpt-editable.blend.part009",
+      "bytes": 983040,
+      "sha256": "e68c1bb07d20a0b838d863e20aba7848666552343f5bf0ec20869d76adef752b"
+    },
+    {
+      "name": "V279-dense-sculpt-editable.blend.part010",
+      "bytes": 983040,
+      "sha256": "2523ab87d66837df096496e82f26bd2bfbaa667166af6bc38b904ff732177a16"
+    },
+    {
+      "name": "V279-dense-sculpt-editable.blend.part011",
+      "bytes": 983040,
+      "sha256": "74dc95ca17dd75c32dcad5fd07c77dec58d16af6f0011b7b06d949c94f30cfe1"
+    },
+    {
+      "name": "V279-dense-sculpt-editable.blend.part012",
+      "bytes": 983040,
+      "sha256": "9255c6bc233bfdd0812e63f9599003a9d5c61eaa10c0f4f8888f2794120f5f2d"
+    },
+    {
+      "name": "V279-dense-sculpt-editable.blend.part013",
+      "bytes": 983040,
+      "sha256": "74d5ed05c7fedade808dbf6b9f9a977f9e386be2f5543ee608559b68e4b17af5"
+    },
+    {
+      "name": "V279-dense-sculpt-editable.blend.part014",
+      "bytes": 983040,
+      "sha256": "63a1d314353ee78c1501f9d5f1a4cf6c8bd007b93b5f794e9e7fcfa6627e9846"
+    },
+    {
+      "name": "V279-dense-sculpt-editable.blend.part015",
+      "bytes": 983040,
+      "sha256": "4e85b58140964eb4f304a8ba7eff5eaab205fe680f245eb3a2c0ffc115f3c3f6"
+    },
+    {
+      "name": "V279-dense-sculpt-editable.blend.part016",
+      "bytes": 269681,
+      "sha256": "fad68e37a2ca0a891b4e6c99994fcb0ed581546f35abb059fb5f8400a6dbb795"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "file": "V279-dense-sculpt-editable.blend",
+  "bytes": 15998321,
+  "SHA256": "aec82ef8fb5097d4c722936bb60dbc1031f545ef405bd4504143f75d8c6972c3",
+  "reopen_pass": true,
+  "A03_control_cage_coordinates_exact": true,
+  "A03_subdiv_restored_level2": true,
+  "A05_direct_shape_key_single_after_Basis": true,
+  "dense_actual_vertex_n": 231278,
+  "same_UV_and_basis_SHA": true,
+  "evaluated_basis_max_absolute_error_m": 0.0,
+  "evaluated_sculpt_max_absolute_error_m": 1.8189894035458565e-12,
+  "independent_eyes_source_and_dense_exact_world_geometry": true,
+  "eye_SHA256": {
+    "L": {
+      "sha": "ed8d21ff246e8a6101c502cecbbc4e7d4c8f377cbfad3a72d7289f22697eea78",
+      "center": [
+        0.03204196318984032,
+        -0.00131311547011137,
+        0.0024954630061984062
+      ],
+      "n": 546
+    },
+    "R": {
+      "sha": "e2ff6c0ccb401b6da061a66cd7a1f169395ec0d4173aa648953d3e43b6822527",
+      "center": [
+        -0.03213217109441757,
+        -0.001123637892305851,
+        0.002490609884262085
+      ],
+      "n": 546
+    }
+  },
+  "neck_single_ring_edges": 516,
+  "neck_other_nonmanifold": 0,
+  "neck_below_neg125mm_exact": true,
+  "no_packed_private_images_text_libraries": true,
+  "rigged": false
+}

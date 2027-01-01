@@ -1,0 +1,69 @@
+{
+  "levels": [
+    {
+      "level": 2,
+      "vertices": 58953,
+      "triangles": 117632,
+      "polygons": 58816,
+      "UV_loops": 235264,
+      "mouth_edge_p50_p90_mm": [
+        0.9527301564503079,
+        1.2844924410947776
+      ],
+      "eye_edge_p50_p90_mm": [
+        0.7700782098189229,
+        1.2327901675596635
+      ]
+    },
+    {
+      "level": 3,
+      "vertices": 235537,
+      "triangles": 470528,
+      "polygons": 235264,
+      "UV_loops": 941056,
+      "mouth_edge_p50_p90_mm": [
+        0.47675628195198394,
+        0.6426798061650337
+      ],
+      "eye_edge_p50_p90_mm": [
+        0.384705712322157,
+        0.6153765625810321
+      ]
+    }
+  ],
+  "selected_level": 3,
+  "source_cage_vertices": 3706,
+  "independent_eyes": [
+    {
+      "name": "A03 selected A01 fitted GEO-body_female_realistic.eye.L",
+      "center_mm": [
+        32.04196318984032,
+        -1.31311547011137,
+        2.495463006198406
+      ],
+      "radii_mm": [
+        12.899000197649002,
+        12.8440847620368,
+        12.912072241306305
+      ]
+    },
+    {
+      "name": "A03 selected A01 fitted GEO-body_female_realistic.eye.R",
+      "center_mm": [
+        -32.13217202574015,
+        -1.123637892305851,
+        2.490609884262085
+      ],
+      "radii_mm": [
+        12.902396731078625,
+        12.8555903211236,
+        12.912072241306305
+      ]
+    }
+  ],
+  "source_geometry_file_bytes": 11096759,
+  "source_geometry_file_SHA256": "7e26d1accbb11eb551167185f71c2a46888b20380f291118913c0d9db89059c1",
+  "no_private_source_image": true,
+  "dense_mesh_has_interpolated_UV": true,
+  "no_rejected_old_face": true
+}

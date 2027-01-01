@@ -1,0 +1,187 @@
+{
+  "source": "true Catmull-Clark level3 interpolated independent V278 A03 surface",
+  "variants": [
+    {
+      "config": {
+        "name": "subtle",
+        "upper_crease": 0.29,
+        "crease_width": 0.83,
+        "upper_rim": 0.14,
+        "lower_rim": 0.12,
+        "lower_fold": 0.06,
+        "outer_crease": 0.1,
+        "upper_body": 0.32,
+        "lower_body": 0.28,
+        "upper_border": 0.24,
+        "lower_border": 0.17,
+        "philtrum_ridge": 0.19,
+        "philtrum_groove": 0.11,
+        "chin_transition": 0.12
+      },
+      "affected_regions": {
+        "eye_L": 2140,
+        "eye_R": 2126,
+        "lip_volume_and_border": 2383,
+        "philtrum": 659,
+        "labiomental": 2268
+      },
+      "geometry": {
+        "base_vertices": 235537,
+        "base_triangles": 470528,
+        "affected_over_.015mm": 9385,
+        "max_displacement_mm": 0.37430938998476393,
+        "normal_dot_min": 0.9056267127081922,
+        "negative_or_zero_normal_dot": 0,
+        "degenerate_triangles_source": 0,
+        "degenerate_triangles_candidate": 0,
+        "edge_stretch_percentiles": {
+          "0": 0.9441104736822253,
+          "1": 0.9981179536278492,
+          "5": 1.0,
+          "50": 1.0,
+          "95": 1.0000002872613327,
+          "99": 1.0100497494592346,
+          "100": 1.1595648552249456
+        },
+        "neck_unchanged": true
+      }
+    },
+    {
+      "config": {
+        "name": "defined",
+        "upper_crease": 0.49,
+        "crease_width": 0.76,
+        "upper_rim": 0.22,
+        "lower_rim": 0.18,
+        "lower_fold": 0.085,
+        "outer_crease": 0.17,
+        "upper_body": 0.55,
+        "lower_body": 0.42,
+        "upper_border": 0.39,
+        "lower_border": 0.29,
+        "philtrum_ridge": 0.3,
+        "philtrum_groove": 0.17,
+        "chin_transition": 0.2
+      },
+      "affected_regions": {
+        "eye_L": 2368,
+        "eye_R": 2332,
+        "lip_volume_and_border": 2469,
+        "philtrum": 781,
+        "labiomental": 2630
+      },
+      "geometry": {
+        "base_vertices": 235537,
+        "base_triangles": 470528,
+        "affected_over_.015mm": 10303,
+        "max_displacement_mm": 0.6330613383350603,
+        "normal_dot_min": 0.7898307746540117,
+        "negative_or_zero_normal_dot": 0,
+        "degenerate_triangles_source": 0,
+        "degenerate_triangles_candidate": 0,
+        "edge_stretch_percentiles": {
+          "0": 0.9088969838887248,
+          "1": 0.9974936726762471,
+          "5": 1.0,
+          "50": 1.0,
+          "95": 1.0000006621136184,
+          "99": 1.0177206593834993,
+          "100": 1.3749519720569405
+        },
+        "neck_unchanged": true
+      }
+    },
+    {
+      "config": {
+        "name": "strong",
+        "upper_crease": 0.68,
+        "crease_width": 0.68,
+        "upper_rim": 0.29,
+        "lower_rim": 0.23,
+        "lower_fold": 0.11,
+        "outer_crease": 0.23,
+        "upper_body": 0.7,
+        "lower_body": 0.53,
+        "upper_border": 0.55,
+        "lower_border": 0.39,
+        "philtrum_ridge": 0.39,
+        "philtrum_groove": 0.23,
+        "chin_transition": 0.25
+      },
+      "affected_regions": {
+        "eye_L": 2477,
+        "eye_R": 2426,
+        "lip_volume_and_border": 2573,
+        "philtrum": 846,
+        "labiomental": 2776
+      },
+      "geometry": {
+        "base_vertices": 235537,
+        "base_triangles": 470528,
+        "affected_over_.015mm": 10710,
+        "max_displacement_mm": 0.8376090028722026,
+        "normal_dot_min": 0.7174837718853374,
+        "negative_or_zero_normal_dot": 0,
+        "degenerate_triangles_source": 0,
+        "degenerate_triangles_candidate": 0,
+        "edge_stretch_percentiles": {
+          "0": 0.8799002211053738,
+          "1": 0.9975946469999277,
+          "5": 1.0,
+          "50": 1.0,
+          "95": 1.0000014004146016,
+          "99": 1.0254797013910515,
+          "100": 1.5467198904924433
+        },
+        "neck_unchanged": true
+      }
+    },
+    {
+      "config": {
+        "name": "soft_anatomy",
+        "upper_crease": 0.4,
+        "crease_width": 0.92,
+        "upper_rim": 0.16,
+        "lower_rim": 0.14,
+        "lower_fold": 0.06,
+        "outer_crease": 0.14,
+        "upper_body": 0.5,
+        "lower_body": 0.38,
+        "upper_border": 0.12,
+        "lower_border": 0.06,
+        "border_width": 1.55,
+        "border_outer_groove": 0.0,
+        "philtrum_ridge": 0.24,
+        "philtrum_groove": 0.13,
+        "chin_transition": 0.18
+      },
+      "affected_regions": {
+        "eye_L": 2266,
+        "eye_R": 2228,
+        "lip_volume_and_border": 2833,
+        "philtrum": 701,
+        "labiomental": 2560
+      },
+      "geometry": {
+        "base_vertices": 235537,
+        "base_triangles": 470528,
+        "affected_over_.015mm": 10260,
+        "max_displacement_mm": 0.5643580011139308,
+        "normal_dot_min": 0.804825354727211,
+        "negative_or_zero_normal_dot": 0,
+        "degenerate_triangles_source": 0,
+        "degenerate_triangles_candidate": 0,
+        "edge_stretch_percentiles": {
+          "0": 0.9190998929785267,
+          "1": 0.9978072929141875,
+          "5": 1.0,
+          "50": 1.0,
+          "95": 1.0000013062101798,
+          "99": 1.0131692683306281,
+          "100": 1.34785861000997
+        },
+        "neck_unchanged": true
+      }
+    }
+  ]
+}

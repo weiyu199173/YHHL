@@ -1,0 +1,97 @@
+{
+  "basis": "defined direct sculpt with independent real neutral mouth/canthal continuation",
+  "trials": [
+    {
+      "name": "defined_neutral_seam",
+      "basis": "defined",
+      "neutral_mouth_center_down_mm": 0.85,
+      "corner_up_mm": 0.48,
+      "outer_fold_max_mm": 0.25,
+      "inner_fold_max_mm": 0.13,
+      "affected_vertices_over_.015mm": 26319,
+      "max_displacement_mm": 1.1740642591302737,
+      "normal_dot_min": 0.7125588633455342,
+      "negative_or_zero_normal_dot": 0,
+      "degenerate_triangles": 0,
+      "edge_stretch_percentiles": {
+        "0": 0.7933248216648604,
+        "1": 0.9816556654498355,
+        "5": 0.9990908897605839,
+        "50": 1.0,
+        "95": 1.0027173187861973,
+        "99": 1.0346311971654374,
+        "100": 1.4933430332753257
+      },
+      "neck_exact": true
+    },
+    {
+      "name": "defined_reference_curve",
+      "basis": "defined",
+      "neutral_mouth_center_down_mm": 1.2,
+      "corner_up_mm": 0.68,
+      "outer_fold_max_mm": 0.36,
+      "inner_fold_max_mm": 0.2,
+      "affected_vertices_over_.015mm": 26866,
+      "max_displacement_mm": 1.4974686371000039,
+      "normal_dot_min": 0.6044372443755739,
+      "negative_or_zero_normal_dot": 0,
+      "degenerate_triangles": 0,
+      "edge_stretch_percentiles": {
+        "0": 0.7437021724165996,
+        "1": 0.9752105199671474,
+        "5": 0.998972215785384,
+        "50": 1.0,
+        "95": 1.0035801435214886,
+        "99": 1.0411956655670664,
+        "100": 1.6304855124332207
+      },
+      "neck_exact": true
+    },
+    {
+      "name": "soft_neutral_seam",
+      "basis": "soft_anatomy",
+      "neutral_mouth_center_down_mm": 0.85,
+      "corner_up_mm": 0.48,
+      "outer_fold_max_mm": 0.25,
+      "inner_fold_max_mm": 0.13,
+      "affected_vertices_over_.015mm": 26073,
+      "max_displacement_mm": 1.155663259192442,
+      "normal_dot_min": 0.7388738969398396,
+      "negative_or_zero_normal_dot": 0,
+      "degenerate_triangles": 0,
+      "edge_stretch_percentiles": {
+        "0": 0.8072804546799415,
+        "1": 0.9814924836946456,
+        "5": 0.9990682620333694,
+        "50": 1.0,
+        "95": 1.002419352364006,
+        "99": 1.0299813183903137,
+        "100": 1.4564123038675931
+      },
+      "neck_exact": true
+    },
+    {
+      "name": "soft_reference_curve",
+      "basis": "soft_anatomy",
+      "neutral_mouth_center_down_mm": 1.2,
+      "corner_up_mm": 0.68,
+      "outer_fold_max_mm": 0.36,
+      "inner_fold_max_mm": 0.2,
+      "affected_vertices_over_.015mm": 26614,
+      "max_displacement_mm": 1.4816054530393805,
+      "normal_dot_min": 0.6282021975261789,
+      "negative_or_zero_normal_dot": 0,
+      "degenerate_triangles": 0,
+      "edge_stretch_percentiles": {
+        "0": 0.7570178697010232,
+        "1": 0.9747342610695432,
+        "5": 0.9989251988017267,
+        "50": 1.0,
+        "95": 1.003149417442114,
+        "99": 1.0375099012576237,
+        "100": 1.5929839434294084
+      },
+      "neck_exact": true
+    }
+  ]
+}
