@@ -1,0 +1,189 @@
+{
+  "actual_ray_hits_before": {
+    "L": 76,
+    "R": 95,
+    "eye_L_cornea": 142,
+    "eye_R_cornea": 159
+  },
+  "actual_ray_hits_after": {
+    "L": 127,
+    "R": 162,
+    "eye_L_cornea": 142,
+    "eye_R_cornea": 159
+  },
+  "same_240mm_24spp_eye_detail": {
+    "left_brow": {
+      "mae": 22.94521281683405,
+      "pixels_max_channel_delta_gt_16": 7313,
+      "pixels_mean_rgb_lt_80_before": 1625,
+      "pixels_mean_rgb_lt_80_after": 3472,
+      "bounds_px": [
+        155,
+        130,
+        360,
+        215
+      ]
+    },
+    "right_brow": {
+      "mae": 18.71379007465964,
+      "pixels_max_channel_delta_gt_16": 11347,
+      "pixels_mean_rgb_lt_80_before": 3797,
+      "pixels_mean_rgb_lt_80_after": 6634,
+      "bounds_px": [
+        590,
+        130,
+        935,
+        218
+      ]
+    },
+    "left_eye_control": {
+      "mae": 0.009506833036244802,
+      "pixels_max_channel_delta_gt_16": 0,
+      "pixels_mean_rgb_lt_80_before": 4919,
+      "pixels_mean_rgb_lt_80_after": 4919,
+      "bounds_px": [
+        195,
+        243,
+        331,
+        309
+      ]
+    },
+    "right_eye_control": {
+      "mae": 0.011123136123136123,
+      "pixels_max_channel_delta_gt_16": 0,
+      "pixels_mean_rgb_lt_80_before": 5797,
+      "pixels_mean_rgb_lt_80_after": 5797,
+      "bounds_px": [
+        620,
+        243,
+        788,
+        309
+      ]
+    },
+    "central_forehead_control": {
+      "mae": 0.0,
+      "pixels_max_channel_delta_gt_16": 0,
+      "pixels_mean_rgb_lt_80_before": 0,
+      "pixels_mean_rgb_lt_80_after": 0,
+      "bounds_px": [
+        440,
+        40,
+        520,
+        125
+      ]
+    }
+  },
+  "draft_A_detail_vs_final_B": {
+    "left_brow": {
+      "mae": 15.340124342419895,
+      "pixels_max_channel_delta_gt_16": 6482,
+      "pixels_mean_rgb_lt_80_before": 3575,
+      "pixels_mean_rgb_lt_80_after": 3472,
+      "bounds_px": [
+        155,
+        130,
+        360,
+        215
+      ]
+    },
+    "right_brow": {
+      "mae": 13.065865173473869,
+      "pixels_max_channel_delta_gt_16": 9968,
+      "pixels_mean_rgb_lt_80_before": 6882,
+      "pixels_mean_rgb_lt_80_after": 6634,
+      "bounds_px": [
+        590,
+        130,
+        935,
+        218
+      ]
+    },
+    "left_eye_control": {
+      "mae": 0.01065805109922757,
+      "pixels_max_channel_delta_gt_16": 1,
+      "pixels_mean_rgb_lt_80_before": 4920,
+      "pixels_mean_rgb_lt_80_after": 4919,
+      "bounds_px": [
+        195,
+        243,
+        331,
+        309
+      ]
+    },
+    "right_eye_control": {
+      "mae": 0.006734006734006734,
+      "pixels_max_channel_delta_gt_16": 0,
+      "pixels_mean_rgb_lt_80_before": 5797,
+      "pixels_mean_rgb_lt_80_after": 5797,
+      "bounds_px": [
+        620,
+        243,
+        788,
+        309
+      ]
+    },
+    "central_forehead_control": {
+      "mae": 0.0,
+      "pixels_max_channel_delta_gt_16": 0,
+      "pixels_mean_rgb_lt_80_before": 0,
+      "pixels_mean_rgb_lt_80_after": 0,
+      "bounds_px": [
+        440,
+        40,
+        520,
+        125
+      ]
+    }
+  },
+  "same_125mm_24spp_front": {
+    "left_brow": {
+      "mae": 16.310147545919904,
+      "pixels_max_channel_delta_gt_16": 1783,
+      "pixels_mean_rgb_lt_80_before": 682,
+      "pixels_mean_rgb_lt_80_after": 1063,
+      "bounds_px": [
+        210,
+        405,
+        345,
+        446
+      ]
+    },
+    "right_brow": {
+      "mae": 14.765538945712038,
+      "pixels_max_channel_delta_gt_16": 2041,
+      "pixels_mean_rgb_lt_80_before": 309,
+      "pixels_mean_rgb_lt_80_after": 731,
+      "bounds_px": [
+        435,
+        405,
+        590,
+        446
+      ]
+    },
+    "cheek_control": {
+      "mae": 0.004812260536398468,
+      "pixels_max_channel_delta_gt_16": 0,
+      "pixels_mean_rgb_lt_80_before": 218,
+      "pixels_mean_rgb_lt_80_after": 218,
+      "bounds_px": [
+        205,
+        510,
+        350,
+        660
+      ]
+    },
+    "lips_control": {
+      "mae": 0.0005115327380952381,
+      "pixels_max_channel_delta_gt_16": 0,
+      "pixels_mean_rgb_lt_80_before": 126,
+      "pixels_mean_rgb_lt_80_after": 126,
+      "bounds_px": [
+        326,
+        668,
+        454,
+        724
+      ]
+    }
+  },
+  "note": "image dark-pixel counts include possible hair/wire/shadow; separate actual ray hits show brow geometry coverage"
+}

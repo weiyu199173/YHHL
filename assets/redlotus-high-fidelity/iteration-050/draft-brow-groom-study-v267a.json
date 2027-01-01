@@ -1,0 +1,289 @@
+{
+  "baseline": "V266",
+  "candidate": "V267",
+  "actual_brow_groups": {
+    "L": {
+      "old_object": "V250 balanced surface-rooted brow L",
+      "new_object": "V267 natural groomed brow L",
+      "actual_native_splines_before": 1394,
+      "actual_native_splines_after": 1394,
+      "actual_native_point_count": 9758,
+      "original_archived_and_hidden": true,
+      "actual_failed_reprojection": 0,
+      "old_root_box_mm": [
+        [
+          -62.254875898361206,
+          -109.69395935535431,
+          173.47337305545807
+        ],
+        [
+          -18.15357245504856,
+          -84.27344262599945,
+          181.95578455924988
+        ]
+      ],
+      "new_root_box_mm": [
+        [
+          -62.25487586950992,
+          -109.93364404582977,
+          171.92065872998504
+        ],
+        [
+          -17.153783927058534,
+          -84.25588857078552,
+          184.4656129686067
+        ]
+      ],
+      "old_length_mm_pctl": [
+        1.6351222467810718,
+        1.89171127667988,
+        2.8333789083918246,
+        4.961859331970228,
+        6.786389376967027
+      ],
+      "new_length_mm_pctl": [
+        2.4330653521303516,
+        2.757943715156219,
+        4.016430346017945,
+        6.6726652202847445,
+        8.778206681708243
+      ],
+      "old_shaft_diameter_microns": 74.00000322377309,
+      "new_shaft_diameter_microns": 92.00000204145908,
+      "actual_root_signed_distance_mm_pctl": [
+        0.03440588934822131,
+        0.037437160131048586,
+        0.054208538379896254,
+        0.06174218356136407,
+        0.0636950361183608
+      ],
+      "actual_all_centerline_signed_distance_mm_pctl": [
+        0.03440588934822131,
+        0.04981725630841538,
+        0.168922756330403,
+        0.28116146777392714,
+        0.293643519725606
+      ],
+      "actual_negative_centerline_count": 0,
+      "actual_max_root_displacement_mm": 2.770994621276347,
+      "actual_max_coordinate_displacement_mm": 3.2078298704849075,
+      "width_bins": [
+        {
+          "x_mm_mid": 20.499999999999996,
+          "old_root_z_10_90_span_mm": 1.9810169935226274,
+          "new_root_z_10_90_span_mm": 3.027237357639323,
+          "old_count": 107,
+          "new_count": 118
+        },
+        {
+          "x_mm_mid": 25.5,
+          "old_root_z_10_90_span_mm": 2.2101998329162598,
+          "new_root_z_10_90_span_mm": 3.52243074179337,
+          "old_count": 136,
+          "new_count": 125
+        },
+        {
+          "x_mm_mid": 30.5,
+          "old_root_z_10_90_span_mm": 2.7839243412017822,
+          "new_root_z_10_90_span_mm": 4.336539206229839,
+          "old_count": 194,
+          "new_count": 182
+        },
+        {
+          "x_mm_mid": 35.50000000000001,
+          "old_root_z_10_90_span_mm": 2.663165330886841,
+          "new_root_z_10_90_span_mm": 4.3186302227292135,
+          "old_count": 187,
+          "new_count": 186
+        },
+        {
+          "x_mm_mid": 40.50000000000001,
+          "old_root_z_10_90_span_mm": 2.9325917363166862,
+          "new_root_z_10_90_span_mm": 4.660880925075967,
+          "old_count": 204,
+          "new_count": 204
+        },
+        {
+          "x_mm_mid": 45.50000000000001,
+          "old_root_z_10_90_span_mm": 2.7785375714302063,
+          "new_root_z_10_90_span_mm": 4.210856934263263,
+          "old_count": 176,
+          "new_count": 176
+        },
+        {
+          "x_mm_mid": 50.5,
+          "old_root_z_10_90_span_mm": 2.5776833295822197,
+          "new_root_z_10_90_span_mm": 3.4997288567383267,
+          "old_count": 168,
+          "new_count": 168
+        },
+        {
+          "x_mm_mid": 55.50000000000001,
+          "old_root_z_10_90_span_mm": 2.4599701166152785,
+          "new_root_z_10_90_span_mm": 2.7982570337278245,
+          "old_count": 169,
+          "new_count": 169
+        },
+        {
+          "x_mm_mid": 60.500000000000014,
+          "old_root_z_10_90_span_mm": 1.7416566610336248,
+          "new_root_z_10_90_span_mm": 1.7492851698781564,
+          "old_count": 53,
+          "new_count": 53
+        }
+      ],
+      "original_materials_unchanged": true,
+      "new_material_names": [
+        "V267 L deep neutral brow keratin 0",
+        "V267 L deep neutral brow keratin 1",
+        "V267 L deep neutral brow keratin 2",
+        "V267 L deep neutral brow keratin 3",
+        "V267 L deep neutral brow keratin 4"
+      ]
+    },
+    "R": {
+      "old_object": "V250 balanced surface-rooted brow R",
+      "new_object": "V267 natural groomed brow R",
+      "actual_native_splines_before": 1395,
+      "actual_native_splines_after": 1395,
+      "actual_native_point_count": 9765,
+      "original_archived_and_hidden": true,
+      "actual_failed_reprojection": 0,
+      "old_root_box_mm": [
+        [
+          17.9442148655653,
+          -109.43016409873962,
+          174.50764775276184
+        ],
+        [
+          61.87037751078606,
+          -88.6659175157547,
+          181.8763017654419
+        ]
+      ],
+      "new_root_box_mm": [
+        [
+          16.9442148655653,
+          -109.74881004238128,
+          173.01006687442523
+        ],
+        [
+          61.87037747883215,
+          -88.58576368236541,
+          183.8557539533535
+        ]
+      ],
+      "old_length_mm_pctl": [
+        1.5996683446195505,
+        1.8206883105257592,
+        2.7161944541802026,
+        4.576763372684844,
+        6.441390504744713
+      ],
+      "new_length_mm_pctl": [
+        2.3744519901136396,
+        2.6591943465423675,
+        3.8186402251857694,
+        6.101450663093187,
+        8.401164801360315
+      ],
+      "old_shaft_diameter_microns": 74.00000322377309,
+      "new_shaft_diameter_microns": 92.00000204145908,
+      "actual_root_signed_distance_mm_pctl": [
+        0.035850167705575586,
+        0.04157155876782781,
+        0.05451578556403547,
+        0.0616182290116285,
+        0.06369069882339318
+      ],
+      "actual_all_centerline_signed_distance_mm_pctl": [
+        0.035850167705575586,
+        0.05059179295585636,
+        0.18689040189201478,
+        0.28262545993129606,
+        0.2939029565141027
+      ],
+      "actual_negative_centerline_count": 0,
+      "actual_max_root_displacement_mm": 2.6145075631809975,
+      "actual_max_coordinate_displacement_mm": 2.6145075631809975,
+      "width_bins": [
+        {
+          "x_mm_mid": 20.499999999999996,
+          "old_root_z_10_90_span_mm": 1.7570257186889648,
+          "new_root_z_10_90_span_mm": 2.653623051575793,
+          "old_count": 95,
+          "new_count": 105
+        },
+        {
+          "x_mm_mid": 25.5,
+          "old_root_z_10_90_span_mm": 2.200193703174591,
+          "new_root_z_10_90_span_mm": 3.3924362814122255,
+          "old_count": 174,
+          "new_count": 169
+        },
+        {
+          "x_mm_mid": 30.5,
+          "old_root_z_10_90_span_mm": 2.5223717093467712,
+          "new_root_z_10_90_span_mm": 4.029424914163416,
+          "old_count": 198,
+          "new_count": 186
+        },
+        {
+          "x_mm_mid": 35.50000000000001,
+          "old_root_z_10_90_span_mm": 3.0388861894607713,
+          "new_root_z_10_90_span_mm": 4.928285970100116,
+          "old_count": 188,
+          "new_count": 188
+        },
+        {
+          "x_mm_mid": 40.50000000000001,
+          "old_root_z_10_90_span_mm": 2.9380336403846687,
+          "new_root_z_10_90_span_mm": 4.601819070772284,
+          "old_count": 182,
+          "new_count": 181
+        },
+        {
+          "x_mm_mid": 45.50000000000001,
+          "old_root_z_10_90_span_mm": 3.0854016542434524,
+          "new_root_z_10_90_span_mm": 4.622555793910327,
+          "old_count": 189,
+          "new_count": 189
+        },
+        {
+          "x_mm_mid": 50.5,
+          "old_root_z_10_90_span_mm": 2.600011229515059,
+          "new_root_z_10_90_span_mm": 3.538449212687728,
+          "old_count": 158,
+          "new_count": 158
+        },
+        {
+          "x_mm_mid": 55.50000000000001,
+          "old_root_z_10_90_span_mm": 2.447125315666182,
+          "new_root_z_10_90_span_mm": 2.7762513775873296,
+          "old_count": 152,
+          "new_count": 152
+        },
+        {
+          "x_mm_mid": 60.500000000000014,
+          "old_root_z_10_90_span_mm": 1.7920240759849437,
+          "new_root_z_10_90_span_mm": 1.7166090301925507,
+          "old_count": 58,
+          "new_count": 58
+        }
+      ],
+      "original_materials_unchanged": true,
+      "new_material_names": [
+        "V267 R deep neutral brow keratin 0",
+        "V267 R deep neutral brow keratin 1",
+        "V267 R deep neutral brow keratin 2",
+        "V267 R deep neutral brow keratin 3",
+        "V267 R deep neutral brow keratin 4"
+      ]
+    }
+  },
+  "actual_original_fibers_retained": 2789,
+  "actual_candidate_fibers": 2789,
+  "no_added_fibers": true,
+  "actual_reprojected_native_points": 19523,
+  "scope": "existing native brow roots, strands and thickness; physical skin reprojection; original archived; neutral static placement only"
+}

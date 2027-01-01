@@ -1,0 +1,30 @@
+{
+  "all_47_native_face_keys_and_body_geometry_equal": true,
+  "all_old_UV_attributes_material_assignments_equal": true,
+  "both_original_brow_curves_archived_exact_fingerprint": true,
+  "actual_group_invariants": {
+    "L": {
+      "old_native_curve_fingerprint_restored": "5040f6603e28b272c0cf69f5d0b6563dcd36d23a7cf9626581f7c2b8b2266bd2",
+      "old_group_archived": true,
+      "candidate_native_points": 9758,
+      "actual_loaded_coordinates_changed_over_1um": 9758,
+      "max_displacement_mm": 2.473142617924885,
+      "loaded_skin_centerline_signed_min_mm": 0.03440176660873817,
+      "loaded_negative_centers": 0,
+      "nearest_actual_upper_lash_or_lid_center_before_mm": 3.374821273609996,
+      "nearest_actual_upper_lash_or_lid_center_after_mm": 2.3713994305580854
+    },
+    "R": {
+      "old_native_curve_fingerprint_restored": "b559a7ef327000a8e0e5cbdd7d455ab8a2486ece12c46d50cce1a17072a23b53",
+      "old_group_archived": true,
+      "candidate_native_points": 9765,
+      "actual_loaded_coordinates_changed_over_1um": 9765,
+      "max_displacement_mm": 2.3148122968032334,
+      "loaded_skin_centerline_signed_min_mm": 0.035861885749000066,
+      "loaded_negative_centers": 0,
+      "nearest_actual_upper_lash_or_lid_center_before_mm": 3.9047501049935818,
+      "nearest_actual_upper_lash_or_lid_center_after_mm": 2.713867463171482
+    }
+  },
+  "scope": "neutral static centerlines measured; not full animated follicle or eyelid collision proof"
+}

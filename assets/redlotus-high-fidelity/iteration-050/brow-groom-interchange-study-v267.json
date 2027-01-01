@@ -1,0 +1,51 @@
+{
+  "actual_source": "V267",
+  "actual_native_curve_objects": 2,
+  "actual_exported_mesh_objects": 2,
+  "actual_reimported_mesh_objects": 2,
+  "objects": {
+    "V267_export_00": {
+      "native_curve_object": "V267 natural groomed brow L",
+      "actual_native_splines": 1394,
+      "evaluated_mesh_vertices": 58548,
+      "evaluated_mesh_polygons": 50184,
+      "evaluated_world_bbox": [
+        [
+          -0.06600161641836166,
+          -0.11037541180849075,
+          0.1721302717924118
+        ],
+        [
+          -0.01710771583020687,
+          -0.07886907458305359,
+          0.18491151928901672
+        ]
+      ],
+      "actual_reimported_mesh_vertices": 68306,
+      "actual_reimported_bbox_max_error_m": 0.0
+    },
+    "V267_export_01": {
+      "native_curve_object": "V267 natural groomed brow R",
+      "actual_native_splines": 1395,
+      "evaluated_mesh_vertices": 58590,
+      "evaluated_mesh_polygons": 50220,
+      "evaluated_world_bbox": [
+        [
+          0.016899695619940758,
+          -0.1102304682135582,
+          0.1733671873807907
+        ],
+        [
+          0.06651899218559265,
+          -0.08207134157419205,
+          0.1843675673007965
+        ]
+      ],
+      "actual_reimported_mesh_vertices": 68355,
+      "actual_reimported_bbox_max_error_m": 0.0
+    }
+  },
+  "actual_glb_byte_count": 5589176,
+  "actual_glb_sha256": "8f4d742b9378c08f25ab0bf066067a234cbaa580daadd4a34e436a87a5a65371",
+  "scope": "temporary evaluated mesh export of native independent curves; not a welded character or finalized runtime LOD; original editable curve splines retained in master; no source images used"
+}
