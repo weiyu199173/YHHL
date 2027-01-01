@@ -1,0 +1,32 @@
+{
+  "actual_affected_ribbon_objects": [
+    "V67 actual outer crest glossy flowing ridge 0",
+    "V67 actual outer crest glossy flowing ridge 1",
+    "V67 actual outer crest glossy flowing ridge 2",
+    "V67 actual outer crest glossy flowing ridge 3",
+    "V67 actual outer crest glossy flowing ridge 4",
+    "V67 actual outer crest glossy flowing ridge 5"
+  ],
+  "old_native_material_retained": "V264 groom aligned | V67 natural swept warm auburn ridge volume",
+  "new_native_material": "V270 restrained auburn directional ribbon support",
+  "changes": {
+    "Roughness": [
+      0.4699999988079071,
+      0.57
+    ],
+    "Specular IOR Level": [
+      0.32680001854896545,
+      0.15
+    ],
+    "Anisotropic": [
+      0.7799999713897705,
+      0.65
+    ],
+    "normal_strength": [
+      0.47999998927116394,
+      0.32
+    ]
+  },
+  "original_directional_UV_tangent_and_texture_links_unchanged": true,
+  "scope": "native physically motivated subdued support material, not repaint or light adjustment"
+}

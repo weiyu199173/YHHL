@@ -1,0 +1,107 @@
+{
+  "actual_ray_counts": {
+    "visible_top_ribbon": {
+      "before": {
+        "V67_ribbon_hits": 783,
+        "V67_original_fiber_hits": 5,
+        "all_hit_count": 3508,
+        "body_hits": 491
+      },
+      "after": {
+        "V67_ribbon_hits": 633,
+        "V67_original_fiber_hits": 6,
+        "all_hit_count": 3508,
+        "body_hits": 491
+      },
+      "first_hit_identity": {
+        "same": 3279,
+        "total": 3508
+      }
+    },
+    "left_sweep": {
+      "before": {
+        "V67_ribbon_hits": 133,
+        "V67_original_fiber_hits": 1,
+        "all_hit_count": 2397,
+        "body_hits": 331
+      },
+      "after": {
+        "V67_ribbon_hits": 133,
+        "V67_original_fiber_hits": 1,
+        "all_hit_count": 2397,
+        "body_hits": 331
+      },
+      "first_hit_identity": {
+        "same": 2397,
+        "total": 2397
+      }
+    },
+    "right_hair": {
+      "before": {
+        "V67_ribbon_hits": 95,
+        "V67_original_fiber_hits": 3,
+        "all_hit_count": 2723,
+        "body_hits": 1392
+      },
+      "after": {
+        "V67_ribbon_hits": 82,
+        "V67_original_fiber_hits": 4,
+        "all_hit_count": 2723,
+        "body_hits": 1392
+      },
+      "first_hit_identity": {
+        "same": 2669,
+        "total": 2723
+      }
+    },
+    "control_face": {
+      "before": {
+        "V67_ribbon_hits": 0,
+        "V67_original_fiber_hits": 0,
+        "all_hit_count": 5200,
+        "body_hits": 5200
+      },
+      "after": {
+        "V67_ribbon_hits": 0,
+        "V67_original_fiber_hits": 0,
+        "all_hit_count": 5200,
+        "body_hits": 5200
+      },
+      "first_hit_identity": {
+        "same": 5200,
+        "total": 5200
+      }
+    }
+  },
+  "actual_same_camera_pixel_statistics": {
+    "visible_top_ribbon": {
+      "before_to_A_MAE": 3.6529347896575928,
+      "before_to_B_MAE": 3.2291338443756104,
+      "before_to_final_MAE": 3.8996968269348145,
+      "B_to_final_MAE": 1.9002127647399902,
+      "before_to_final_pixels_maxdelta_gt16": 3173
+    },
+    "left_sweep": {
+      "before_to_A_MAE": 0.008518518880009651,
+      "before_to_B_MAE": 0.0037891739048063755,
+      "before_to_final_MAE": 0.7538319230079651,
+      "B_to_final_MAE": 0.7509258985519409,
+      "before_to_final_pixels_maxdelta_gt16": 469
+    },
+    "right_hair": {
+      "before_to_A_MAE": 1.683211088180542,
+      "before_to_B_MAE": 1.644273281097412,
+      "before_to_final_MAE": 1.6218112707138062,
+      "B_to_final_MAE": 0.48101162910461426,
+      "before_to_final_pixels_maxdelta_gt16": 750
+    },
+    "control_face": {
+      "before_to_A_MAE": 2.136752118531149e-05,
+      "before_to_B_MAE": 0.0,
+      "before_to_final_MAE": 0.0,
+      "B_to_final_MAE": 0.0,
+      "before_to_final_pixels_maxdelta_gt16": 0
+    }
+  },
+  "scope": "actual camera ray first hits and same camera render ROIs, not visual acceptance"
+}

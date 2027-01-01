@@ -1,0 +1,146 @@
+{
+  "V67 actual outer crest glossy flowing ridge 0": {
+    "modifiers": [
+      {
+        "name": "independently sculpted curved strand volume",
+        "type": "SOLIDIFY",
+        "thickness": 0.0005000000237487257,
+        "offset": -1.0,
+        "levels": null,
+        "render_levels": null,
+        "show_render": true
+      }
+    ],
+    "signed_evaluated_mm_quantiles": [
+      -0.23997906407657865,
+      -0.016891561429732676,
+      0.06496752871498757,
+      0.14289091494674722,
+      0.27707327990356134
+    ],
+    "fraction_below_eval_surface_30um": 0.09035087719298246,
+    "fraction_above_eval_surface_30um": 0.7232456140350877,
+    "native_curve_hide_render": false,
+    "native_curve_bevel_radius_um": 35.000000934815034
+  },
+  "V67 actual outer crest glossy flowing ridge 1": {
+    "modifiers": [
+      {
+        "name": "independently sculpted curved strand volume",
+        "type": "SOLIDIFY",
+        "thickness": 0.0005000000237487257,
+        "offset": -1.0,
+        "levels": null,
+        "render_levels": null,
+        "show_render": true
+      }
+    ],
+    "signed_evaluated_mm_quantiles": [
+      -0.24262037004518788,
+      -0.012954005870824396,
+      0.06503254124279323,
+      0.13200794444401254,
+      0.24015554663492367
+    ],
+    "fraction_below_eval_surface_30um": 0.08447368421052631,
+    "fraction_above_eval_surface_30um": 0.7776315789473685,
+    "native_curve_hide_render": false,
+    "native_curve_bevel_radius_um": 35.000000934815034
+  },
+  "V67 actual outer crest glossy flowing ridge 2": {
+    "modifiers": [
+      {
+        "name": "independently sculpted curved strand volume",
+        "type": "SOLIDIFY",
+        "thickness": 0.0005000000237487257,
+        "offset": -1.0,
+        "levels": null,
+        "render_levels": null,
+        "show_render": true
+      }
+    ],
+    "signed_evaluated_mm_quantiles": [
+      -0.3237187947888742,
+      -0.03188867246990412,
+      0.06497571780528233,
+      0.13237459625088377,
+      0.23715479346719803
+    ],
+    "fraction_below_eval_surface_30um": 0.1037719298245614,
+    "fraction_above_eval_surface_30um": 0.7263157894736842,
+    "native_curve_hide_render": false,
+    "native_curve_bevel_radius_um": 35.000000934815034
+  },
+  "V67 actual outer crest glossy flowing ridge 3": {
+    "modifiers": [
+      {
+        "name": "independently sculpted curved strand volume",
+        "type": "SOLIDIFY",
+        "thickness": 0.0005000000237487257,
+        "offset": -1.0,
+        "levels": null,
+        "render_levels": null,
+        "show_render": true
+      }
+    ],
+    "signed_evaluated_mm_quantiles": [
+      -0.23736196453683078,
+      -0.00576313509559334,
+      0.06501571253636484,
+      0.12604839389496192,
+      0.23277146465261467
+    ],
+    "fraction_below_eval_surface_30um": 0.06903508771929824,
+    "fraction_above_eval_surface_30um": 0.7563157894736842,
+    "native_curve_hide_render": false,
+    "native_curve_bevel_radius_um": 35.000000934815034
+  },
+  "V67 actual outer crest glossy flowing ridge 4": {
+    "modifiers": [
+      {
+        "name": "independently sculpted curved strand volume",
+        "type": "SOLIDIFY",
+        "thickness": 0.0005000000237487257,
+        "offset": -1.0,
+        "levels": null,
+        "render_levels": null,
+        "show_render": true
+      }
+    ],
+    "signed_evaluated_mm_quantiles": [
+      -0.21907430618739454,
+      -0.016997580121369538,
+      0.06499382774904916,
+      0.12121994250833269,
+      0.24546087479393464
+    ],
+    "fraction_below_eval_surface_30um": 0.08052631578947368,
+    "fraction_above_eval_surface_30um": 0.7828947368421053,
+    "native_curve_hide_render": false,
+    "native_curve_bevel_radius_um": 35.000000934815034
+  },
+  "V67 actual outer crest glossy flowing ridge 5": {
+    "modifiers": [
+      {
+        "name": "independently sculpted curved strand volume",
+        "type": "SOLIDIFY",
+        "thickness": 0.0005000000237487257,
+        "offset": -1.0,
+        "levels": null,
+        "render_levels": null,
+        "show_render": true
+      }
+    ],
+    "signed_evaluated_mm_quantiles": [
+      -0.22633853939169057,
+      0.007186663463443211,
+      0.0650030252131728,
+      0.1199159346469969,
+      0.3433325869082182
+    ],
+    "fraction_below_eval_surface_30um": 0.0625438596491228,
+    "fraction_above_eval_surface_30um": 0.8147368421052632,
+    "native_curve_hide_render": false,
+    "native_curve_bevel_radius_um": 35.000000934815034
+  }
+}

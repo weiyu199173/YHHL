@@ -1,0 +1,54 @@
+{
+  "actual_master": "V270",
+  "actual_exported_independent_crown_meshes": 6,
+  "actual_reimported_independent_crown_meshes": 6,
+  "actual_preserved_mesh_morph_keys": 0,
+  "actual_reimported_mesh_morph_keys": 0,
+  "actual_original_meshes": [
+    {
+      "name": "V67 actual outer crest glossy flowing ridge 0",
+      "mesh_data": "V67 actual outer crest glossy flowing ridge 0",
+      "vertices": 684,
+      "polygons": 600,
+      "morph_keys": []
+    },
+    {
+      "name": "V67 actual outer crest glossy flowing ridge 1",
+      "mesh_data": "V67 actual outer crest glossy flowing ridge 1",
+      "vertices": 684,
+      "polygons": 600,
+      "morph_keys": []
+    },
+    {
+      "name": "V67 actual outer crest glossy flowing ridge 2",
+      "mesh_data": "V67 actual outer crest glossy flowing ridge 2",
+      "vertices": 684,
+      "polygons": 600,
+      "morph_keys": []
+    },
+    {
+      "name": "V67 actual outer crest glossy flowing ridge 3",
+      "mesh_data": "V67 actual outer crest glossy flowing ridge 3",
+      "vertices": 684,
+      "polygons": 600,
+      "morph_keys": []
+    },
+    {
+      "name": "V67 actual outer crest glossy flowing ridge 4",
+      "mesh_data": "V67 actual outer crest glossy flowing ridge 4",
+      "vertices": 684,
+      "polygons": 600,
+      "morph_keys": []
+    },
+    {
+      "name": "V67 actual outer crest glossy flowing ridge 5",
+      "mesh_data": "V67 actual outer crest glossy flowing ridge 5",
+      "vertices": 684,
+      "polygons": 600,
+      "morph_keys": []
+    }
+  ],
+  "actual_glb_byte_count": 366688,
+  "actual_glb_sha256": "8e05e61b271b24091daaccf0716bc8c7498b53161c32a1bd7683aec9530a6cb4",
+  "scope": "six actual corrected native open ribbon meshes only, full editable curves retained in packed master, not final runtime LOD"
+}
