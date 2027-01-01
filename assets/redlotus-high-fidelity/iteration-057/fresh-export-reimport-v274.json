@@ -1,0 +1,18 @@
+{
+  "fresh_empty_scene_GLB_reimport": true,
+  "morphs": 49,
+  "uv_layers": 1,
+  "base_color_image": "v274-skin-basecolor-uv-diagnostic",
+  "roughness_image": "v274-skin-roughness-uv-diagnostic",
+  "base_color_image_size": [
+    1024,
+    1024
+  ],
+  "roughness_image_size": [
+    1024,
+    1024
+  ],
+  "base_color_space": "sRGB",
+  "roughness_space": "Non-Color",
+  "glb_sha256": "124e9c7c67dea2abd7bf581ca40308ad2967242c62132c20fe1fb9e4dfabcf22"
+}

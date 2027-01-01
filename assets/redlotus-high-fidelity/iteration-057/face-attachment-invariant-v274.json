@@ -1,0 +1,165 @@
+{
+  "actual_objects": [
+    {
+      "object": "V244 native isolated L inner globe",
+      "evaluated_vertices": 276,
+      "before_signed_distance_mm_percentiles": [
+        -4.110641617444344,
+        -3.0072165482124547,
+        -0.0577701835915434,
+        3.7228800297270936,
+        4.285397852072492
+      ],
+      "after_signed_distance_mm_percentiles": [
+        -4.110641617444344,
+        -3.0072165482124547,
+        -0.0577701835915434,
+        3.7228800297270936,
+        4.285397852072492
+      ],
+      "new_clear_to_penetrating_samples": 0,
+      "max_absolute_signed_change_mm": 0.0
+    },
+    {
+      "object": "V244 native isolated L outer cornea",
+      "evaluated_vertices": 256,
+      "before_signed_distance_mm_percentiles": [
+        -4.625039626262151,
+        -3.4647854254217236,
+        -0.6450200635299552,
+        2.946638287625092,
+        3.905510333879647
+      ],
+      "after_signed_distance_mm_percentiles": [
+        -4.625039626262151,
+        -3.4647854254217236,
+        -0.6450200635299552,
+        2.946638287625092,
+        3.905510333879647
+      ],
+      "new_clear_to_penetrating_samples": 0,
+      "max_absolute_signed_change_mm": 0.0
+    },
+    {
+      "object": "V244 native isolated R inner globe",
+      "evaluated_vertices": 276,
+      "before_signed_distance_mm_percentiles": [
+        -4.289362172130495,
+        -3.167409821799083,
+        -0.07332873724408273,
+        3.9769922939285607,
+        4.629894984645944
+      ],
+      "after_signed_distance_mm_percentiles": [
+        -4.289362172130495,
+        -3.167409821799083,
+        -0.07332873724408273,
+        3.9769922939285607,
+        4.629894984645944
+      ],
+      "new_clear_to_penetrating_samples": 0,
+      "max_absolute_signed_change_mm": 0.0
+    },
+    {
+      "object": "V244 native isolated R outer cornea",
+      "evaluated_vertices": 256,
+      "before_signed_distance_mm_percentiles": [
+        -4.77287606918253,
+        -3.6723355369758792,
+        -0.6261765129238483,
+        3.4362556486939866,
+        4.037263012833137
+      ],
+      "after_signed_distance_mm_percentiles": [
+        -4.77287606918253,
+        -3.6723355369758792,
+        -0.6261765129238483,
+        3.4362556486939866,
+        4.037263012833137
+      ],
+      "new_clear_to_penetrating_samples": 0,
+      "max_absolute_signed_change_mm": 0.0
+    },
+    {
+      "object": "V260 independent anatomical rear and side high collar cuff",
+      "evaluated_vertices": 5366,
+      "before_signed_distance_mm_percentiles": [
+        0.4403519742481876,
+        0.5131019813688908,
+        1.7039624108292628,
+        4.889540380190738,
+        5.249806006759172
+      ],
+      "after_signed_distance_mm_percentiles": [
+        0.4403519742481876,
+        0.5131019813688908,
+        1.7039624108292628,
+        4.889540380190738,
+        5.249806006759172
+      ],
+      "new_clear_to_penetrating_samples": 0,
+      "max_absolute_signed_change_mm": 0.0
+    },
+    {
+      "object": "V47 independently fitted narrow high collar",
+      "evaluated_vertices": 8768,
+      "before_signed_distance_mm_percentiles": [
+        -0.8913138135540066,
+        1.2546096377263893,
+        3.357894907821901,
+        5.597242710064164,
+        9.08282116506598
+      ],
+      "after_signed_distance_mm_percentiles": [
+        -0.8913138135540066,
+        1.2546096377263893,
+        3.357894907821901,
+        5.597242710064164,
+        9.08282116506598
+      ],
+      "new_clear_to_penetrating_samples": 0,
+      "max_absolute_signed_change_mm": 0.0
+    },
+    {
+      "object": "V53 fitted cheek inlay inner",
+      "evaluated_vertices": 774,
+      "before_signed_distance_mm_percentiles": [
+        0.7747740746708587,
+        0.9396142828336451,
+        1.6155381254066015,
+        2.2657674806282557,
+        2.289199528604513
+      ],
+      "after_signed_distance_mm_percentiles": [
+        0.7747740746708587,
+        0.9396142828336451,
+        1.6155381254066015,
+        2.2657674806282557,
+        2.289199528604513
+      ],
+      "new_clear_to_penetrating_samples": 0,
+      "max_absolute_signed_change_mm": 0.0
+    },
+    {
+      "object": "V53 fitted cheek inlay outer",
+      "evaluated_vertices": 774,
+      "before_signed_distance_mm_percentiles": [
+        0.006353258015678875,
+        0.25564303550709155,
+        0.9731732055797693,
+        1.626620021374947,
+        1.6492841994022456
+      ],
+      "after_signed_distance_mm_percentiles": [
+        0.006353258015678875,
+        0.25564303550709155,
+        0.9731732055797693,
+        1.626620021374947,
+        1.6492841994022456
+      ],
+      "new_clear_to_penetrating_samples": 0,
+      "max_absolute_signed_change_mm": 0.0
+    }
+  ],
+  "actual_test": "nearest oriented evaluated body surface, static neutral pose only; existing embedded implant seats are intentional, not a dynamic collision guarantee"
+}

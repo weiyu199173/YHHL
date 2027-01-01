@@ -1,0 +1,3168 @@
+{
+  "native_skin_material": "V266 skin \u2022 locally balanced atlas complexion",
+  "native_lip_roi_points": 544,
+  "attributes": {
+    "CostumeColor": {
+      "domain": "POINT",
+      "data_type": "FLOAT_COLOR",
+      "n": 13380,
+      "lip_roi_percentiles_RGBA": [
+        [
+          0.024000000208616257,
+          0.02800000086426735,
+          0.03500000014901161,
+          1.0
+        ],
+        [
+          0.024000000208616257,
+          0.02800000086426735,
+          0.03500000014901161,
+          1.0
+        ],
+        [
+          0.024000000208616257,
+          0.02800000086426735,
+          0.03500000014901161,
+          1.0
+        ],
+        [
+          0.024000000208616257,
+          0.02800000086426735,
+          0.03500000014901161,
+          1.0
+        ],
+        [
+          0.024000000208616257,
+          0.02800000086426735,
+          0.03500000014901161,
+          1.0
+        ]
+      ]
+    },
+    "MakeupMasksV3": {
+      "domain": "POINT",
+      "data_type": "FLOAT_COLOR",
+      "n": 13380,
+      "lip_roi_percentiles_RGBA": [
+        [
+          0.0007657320238649845,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.01999263372272253,
+          0.0,
+          3.9007735156640284e-40,
+          1.0
+        ],
+        [
+          0.052838388830423355,
+          0.0,
+          3.213213027729738e-37,
+          1.0
+        ],
+        [
+          0.0850337315350771,
+          0.15629777684807777,
+          2.115953161238268e-32,
+          1.0
+        ],
+        [
+          0.4583982229232788,
+          0.7099999785423279,
+          1.7399936763039297e-19,
+          1.0
+        ]
+      ]
+    },
+    "MakeupMasksV11": {
+      "domain": "POINT",
+      "data_type": "FLOAT_COLOR",
+      "n": 13380,
+      "lip_roi_percentiles_RGBA": [
+        [
+          0.0004883782239630818,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.017454762011766434,
+          1.4615262422523756e-07,
+          0.0,
+          1.0
+        ],
+        [
+          0.04108831658959389,
+          0.3297938108444214,
+          0.0,
+          1.0
+        ],
+        [
+          0.060963425785303116,
+          0.7475973814725876,
+          0.0,
+          1.0
+        ],
+        [
+          0.5241593718528748,
+          0.7880787253379822,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "V116SkinZones": {
+      "domain": "POINT",
+      "data_type": "FLOAT_COLOR",
+      "n": 13380,
+      "lip_roi_percentiles_RGBA": [
+        [
+          4.260405603417894e-06,
+          4.7178705244732555e-06,
+          0.0,
+          1.0
+        ],
+        [
+          0.0006982010818319395,
+          0.001162067404948175,
+          0.0,
+          1.0
+        ],
+        [
+          0.004551321268081665,
+          0.003386973636224866,
+          0.0,
+          1.0
+        ],
+        [
+          0.0360957607626915,
+          0.0053896738681942225,
+          0.0,
+          1.0
+        ],
+        [
+          0.6632866263389587,
+          0.16699248552322388,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "V200ActualFaceToneZones": {
+      "domain": "POINT",
+      "data_type": "FLOAT_COLOR",
+      "n": 13380,
+      "lip_roi_percentiles_RGBA": [
+        [
+          0.0,
+          0.9723297357559204,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0011951148917432874
+        ],
+        [
+          0.0,
+          1.0,
+          1.5967420497834402e-34,
+          0.009905552957206964
+        ],
+        [
+          2.214423557234113e-05,
+          1.0,
+          2.691250602511456e-32,
+          0.10839235223829746
+        ],
+        [
+          0.12916669249534607,
+          1.0,
+          1.1133714725598804e-16,
+          0.9961622953414917
+        ]
+      ]
+    },
+    "V240 original anatomical T-zone response": {
+      "domain": "POINT",
+      "data_type": "FLOAT_COLOR",
+      "n": 13380,
+      "lip_roi_percentiles_RGBA": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.12583230435848236,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "V251 native face optical zones": {
+      "domain": "POINT",
+      "data_type": "FLOAT_COLOR",
+      "n": 13380,
+      "lip_roi_percentiles_RGBA": [
+        [
+          0.2796098291873932,
+          0.3048862814903259,
+          0.032428182661533356,
+          0.0
+        ],
+        [
+          0.32117292284965515,
+          0.35289328545331955,
+          0.1479765847325325,
+          0.0
+        ],
+        [
+          0.33545681834220886,
+          0.3872261643409729,
+          0.1715361550450325,
+          0.15689779818058014
+        ],
+        [
+          0.37363067269325256,
+          0.4532631188631058,
+          0.22366277128458023,
+          1.0
+        ],
+        [
+          0.5748513340950012,
+          0.7706199288368225,
+          0.5216581225395203,
+          1.0
+        ]
+      ]
+    },
+    "V252 face complexion distribution": {
+      "domain": "POINT",
+      "data_type": "FLOAT_COLOR",
+      "n": 13380,
+      "lip_roi_percentiles_RGBA": [
+        [
+          0.318682998418808,
+          0.028043193742632866,
+          0.0,
+          0.0
+        ],
+        [
+          0.35096389055252075,
+          0.1299898810684681,
+          1.4615262422523756e-07,
+          0.0
+        ],
+        [
+          0.3857162296772003,
+          0.15264229476451874,
+          0.3297938108444214,
+          0.15689779818058014
+        ],
+        [
+          0.41327690333127975,
+          0.198200773447752,
+          0.7475973814725876,
+          1.0
+        ],
+        [
+          0.5355002284049988,
+          0.49635109305381775,
+          0.7880787253379822,
+          1.0
+        ]
+      ]
+    },
+    "V266 native local complexion": {
+      "domain": "POINT",
+      "data_type": "FLOAT_COLOR",
+      "n": 13380,
+      "lip_roi_percentiles_RGBA": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.05909348838031292,
+          1.0
+        ],
+        [
+          0.00043495907448232174,
+          0.0,
+          0.3199999928474426,
+          1.0
+        ],
+        [
+          0.770431399345398,
+          0.0,
+          0.3199999928474426,
+          1.0
+        ]
+      ]
+    }
+  },
+  "nodes": [
+    {
+      "name": "Material Output",
+      "label": "",
+      "type": "OUTPUT_MATERIAL",
+      "inputs": {
+        "Displacement": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Thickness": 0.0
+      }
+    },
+    {
+      "name": "Principled BSDF",
+      "label": "",
+      "type": "BSDF_PRINCIPLED",
+      "inputs": {
+        "Base Color": [
+          0.800000011920929,
+          0.800000011920929,
+          0.800000011920929,
+          1.0
+        ],
+        "Metallic": 0.0,
+        "Roughness": 0.5,
+        "IOR": 1.5,
+        "Alpha": 1.0,
+        "Normal": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Weight": 0.0,
+        "Diffuse Roughness": 0.0,
+        "Subsurface Weight": 0.1599999964237213,
+        "Subsurface Radius": [
+          1.0,
+          0.4300000071525574,
+          0.25
+        ],
+        "Subsurface Scale": 0.0031999999191612005,
+        "Subsurface IOR": 1.399999976158142,
+        "Subsurface Anisotropy": 0.0,
+        "Specular IOR Level": 0.3100000023841858,
+        "Specular Tint": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "Anisotropic": 0.0,
+        "Anisotropic Rotation": 0.0,
+        "Tangent": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Transmission Weight": 0.0,
+        "Coat Weight": 0.012000000104308128,
+        "Coat Roughness": 0.4099999964237213,
+        "Coat IOR": 1.5,
+        "Coat Tint": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "Coat Normal": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Sheen Weight": 0.0,
+        "Sheen Roughness": 0.5,
+        "Sheen Tint": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "Emission Color": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "Emission Strength": 0.0,
+        "Thin Film Thickness": 0.0,
+        "Thin Film IOR": 1.3300000429153442
+      }
+    },
+    {
+      "name": "Image Texture",
+      "label": "",
+      "type": "TEX_IMAGE",
+      "inputs": {
+        "Vector": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "image": "young_lightskinned_female_diffuse3.png"
+    },
+    {
+      "name": "Mix (Legacy)",
+      "label": "",
+      "type": "MIX_RGB",
+      "inputs": {
+        "Fac": 1.0,
+        "Color1": [
+          0.5,
+          0.5,
+          0.5,
+          1.0
+        ],
+        "Color2": [
+          0.6650000214576721,
+          0.625,
+          0.5899999737739563,
+          1.0
+        ]
+      }
+    },
+    {
+      "name": "Color Attribute",
+      "label": "",
+      "type": "VERTEX_COLOR",
+      "inputs": {}
+    },
+    {
+      "name": "Separate Color",
+      "label": "",
+      "type": "SEPARATE_COLOR",
+      "inputs": {
+        "Color": [
+          0.800000011920929,
+          0.800000011920929,
+          0.800000011920929,
+          1.0
+        ]
+      }
+    },
+    {
+      "name": "Mix (Legacy).001",
+      "label": "",
+      "type": "MIX_RGB",
+      "inputs": {
+        "Fac": 0.5,
+        "Color1": [
+          0.5,
+          0.5,
+          0.5,
+          1.0
+        ],
+        "Color2": [
+          0.16500000655651093,
+          0.054999999701976776,
+          0.05999999865889549,
+          1.0
+        ]
+      }
+    },
+    {
+      "name": "Mix (Legacy).002",
+      "label": "",
+      "type": "MIX_RGB",
+      "inputs": {
+        "Fac": 0.5,
+        "Color1": [
+          0.5,
+          0.5,
+          0.5,
+          1.0
+        ],
+        "Color2": [
+          0.1509999930858612,
+          0.039000000804662704,
+          0.04500000178813934,
+          1.0
+        ]
+      }
+    },
+    {
+      "name": "Mix (Legacy).003",
+      "label": "",
+      "type": "MIX_RGB",
+      "inputs": {
+        "Fac": 0.5,
+        "Color1": [
+          0.5,
+          0.5,
+          0.5,
+          1.0
+        ],
+        "Color2": [
+          0.061000000685453415,
+          0.019999999552965164,
+          0.035999998450279236,
+          1.0
+        ]
+      }
+    },
+    {
+      "name": "Texture Coordinate",
+      "label": "",
+      "type": "TEX_COORD",
+      "inputs": {}
+    },
+    {
+      "name": "Noise Texture",
+      "label": "",
+      "type": "TEX_NOISE",
+      "inputs": {
+        "Vector": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "W": 0.0,
+        "Scale": 1800.0,
+        "Detail": 2.200000047683716,
+        "Roughness": 0.5,
+        "Lacunarity": 2.0,
+        "Offset": 0.0,
+        "Gain": 1.0,
+        "Distortion": 0.0
+      }
+    },
+    {
+      "name": "Map Range",
+      "label": "",
+      "type": "MAP_RANGE",
+      "inputs": {
+        "Value": 1.0,
+        "From Min": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "From Max": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "To Min": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "To Max": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "Steps": [
+          4.0,
+          4.0,
+          4.0
+        ],
+        "Vector": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "Mix (Legacy).004",
+      "label": "",
+      "type": "MIX_RGB",
+      "inputs": {
+        "Fac": 0.3499999940395355,
+        "Color1": [
+          0.5,
+          0.5,
+          0.5,
+          1.0
+        ],
+        "Color2": [
+          0.5,
+          0.5,
+          0.5,
+          1.0
+        ]
+      }
+    },
+    {
+      "name": "Bump",
+      "label": "",
+      "type": "BUMP",
+      "inputs": {
+        "Strength": 0.14000000059604645,
+        "Distance": 0.00013000000035390258,
+        "Height": 1.0,
+        "Normal": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "Map Range.001",
+      "label": "",
+      "type": "MAP_RANGE",
+      "inputs": {
+        "Value": 1.0,
+        "From Min": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "From Max": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "To Min": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "To Max": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "Steps": [
+          4.0,
+          4.0,
+          4.0
+        ],
+        "Vector": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "Mix",
+      "label": "",
+      "type": "MIX",
+      "inputs": {
+        "Factor": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "A": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "B": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "Texture Coordinate.001",
+      "label": "",
+      "type": "TEX_COORD",
+      "inputs": {}
+    },
+    {
+      "name": "Noise Texture.001",
+      "label": "",
+      "type": "TEX_NOISE",
+      "inputs": {
+        "Vector": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "W": 0.0,
+        "Scale": 90.0,
+        "Detail": 2.0,
+        "Roughness": 0.5799999833106995,
+        "Lacunarity": 2.0,
+        "Offset": 0.0,
+        "Gain": 1.0,
+        "Distortion": 0.0
+      }
+    },
+    {
+      "name": "Map Range.002",
+      "label": "",
+      "type": "MAP_RANGE",
+      "inputs": {
+        "Value": 1.0,
+        "From Min": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "From Max": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "To Min": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "To Max": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "Steps": [
+          4.0,
+          4.0,
+          4.0
+        ],
+        "Vector": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "Mix (Legacy).005",
+      "label": "",
+      "type": "MIX_RGB",
+      "inputs": {
+        "Fac": 0.23999999463558197,
+        "Color1": [
+          0.5,
+          0.5,
+          0.5,
+          1.0
+        ],
+        "Color2": [
+          0.5,
+          0.5,
+          0.5,
+          1.0
+        ]
+      }
+    },
+    {
+      "name": "Separate Color.001",
+      "label": "",
+      "type": "SEPARATE_COLOR",
+      "inputs": {
+        "Color": [
+          0.800000011920929,
+          0.800000011920929,
+          0.800000011920929,
+          1.0
+        ]
+      }
+    },
+    {
+      "name": "Texture Coordinate.002",
+      "label": "",
+      "type": "TEX_COORD",
+      "inputs": {}
+    },
+    {
+      "name": "Vector Math",
+      "label": "",
+      "type": "VECT_MATH",
+      "inputs": {
+        "Vector": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale": 1.0
+      }
+    },
+    {
+      "name": "Noise Texture.002",
+      "label": "",
+      "type": "TEX_NOISE",
+      "inputs": {
+        "Vector": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "W": 0.0,
+        "Scale": 1.0,
+        "Detail": 2.0,
+        "Roughness": 0.5,
+        "Lacunarity": 2.0,
+        "Offset": 0.0,
+        "Gain": 1.0,
+        "Distortion": 0.0
+      }
+    },
+    {
+      "name": "Math",
+      "label": "",
+      "type": "MATH",
+      "inputs": {
+        "Value": 0.5
+      }
+    },
+    {
+      "name": "Bump.001",
+      "label": "",
+      "type": "BUMP",
+      "inputs": {
+        "Strength": 1.0,
+        "Distance": 9.999999747378752e-05,
+        "Height": 1.0,
+        "Normal": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "Texture Coordinate.003",
+      "label": "",
+      "type": "TEX_COORD",
+      "inputs": {}
+    },
+    {
+      "name": "Noise Texture.003",
+      "label": "",
+      "type": "TEX_NOISE",
+      "inputs": {
+        "Vector": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "W": 0.0,
+        "Scale": 270.0,
+        "Detail": 2.0999999046325684,
+        "Roughness": 0.5,
+        "Lacunarity": 2.0,
+        "Offset": 0.0,
+        "Gain": 1.0,
+        "Distortion": 0.0
+      }
+    },
+    {
+      "name": "Map Range.003",
+      "label": "",
+      "type": "MAP_RANGE",
+      "inputs": {
+        "Value": 1.0,
+        "From Min": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "From Max": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "To Min": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "To Max": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "Steps": [
+          4.0,
+          4.0,
+          4.0
+        ],
+        "Vector": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "Mix (Legacy).006",
+      "label": "",
+      "type": "MIX_RGB",
+      "inputs": {
+        "Fac": 0.550000011920929,
+        "Color1": [
+          0.5,
+          0.5,
+          0.5,
+          1.0
+        ],
+        "Color2": [
+          0.5,
+          0.5,
+          0.5,
+          1.0
+        ]
+      }
+    },
+    {
+      "name": "Color Attribute.001",
+      "label": "V116 actual local skin response",
+      "type": "VERTEX_COLOR",
+      "inputs": {}
+    },
+    {
+      "name": "Separate Color.002",
+      "label": "",
+      "type": "SEPARATE_COLOR",
+      "inputs": {
+        "Color": [
+          0.800000011920929,
+          0.800000011920929,
+          0.800000011920929,
+          1.0
+        ]
+      }
+    },
+    {
+      "name": "Math.001",
+      "label": "",
+      "type": "MATH",
+      "inputs": {
+        "Value": 0.5
+      }
+    },
+    {
+      "name": "Math.002",
+      "label": "",
+      "type": "MATH",
+      "inputs": {
+        "Value": 0.5
+      }
+    },
+    {
+      "name": "Clamp",
+      "label": "",
+      "type": "CLAMP",
+      "inputs": {
+        "Value": 1.0,
+        "Min": 0.2800000011920929,
+        "Max": 0.6200000047683716
+      }
+    },
+    {
+      "name": "Math.003",
+      "label": "",
+      "type": "MATH",
+      "inputs": {
+        "Value": 0.5
+      }
+    },
+    {
+      "name": "Mix (Legacy).007",
+      "label": "",
+      "type": "MIX_RGB",
+      "inputs": {
+        "Fac": 0.5,
+        "Color1": [
+          0.5,
+          0.5,
+          0.5,
+          1.0
+        ],
+        "Color2": [
+          0.32499998807907104,
+          0.11500000208616257,
+          0.11599999666213989,
+          1.0
+        ]
+      }
+    },
+    {
+      "name": "Math.004",
+      "label": "",
+      "type": "MATH",
+      "inputs": {
+        "Value": 0.5
+      }
+    },
+    {
+      "name": "Color Attribute.002",
+      "label": "V200 actual sculpted face zone masks",
+      "type": "VERTEX_COLOR",
+      "inputs": {}
+    },
+    {
+      "name": "Separate Color.003",
+      "label": "",
+      "type": "SEPARATE_COLOR",
+      "inputs": {
+        "Color": [
+          0.800000011920929,
+          0.800000011920929,
+          0.800000011920929,
+          1.0
+        ]
+      }
+    },
+    {
+      "name": "Math.005",
+      "label": "",
+      "type": "MATH",
+      "inputs": {
+        "Value": 0.5
+      }
+    },
+    {
+      "name": "Mix (Legacy).008",
+      "label": "V200 cooler neutral face only",
+      "type": "MIX_RGB",
+      "inputs": {
+        "Fac": 0.5,
+        "Color1": [
+          0.5,
+          0.5,
+          0.5,
+          1.0
+        ],
+        "Color2": [
+          0.9750000238418579,
+          0.9850000143051147,
+          1.159999966621399,
+          1.0
+        ]
+      }
+    },
+    {
+      "name": "Math.006",
+      "label": "",
+      "type": "MATH",
+      "inputs": {
+        "Value": 0.5
+      }
+    },
+    {
+      "name": "Mix (Legacy).009",
+      "label": "V200 smoky rose cheek tone",
+      "type": "MIX_RGB",
+      "inputs": {
+        "Fac": 0.5,
+        "Color1": [
+          0.5,
+          0.5,
+          0.5,
+          1.0
+        ],
+        "Color2": [
+          1.024999976158142,
+          0.8399999737739563,
+          0.949999988079071,
+          1.0
+        ]
+      }
+    },
+    {
+      "name": "Math.007",
+      "label": "",
+      "type": "MATH",
+      "inputs": {
+        "Value": 0.5
+      }
+    },
+    {
+      "name": "Mix (Legacy).010",
+      "label": "V200 restrained orbital mauve pigment",
+      "type": "MIX_RGB",
+      "inputs": {
+        "Fac": 0.5,
+        "Color1": [
+          0.5,
+          0.5,
+          0.5,
+          1.0
+        ],
+        "Color2": [
+          0.7900000214576721,
+          0.7099999785423279,
+          0.7900000214576721,
+          1.0
+        ]
+      }
+    },
+    {
+      "name": "Math.008",
+      "label": "",
+      "type": "MATH",
+      "inputs": {
+        "Value": 0.5
+      }
+    },
+    {
+      "name": "Mix (Legacy).011",
+      "label": "V200 restrained rose lip tone",
+      "type": "MIX_RGB",
+      "inputs": {
+        "Fac": 0.5,
+        "Color1": [
+          0.5,
+          0.5,
+          0.5,
+          1.0
+        ],
+        "Color2": [
+          0.9200000166893005,
+          0.75,
+          0.800000011920929,
+          1.0
+        ]
+      }
+    },
+    {
+      "name": "Math.009",
+      "label": "",
+      "type": "MATH",
+      "inputs": {
+        "Value": 0.5
+      }
+    },
+    {
+      "name": "V213 local metric skin coordinates",
+      "label": "V213 local metric skin coordinates",
+      "type": "TEX_COORD",
+      "inputs": {}
+    },
+    {
+      "name": "V213 discrete pore centers (~0.37mm)",
+      "label": "V213 discrete pore centers (~0.37mm)",
+      "type": "TEX_VORONOI",
+      "inputs": {
+        "Vector": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "W": 0.0,
+        "Scale": 2700.0,
+        "Detail": 0.0,
+        "Roughness": 0.5,
+        "Lacunarity": 2.0,
+        "Smoothness": 1.0,
+        "Exponent": 0.5,
+        "Randomness": 0.9200000166893005
+      }
+    },
+    {
+      "name": "V213 soft pore depression profile",
+      "label": "V213 soft pore depression profile",
+      "type": "MAP_RANGE",
+      "inputs": {
+        "Value": 1.0,
+        "From Min": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "From Max": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "To Min": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "To Max": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "Steps": [
+          4.0,
+          4.0,
+          4.0
+        ],
+        "Vector": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "V213 shallow metric pores on existing native normals",
+      "label": "V213 shallow metric pores on existing native normals",
+      "type": "BUMP",
+      "inputs": {
+        "Strength": 0.20000000298023224,
+        "Distance": 7.500000356230885e-05,
+        "Height": 1.0,
+        "Normal": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "V213 local sebum roughness variation (~1.9mm)",
+      "label": "V213 local sebum roughness variation (~1.9mm)",
+      "type": "TEX_NOISE",
+      "inputs": {
+        "Vector": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "W": 0.0,
+        "Scale": 520.0,
+        "Detail": 2.0,
+        "Roughness": 0.550000011920929,
+        "Lacunarity": 2.0,
+        "Offset": 0.0,
+        "Gain": 1.0,
+        "Distortion": 0.0
+      }
+    },
+    {
+      "name": "V213 subtle roughness variation only",
+      "label": "V213 subtle roughness variation only",
+      "type": "MAP_RANGE",
+      "inputs": {
+        "Value": 1.0,
+        "From Min": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "From Max": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "To Min": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "To Max": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "Steps": [
+          4.0,
+          4.0,
+          4.0
+        ],
+        "Vector": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "V213 preserve existing skin roughness masks",
+      "label": "V213 preserve existing skin roughness masks",
+      "type": "MATH",
+      "inputs": {
+        "Value": 0.5
+      }
+    },
+    {
+      "name": "V213 physically bounded skin roughness",
+      "label": "V213 physically bounded skin roughness",
+      "type": "CLAMP",
+      "inputs": {
+        "Value": 1.0,
+        "Min": 0.3100000023841858,
+        "Max": 0.7200000286102295
+      }
+    },
+    {
+      "name": "V216 irregular lip striation metric scale",
+      "label": "V216 irregular lip striation metric scale",
+      "type": "VECT_MATH",
+      "inputs": {
+        "Vector": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale": 1.0
+      }
+    },
+    {
+      "name": "V216 subtle vertical lip folds",
+      "label": "V216 subtle vertical lip folds",
+      "type": "TEX_NOISE",
+      "inputs": {
+        "Vector": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "W": 0.0,
+        "Scale": 1.0,
+        "Detail": 2.0,
+        "Roughness": 0.5,
+        "Lacunarity": 2.0,
+        "Offset": 0.0,
+        "Gain": 1.0,
+        "Distortion": 0.15000000596046448
+      }
+    },
+    {
+      "name": "V216 lip-only mask strength",
+      "label": "V216 lip-only mask strength",
+      "type": "MATH",
+      "inputs": {
+        "Value": 0.5
+      }
+    },
+    {
+      "name": "V216 lip microgeometry on original normals",
+      "label": "V216 lip microgeometry on original normals",
+      "type": "BUMP",
+      "inputs": {
+        "Strength": 1.0,
+        "Distance": 0.00015999999595806003,
+        "Height": 1.0,
+        "Normal": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "V240 actual anatomical T-zone",
+      "label": "",
+      "type": "VERTEX_COLOR",
+      "inputs": {}
+    },
+    {
+      "name": "V240 continuous sebum region",
+      "label": "",
+      "type": "SEPARATE_COLOR",
+      "inputs": {
+        "Color": [
+          0.800000011920929,
+          0.800000011920929,
+          0.800000011920929,
+          1.0
+        ]
+      }
+    },
+    {
+      "name": "V240 T-zone roughness reduction",
+      "label": "",
+      "type": "MATH",
+      "inputs": {
+        "Value": 0.5
+      }
+    },
+    {
+      "name": "V240 local roughness after sebum",
+      "label": "",
+      "type": "MATH",
+      "inputs": {
+        "Value": 0.5
+      }
+    },
+    {
+      "name": "V240 bounded complexion roughness",
+      "label": "",
+      "type": "CLAMP",
+      "inputs": {
+        "Value": 1.0,
+        "Min": 0.27000001072883606,
+        "Max": 0.7200000286102295
+      }
+    },
+    {
+      "name": "V240 local skin dielectric specularity",
+      "label": "",
+      "type": "MAP_RANGE",
+      "inputs": {
+        "Value": 1.0,
+        "From Min": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "From Max": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "To Min": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "To Max": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "Steps": [
+          4.0,
+          4.0,
+          4.0
+        ],
+        "Vector": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "V251 authored optical regions",
+      "label": "V251 authored optical regions",
+      "type": "VERTEX_COLOR",
+      "inputs": {}
+    },
+    {
+      "name": "V251 scatter pore vascular channels",
+      "label": "V251 scatter pore vascular channels",
+      "type": "SEPARATE_COLOR",
+      "inputs": {
+        "Color": [
+          0.800000011920929,
+          0.800000011920929,
+          0.800000011920929,
+          1.0
+        ]
+      }
+    },
+    {
+      "name": "V251 scattering weight local range",
+      "label": "V251 scattering weight local range",
+      "type": "MAP_RANGE",
+      "inputs": {
+        "Value": 1.0,
+        "From Min": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "From Max": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "To Min": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "To Max": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "Steps": [
+          4.0,
+          4.0,
+          4.0
+        ],
+        "Vector": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "V251 independent subdermal weight complement",
+      "label": "V251 independent subdermal weight complement",
+      "type": "MATH",
+      "inputs": {
+        "Value": 0.5
+      }
+    },
+    {
+      "name": "V251 independent subdermal weight old",
+      "label": "V251 independent subdermal weight old",
+      "type": "MATH",
+      "inputs": {
+        "Value": 0.5
+      }
+    },
+    {
+      "name": "V251 independent subdermal weight local",
+      "label": "V251 independent subdermal weight local",
+      "type": "MATH",
+      "inputs": {
+        "Value": 0.5
+      }
+    },
+    {
+      "name": "V251 independent subdermal weight",
+      "label": "V251 independent subdermal weight",
+      "type": "MATH",
+      "inputs": {
+        "Value": 0.5
+      }
+    },
+    {
+      "name": "V251 scattering length metres",
+      "label": "V251 scattering length metres",
+      "type": "MAP_RANGE",
+      "inputs": {
+        "Value": 1.0,
+        "From Min": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "From Max": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "To Min": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "To Max": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "Steps": [
+          4.0,
+          4.0,
+          4.0
+        ],
+        "Vector": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "V251 variable scattering length complement",
+      "label": "V251 variable scattering length complement",
+      "type": "MATH",
+      "inputs": {
+        "Value": 0.5
+      }
+    },
+    {
+      "name": "V251 variable scattering length old",
+      "label": "V251 variable scattering length old",
+      "type": "MATH",
+      "inputs": {
+        "Value": 0.5
+      }
+    },
+    {
+      "name": "V251 variable scattering length local",
+      "label": "V251 variable scattering length local",
+      "type": "MATH",
+      "inputs": {
+        "Value": 0.5
+      }
+    },
+    {
+      "name": "V251 variable scattering length",
+      "label": "V251 variable scattering length",
+      "type": "MATH",
+      "inputs": {
+        "Value": 0.5
+      }
+    },
+    {
+      "name": "V251 local pore normal strength",
+      "label": "V251 local pore normal strength",
+      "type": "MAP_RANGE",
+      "inputs": {
+        "Value": 1.0,
+        "From Min": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "From Max": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "To Min": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "To Max": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "Steps": [
+          4.0,
+          4.0,
+          4.0
+        ],
+        "Vector": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "V251 region-dependent pore relief complement",
+      "label": "V251 region-dependent pore relief complement",
+      "type": "MATH",
+      "inputs": {
+        "Value": 0.5
+      }
+    },
+    {
+      "name": "V251 region-dependent pore relief old",
+      "label": "V251 region-dependent pore relief old",
+      "type": "MATH",
+      "inputs": {
+        "Value": 0.5
+      }
+    },
+    {
+      "name": "V251 region-dependent pore relief local",
+      "label": "V251 region-dependent pore relief local",
+      "type": "MATH",
+      "inputs": {
+        "Value": 0.5
+      }
+    },
+    {
+      "name": "V251 region-dependent pore relief",
+      "label": "V251 region-dependent pore relief",
+      "type": "MATH",
+      "inputs": {
+        "Value": 0.5
+      }
+    },
+    {
+      "name": "V251 fine epidermal network ~0.18mm",
+      "label": "V251 fine epidermal network ~0.18mm",
+      "type": "TEX_NOISE",
+      "inputs": {
+        "Vector": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "W": 0.0,
+        "Scale": 5500.0,
+        "Detail": 1.350000023841858,
+        "Roughness": 0.5299999713897705,
+        "Lacunarity": 2.0,
+        "Offset": 0.0,
+        "Gain": 1.0,
+        "Distortion": 0.0
+      }
+    },
+    {
+      "name": "V251 fine relief by pore response",
+      "label": "V251 fine relief by pore response",
+      "type": "MAP_RANGE",
+      "inputs": {
+        "Value": 1.0,
+        "From Min": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "From Max": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "To Min": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "To Max": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "Steps": [
+          4.0,
+          4.0,
+          4.0
+        ],
+        "Vector": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "V251 masked fine relief",
+      "label": "V251 masked fine relief",
+      "type": "MATH",
+      "inputs": {
+        "Value": 0.5
+      }
+    },
+    {
+      "name": "V251 regional dry-oily correction",
+      "label": "V251 regional dry-oily correction",
+      "type": "MAP_RANGE",
+      "inputs": {
+        "Value": 1.0,
+        "From Min": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "From Max": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "To Min": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "To Max": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "Steps": [
+          4.0,
+          4.0,
+          4.0
+        ],
+        "Vector": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "V251 face-only correction",
+      "label": "V251 face-only correction",
+      "type": "MATH",
+      "inputs": {
+        "Value": 0.5
+      }
+    },
+    {
+      "name": "V251 coherent roughness overlay",
+      "label": "V251 coherent roughness overlay",
+      "type": "MATH",
+      "inputs": {
+        "Value": 0.5
+      }
+    },
+    {
+      "name": "V251 bounded physical roughness",
+      "label": "V251 bounded physical roughness",
+      "type": "CLAMP",
+      "inputs": {
+        "Value": 1.0,
+        "Min": 0.27000001072883606,
+        "Max": 0.75
+      }
+    },
+    {
+      "name": "V252 anatomically local complexion",
+      "label": "V252 anatomically local complexion",
+      "type": "VERTEX_COLOR",
+      "inputs": {}
+    },
+    {
+      "name": "V252 pigment vascular separation",
+      "label": "V252 pigment vascular separation",
+      "type": "SEPARATE_COLOR",
+      "inputs": {
+        "Color": [
+          0.800000011920929,
+          0.800000011920929,
+          0.800000011920929,
+          1.0
+        ]
+      }
+    },
+    {
+      "name": "V252 attenuate older opaque cheek blush",
+      "label": "V252 attenuate older opaque cheek blush",
+      "type": "MATH",
+      "inputs": {
+        "Value": 0.5
+      }
+    },
+    {
+      "name": "V252 blend old blush with lighter local response complement",
+      "label": "V252 blend old blush with lighter local response complement",
+      "type": "MATH",
+      "inputs": {
+        "Value": 0.5
+      }
+    },
+    {
+      "name": "V252 blend old blush with lighter local response base",
+      "label": "V252 blend old blush with lighter local response base",
+      "type": "MATH",
+      "inputs": {
+        "Value": 0.5
+      }
+    },
+    {
+      "name": "V252 blend old blush with lighter local response alt",
+      "label": "V252 blend old blush with lighter local response alt",
+      "type": "MATH",
+      "inputs": {
+        "Value": 0.5
+      }
+    },
+    {
+      "name": "V252 blend old blush with lighter local response",
+      "label": "V252 blend old blush with lighter local response",
+      "type": "MATH",
+      "inputs": {
+        "Value": 0.5
+      }
+    },
+    {
+      "name": "V252 centered fine relief",
+      "label": "V252 centered fine relief",
+      "type": "MATH",
+      "inputs": {
+        "Value": 0.5
+      }
+    },
+    {
+      "name": "V252 fine height mask",
+      "label": "V252 fine height mask",
+      "type": "MATH",
+      "inputs": {
+        "Value": 0.5
+      }
+    },
+    {
+      "name": "V252 local fine relief height",
+      "label": "V252 local fine relief height",
+      "type": "MATH",
+      "inputs": {
+        "Value": 0.5
+      }
+    },
+    {
+      "name": "V252 consolidated pore and fine microheight",
+      "label": "V252 consolidated pore and fine microheight",
+      "type": "MATH",
+      "inputs": {
+        "Value": 0.5
+      }
+    },
+    {
+      "name": "V252 pigment amount variation",
+      "label": "V252 pigment amount variation",
+      "type": "MAP_RANGE",
+      "inputs": {
+        "Value": 1.0,
+        "From Min": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "From Max": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "To Min": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "To Max": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "Steps": [
+          4.0,
+          4.0,
+          4.0
+        ],
+        "Vector": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "V252 pigment coverage",
+      "label": "V252 pigment coverage",
+      "type": "MATH",
+      "inputs": {
+        "Value": 0.5
+      }
+    },
+    {
+      "name": "V252 restrained warm natural complexion",
+      "label": "V252 restrained warm natural complexion",
+      "type": "MIX_RGB",
+      "inputs": {
+        "Fac": 0.5,
+        "Color1": [
+          0.5,
+          0.5,
+          0.5,
+          1.0
+        ],
+        "Color2": [
+          0.8999999761581421,
+          0.8199999928474426,
+          0.7799999713897705,
+          1.0
+        ]
+      }
+    },
+    {
+      "name": "V252 capillary mottling ~3.7mm",
+      "label": "V252 capillary mottling ~3.7mm",
+      "type": "TEX_NOISE",
+      "inputs": {
+        "Vector": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "W": 0.0,
+        "Scale": 270.0,
+        "Detail": 2.0,
+        "Roughness": 0.6600000262260437,
+        "Lacunarity": 2.0,
+        "Offset": 0.0,
+        "Gain": 1.0,
+        "Distortion": 0.0
+      }
+    },
+    {
+      "name": "V252 bounded vascular chroma variation",
+      "label": "V252 bounded vascular chroma variation",
+      "type": "VALTORGB",
+      "inputs": {
+        "Fac": 0.5
+      },
+      "ramp": [
+        {
+          "position": 0.1599999964237213,
+          "color": [
+            0.949999988079071,
+            0.9350000023841858,
+            0.949999988079071,
+            1.0
+          ]
+        },
+        {
+          "position": 0.8399999737739563,
+          "color": [
+            1.0299999713897705,
+            1.0119999647140503,
+            1.00600004196167,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "V252 local vessel visibility",
+      "label": "V252 local vessel visibility",
+      "type": "MAP_RANGE",
+      "inputs": {
+        "Value": 1.0,
+        "From Min": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "From Max": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "To Min": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "To Max": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "Steps": [
+          4.0,
+          4.0,
+          4.0
+        ],
+        "Vector": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "V252 region-modulated vascular variation",
+      "label": "V252 region-modulated vascular variation",
+      "type": "MATH",
+      "inputs": {
+        "Value": 0.5
+      }
+    },
+    {
+      "name": "V252 actual shallow capillary color variation",
+      "label": "V252 actual shallow capillary color variation",
+      "type": "MIX_RGB",
+      "inputs": {
+        "Fac": 0.5,
+        "Color1": [
+          0.5,
+          0.5,
+          0.5,
+          1.0
+        ],
+        "Color2": [
+          0.5,
+          0.5,
+          0.5,
+          1.0
+        ]
+      }
+    },
+    {
+      "name": "V266 anatomically bounded original complexion weights",
+      "label": "V266 anatomically bounded original complexion weights",
+      "type": "VERTEX_COLOR",
+      "inputs": {}
+    },
+    {
+      "name": "V266 separate cheek \u2022 orbital \u2022 vermilion",
+      "label": "",
+      "type": "SEPARATE_COLOR",
+      "inputs": {
+        "Color": [
+          0.800000011920929,
+          0.800000011920929,
+          0.800000011920929,
+          1.0
+        ]
+      }
+    },
+    {
+      "name": "V266 scaled CC0 atlas cheek",
+      "label": "V266 scaled CC0 atlas cheek",
+      "type": "MIX_RGB",
+      "inputs": {
+        "Fac": 1.0,
+        "Color1": [
+          0.5,
+          0.5,
+          0.5,
+          1.0
+        ],
+        "Color2": [
+          0.6200000047683716,
+          0.5699999928474426,
+          0.6100000143051147,
+          1.0
+        ]
+      }
+    },
+    {
+      "name": "V266 anatomically local cheek correction",
+      "label": "V266 anatomically local cheek correction",
+      "type": "MIX_RGB",
+      "inputs": {
+        "Fac": 0.5,
+        "Color1": [
+          0.5,
+          0.5,
+          0.5,
+          1.0
+        ],
+        "Color2": [
+          0.5,
+          0.5,
+          0.5,
+          1.0
+        ]
+      }
+    },
+    {
+      "name": "V266 scaled CC0 atlas soft orbital",
+      "label": "V266 scaled CC0 atlas soft orbital",
+      "type": "MIX_RGB",
+      "inputs": {
+        "Fac": 1.0,
+        "Color1": [
+          0.5,
+          0.5,
+          0.5,
+          1.0
+        ],
+        "Color2": [
+          0.5899999737739563,
+          0.550000011920929,
+          0.6200000047683716,
+          1.0
+        ]
+      }
+    },
+    {
+      "name": "V266 anatomically local soft orbital correction",
+      "label": "V266 anatomically local soft orbital correction",
+      "type": "MIX_RGB",
+      "inputs": {
+        "Fac": 0.5,
+        "Color1": [
+          0.5,
+          0.5,
+          0.5,
+          1.0
+        ],
+        "Color2": [
+          0.5,
+          0.5,
+          0.5,
+          1.0
+        ]
+      }
+    },
+    {
+      "name": "V266 scaled CC0 atlas warm lip",
+      "label": "V266 scaled CC0 atlas warm lip",
+      "type": "MIX_RGB",
+      "inputs": {
+        "Fac": 1.0,
+        "Color1": [
+          0.5,
+          0.5,
+          0.5,
+          1.0
+        ],
+        "Color2": [
+          0.41999998688697815,
+          0.23999999463558197,
+          0.3100000023841858,
+          1.0
+        ]
+      }
+    },
+    {
+      "name": "V266 anatomically local warm lip correction",
+      "label": "V266 anatomically local warm lip correction",
+      "type": "MIX_RGB",
+      "inputs": {
+        "Fac": 0.5,
+        "Color1": [
+          0.5,
+          0.5,
+          0.5,
+          1.0
+        ],
+        "Color2": [
+          0.5,
+          0.5,
+          0.5,
+          1.0
+        ]
+      }
+    }
+  ],
+  "links": [
+    {
+      "from_node": "Principled BSDF",
+      "from_socket": "BSDF",
+      "to_node": "Material Output",
+      "to_socket": "Surface"
+    },
+    {
+      "from_node": "Image Texture",
+      "from_socket": "Color",
+      "to_node": "Mix (Legacy)",
+      "to_socket": "Color1"
+    },
+    {
+      "from_node": "Color Attribute",
+      "from_socket": "Color",
+      "to_node": "Separate Color",
+      "to_socket": "Color"
+    },
+    {
+      "from_node": "Mix (Legacy)",
+      "from_socket": "Color",
+      "to_node": "Mix (Legacy).001",
+      "to_socket": "Color1"
+    },
+    {
+      "from_node": "Separate Color",
+      "from_socket": "Green",
+      "to_node": "Mix (Legacy).002",
+      "to_socket": "Fac"
+    },
+    {
+      "from_node": "Mix (Legacy).001",
+      "from_socket": "Color",
+      "to_node": "Mix (Legacy).002",
+      "to_socket": "Color1"
+    },
+    {
+      "from_node": "Separate Color",
+      "from_socket": "Blue",
+      "to_node": "Mix (Legacy).003",
+      "to_socket": "Fac"
+    },
+    {
+      "from_node": "Mix (Legacy).002",
+      "from_socket": "Color",
+      "to_node": "Mix (Legacy).003",
+      "to_socket": "Color1"
+    },
+    {
+      "from_node": "Texture Coordinate",
+      "from_socket": "Object",
+      "to_node": "Noise Texture",
+      "to_socket": "Vector"
+    },
+    {
+      "from_node": "Noise Texture",
+      "from_socket": "Fac",
+      "to_node": "Map Range",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "Mix (Legacy).003",
+      "from_socket": "Color",
+      "to_node": "Mix (Legacy).004",
+      "to_socket": "Color1"
+    },
+    {
+      "from_node": "Map Range",
+      "from_socket": "Result",
+      "to_node": "Mix (Legacy).004",
+      "to_socket": "Color2"
+    },
+    {
+      "from_node": "Noise Texture",
+      "from_socket": "Fac",
+      "to_node": "Bump",
+      "to_socket": "Height"
+    },
+    {
+      "from_node": "Noise Texture",
+      "from_socket": "Fac",
+      "to_node": "Map Range.001",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "Separate Color",
+      "from_socket": "Green",
+      "to_node": "Mix",
+      "to_socket": "Factor"
+    },
+    {
+      "from_node": "Map Range.001",
+      "from_socket": "Result",
+      "to_node": "Mix",
+      "to_socket": "A"
+    },
+    {
+      "from_node": "Texture Coordinate.001",
+      "from_socket": "Object",
+      "to_node": "Noise Texture.001",
+      "to_socket": "Vector"
+    },
+    {
+      "from_node": "Noise Texture.001",
+      "from_socket": "Fac",
+      "to_node": "Map Range.002",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "Mix (Legacy).004",
+      "from_socket": "Color",
+      "to_node": "Mix (Legacy).005",
+      "to_socket": "Color1"
+    },
+    {
+      "from_node": "Map Range.002",
+      "from_socket": "Result",
+      "to_node": "Mix (Legacy).005",
+      "to_socket": "Color2"
+    },
+    {
+      "from_node": "Color Attribute",
+      "from_socket": "Color",
+      "to_node": "Separate Color.001",
+      "to_socket": "Color"
+    },
+    {
+      "from_node": "Texture Coordinate.002",
+      "from_socket": "Object",
+      "to_node": "Vector Math",
+      "to_socket": "Vector"
+    },
+    {
+      "from_node": "Vector Math",
+      "from_socket": "Vector",
+      "to_node": "Noise Texture.002",
+      "to_socket": "Vector"
+    },
+    {
+      "from_node": "Separate Color.001",
+      "from_socket": "Green",
+      "to_node": "Math",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "Math",
+      "from_socket": "Value",
+      "to_node": "Bump.001",
+      "to_socket": "Strength"
+    },
+    {
+      "from_node": "Noise Texture.002",
+      "from_socket": "Fac",
+      "to_node": "Bump.001",
+      "to_socket": "Height"
+    },
+    {
+      "from_node": "Bump",
+      "from_socket": "Normal",
+      "to_node": "Bump.001",
+      "to_socket": "Normal"
+    },
+    {
+      "from_node": "Texture Coordinate.003",
+      "from_socket": "Object",
+      "to_node": "Noise Texture.003",
+      "to_socket": "Vector"
+    },
+    {
+      "from_node": "Noise Texture.003",
+      "from_socket": "Fac",
+      "to_node": "Map Range.003",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "Mix (Legacy).005",
+      "from_socket": "Color",
+      "to_node": "Mix (Legacy).006",
+      "to_socket": "Color1"
+    },
+    {
+      "from_node": "Map Range.003",
+      "from_socket": "Result",
+      "to_node": "Mix (Legacy).006",
+      "to_socket": "Color2"
+    },
+    {
+      "from_node": "Color Attribute.001",
+      "from_socket": "Color",
+      "to_node": "Separate Color.002",
+      "to_socket": "Color"
+    },
+    {
+      "from_node": "Separate Color.002",
+      "from_socket": "Red",
+      "to_node": "Math.001",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "Mix",
+      "from_socket": "Result",
+      "to_node": "Math.002",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "Math.001",
+      "from_socket": "Value",
+      "to_node": "Math.002",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "Math.002",
+      "from_socket": "Value",
+      "to_node": "Clamp",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "Separate Color.002",
+      "from_socket": "Green",
+      "to_node": "Math.003",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "Math.003",
+      "from_socket": "Value",
+      "to_node": "Mix (Legacy).007",
+      "to_socket": "Fac"
+    },
+    {
+      "from_node": "Mix (Legacy).006",
+      "from_socket": "Color",
+      "to_node": "Mix (Legacy).007",
+      "to_socket": "Color1"
+    },
+    {
+      "from_node": "Clamp",
+      "from_socket": "Result",
+      "to_node": "Math.004",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "Color Attribute.002",
+      "from_socket": "Color",
+      "to_node": "Separate Color.003",
+      "to_socket": "Color"
+    },
+    {
+      "from_node": "Separate Color.003",
+      "from_socket": "Green",
+      "to_node": "Math.005",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "Math.005",
+      "from_socket": "Value",
+      "to_node": "Mix (Legacy).008",
+      "to_socket": "Fac"
+    },
+    {
+      "from_node": "Mix (Legacy).007",
+      "from_socket": "Color",
+      "to_node": "Mix (Legacy).008",
+      "to_socket": "Color1"
+    },
+    {
+      "from_node": "Separate Color.003",
+      "from_socket": "Red",
+      "to_node": "Math.006",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "Math.006",
+      "from_socket": "Value",
+      "to_node": "Mix (Legacy).009",
+      "to_socket": "Fac"
+    },
+    {
+      "from_node": "Mix (Legacy).008",
+      "from_socket": "Color",
+      "to_node": "Mix (Legacy).009",
+      "to_socket": "Color1"
+    },
+    {
+      "from_node": "Separate Color.003",
+      "from_socket": "Blue",
+      "to_node": "Math.007",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "Math.007",
+      "from_socket": "Value",
+      "to_node": "Mix (Legacy).010",
+      "to_socket": "Fac"
+    },
+    {
+      "from_node": "Mix (Legacy).009",
+      "from_socket": "Color",
+      "to_node": "Mix (Legacy).010",
+      "to_socket": "Color1"
+    },
+    {
+      "from_node": "Color Attribute.002",
+      "from_socket": "Alpha",
+      "to_node": "Math.008",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "Math.008",
+      "from_socket": "Value",
+      "to_node": "Mix (Legacy).011",
+      "to_socket": "Fac"
+    },
+    {
+      "from_node": "Mix (Legacy).010",
+      "from_socket": "Color",
+      "to_node": "Mix (Legacy).011",
+      "to_socket": "Color1"
+    },
+    {
+      "from_node": "Math.004",
+      "from_socket": "Value",
+      "to_node": "Math.009",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "V213 local metric skin coordinates",
+      "from_socket": "Object",
+      "to_node": "V213 discrete pore centers (~0.37mm)",
+      "to_socket": "Vector"
+    },
+    {
+      "from_node": "V213 discrete pore centers (~0.37mm)",
+      "from_socket": "Distance",
+      "to_node": "V213 soft pore depression profile",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "Bump.001",
+      "from_socket": "Normal",
+      "to_node": "V213 shallow metric pores on existing native normals",
+      "to_socket": "Normal"
+    },
+    {
+      "from_node": "V213 local metric skin coordinates",
+      "from_socket": "Object",
+      "to_node": "V213 local sebum roughness variation (~1.9mm)",
+      "to_socket": "Vector"
+    },
+    {
+      "from_node": "V213 local sebum roughness variation (~1.9mm)",
+      "from_socket": "Fac",
+      "to_node": "V213 subtle roughness variation only",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "Math.009",
+      "from_socket": "Value",
+      "to_node": "V213 preserve existing skin roughness masks",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "V213 subtle roughness variation only",
+      "from_socket": "Result",
+      "to_node": "V213 preserve existing skin roughness masks",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "V213 preserve existing skin roughness masks",
+      "from_socket": "Value",
+      "to_node": "V213 physically bounded skin roughness",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "V213 local metric skin coordinates",
+      "from_socket": "Object",
+      "to_node": "V216 irregular lip striation metric scale",
+      "to_socket": "Vector"
+    },
+    {
+      "from_node": "V216 irregular lip striation metric scale",
+      "from_socket": "Vector",
+      "to_node": "V216 subtle vertical lip folds",
+      "to_socket": "Vector"
+    },
+    {
+      "from_node": "Separate Color",
+      "from_socket": "Green",
+      "to_node": "V216 lip-only mask strength",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "V216 lip-only mask strength",
+      "from_socket": "Value",
+      "to_node": "V216 lip microgeometry on original normals",
+      "to_socket": "Strength"
+    },
+    {
+      "from_node": "V216 subtle vertical lip folds",
+      "from_socket": "Fac",
+      "to_node": "V216 lip microgeometry on original normals",
+      "to_socket": "Height"
+    },
+    {
+      "from_node": "V216 lip microgeometry on original normals",
+      "from_socket": "Normal",
+      "to_node": "Principled BSDF",
+      "to_socket": "Normal"
+    },
+    {
+      "from_node": "V240 actual anatomical T-zone",
+      "from_socket": "Color",
+      "to_node": "V240 continuous sebum region",
+      "to_socket": "Color"
+    },
+    {
+      "from_node": "V240 continuous sebum region",
+      "from_socket": "Red",
+      "to_node": "V240 T-zone roughness reduction",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "V213 physically bounded skin roughness",
+      "from_socket": "Result",
+      "to_node": "V240 local roughness after sebum",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "V240 T-zone roughness reduction",
+      "from_socket": "Value",
+      "to_node": "V240 local roughness after sebum",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "V240 local roughness after sebum",
+      "from_socket": "Value",
+      "to_node": "V240 bounded complexion roughness",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "V240 continuous sebum region",
+      "from_socket": "Red",
+      "to_node": "V240 local skin dielectric specularity",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "V240 local skin dielectric specularity",
+      "from_socket": "Result",
+      "to_node": "Principled BSDF",
+      "to_socket": "Specular IOR Level"
+    },
+    {
+      "from_node": "V251 authored optical regions",
+      "from_socket": "Color",
+      "to_node": "V251 scatter pore vascular channels",
+      "to_socket": "Color"
+    },
+    {
+      "from_node": "V251 scatter pore vascular channels",
+      "from_socket": "Red",
+      "to_node": "V251 scattering weight local range",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "V251 authored optical regions",
+      "from_socket": "Alpha",
+      "to_node": "V251 independent subdermal weight complement",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "V251 independent subdermal weight complement",
+      "from_socket": "Value",
+      "to_node": "V251 independent subdermal weight old",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "V251 scattering weight local range",
+      "from_socket": "Result",
+      "to_node": "V251 independent subdermal weight local",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "V251 authored optical regions",
+      "from_socket": "Alpha",
+      "to_node": "V251 independent subdermal weight local",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "V251 independent subdermal weight old",
+      "from_socket": "Value",
+      "to_node": "V251 independent subdermal weight",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "V251 independent subdermal weight local",
+      "from_socket": "Value",
+      "to_node": "V251 independent subdermal weight",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "V251 independent subdermal weight",
+      "from_socket": "Value",
+      "to_node": "Principled BSDF",
+      "to_socket": "Subsurface Weight"
+    },
+    {
+      "from_node": "V251 scatter pore vascular channels",
+      "from_socket": "Red",
+      "to_node": "V251 scattering length metres",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "V251 authored optical regions",
+      "from_socket": "Alpha",
+      "to_node": "V251 variable scattering length complement",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "V251 variable scattering length complement",
+      "from_socket": "Value",
+      "to_node": "V251 variable scattering length old",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "V251 scattering length metres",
+      "from_socket": "Result",
+      "to_node": "V251 variable scattering length local",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "V251 authored optical regions",
+      "from_socket": "Alpha",
+      "to_node": "V251 variable scattering length local",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "V251 variable scattering length old",
+      "from_socket": "Value",
+      "to_node": "V251 variable scattering length",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "V251 variable scattering length local",
+      "from_socket": "Value",
+      "to_node": "V251 variable scattering length",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "V251 variable scattering length",
+      "from_socket": "Value",
+      "to_node": "Principled BSDF",
+      "to_socket": "Subsurface Scale"
+    },
+    {
+      "from_node": "V251 scatter pore vascular channels",
+      "from_socket": "Green",
+      "to_node": "V251 local pore normal strength",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "V251 authored optical regions",
+      "from_socket": "Alpha",
+      "to_node": "V251 region-dependent pore relief complement",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "V251 region-dependent pore relief complement",
+      "from_socket": "Value",
+      "to_node": "V251 region-dependent pore relief old",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "V251 local pore normal strength",
+      "from_socket": "Result",
+      "to_node": "V251 region-dependent pore relief local",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "V251 authored optical regions",
+      "from_socket": "Alpha",
+      "to_node": "V251 region-dependent pore relief local",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "V251 region-dependent pore relief old",
+      "from_socket": "Value",
+      "to_node": "V251 region-dependent pore relief",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "V251 region-dependent pore relief local",
+      "from_socket": "Value",
+      "to_node": "V251 region-dependent pore relief",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "V251 region-dependent pore relief",
+      "from_socket": "Value",
+      "to_node": "V213 shallow metric pores on existing native normals",
+      "to_socket": "Strength"
+    },
+    {
+      "from_node": "V213 local metric skin coordinates",
+      "from_socket": "Object",
+      "to_node": "V251 fine epidermal network ~0.18mm",
+      "to_socket": "Vector"
+    },
+    {
+      "from_node": "V251 scatter pore vascular channels",
+      "from_socket": "Green",
+      "to_node": "V251 fine relief by pore response",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "V251 authored optical regions",
+      "from_socket": "Alpha",
+      "to_node": "V251 masked fine relief",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "V251 fine relief by pore response",
+      "from_socket": "Result",
+      "to_node": "V251 masked fine relief",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "V251 scatter pore vascular channels",
+      "from_socket": "Green",
+      "to_node": "V251 regional dry-oily correction",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "V251 authored optical regions",
+      "from_socket": "Alpha",
+      "to_node": "V251 face-only correction",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "V251 regional dry-oily correction",
+      "from_socket": "Result",
+      "to_node": "V251 face-only correction",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "V240 bounded complexion roughness",
+      "from_socket": "Result",
+      "to_node": "V251 coherent roughness overlay",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "V251 face-only correction",
+      "from_socket": "Value",
+      "to_node": "V251 coherent roughness overlay",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "V251 coherent roughness overlay",
+      "from_socket": "Value",
+      "to_node": "V251 bounded physical roughness",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "V251 bounded physical roughness",
+      "from_socket": "Result",
+      "to_node": "Principled BSDF",
+      "to_socket": "Roughness"
+    },
+    {
+      "from_node": "V252 anatomically local complexion",
+      "from_socket": "Color",
+      "to_node": "V252 pigment vascular separation",
+      "to_socket": "Color"
+    },
+    {
+      "from_node": "Separate Color",
+      "from_socket": "Red",
+      "to_node": "V252 attenuate older opaque cheek blush",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "V252 anatomically local complexion",
+      "from_socket": "Alpha",
+      "to_node": "V252 blend old blush with lighter local response complement",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "Separate Color",
+      "from_socket": "Red",
+      "to_node": "V252 blend old blush with lighter local response base",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "V252 blend old blush with lighter local response complement",
+      "from_socket": "Value",
+      "to_node": "V252 blend old blush with lighter local response base",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "V252 attenuate older opaque cheek blush",
+      "from_socket": "Value",
+      "to_node": "V252 blend old blush with lighter local response alt",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "V252 anatomically local complexion",
+      "from_socket": "Alpha",
+      "to_node": "V252 blend old blush with lighter local response alt",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "V252 blend old blush with lighter local response base",
+      "from_socket": "Value",
+      "to_node": "V252 blend old blush with lighter local response",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "V252 blend old blush with lighter local response alt",
+      "from_socket": "Value",
+      "to_node": "V252 blend old blush with lighter local response",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "V252 blend old blush with lighter local response",
+      "from_socket": "Value",
+      "to_node": "Mix (Legacy).001",
+      "to_socket": "Fac"
+    },
+    {
+      "from_node": "V251 fine epidermal network ~0.18mm",
+      "from_socket": "Fac",
+      "to_node": "V252 centered fine relief",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "V252 anatomically local complexion",
+      "from_socket": "Alpha",
+      "to_node": "V252 fine height mask",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "V252 centered fine relief",
+      "from_socket": "Value",
+      "to_node": "V252 local fine relief height",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "V252 fine height mask",
+      "from_socket": "Value",
+      "to_node": "V252 local fine relief height",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "V213 soft pore depression profile",
+      "from_socket": "Result",
+      "to_node": "V252 consolidated pore and fine microheight",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "V252 local fine relief height",
+      "from_socket": "Value",
+      "to_node": "V252 consolidated pore and fine microheight",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "V252 consolidated pore and fine microheight",
+      "from_socket": "Value",
+      "to_node": "V213 shallow metric pores on existing native normals",
+      "to_socket": "Height"
+    },
+    {
+      "from_node": "V213 shallow metric pores on existing native normals",
+      "from_socket": "Normal",
+      "to_node": "V216 lip microgeometry on original normals",
+      "to_socket": "Normal"
+    },
+    {
+      "from_node": "V252 pigment vascular separation",
+      "from_socket": "Red",
+      "to_node": "V252 pigment amount variation",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "V252 anatomically local complexion",
+      "from_socket": "Alpha",
+      "to_node": "V252 pigment coverage",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "V252 pigment amount variation",
+      "from_socket": "Result",
+      "to_node": "V252 pigment coverage",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "Mix (Legacy).011",
+      "from_socket": "Color",
+      "to_node": "V252 restrained warm natural complexion",
+      "to_socket": "Color1"
+    },
+    {
+      "from_node": "V252 pigment coverage",
+      "from_socket": "Value",
+      "to_node": "V252 restrained warm natural complexion",
+      "to_socket": "Fac"
+    },
+    {
+      "from_node": "V213 local metric skin coordinates",
+      "from_socket": "Object",
+      "to_node": "V252 capillary mottling ~3.7mm",
+      "to_socket": "Vector"
+    },
+    {
+      "from_node": "V252 capillary mottling ~3.7mm",
+      "from_socket": "Fac",
+      "to_node": "V252 bounded vascular chroma variation",
+      "to_socket": "Fac"
+    },
+    {
+      "from_node": "V252 pigment vascular separation",
+      "from_socket": "Green",
+      "to_node": "V252 local vessel visibility",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "V252 anatomically local complexion",
+      "from_socket": "Alpha",
+      "to_node": "V252 region-modulated vascular variation",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "V252 local vessel visibility",
+      "from_socket": "Result",
+      "to_node": "V252 region-modulated vascular variation",
+      "to_socket": "Value"
+    },
+    {
+      "from_node": "V252 restrained warm natural complexion",
+      "from_socket": "Color",
+      "to_node": "V252 actual shallow capillary color variation",
+      "to_socket": "Color1"
+    },
+    {
+      "from_node": "V252 region-modulated vascular variation",
+      "from_socket": "Value",
+      "to_node": "V252 actual shallow capillary color variation",
+      "to_socket": "Fac"
+    },
+    {
+      "from_node": "V252 bounded vascular chroma variation",
+      "from_socket": "Color",
+      "to_node": "V252 actual shallow capillary color variation",
+      "to_socket": "Color2"
+    },
+    {
+      "from_node": "V266 anatomically bounded original complexion weights",
+      "from_socket": "Color",
+      "to_node": "V266 separate cheek \u2022 orbital \u2022 vermilion",
+      "to_socket": "Color"
+    },
+    {
+      "from_node": "Image Texture",
+      "from_socket": "Color",
+      "to_node": "V266 scaled CC0 atlas cheek",
+      "to_socket": "Color1"
+    },
+    {
+      "from_node": "V266 separate cheek \u2022 orbital \u2022 vermilion",
+      "from_socket": "Red",
+      "to_node": "V266 anatomically local cheek correction",
+      "to_socket": "Fac"
+    },
+    {
+      "from_node": "V252 actual shallow capillary color variation",
+      "from_socket": "Color",
+      "to_node": "V266 anatomically local cheek correction",
+      "to_socket": "Color1"
+    },
+    {
+      "from_node": "V266 scaled CC0 atlas cheek",
+      "from_socket": "Color",
+      "to_node": "V266 anatomically local cheek correction",
+      "to_socket": "Color2"
+    },
+    {
+      "from_node": "Image Texture",
+      "from_socket": "Color",
+      "to_node": "V266 scaled CC0 atlas soft orbital",
+      "to_socket": "Color1"
+    },
+    {
+      "from_node": "V266 separate cheek \u2022 orbital \u2022 vermilion",
+      "from_socket": "Green",
+      "to_node": "V266 anatomically local soft orbital correction",
+      "to_socket": "Fac"
+    },
+    {
+      "from_node": "V266 anatomically local cheek correction",
+      "from_socket": "Color",
+      "to_node": "V266 anatomically local soft orbital correction",
+      "to_socket": "Color1"
+    },
+    {
+      "from_node": "V266 scaled CC0 atlas soft orbital",
+      "from_socket": "Color",
+      "to_node": "V266 anatomically local soft orbital correction",
+      "to_socket": "Color2"
+    },
+    {
+      "from_node": "Image Texture",
+      "from_socket": "Color",
+      "to_node": "V266 scaled CC0 atlas warm lip",
+      "to_socket": "Color1"
+    },
+    {
+      "from_node": "V266 separate cheek \u2022 orbital \u2022 vermilion",
+      "from_socket": "Blue",
+      "to_node": "V266 anatomically local warm lip correction",
+      "to_socket": "Fac"
+    },
+    {
+      "from_node": "V266 anatomically local soft orbital correction",
+      "from_socket": "Color",
+      "to_node": "V266 anatomically local warm lip correction",
+      "to_socket": "Color1"
+    },
+    {
+      "from_node": "V266 scaled CC0 atlas warm lip",
+      "from_socket": "Color",
+      "to_node": "V266 anatomically local warm lip correction",
+      "to_socket": "Color2"
+    },
+    {
+      "from_node": "V266 anatomically local warm lip correction",
+      "from_socket": "Color",
+      "to_node": "Principled BSDF",
+      "to_socket": "Base Color"
+    }
+  ]
+}
