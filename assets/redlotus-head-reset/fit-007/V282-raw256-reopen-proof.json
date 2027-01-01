@@ -1,0 +1,44 @@
+{
+  "source_file": "V282-raw256-six-independent-clay-studies.blend",
+  "sha256": "8a55ad237191346f957114a595b8f5afbd25a53ac48b9d98e879f28ff80515e5",
+  "reopened": true,
+  "no_packed_reference": true,
+  "six_scenes": {
+    "A face only": {
+      "vertex_and_tri_hash_exact": true,
+      "no_vertex_color_texture": true,
+      "vertices": 71732,
+      "triangles": 143460
+    },
+    "B head and headset": {
+      "vertex_and_tri_hash_exact": true,
+      "no_vertex_color_texture": true,
+      "vertices": 93078,
+      "triangles": 186152
+    },
+    "C full character": {
+      "vertex_and_tri_hash_exact": true,
+      "no_vertex_color_texture": true,
+      "vertices": 22988,
+      "triangles": 45992
+    },
+    "D upper bust": {
+      "vertex_and_tri_hash_exact": true,
+      "no_vertex_color_texture": true,
+      "vertices": 77728,
+      "triangles": 155448
+    },
+    "E shoulder component": {
+      "vertex_and_tri_hash_exact": true,
+      "no_vertex_color_texture": true,
+      "vertices": 45552,
+      "triangles": 91100
+    },
+    "F earcup component": {
+      "vertex_and_tri_hash_exact": true,
+      "no_vertex_color_texture": true,
+      "vertices": 58309,
+      "triangles": 116614
+    }
+  }
+}
